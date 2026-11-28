@@ -1,0 +1,34 @@
+{
+  "rolls": 10001,
+  "inputs": 4294967296,
+  "rollsByInputCount": {
+    "429453": 2158,
+    "429454": 7843
+  },
+  "minRtp": 0.9898992022499442,
+  "maxRtp": 0.9899015072733164,
+  "ifTargetWins": {
+    "minRtp": 0.9900109987007455,
+    "maxRtp": 1.9798030145466328
+  },
+  "allSettings": {
+    "settings": 19600,
+    "minRtp": 0.9898527746301145,
+    "maxRtp": 0.9899493252752349,
+    "lowest": {
+      "target": 2.14,
+      "direction": "over",
+      "statedChance": 0.9786,
+      "multiplier": 1.0116,
+      "rtp": 0.9898527746301145
+    },
+    "highest": {
+      "target": 96.76,
+      "direction": "under",
+      "statedChance": 0.9676,
+      "multiplier": 1.0232,
+      "rtp": 0.9899493252752349
+    },
+    "meanRtp": 0.9899012342779219
+  }
+}

@@ -1,0 +1,436 @@
+[
+ {
+  "id": "verifier-123",
+  "source": "Rainbet's verifier with server seed 123, client seed 123, nonce 1, 25 tiles, 3 mines: 02-rng/02a-verifier-123.png",
+  "serverSeed": "123",
+  "clientSeed": "123",
+  "nonce": 1,
+  "grid": 25,
+  "mines": 3,
+  "expected": {
+   "mines": [
+    0,
+    8,
+    18
+   ]
+  }
+ },
+ {
+  "id": "precision-test",
+  "source": "Rainbet's verifier with server seed fairgambling, client seed minestest, nonce 1, 25 tiles, 5 mines: 02-rng/06-precision-test.png. The stream is HMAC-SHA512",
+  "serverSeed": "fairgambling",
+  "clientSeed": "minestest",
+  "nonce": 1,
+  "grid": 25,
+  "mines": 5,
+  "expected": {
+   "mines": [
+    0,
+    1,
+    7,
+    9,
+    23
+   ]
+  }
+ },
+ {
+  "id": "verifier-nonce-0",
+  "source": "Rainbet's verifier for bet 1: 02-rng/02-verifier-first.png, the only gem on tile 0",
+  "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+  "clientSeed": "fgmines20261127jzxc",
+  "nonce": 0,
+  "grid": 25,
+  "mines": 24,
+  "expected": {
+   "mines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  }
+ },
+ {
+  "id": "verifier-nonce-14",
+  "source": "Rainbet's verifier for bet 15: 02-rng/04-verifier-last.png, the mine on tile 8",
+  "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+  "clientSeed": "fgmines20261127jzxc",
+  "nonce": 14,
+  "grid": 64,
+  "mines": 1,
+  "expected": {
+   "mines": [
+    8
+   ]
+  }
+ },
+ {
+  "id": "session-1-nonce-0",
+  "source": "Session of 2026-11-27, bet 1: 02-rng/01b-bet-01.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot; the screenshot after the round shows the board.",
+  "serverSeedHash": "259e9f188d5c53e5326c3cac8e3bb3bfc2bfa546481bf3efc2001ac493fd2082",
+  "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+  "clientSeed": "fgmines20261127jzxc",
+  "nonce": 0,
+  "grid": 25,
+  "mines": 24,
+  "bet": {
+   "amount": 0.1,
+   "picks": [
+    0
+   ]
+  },
+  "expected": {
+   "win": true,
+   "multiplierShown": 24,
+   "betId": "747b3668-5e14-4574-8e01-c7dad84479b4"
+  }
+ },
+ {
+  "id": "session-1-nonce-1",
+  "source": "Session of 2026-11-27, bet 2: 02-rng/01b-bet-02.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot; the screenshot after the round shows the board.",
+  "serverSeedHash": "259e9f188d5c53e5326c3cac8e3bb3bfc2bfa546481bf3efc2001ac493fd2082",
+  "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+  "clientSeed": "fgmines20261127jzxc",
+  "nonce": 1,
+  "grid": 25,
+  "mines": 1,
+  "bet": {
+   "amount": 0.1,
+   "picks": [
+    0,
+    6
+   ]
+  },
+  "expected": {
+   "win": true,
+   "betId": "9aaa0a25-3c05-4ed9-a3c7-bcb9834e569b"
+  }
+ },
+ {
+  "id": "session-1-nonce-2",
+  "source": "Session of 2026-11-27, bet 3: 02-rng/01b-bet-03.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot; the screenshot after the round shows the board.",
+  "serverSeedHash": "259e9f188d5c53e5326c3cac8e3bb3bfc2bfa546481bf3efc2001ac493fd2082",
+  "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+  "clientSeed": "fgmines20261127jzxc",
+  "nonce": 2,
+  "grid": 25,
+  "mines": 3,
+  "bet": {
+   "amount": 0.1,
+   "picks": [
+    2,
+    8,
+    14
+   ]
+  },
+  "expected": {
+   "win": true,
+   "betId": "d564b899-b727-4f5e-8ad5-ec8e6919b236"
+  }
+ },
+ {
+  "id": "session-1-nonce-3",
+  "source": "Session of 2026-11-27, bet 4: 02-rng/01b-bet-04.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot; the screenshot after the round shows the board.",
+  "serverSeedHash": "259e9f188d5c53e5326c3cac8e3bb3bfc2bfa546481bf3efc2001ac493fd2082",
+  "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+  "clientSeed": "fgmines20261127jzxc",
+  "nonce": 3,
+  "grid": 25,
+  "mines": 5,
+  "bet": {
+   "amount": 0.1,
+   "picks": [
+    4,
+    10
+   ]
+  },
+  "expected": {
+   "win": true,
+   "betId": "3c3b2bcd-7f85-45e0-9c74-129ecc4dbfd7"
+  }
+ },
+ {
+  "id": "session-1-nonce-4",
+  "source": "Session of 2026-11-27, bet 5: 02-rng/01b-bet-05.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot; the screenshot after the round shows the board.",
+  "serverSeedHash": "259e9f188d5c53e5326c3cac8e3bb3bfc2bfa546481bf3efc2001ac493fd2082",
+  "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+  "clientSeed": "fgmines20261127jzxc",
+  "nonce": 4,
+  "grid": 25,
+  "mines": 10,
+  "bet": {
+   "amount": 0.1,
+   "picks": [
+    12
+   ]
+  },
+  "expected": {
+   "win": false,
+   "betId": null
+  }
+ },
+ {
+  "id": "session-1-nonce-5",
+  "source": "Session of 2026-11-27, bet 6: 02-rng/01b-bet-06.png. Bet record: 02-rng/01c-bet-06-record.png and 01d-bet-06-nonce.png.",
+  "serverSeedHash": "259e9f188d5c53e5326c3cac8e3bb3bfc2bfa546481bf3efc2001ac493fd2082",
+  "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+  "clientSeed": "fgmines20261127jzxc",
+  "nonce": 5,
+  "grid": 36,
+  "mines": 2,
+  "bet": {
+   "amount": 0.1,
+   "picks": [
+    0,
+    7,
+    14
+   ]
+  },
+  "expected": {
+   "win": true,
+   "multiplierShown": 1.15,
+   "payoutShown": 0.11,
+   "betId": "05ca46d2-3430-4b58-8997-c7e76bf8f312"
+  }
+ },
+ {
+  "id": "session-1-nonce-6",
+  "source": "Session of 2026-11-27, bet 7: 02-rng/01b-bet-07.png. Bet record: 02-rng/01c-bet-07-record.png and 01d-bet-07-nonce.png.",
+  "serverSeedHash": "259e9f188d5c53e5326c3cac8e3bb3bfc2bfa546481bf3efc2001ac493fd2082",
+  "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+  "clientSeed": "fgmines20261127jzxc",
+  "nonce": 6,
+  "grid": 36,
+  "mines": 8,
+  "bet": {
+   "amount": 0.1,
+   "picks": [
+    5,
+    11
+   ]
+  },
+  "expected": {
+   "win": true,
+   "multiplierShown": 1.6,
+   "payoutShown": 0.16,
+   "betId": "7f72a775-9d21-4bd9-bc9e-92352d5d6fcb"
+  }
+ },
+ {
+  "id": "session-1-nonce-7",
+  "source": "Session of 2026-11-27, bet 8: 02-rng/01b-bet-08.png. Bet record: 02-rng/01c-bet-08-record.png and 01d-bet-08-nonce.png.",
+  "serverSeedHash": "259e9f188d5c53e5326c3cac8e3bb3bfc2bfa546481bf3efc2001ac493fd2082",
+  "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+  "clientSeed": "fgmines20261127jzxc",
+  "nonce": 7,
+  "grid": 49,
+  "mines": 3,
+  "bet": {
+   "amount": 0.1,
+   "picks": [
+    1,
+    9,
+    17,
+    25
+   ]
+  },
+  "expected": {
+   "win": true,
+   "multiplierShown": 1.25,
+   "payoutShown": 0.12,
+   "betId": "61797222-c0a0-4ed5-b4ad-f3b8edd81eaa"
+  }
+ },
+ {
+  "id": "session-1-nonce-8",
+  "source": "Session of 2026-11-27, bet 9: 02-rng/01b-bet-09.png. Bet record: 02-rng/01c-bet-09-record.png and 01d-bet-09-nonce.png.",
+  "serverSeedHash": "259e9f188d5c53e5326c3cac8e3bb3bfc2bfa546481bf3efc2001ac493fd2082",
+  "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+  "clientSeed": "fgmines20261127jzxc",
+  "nonce": 8,
+  "grid": 49,
+  "mines": 15,
+  "bet": {
+   "amount": 0.1,
+   "picks": [
+    24
+   ]
+  },
+  "expected": {
+   "win": false,
+   "multiplierShown": 0,
+   "payoutShown": 0,
+   "betId": "4c7c3159-c4c0-44be-bdcd-47d516a6e9fe"
+  }
+ },
+ {
+  "id": "session-1-nonce-9",
+  "source": "Session of 2026-11-27, bet 10: 02-rng/01b-bet-10.png. Bet record: 02-rng/01c-bet-10-record.png and 01d-bet-10-nonce.png.",
+  "serverSeedHash": "259e9f188d5c53e5326c3cac8e3bb3bfc2bfa546481bf3efc2001ac493fd2082",
+  "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+  "clientSeed": "fgmines20261127jzxc",
+  "nonce": 9,
+  "grid": 64,
+  "mines": 5,
+  "bet": {
+   "amount": 0.1,
+   "picks": [
+    3,
+    20,
+    40
+   ]
+  },
+  "expected": {
+   "win": true,
+   "multiplierShown": 1.23,
+   "payoutShown": 0.12,
+   "betId": "fb1af73f-a8a9-43bc-b504-70c097e67c3d"
+  }
+ },
+ {
+  "id": "session-1-nonce-10",
+  "source": "Session of 2026-11-27, bet 11: 02-rng/01b-bet-11.png. Bet record: 02-rng/01c-bet-11-record.png and 01d-bet-11-nonce.png.",
+  "serverSeedHash": "259e9f188d5c53e5326c3cac8e3bb3bfc2bfa546481bf3efc2001ac493fd2082",
+  "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+  "clientSeed": "fgmines20261127jzxc",
+  "nonce": 10,
+  "grid": 64,
+  "mines": 20,
+  "bet": {
+   "amount": 0.1,
+   "picks": [
+    33
+   ]
+  },
+  "expected": {
+   "win": true,
+   "multiplierShown": 1.4,
+   "payoutShown": 0.14,
+   "betId": "380c6ef3-e9d4-4f08-a995-745fa85bc66f"
+  }
+ },
+ {
+  "id": "session-1-nonce-11",
+  "source": "Session of 2026-11-27, bet 12: 02-rng/01b-bet-12.png. Bet record: 02-rng/01c-bet-12-record.png and 01d-bet-12-nonce.png.",
+  "serverSeedHash": "259e9f188d5c53e5326c3cac8e3bb3bfc2bfa546481bf3efc2001ac493fd2082",
+  "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+  "clientSeed": "fgmines20261127jzxc",
+  "nonce": 11,
+  "grid": 25,
+  "mines": 1,
+  "bet": {
+   "amount": 0.1,
+   "picks": [
+    1,
+    3,
+    5,
+    7,
+    9
+   ]
+  },
+  "expected": {
+   "win": true,
+   "multiplierShown": 1.2,
+   "payoutShown": 0.12,
+   "betId": "908a78a4-abfb-408b-8f53-32848c5608be"
+  }
+ },
+ {
+  "id": "session-1-nonce-12",
+  "source": "Session of 2026-11-27, bet 13: 02-rng/01b-bet-13.png. Bet record: 02-rng/01c-bet-13-record.png and 01d-bet-13-nonce.png.",
+  "serverSeedHash": "259e9f188d5c53e5326c3cac8e3bb3bfc2bfa546481bf3efc2001ac493fd2082",
+  "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+  "clientSeed": "fgmines20261127jzxc",
+  "nonce": 12,
+  "grid": 36,
+  "mines": 1,
+  "bet": {
+   "amount": 0.1,
+   "picks": [
+    2,
+    4,
+    6,
+    8
+   ]
+  },
+  "expected": {
+   "win": false,
+   "multiplierShown": 0,
+   "payoutShown": 0,
+   "betId": "4e4395dd-4529-4ac2-ad4f-9e4aee9d09f5"
+  }
+ },
+ {
+  "id": "session-1-nonce-13",
+  "source": "Session of 2026-11-27, bet 14: 02-rng/01b-bet-14.png. Bet record: 02-rng/01c-bet-14-record.png and 01d-bet-14-nonce.png.",
+  "serverSeedHash": "259e9f188d5c53e5326c3cac8e3bb3bfc2bfa546481bf3efc2001ac493fd2082",
+  "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+  "clientSeed": "fgmines20261127jzxc",
+  "nonce": 13,
+  "grid": 49,
+  "mines": 1,
+  "bet": {
+   "amount": 0.1,
+   "picks": [
+    10,
+    20,
+    30,
+    40,
+    45,
+    48
+   ]
+  },
+  "expected": {
+   "win": true,
+   "multiplierShown": 1.09,
+   "payoutShown": 0.1,
+   "betId": "9f6c6fab-3121-449f-81d4-29655047d579"
+  }
+ },
+ {
+  "id": "session-1-nonce-14",
+  "source": "Session of 2026-11-27, bet 15: 02-rng/01b-bet-15.png. Bet record: 02-rng/01c-bet-15-record.png and 01d-bet-15-nonce.png.",
+  "serverSeedHash": "259e9f188d5c53e5326c3cac8e3bb3bfc2bfa546481bf3efc2001ac493fd2082",
+  "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+  "clientSeed": "fgmines20261127jzxc",
+  "nonce": 14,
+  "grid": 64,
+  "mines": 1,
+  "bet": {
+   "amount": 0.1,
+   "picks": [
+    0,
+    9,
+    18,
+    27,
+    36
+   ]
+  },
+  "expected": {
+   "win": true,
+   "multiplierShown": 1.04,
+   "payoutShown": 0.1,
+   "betId": "4cba4b3b-34ac-4d93-a849-4fcba3c30d72"
+  }
+ }
+]

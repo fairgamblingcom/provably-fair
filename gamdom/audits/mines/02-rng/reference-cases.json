@@ -1,0 +1,574 @@
+[
+  {
+    "id": "bet-1",
+    "source": "Round 1 of the session of 2026-11-24, bet #24523550977: bet record 02-rng/01c-bet-01-record.png. Positions run from 0 to 24; the game numbers its tiles 1 to 25.",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "serverSeedHash": "7bf571aa59e791850d7451fab789376539847c34ac1bd479ad590b92e0a4024e",
+    "clientSeed": "fgmines202611248qom",
+    "nonce": 1,
+    "minesCount": 3,
+    "betInUnit": 10000,
+    "picks": [
+      12
+    ],
+    "expected": {
+      "mines": [
+        0,
+        16,
+        13
+      ],
+      "safePicks": 1,
+      "multipliers": [
+        1.125
+      ],
+      "winCoins": 16,
+      "winInUnit": 10667,
+      "walletAfterTheStakeInUnits": 5442237
+    }
+  },
+  {
+    "id": "bet-2",
+    "source": "Round 2 of the session of 2026-11-24, bet #24523570777: bet record 02-rng/01c-bet-02-record.png. Positions run from 0 to 24; the game numbers its tiles 1 to 25.",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "serverSeedHash": "7bf571aa59e791850d7451fab789376539847c34ac1bd479ad590b92e0a4024e",
+    "clientSeed": "fgmines202611248qom",
+    "nonce": 2,
+    "minesCount": 1,
+    "betInUnit": 10000,
+    "picks": [
+      0
+    ],
+    "expected": {
+      "mines": [
+        5
+      ],
+      "safePicks": 1,
+      "multipliers": [
+        1.0313
+      ],
+      "winCoins": 15,
+      "winInUnit": 10000,
+      "walletAfterTheStakeInUnits": 5442904
+    }
+  },
+  {
+    "id": "bet-3",
+    "source": "Round 3 of the session of 2026-11-24, bet #24523585584: bet record 02-rng/01c-bet-03-record.png. Positions run from 0 to 24; the game numbers its tiles 1 to 25.",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "serverSeedHash": "7bf571aa59e791850d7451fab789376539847c34ac1bd479ad590b92e0a4024e",
+    "clientSeed": "fgmines202611248qom",
+    "nonce": 3,
+    "minesCount": 5,
+    "betInUnit": 10000,
+    "picks": [
+      6
+    ],
+    "expected": {
+      "mines": [
+        4,
+        6,
+        7,
+        13,
+        24
+      ],
+      "safePicks": 0,
+      "multipliers": [],
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterTheStakeInUnits": 5442904
+    }
+  },
+  {
+    "id": "bet-4",
+    "source": "Round 4 of the session of 2026-11-24, bet #24523595447: bet record 02-rng/01c-bet-04-record.png. Positions run from 0 to 24; the game numbers its tiles 1 to 25.",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "serverSeedHash": "7bf571aa59e791850d7451fab789376539847c34ac1bd479ad590b92e0a4024e",
+    "clientSeed": "fgmines202611248qom",
+    "nonce": 4,
+    "minesCount": 24,
+    "betInUnit": 10000,
+    "picks": [
+      24
+    ],
+    "expected": {
+      "mines": [
+        9,
+        5,
+        11,
+        23,
+        3,
+        8,
+        21,
+        13,
+        0,
+        15,
+        18,
+        17,
+        6,
+        16,
+        2,
+        24,
+        20,
+        22,
+        12,
+        4,
+        1,
+        19,
+        10,
+        14
+      ],
+      "safePicks": 0,
+      "multipliers": [],
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterTheStakeInUnits": 5432904
+    }
+  },
+  {
+    "id": "bet-5",
+    "source": "Round 5 of the session of 2026-11-24, bet #24523605435: bet record 02-rng/01c-bet-05-record.png. Positions run from 0 to 24; the game numbers its tiles 1 to 25.",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "serverSeedHash": "7bf571aa59e791850d7451fab789376539847c34ac1bd479ad590b92e0a4024e",
+    "clientSeed": "fgmines202611248qom",
+    "nonce": 5,
+    "minesCount": 10,
+    "betInUnit": 10000,
+    "picks": [
+      2
+    ],
+    "expected": {
+      "mines": [
+        5,
+        24,
+        0,
+        17,
+        22,
+        19,
+        3,
+        15,
+        8,
+        12
+      ],
+      "safePicks": 1,
+      "multipliers": [
+        1.65
+      ],
+      "winCoins": 24,
+      "winInUnit": 16000,
+      "walletAfterTheStakeInUnits": 5422904
+    }
+  },
+  {
+    "id": "bet-6",
+    "source": "Round 6 of the session of 2026-11-24, bet #24523619783: bet record 02-rng/01c-bet-06-record.png. Positions run from 0 to 24; the game numbers its tiles 1 to 25.",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "serverSeedHash": "7bf571aa59e791850d7451fab789376539847c34ac1bd479ad590b92e0a4024e",
+    "clientSeed": "fgmines202611248qom",
+    "nonce": 6,
+    "minesCount": 2,
+    "betInUnit": 10000,
+    "picks": [
+      1,
+      3,
+      5,
+      7,
+      9
+    ],
+    "expected": {
+      "mines": [
+        8,
+        23
+      ],
+      "safePicks": 5,
+      "multipliers": [
+        1.0761,
+        1.1739,
+        1.2857,
+        1.4143,
+        1.5632
+      ],
+      "winCoins": 23,
+      "winInUnit": 15333,
+      "walletAfterTheStakeInUnits": 5428904
+    }
+  },
+  {
+    "id": "bet-7",
+    "source": "Round 7 of the session of 2026-11-24, bet #24523650218: bet record 02-rng/01c-bet-07-record.png. Positions run from 0 to 24; the game numbers its tiles 1 to 25.",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "serverSeedHash": "7bf571aa59e791850d7451fab789376539847c34ac1bd479ad590b92e0a4024e",
+    "clientSeed": "fgmines202611248qom",
+    "nonce": 7,
+    "minesCount": 1,
+    "betInUnit": 10000,
+    "picks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "expected": {
+      "mines": [
+        9
+      ],
+      "safePicks": 9,
+      "multipliers": [
+        1.0313,
+        1.0761,
+        1.125,
+        1.1786,
+        1.2375,
+        1.3026,
+        1.375,
+        1.4559,
+        1.5469
+      ],
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterTheStakeInUnits": 5434237
+    }
+  },
+  {
+    "id": "bet-8",
+    "source": "Round 8 of the session of 2026-11-24, bet #24523695154: bet record 02-rng/01c-bet-08-record.png. Positions run from 0 to 24; the game numbers its tiles 1 to 25.",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "serverSeedHash": "7bf571aa59e791850d7451fab789376539847c34ac1bd479ad590b92e0a4024e",
+    "clientSeed": "fgmines202611248qom",
+    "nonce": 8,
+    "minesCount": 12,
+    "betInUnit": 10000,
+    "picks": [
+      20
+    ],
+    "expected": {
+      "mines": [
+        21,
+        14,
+        20,
+        17,
+        0,
+        19,
+        24,
+        18,
+        22,
+        3,
+        10,
+        15
+      ],
+      "safePicks": 0,
+      "multipliers": [],
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterTheStakeInUnits": 5424237
+    }
+  },
+  {
+    "id": "bet-9",
+    "source": "Round 9 of the session of 2026-11-24, bet #24523704451: bet record 02-rng/01c-bet-09-record.png. Positions run from 0 to 24; the game numbers its tiles 1 to 25.",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "serverSeedHash": "7bf571aa59e791850d7451fab789376539847c34ac1bd479ad590b92e0a4024e",
+    "clientSeed": "fgmines202611248qom",
+    "nonce": 9,
+    "minesCount": 4,
+    "betInUnit": 10000,
+    "picks": [
+      4,
+      9,
+      14
+    ],
+    "expected": {
+      "mines": [
+        8,
+        15,
+        3,
+        1
+      ],
+      "safePicks": 3,
+      "multipliers": [
+        1.1786,
+        1.4143,
+        1.712
+      ],
+      "winCoins": 25,
+      "winInUnit": 16667,
+      "walletAfterTheStakeInUnits": 5414237
+    }
+  },
+  {
+    "id": "bet-10",
+    "source": "Round 10 of the session of 2026-11-24, bet #24523728397: bet record 02-rng/01c-bet-10-record.png. Positions run from 0 to 24; the game numbers its tiles 1 to 25.",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "serverSeedHash": "7bf571aa59e791850d7451fab789376539847c34ac1bd479ad590b92e0a4024e",
+    "clientSeed": "fgmines202611248qom",
+    "nonce": 10,
+    "minesCount": 7,
+    "betInUnit": 10000,
+    "picks": [
+      10
+    ],
+    "expected": {
+      "mines": [
+        5,
+        7,
+        16,
+        10,
+        9,
+        21,
+        11
+      ],
+      "safePicks": 0,
+      "multipliers": [],
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterTheStakeInUnits": 5420904
+    }
+  },
+  {
+    "id": "bet-11",
+    "source": "Round 11 of the session of 2026-11-24, bet #24523738732: bet record 02-rng/01c-bet-11-record.png. Positions run from 0 to 24; the game numbers its tiles 1 to 25.",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "serverSeedHash": "7bf571aa59e791850d7451fab789376539847c34ac1bd479ad590b92e0a4024e",
+    "clientSeed": "fgmines202611248qom",
+    "nonce": 11,
+    "minesCount": 15,
+    "betInUnit": 10000,
+    "picks": [
+      19
+    ],
+    "expected": {
+      "mines": [
+        5,
+        11,
+        2,
+        24,
+        13,
+        17,
+        10,
+        23,
+        9,
+        19,
+        16,
+        0,
+        8,
+        4,
+        22
+      ],
+      "safePicks": 0,
+      "multipliers": [],
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterTheStakeInUnits": 5410904
+    }
+  },
+  {
+    "id": "bet-12",
+    "source": "Round 12 of the session of 2026-11-24, bet #24523748849: bet record 02-rng/01c-bet-12-record.png. Positions run from 0 to 24; the game numbers its tiles 1 to 25.",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "serverSeedHash": "7bf571aa59e791850d7451fab789376539847c34ac1bd479ad590b92e0a4024e",
+    "clientSeed": "fgmines202611248qom",
+    "nonce": 12,
+    "minesCount": 3,
+    "betInUnit": 10000,
+    "picks": [
+      21,
+      22,
+      23
+    ],
+    "expected": {
+      "mines": [
+        12,
+        16,
+        13
+      ],
+      "safePicks": 3,
+      "multipliers": [
+        1.125,
+        1.2857,
+        1.4786
+      ],
+      "winCoins": 22,
+      "winInUnit": 14667,
+      "walletAfterTheStakeInUnits": 5400904
+    }
+  },
+  {
+    "id": "bet-13",
+    "source": "Round 13 of the session of 2026-11-24, bet #24523772416: bet record 02-rng/01c-bet-13-record.png. Positions run from 0 to 24; the game numbers its tiles 1 to 25.",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "serverSeedHash": "7bf571aa59e791850d7451fab789376539847c34ac1bd479ad590b92e0a4024e",
+    "clientSeed": "fgmines202611248qom",
+    "nonce": 13,
+    "minesCount": 20,
+    "betInUnit": 10000,
+    "picks": [
+      8
+    ],
+    "expected": {
+      "mines": [
+        0,
+        8,
+        16,
+        22,
+        5,
+        17,
+        18,
+        24,
+        14,
+        1,
+        4,
+        2,
+        19,
+        6,
+        13,
+        7,
+        23,
+        9,
+        15,
+        21
+      ],
+      "safePicks": 0,
+      "multipliers": [],
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterTheStakeInUnits": 5405571
+    }
+  },
+  {
+    "id": "bet-14",
+    "source": "Round 14 of the session of 2026-11-24, bet #24523782346: bet record 02-rng/01c-bet-14-record.png. Positions run from 0 to 24; the game numbers its tiles 1 to 25.",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "serverSeedHash": "7bf571aa59e791850d7451fab789376539847c34ac1bd479ad590b92e0a4024e",
+    "clientSeed": "fgmines202611248qom",
+    "nonce": 14,
+    "minesCount": 6,
+    "betInUnit": 10000,
+    "picks": [
+      15,
+      16
+    ],
+    "expected": {
+      "mines": [
+        18,
+        20,
+        16,
+        1,
+        2,
+        17
+      ],
+      "safePicks": 1,
+      "multipliers": [
+        1.3026
+      ],
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterTheStakeInUnits": 5395571
+    }
+  },
+  {
+    "id": "bet-15",
+    "source": "Round 15 of the session of 2026-11-24, bet #24523798164: bet record 02-rng/01c-bet-15-record.png, the board after the round 02-rng/01b-bet-15.png. Positions run from 0 to 24; the game numbers its tiles 1 to 25.",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "serverSeedHash": "7bf571aa59e791850d7451fab789376539847c34ac1bd479ad590b92e0a4024e",
+    "clientSeed": "fgmines202611248qom",
+    "nonce": 15,
+    "minesCount": 8,
+    "betInUnit": 10000,
+    "picks": [
+      0
+    ],
+    "expected": {
+      "mines": [
+        23,
+        17,
+        0,
+        15,
+        3,
+        19,
+        11,
+        24
+      ],
+      "safePicks": 0,
+      "multipliers": [],
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterTheStakeInUnits": 5385571
+    }
+  },
+  {
+    "id": "verifier-first",
+    "source": "Gamdom's verifier (the sandbox the Verify bet link of a Mines record opens), 02-rng/02-verifier-first.png",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "clientSeed": "fgmines202611248qom",
+    "nonce": 1,
+    "minesCount": 3,
+    "expected": {
+      "mines": [
+        0,
+        16,
+        13
+      ]
+    }
+  },
+  {
+    "id": "verifier-last",
+    "source": "Gamdom's verifier, 02-rng/04-verifier-last.png",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "clientSeed": "fgmines202611248qom",
+    "nonce": 15,
+    "minesCount": 8,
+    "expected": {
+      "mines": [
+        23,
+        17,
+        0,
+        15,
+        3,
+        19,
+        11,
+        24
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Gamdom's verifier, 02-rng/06-precision-test.png: client seed fairgambling, nonce 1, 24 mines, which uses 24 floats of 16 bits, the most the game uses",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "clientSeed": "fairgambling",
+    "nonce": 1,
+    "minesCount": 24,
+    "expected": {
+      "mines": [
+        21,
+        3,
+        17,
+        22,
+        4,
+        19,
+        18,
+        7,
+        5,
+        0,
+        1,
+        14,
+        13,
+        11,
+        6,
+        2,
+        15,
+        9,
+        8,
+        10,
+        23,
+        24,
+        12,
+        20
+      ]
+    }
+  }
+]

@@ -1,0 +1,284 @@
+[
+  {
+    "id": "round-1",
+    "source": "Round 1 of the session of 2026-11-25, game 1163952: one bet of 0.01 USD on each of the six sectors, placed at 2026-11-25T11:01:40Z. Screenshots: 02-rng/01a-round-01-bets.png and 01b-round-01-result.png",
+    "round": 1163952,
+    "serverSeedHashed": "f88762bffd7259586aa28b0aaefcd9692f0e7f73bdf3f9fc0f5039bfc9751c9a",
+    "serverSeed": "4f742f434a2f1dd8d1a424c79b08926fdeb3b467a93bee9f7334653d9ff7c37e",
+    "drandRound": 34267052,
+    "drandValue": "acbf431daf71cad30fd65791dc178702dee309e8625a02f22b8609483c47301a23f2065ecc81eb986be64a569a07f755",
+    "bets": [
+      {
+        "bet": 1,
+        "betId": "hffsVVQBJsGegI9pKM",
+        "sector": 2,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.598130383456612300",
+          "cashoutable_balance": "1.290834873490996149"
+        },
+        "recordShows": "Roll 26 2X Bet Multi 2x",
+        "record": "02-rng/01c-bet-01-record.png",
+        "verifyTab": "02-rng/01d-bet-01-round.png"
+      },
+      {
+        "bet": 2,
+        "betId": "miijLpmxOpbx9kDPfms",
+        "sector": 4,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.588116865206975300",
+          "cashoutable_balance": "1.290834873490996149"
+        },
+        "recordShows": "Roll 26 2X Bet Multi 0x",
+        "record": "02-rng/01c-bet-02-record.png",
+        "verifyTab": "02-rng/01d-bet-02-round.png"
+      },
+      {
+        "bet": 3,
+        "betId": "2BB56XBYMDQpSwyHFij",
+        "sector": 8,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.578103346957338300",
+          "cashoutable_balance": "1.290834873490996149"
+        },
+        "recordShows": "Roll 26 2X Bet Multi 0x",
+        "record": "02-rng/01c-bet-03-record.png",
+        "verifyTab": "02-rng/01d-bet-03-round.png"
+      },
+      {
+        "bet": 4,
+        "betId": "1OOochs79DIqDG1yBG6",
+        "sector": 16,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.568089828707701300",
+          "cashoutable_balance": "1.290834873490996149"
+        },
+        "recordShows": "Roll 26 2X Bet Multi 0x",
+        "record": "02-rng/01c-bet-04-record.png",
+        "verifyTab": "02-rng/01d-bet-04-round.png"
+      },
+      {
+        "bet": 5,
+        "betId": "Kssn7yP5ReCbNWmDK5",
+        "sector": 24,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.558076310458064300",
+          "cashoutable_balance": "1.290834873490996149"
+        },
+        "recordShows": "Roll 26 2X Bet Multi 0x",
+        "record": "02-rng/01c-bet-05-record.png",
+        "verifyTab": "02-rng/01d-bet-05-round.png"
+      },
+      {
+        "bet": 6,
+        "betId": "FppHqO1GKLRm5Sn7bC",
+        "sector": 48,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.548062792208427300",
+          "cashoutable_balance": "1.290834873490996149"
+        },
+        "recordShows": "Roll 26 2X Bet Multi 0x",
+        "record": "02-rng/01c-bet-06-record.png",
+        "verifyTab": "02-rng/01d-bet-06-round.png"
+      }
+    ],
+    "expected": {
+      "roll": 26,
+      "balanceAfterThePayout": {
+        "uncashoutable_balance": "3.548062792208427300",
+        "cashoutable_balance": "1.310861909990270149"
+      }
+    }
+  },
+  {
+    "id": "round-2",
+    "source": "Round 2 of the session of 2026-11-25, game 1163955: one bet of 0.01 USD on each of the six sectors, placed at 2026-11-25T11:03:10Z. Screenshots: 02-rng/01a-round-02-bets.png and 01b-round-02-result.png",
+    "round": 1163955,
+    "serverSeedHashed": "9f00584802042d25d2792ee13c0a1868f7ba1ba9e8585bcbf514384bdb115bc5",
+    "serverSeed": "de8f47435637f86d0e5f2ee307317989ac7afbbe1382afe1f80a7d00d2c23a13",
+    "drandRound": 34267082,
+    "drandValue": "8b5170c611c7c2681235f3cf6197e3ad8c489a85c2147b41377c391e1c91499bcaa87806b23e099704f1aa78f7ded0fe",
+    "bets": [
+      {
+        "bet": 7,
+        "betId": "FppH3iLGCOTq6lLpI8",
+        "sector": 2,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.538049273958790300",
+          "cashoutable_balance": "1.310861909990270149"
+        },
+        "recordShows": "Roll 12 4X Bet Multi 0x",
+        "record": "02-rng/01c-bet-07-record.png",
+        "verifyTab": "02-rng/01d-bet-07-round.png"
+      },
+      {
+        "bet": 8,
+        "betId": "kAAM725KvFmNd98pPC",
+        "sector": 4,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.528035755709153300",
+          "cashoutable_balance": "1.310861909990270149"
+        },
+        "recordShows": "Roll 12 4X Bet Multi 4x",
+        "record": "02-rng/01c-bet-08-record.png",
+        "verifyTab": "02-rng/01d-bet-08-round.png"
+      },
+      {
+        "bet": 9,
+        "betId": "UKKX0cBLUanb9sbubr",
+        "sector": 8,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.518022237459516300",
+          "cashoutable_balance": "1.310861909990270149"
+        },
+        "recordShows": "Roll 12 4X Bet Multi 0x",
+        "record": "02-rng/01c-bet-09-record.png",
+        "verifyTab": "02-rng/01d-bet-09-round.png"
+      },
+      {
+        "bet": 10,
+        "betId": "W77vN6M0jYSvnT2sCus",
+        "sector": 16,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.508008719209879300",
+          "cashoutable_balance": "1.310861909990270149"
+        },
+        "recordShows": "Roll 12 4X Bet Multi 0x",
+        "record": "02-rng/01c-bet-10-record.png",
+        "verifyTab": "02-rng/01d-bet-10-round.png"
+      },
+      {
+        "bet": 11,
+        "betId": "B998bPOjbkFxPWqm8f",
+        "sector": 24,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.497995200960242300",
+          "cashoutable_balance": "1.310861909990270149"
+        },
+        "recordShows": "Roll 12 4X Bet Multi 0x",
+        "record": "02-rng/01c-bet-11-record.png",
+        "verifyTab": "02-rng/01d-bet-11-round.png"
+      },
+      {
+        "bet": 12,
+        "betId": "VMMJvsyXFhdFuANiJU2",
+        "sector": 48,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.487981682710605300",
+          "cashoutable_balance": "1.310861909990270149"
+        },
+        "recordShows": "Roll 12 4X Bet Multi 0x",
+        "record": "02-rng/01c-bet-12-record.png",
+        "verifyTab": "02-rng/01d-bet-12-round.png"
+      }
+    ],
+    "expected": {
+      "roll": 12,
+      "balanceAfterThePayout": {
+        "uncashoutable_balance": "3.487981682710605300",
+        "cashoutable_balance": "1.350915982988818149"
+      }
+    }
+  },
+  {
+    "id": "round-3",
+    "source": "Round 3 of the session of 2026-11-25, game 1163958: one bet of 0.01 USD on each of the six sectors, placed at 2026-11-25T11:04:39Z. Screenshots: 02-rng/01a-round-03-bets.png and 01b-round-03-result.png",
+    "round": 1163958,
+    "serverSeedHashed": "d1895f6ff3609710eaac15ae19a9d5a83dbab131847b3954579dbf21b1828cb4",
+    "serverSeed": "59b685c2df68dbd4f6a78458b3cbf3237a01087ac1ce0b80fc962695280fdd00",
+    "drandRound": 34267112,
+    "drandValue": "a5c251be6c17a5a59c4175a0238e8bd72e17e5a9098364d48046e996b54cfad317ff2679b86ebd536c8b95801bf6dacf",
+    "bets": [
+      {
+        "bet": 13,
+        "betId": "daaihmV4YXRmjYYTB4",
+        "sector": 2,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.477968164460968300",
+          "cashoutable_balance": "1.350915982988818149"
+        },
+        "recordShows": "Roll 11 8X Bet Multi 0x",
+        "record": "02-rng/01c-bet-13-record.png",
+        "verifyTab": "02-rng/01d-bet-13-round.png"
+      },
+      {
+        "bet": 14,
+        "betId": "7JJlExEdKVuSjzO2rj",
+        "sector": 4,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.467954646211331300",
+          "cashoutable_balance": "1.350915982988818149"
+        },
+        "recordShows": "Roll 11 8X Bet Multi 0x",
+        "record": "02-rng/01c-bet-14-record.png",
+        "verifyTab": "02-rng/01d-bet-14-round.png"
+      },
+      {
+        "bet": 15,
+        "betId": "s660y0J8WgJlzT61aQ",
+        "sector": 8,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.457941127961694300",
+          "cashoutable_balance": "1.350915982988818149"
+        },
+        "recordShows": "Roll 11 8X Bet Multi 8x",
+        "record": "02-rng/01c-bet-15-record.png",
+        "verifyTab": "02-rng/01d-bet-15-round.png"
+      },
+      {
+        "bet": 16,
+        "betId": "RHH1CdMeHzBjVbnggY",
+        "sector": 16,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.447927609712057300",
+          "cashoutable_balance": "1.350915982988818149"
+        },
+        "recordShows": "Roll 11 8X Bet Multi 0x",
+        "record": "02-rng/01c-bet-16-record.png",
+        "verifyTab": "02-rng/01d-bet-16-round.png"
+      },
+      {
+        "bet": 17,
+        "betId": "9LLgWb5FEZpRTVWQjn",
+        "sector": 24,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.437914091462420300",
+          "cashoutable_balance": "1.350915982988818149"
+        },
+        "recordShows": "Roll 11 8X Bet Multi 0x",
+        "record": "02-rng/01c-bet-17-record.png",
+        "verifyTab": "02-rng/01d-bet-17-round.png"
+      },
+      {
+        "bet": 18,
+        "betId": "miijKGvxK8YmcN2w1r",
+        "sector": 48,
+        "afterTheStake": {
+          "uncashoutable_balance": "3.427900573212783300",
+          "cashoutable_balance": "1.350915982988818149"
+        },
+        "recordShows": "Roll 11 8X Bet Multi 0x",
+        "record": "02-rng/01c-bet-18-record.png",
+        "verifyTab": "02-rng/01d-bet-18-round.png"
+      }
+    ],
+    "expected": {
+      "roll": 11,
+      "balanceAfterThePayout": {
+        "uncashoutable_balance": "3.427900573212783300",
+        "cashoutable_balance": "1.431024128985914149"
+      }
+    }
+  },
+  {
+    "id": "round-1163961",
+    "source": "The Fairness panel of the game during round 1163961 (01-commitment/01-seeds-before.png) and after it (01-commitment/02-seeds-after-play.png)",
+    "round": 1163961,
+    "serverSeedHashed": "c86a4fd315c37abb2684b17405dcf6eb72cb273898a8b11b9471f4b52aec5a7d",
+    "serverSeed": "c65cf6196b5a29b79a54608c7b20d8a2802a8e956c85ea6e2b60ac7c06991137",
+    "drandRound": 34267142,
+    "drandValue": "8a8856be3d1d117891e5c7f393429ffcff59031275b6442175dedebb3ccfd15bec327e2fe359b5d933d7bebfe8910726",
+    "expected": {
+      "roll": 42
+    }
+  }
+]

@@ -1,0 +1,1265 @@
+[
+ {
+  "id": "verifier-first",
+  "source": "Rainbet's verifier for the first bet, nonce 0, 3 moles: the first three of the nine rounds it draws, read from 02-rng/02-verifier-first.png. Holes are numbered 0 center, 1 top, 2 upper right, 3 lower right, 4 bottom, 5 lower left, 6 upper left; the order within a round is not shown",
+  "serverSeed": "1b3104e23c5eda324bfe4b84f4451d866ecb253189ed721bd10d0ad52677033d",
+  "clientSeed": "fgmoles20261127fozh",
+  "nonce": 0,
+  "moles": 3,
+  "expected": {
+   "moleIndexes": [
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     0,
+     6,
+     5
+    ],
+    [
+     6,
+     0,
+     4
+    ]
+   ]
+  }
+ },
+ {
+  "id": "verifier-last",
+  "source": "Rainbet's verifier for the last bet, nonce 14, 5 moles, first three rounds (02-rng/04-verifier-last.png). Holes are numbered 0 center, 1 top, 2 upper right, 3 lower right, 4 bottom, 5 lower left, 6 upper left; the order within a round is not shown",
+  "serverSeed": "1b3104e23c5eda324bfe4b84f4451d866ecb253189ed721bd10d0ad52677033d",
+  "clientSeed": "fgmoles20261127fozh",
+  "nonce": 14,
+  "moles": 5,
+  "expected": {
+   "moleIndexes": [
+    [
+     0,
+     5,
+     2,
+     6,
+     1
+    ],
+    [
+     1,
+     2,
+     5,
+     3,
+     4
+    ],
+    [
+     1,
+     3,
+     0,
+     2,
+     5
+    ]
+   ]
+  }
+ },
+ {
+  "id": "verifier-123",
+  "source": "Rainbet's verifier, server seed 123, client seed 123, nonce 1, 1 mole, first three rounds (02-rng/02a-verifier-123.png). Holes are numbered 0 center, 1 top, 2 upper right, 3 lower right, 4 bottom, 5 lower left, 6 upper left; the order within a round is not shown",
+  "serverSeed": "123",
+  "clientSeed": "123",
+  "nonce": 1,
+  "moles": 1,
+  "expected": {
+   "moleIndexes": [
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": "second-test",
+  "source": "Rainbet's verifier, server seed fairgambling, client seed molestest, nonce 1, 4 moles, first three rounds (02-rng/06-precision-test.png). Holes are numbered 0 center, 1 top, 2 upper right, 3 lower right, 4 bottom, 5 lower left, 6 upper left; the order within a round is not shown",
+  "serverSeed": "fairgambling",
+  "clientSeed": "molestest",
+  "nonce": 1,
+  "moles": 4,
+  "expected": {
+   "moleIndexes": [
+    [
+     2,
+     5,
+     3,
+     1
+    ],
+    [
+     2,
+     1,
+     3,
+     4
+    ],
+    [
+     6,
+     1,
+     3,
+     4
+    ]
+   ]
+  }
+ },
+ {
+  "id": "session-1-nonce-0",
+  "source": "Session of 2026-11-27, bet 1: 02-rng/01b-bet-01.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "fd4267dc6886671eec675658b1e23941a2ffe6647898768f9d15a55d4db5f636",
+  "serverSeed": "1b3104e23c5eda324bfe4b84f4451d866ecb253189ed721bd10d0ad52677033d",
+  "clientSeed": "fgmoles20261127fozh",
+  "nonce": 0,
+  "moles": 3,
+  "picks": [
+   0
+  ],
+  "expected": {
+   "moleIndexes": [
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     0,
+     6,
+     5
+    ],
+    [
+     6,
+     0,
+     4
+    ],
+    [
+     3,
+     5,
+     6
+    ],
+    [
+     4,
+     3,
+     2
+    ],
+    [
+     2,
+     6,
+     4
+    ],
+    [
+     2,
+     1,
+     4
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     6,
+     5
+    ]
+   ],
+   "roundWins": [
+    true
+   ],
+   "multipliers": [
+    2.24
+   ],
+   "ended": "cashed out",
+   "multiplier": 2.24,
+   "payout": 0.224,
+   "betId": "aca4ba8b-09ab-4b17-bcb8-dab6f2ab075b"
+  }
+ },
+ {
+  "id": "session-1-nonce-1",
+  "source": "Session of 2026-11-27, bet 2: 02-rng/01b-bet-02.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "fd4267dc6886671eec675658b1e23941a2ffe6647898768f9d15a55d4db5f636",
+  "serverSeed": "1b3104e23c5eda324bfe4b84f4451d866ecb253189ed721bd10d0ad52677033d",
+  "clientSeed": "fgmoles20261127fozh",
+  "nonce": 1,
+  "moles": 1,
+  "picks": [
+   1
+  ],
+  "expected": {
+   "moleIndexes": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     0
+    ],
+    [
+     6
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     3
+    ]
+   ],
+   "roundWins": [
+    false
+   ],
+   "multipliers": [
+    0
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "d797b853-a659-495a-9097-7be99e2c71db"
+  }
+ },
+ {
+  "id": "session-1-nonce-2",
+  "source": "Session of 2026-11-27, bet 3: 02-rng/01b-bet-03.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "fd4267dc6886671eec675658b1e23941a2ffe6647898768f9d15a55d4db5f636",
+  "serverSeed": "1b3104e23c5eda324bfe4b84f4451d866ecb253189ed721bd10d0ad52677033d",
+  "clientSeed": "fgmoles20261127fozh",
+  "nonce": 2,
+  "moles": 2,
+  "picks": [
+   6
+  ],
+  "expected": {
+   "moleIndexes": [
+    [
+     6,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "roundWins": [
+    true
+   ],
+   "multipliers": [
+    3.36
+   ],
+   "ended": "cashed out",
+   "multiplier": 3.36,
+   "payout": 0.336,
+   "betId": "28e31e58-2085-4090-b044-f2e16216a80d"
+  }
+ },
+ {
+  "id": "session-1-nonce-3",
+  "source": "Session of 2026-11-27, bet 4: 02-rng/01b-bet-04.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "fd4267dc6886671eec675658b1e23941a2ffe6647898768f9d15a55d4db5f636",
+  "serverSeed": "1b3104e23c5eda324bfe4b84f4451d866ecb253189ed721bd10d0ad52677033d",
+  "clientSeed": "fgmoles20261127fozh",
+  "nonce": 3,
+  "moles": 4,
+  "picks": [
+   2
+  ],
+  "expected": {
+   "moleIndexes": [
+    [
+     4,
+     6,
+     3,
+     5
+    ],
+    [
+     3,
+     5,
+     1,
+     0
+    ],
+    [
+     6,
+     0,
+     2,
+     5
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     2,
+     1,
+     4,
+     3
+    ],
+    [
+     1,
+     6,
+     5,
+     3
+    ],
+    [
+     2,
+     0,
+     4,
+     1
+    ],
+    [
+     1,
+     6,
+     5,
+     4
+    ],
+    [
+     1,
+     3,
+     0,
+     6
+    ]
+   ],
+   "roundWins": [
+    false
+   ],
+   "multipliers": [
+    0
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "756dc523-96a5-4afc-b0c8-334520388839"
+  }
+ },
+ {
+  "id": "session-1-nonce-4",
+  "source": "Session of 2026-11-27, bet 5: 02-rng/01b-bet-05.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "fd4267dc6886671eec675658b1e23941a2ffe6647898768f9d15a55d4db5f636",
+  "serverSeed": "1b3104e23c5eda324bfe4b84f4451d866ecb253189ed721bd10d0ad52677033d",
+  "clientSeed": "fgmoles20261127fozh",
+  "nonce": 4,
+  "moles": 5,
+  "picks": [
+   5,
+   3,
+   4
+  ],
+  "expected": {
+   "moleIndexes": [
+    [
+     3,
+     4,
+     0,
+     5,
+     6
+    ],
+    [
+     6,
+     3,
+     2,
+     5,
+     4
+    ],
+    [
+     4,
+     3,
+     6,
+     0,
+     2
+    ],
+    [
+     6,
+     0,
+     4,
+     2,
+     3
+    ],
+    [
+     0,
+     2,
+     6,
+     4,
+     5
+    ],
+    [
+     3,
+     5,
+     0,
+     2,
+     4
+    ],
+    [
+     3,
+     1,
+     5,
+     6,
+     0
+    ],
+    [
+     6,
+     4,
+     2,
+     0,
+     3
+    ],
+    [
+     3,
+     0,
+     6,
+     5,
+     2
+    ]
+   ],
+   "roundWins": [
+    true,
+    true,
+    true
+   ],
+   "multipliers": [
+    1.34,
+    1.88,
+    2.63
+   ],
+   "ended": "cashed out",
+   "multiplier": 2.63,
+   "payout": 0.263,
+   "betId": "f410ddd7-cc0c-4480-896c-987d1d2be433"
+  }
+ },
+ {
+  "id": "session-1-nonce-5",
+  "source": "Session of 2026-11-27, bet 6: 02-rng/01b-bet-06.png, bet record 02-rng/01c-bet-06-record.png and 01d-bet-06-nonce.png.",
+  "serverSeedHash": "fd4267dc6886671eec675658b1e23941a2ffe6647898768f9d15a55d4db5f636",
+  "serverSeed": "1b3104e23c5eda324bfe4b84f4451d866ecb253189ed721bd10d0ad52677033d",
+  "clientSeed": "fgmoles20261127fozh",
+  "nonce": 5,
+  "moles": 6,
+  "picks": [
+   0,
+   0,
+   0
+  ],
+  "expected": {
+   "moleIndexes": [
+    [
+     4,
+     5,
+     6,
+     0,
+     2,
+     3
+    ],
+    [
+     5,
+     2,
+     0,
+     4,
+     6,
+     1
+    ],
+    [
+     6,
+     3,
+     2,
+     5,
+     0,
+     4
+    ],
+    [
+     0,
+     2,
+     1,
+     4,
+     5,
+     3
+    ],
+    [
+     1,
+     4,
+     5,
+     2,
+     0,
+     3
+    ],
+    [
+     0,
+     3,
+     6,
+     4,
+     5,
+     2
+    ],
+    [
+     3,
+     5,
+     1,
+     4,
+     0,
+     2
+    ],
+    [
+     0,
+     6,
+     3,
+     2,
+     4,
+     5
+    ],
+    [
+     4,
+     0,
+     1,
+     5,
+     6,
+     3
+    ]
+   ],
+   "roundWins": [
+    true,
+    true,
+    true
+   ],
+   "multipliers": [
+    1.12,
+    1.3,
+    1.52
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.52,
+   "payout": 0.152,
+   "betId": "f7e2d86d-087c-465d-aca5-45641ae17fea"
+  }
+ },
+ {
+  "id": "session-1-nonce-6",
+  "source": "Session of 2026-11-27, bet 7: 02-rng/01b-bet-07.png, bet record 02-rng/01c-bet-07-record.png and 01d-bet-07-nonce.png.",
+  "serverSeedHash": "fd4267dc6886671eec675658b1e23941a2ffe6647898768f9d15a55d4db5f636",
+  "serverSeed": "1b3104e23c5eda324bfe4b84f4451d866ecb253189ed721bd10d0ad52677033d",
+  "clientSeed": "fgmoles20261127fozh",
+  "nonce": 6,
+  "moles": 3,
+  "picks": [
+   1,
+   4
+  ],
+  "expected": {
+   "moleIndexes": [
+    [
+     6,
+     1,
+     0
+    ],
+    [
+     2,
+     5,
+     0
+    ],
+    [
+     4,
+     2,
+     3
+    ],
+    [
+     3,
+     5,
+     0
+    ],
+    [
+     1,
+     6,
+     0
+    ],
+    [
+     2,
+     6,
+     5
+    ],
+    [
+     4,
+     0,
+     6
+    ],
+    [
+     5,
+     1,
+     4
+    ],
+    [
+     4,
+     1,
+     2
+    ]
+   ],
+   "roundWins": [
+    true,
+    false
+   ],
+   "multipliers": [
+    2.24,
+    0
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "1373d843-4ffd-490f-b1e2-610a3c249387"
+  }
+ },
+ {
+  "id": "session-1-nonce-7",
+  "source": "Session of 2026-11-27, bet 8: 02-rng/01b-bet-08.png, bet record 02-rng/01c-bet-08-record.png and 01d-bet-08-nonce.png.",
+  "serverSeedHash": "fd4267dc6886671eec675658b1e23941a2ffe6647898768f9d15a55d4db5f636",
+  "serverSeed": "1b3104e23c5eda324bfe4b84f4451d866ecb253189ed721bd10d0ad52677033d",
+  "clientSeed": "fgmoles20261127fozh",
+  "nonce": 7,
+  "moles": 1,
+  "picks": [
+   0
+  ],
+  "expected": {
+   "moleIndexes": [
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     1
+    ],
+    [
+     6
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "roundWins": [
+    false
+   ],
+   "multipliers": [
+    0
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "724439a1-6ed3-4029-bda5-325b1f75be44"
+  }
+ },
+ {
+  "id": "session-1-nonce-8",
+  "source": "Session of 2026-11-27, bet 9: 02-rng/01b-bet-09.png, bet record 02-rng/01c-bet-09-record.png and 01d-bet-09-nonce.png.",
+  "serverSeedHash": "fd4267dc6886671eec675658b1e23941a2ffe6647898768f9d15a55d4db5f636",
+  "serverSeed": "1b3104e23c5eda324bfe4b84f4451d866ecb253189ed721bd10d0ad52677033d",
+  "clientSeed": "fgmoles20261127fozh",
+  "nonce": 8,
+  "moles": 2,
+  "picks": [
+   4
+  ],
+  "expected": {
+   "moleIndexes": [
+    [
+     6,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "roundWins": [
+    false
+   ],
+   "multipliers": [
+    0
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "d1b6948e-a5db-45f9-9a0a-fffa41db24e4"
+  }
+ },
+ {
+  "id": "session-1-nonce-9",
+  "source": "Session of 2026-11-27, bet 10: 02-rng/01b-bet-10.png, bet record 02-rng/01c-bet-10-record.png and 01d-bet-10-nonce.png.",
+  "serverSeedHash": "fd4267dc6886671eec675658b1e23941a2ffe6647898768f9d15a55d4db5f636",
+  "serverSeed": "1b3104e23c5eda324bfe4b84f4451d866ecb253189ed721bd10d0ad52677033d",
+  "clientSeed": "fgmoles20261127fozh",
+  "nonce": 9,
+  "moles": 4,
+  "picks": [
+   5
+  ],
+  "expected": {
+   "moleIndexes": [
+    [
+     2,
+     6,
+     5,
+     1
+    ],
+    [
+     3,
+     0,
+     1,
+     5
+    ],
+    [
+     6,
+     4,
+     2,
+     1
+    ],
+    [
+     0,
+     2,
+     3,
+     4
+    ],
+    [
+     2,
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     5,
+     6,
+     3
+    ],
+    [
+     1,
+     6,
+     5,
+     3
+    ],
+    [
+     1,
+     5,
+     0,
+     4
+    ],
+    [
+     6,
+     4,
+     2,
+     3
+    ]
+   ],
+   "roundWins": [
+    true
+   ],
+   "multipliers": [
+    1.68
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.68,
+   "payout": 0.168,
+   "betId": "ab48f908-7ee7-40fa-88f1-48243171733c"
+  }
+ },
+ {
+  "id": "session-1-nonce-10",
+  "source": "Session of 2026-11-27, bet 11: 02-rng/01b-bet-11.png, bet record 02-rng/01c-bet-11-record.png and 01d-bet-11-nonce.png.",
+  "serverSeedHash": "fd4267dc6886671eec675658b1e23941a2ffe6647898768f9d15a55d4db5f636",
+  "serverSeed": "1b3104e23c5eda324bfe4b84f4451d866ecb253189ed721bd10d0ad52677033d",
+  "clientSeed": "fgmoles20261127fozh",
+  "nonce": 10,
+  "moles": 5,
+  "picks": [
+   2,
+   6
+  ],
+  "expected": {
+   "moleIndexes": [
+    [
+     3,
+     5,
+     2,
+     4,
+     0
+    ],
+    [
+     5,
+     6,
+     2,
+     0,
+     4
+    ],
+    [
+     0,
+     5,
+     1,
+     2,
+     3
+    ],
+    [
+     2,
+     6,
+     5,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     3,
+     4,
+     6
+    ],
+    [
+     2,
+     1,
+     5,
+     3,
+     6
+    ],
+    [
+     0,
+     4,
+     3,
+     5,
+     1
+    ],
+    [
+     3,
+     4,
+     5,
+     1,
+     6
+    ],
+    [
+     5,
+     1,
+     2,
+     6,
+     0
+    ]
+   ],
+   "roundWins": [
+    true,
+    true
+   ],
+   "multipliers": [
+    1.34,
+    1.88
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.88,
+   "payout": 0.188,
+   "betId": "5f429aaa-ae00-46db-bdcb-079f2ab16ddb"
+  }
+ },
+ {
+  "id": "session-1-nonce-11",
+  "source": "Session of 2026-11-27, bet 12: 02-rng/01b-bet-12.png, bet record 02-rng/01c-bet-12-record.png and 01d-bet-12-nonce.png.",
+  "serverSeedHash": "fd4267dc6886671eec675658b1e23941a2ffe6647898768f9d15a55d4db5f636",
+  "serverSeed": "1b3104e23c5eda324bfe4b84f4451d866ecb253189ed721bd10d0ad52677033d",
+  "clientSeed": "fgmoles20261127fozh",
+  "nonce": 11,
+  "moles": 6,
+  "picks": [
+   1,
+   5,
+   3
+  ],
+  "expected": {
+   "moleIndexes": [
+    [
+     3,
+     6,
+     4,
+     0,
+     1,
+     5
+    ],
+    [
+     4,
+     5,
+     6,
+     0,
+     2,
+     3
+    ],
+    [
+     6,
+     5,
+     4,
+     0,
+     2,
+     1
+    ],
+    [
+     5,
+     2,
+     1,
+     4,
+     3,
+     6
+    ],
+    [
+     4,
+     6,
+     1,
+     5,
+     3,
+     0
+    ],
+    [
+     6,
+     1,
+     0,
+     4,
+     3,
+     5
+    ],
+    [
+     0,
+     3,
+     2,
+     4,
+     6,
+     5
+    ],
+    [
+     5,
+     6,
+     1,
+     3,
+     4,
+     2
+    ],
+    [
+     1,
+     5,
+     3,
+     6,
+     4,
+     2
+    ]
+   ],
+   "roundWins": [
+    true,
+    true,
+    false
+   ],
+   "multipliers": [
+    1.12,
+    1.3,
+    0
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "5ff5d7a5-d5f3-4675-9e4c-541343f65dca"
+  }
+ },
+ {
+  "id": "session-1-nonce-12",
+  "source": "Session of 2026-11-27, bet 13: 02-rng/01b-bet-13.png, bet record 02-rng/01c-bet-13-record.png and 01d-bet-13-nonce.png.",
+  "serverSeedHash": "fd4267dc6886671eec675658b1e23941a2ffe6647898768f9d15a55d4db5f636",
+  "serverSeed": "1b3104e23c5eda324bfe4b84f4451d866ecb253189ed721bd10d0ad52677033d",
+  "clientSeed": "fgmoles20261127fozh",
+  "nonce": 12,
+  "moles": 3,
+  "picks": [
+   0
+  ],
+  "expected": {
+   "moleIndexes": [
+    [
+     1,
+     3,
+     6
+    ],
+    [
+     5,
+     6,
+     0
+    ],
+    [
+     2,
+     4,
+     1
+    ],
+    [
+     3,
+     6,
+     4
+    ],
+    [
+     2,
+     5,
+     1
+    ],
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     5,
+     3,
+     0
+    ],
+    [
+     0,
+     5,
+     6
+    ],
+    [
+     0,
+     2,
+     1
+    ]
+   ],
+   "roundWins": [
+    false
+   ],
+   "multipliers": [
+    0
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "9a5e8d9b-85b9-4318-a88d-d05cfe15875e"
+  }
+ },
+ {
+  "id": "session-1-nonce-13",
+  "source": "Session of 2026-11-27, bet 14: 02-rng/01b-bet-14.png, bet record 02-rng/01c-bet-14-record.png and 01d-bet-14-nonce.png.",
+  "serverSeedHash": "fd4267dc6886671eec675658b1e23941a2ffe6647898768f9d15a55d4db5f636",
+  "serverSeed": "1b3104e23c5eda324bfe4b84f4451d866ecb253189ed721bd10d0ad52677033d",
+  "clientSeed": "fgmoles20261127fozh",
+  "nonce": 13,
+  "moles": 2,
+  "picks": [
+   2
+  ],
+  "expected": {
+   "moleIndexes": [
+    [
+     4,
+     6
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "roundWins": [
+    false
+   ],
+   "multipliers": [
+    0
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "632b0d76-a2e3-4694-8919-e370e3a8af7a"
+  }
+ },
+ {
+  "id": "session-1-nonce-14",
+  "source": "Session of 2026-11-27, bet 15: 02-rng/01b-bet-15.png, bet record 02-rng/01c-bet-15-record.png and 01d-bet-15-nonce.png.",
+  "serverSeedHash": "fd4267dc6886671eec675658b1e23941a2ffe6647898768f9d15a55d4db5f636",
+  "serverSeed": "1b3104e23c5eda324bfe4b84f4451d866ecb253189ed721bd10d0ad52677033d",
+  "clientSeed": "fgmoles20261127fozh",
+  "nonce": 14,
+  "moles": 5,
+  "picks": [
+   4
+  ],
+  "expected": {
+   "moleIndexes": [
+    [
+     0,
+     5,
+     2,
+     6,
+     1
+    ],
+    [
+     1,
+     2,
+     5,
+     3,
+     4
+    ],
+    [
+     1,
+     3,
+     0,
+     2,
+     5
+    ],
+    [
+     3,
+     5,
+     4,
+     0,
+     1
+    ],
+    [
+     2,
+     5,
+     6,
+     0,
+     3
+    ],
+    [
+     6,
+     4,
+     3,
+     1,
+     0
+    ],
+    [
+     1,
+     6,
+     4,
+     3,
+     5
+    ],
+    [
+     4,
+     6,
+     1,
+     3,
+     2
+    ],
+    [
+     4,
+     5,
+     6,
+     2,
+     0
+    ]
+   ],
+   "roundWins": [
+    false
+   ],
+   "multipliers": [
+    0
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "7c95b7ca-1015-4ed6-a4ba-32b5ae46ee5b"
+  }
+ }
+]

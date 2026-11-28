@@ -1,0 +1,50 @@
+{
+  "statedRtp": {
+    "value": 98,
+    "range": null,
+    "byBet": null,
+    "source": "The description under the game states an edge of 2.00 % (03-game-logic/04c-description.png)"
+  },
+  "rule": {
+    "rows": "nine rows, and per difficulty a number of tiles in a row and of safe tiles among them: easy 4 and 3, medium 3 and 2, hard 2 and 1, expert 3 and 1, master 4 and 1",
+    "safeTiles": "one float per safe tile: position = floor(float × tiles left in the row), and that tile leaves the row",
+    "multiplier": "after r rows: 0.98 × (tiles in a row / safe tiles)^r, which is 0.98 divided by the chance of r safe picks in a row",
+    "payout": "the stake times the multiplier at the moment of the cash-out, nothing after a poison apple. The game shows the multiplier with two decimals, cut off, and pays on the full value."
+  },
+  "source": {
+    "multipliers": "Shuffle's server sends the multiplier after every row that was passed, and the game states the amount to cash out, the current multiplier and the multiplier of the next row: 02-rng/01e-bet-NN-row-KK.png. All values of the session follow from the rule.",
+    "statedRtp": "The description under the game states an edge of 2.00 % (03-game-logic/04c-description.png). Further down the same text says that the exact rate varies by risk setting."
+  },
+  "settings": [
+    {
+      "screenshot": "03-game-logic/02-lowest.png",
+      "difficulty": "easy",
+      "tilesInARow": 4,
+      "rows": 9
+    },
+    {
+      "screenshot": "03-game-logic/03-highest.png",
+      "difficulty": "master",
+      "tilesInARow": 4,
+      "rows": 9
+    },
+    {
+      "screenshot": "03-game-logic/04-odd.png",
+      "difficulty": "expert",
+      "tilesInARow": 3,
+      "rows": 9
+    },
+    {
+      "screenshot": "03-game-logic/04a-medium.png",
+      "difficulty": "medium",
+      "tilesInARow": 3,
+      "rows": 9
+    },
+    {
+      "screenshot": "03-game-logic/04a-hard.png",
+      "difficulty": "hard",
+      "tilesInARow": 2,
+      "rows": 9
+    }
+  ]
+}

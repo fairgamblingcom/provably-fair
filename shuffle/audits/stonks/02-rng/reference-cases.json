@@ -1,0 +1,65 @@
+[
+  {
+    "id": "documentation-example",
+    "source": "shuffle/docs/provably-fair-2026-11-22.md, Game Events, section Stonks: the first five prices for the Bitcoin block hash and the round seed of the example",
+    "bitcoinBlockHash": "90d543f6352a959285472a3b5a259513c38bb0baa5af3a28e59a759983da1cb2",
+    "roundHash": "5d24abb38b513ffe8ff815e6d37b68f5e165b8dbb965f066ea92e246e2de5681",
+    "fromTick": 0,
+    "expected": {
+      "prices": [
+        1000,
+        999.3144334543,
+        999.015912885,
+        998.2242237689,
+        999.1794383592
+      ]
+    }
+  },
+  {
+    "id": "bet-1",
+    "source": "Bet 1 of 2026-11-22, bet ID ChJkttuxpJ4W68GH3tKfg. The game before the bet: 02-rng/01a-bet-01-before.png, after it: 01b-bet-01.png. The bet record: 02-rng/01c-bet-01-record.png, with the seed and the ticks while the round was running on 01d-bet-01-ticks.png and with the revealed hash of the round on 01f-bet-01-hash.png.",
+    "bitcoinBlockHash": "00000000000000000000df53c7436929b8f2d152e971dd89e4f5b4b2a8ae3518",
+    "roundHash": "d217cdc0ade34f755be256c1ee205206323b4bbb998d7d9c569bb4228dc5541c",
+    "fromTick": 324016,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT",
+      "side": "up",
+      "leverage": 1000,
+      "cashOutAt": 2
+    },
+    "expected": {
+      "startTick": 324016,
+      "endTick": 324018,
+      "duration": "500ms",
+      "entryPriceOnRecord": 629.82,
+      "exitPriceOnRecord": 629.34,
+      "payout": 0,
+      "balanceBefore": "4.82681787",
+      "balanceAfter": "4.81681787"
+    }
+  },
+  {
+    "id": "bet-2",
+    "source": "Bet 2 of 2026-11-23, 15:45:36 CET, bet ID ChL3HZD4D7hnr8n9KYBs4. The game before the bet: 02-rng/01a-bet-02-before.png, after it: 01b-bet-02.png. The bet record: 02-rng/01c-bet-02-record.png, with the seed and the ticks while the round was running on 01d-bet-02-ticks.png and with the revealed hash of the round on 01f-bet-02-hash.png.",
+    "bitcoinBlockHash": "00000000000000000000df53c7436929b8f2d152e971dd89e4f5b4b2a8ae3518",
+    "roundHash": "09ea2ebacfbb4217a0d96a8fc78094bfd06ad259b99f6aeb56d50e990d88344f",
+    "fromTick": 212544,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT",
+      "side": "down",
+      "leverage": 100,
+      "cashOutAt": 1.5
+    },
+    "expected": {
+      "startTick": 212544,
+      "endTick": 212589,
+      "duration": "11s",
+      "exitPriceOnRecord": 915.32,
+      "payout": 0.01507382,
+      "balanceBefore": "4.83188009",
+      "balanceAfter": "4.83695392"
+    }
+  }
+]

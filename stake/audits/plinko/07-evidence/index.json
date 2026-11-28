@@ -1,0 +1,956 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:46:48.133Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:52:17.614Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:52:29.584Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:55:24.648Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:51:09.749Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: the older bets of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:51:11.444Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet record of the bet with nonce 1: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:52:37.107Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet record of the bet with nonce 2: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:53:00.851Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet record of the bet with nonce 3: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:53:10.304Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet record of the bet with nonce 4: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:53:19.682Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet record of the bet with nonce 5: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:53:29.040Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet record of the bet with nonce 6: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:53:38.451Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet record of the bet with nonce 7: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:53:47.872Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet record of the bet with nonce 8: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:53:57.268Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet record of the bet with nonce 9: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:54:06.659Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet record of the bet with nonce 10: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:54:16.072Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet record of the bet with nonce 11: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:54:25.388Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet record of the bet with nonce 12: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:54:34.779Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet record of the bet with nonce 13: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:54:44.172Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet record of the bet with nonce 14: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:54:53.558Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet record of the bet with nonce 15: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:55:02.913Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01c-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 1, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:52:40.825Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01c-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 2, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:53:04.625Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01c-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 3, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:53:14.040Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01c-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 4, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:53:23.398Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01c-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 5, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:53:32.786Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01c-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 6, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:53:42.223Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01c-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 7, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:53:51.604Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01c-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 8, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:54:00.985Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01c-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 9, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:54:10.393Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01c-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 10, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:54:19.763Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01c-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 11, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:54:29.108Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01c-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 12, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:54:38.515Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01c-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 13, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:54:47.903Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01c-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 14, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:54:57.248Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "02-rng/01c-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 15, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:55:06.645Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:55:55.711Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page with server seed 123, client seed 123, nonce 1, high risk and 16 rows: final result and breakdown",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:56:15.350Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:55:57.393Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:56:05.531Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:56:07.201Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "",
+      "na": "A direction only depends on whether the float is below 0.5, which the first byte alone decides. No input can tell a calculation with three bytes from one with four."
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:56:57.954Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:47:02.461Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:47:19.057Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:47:23.977Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-expert-08.png",
+      "shows": "Payout table at risk expert with 8 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:52.460Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-expert-09.png",
+      "shows": "Payout table at risk expert with 9 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:54.303Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-expert-10.png",
+      "shows": "Payout table at risk expert with 10 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:56.244Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-expert-11.png",
+      "shows": "Payout table at risk expert with 11 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:44:55.549Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-expert-12.png",
+      "shows": "Payout table at risk expert with 12 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:44:59.002Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-expert-13.png",
+      "shows": "Payout table at risk expert with 13 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:44:02.064Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-expert-14.png",
+      "shows": "Payout table at risk expert with 14 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:44:04.002Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-expert-15.png",
+      "shows": "Payout table at risk expert with 15 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:44:05.912Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-expert-16.png",
+      "shows": "Payout table at risk expert with 16 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:44:07.842Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-08.png",
+      "shows": "Payout table at risk high with 8 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:33.646Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-09.png",
+      "shows": "Payout table at risk high with 9 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:35.497Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-10.png",
+      "shows": "Payout table at risk high with 10 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:37.410Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-11.png",
+      "shows": "Payout table at risk high with 11 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:44:47.156Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-12.png",
+      "shows": "Payout table at risk high with 12 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:44:50.586Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-13.png",
+      "shows": "Payout table at risk high with 13 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:43.261Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-14.png",
+      "shows": "Payout table at risk high with 14 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:45.230Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-15.png",
+      "shows": "Payout table at risk high with 15 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:47.157Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-16.png",
+      "shows": "Payout table at risk high with 16 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:49.104Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-08.png",
+      "shows": "Payout table at risk low with 8 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:42:56.235Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-09.png",
+      "shows": "Payout table at risk low with 9 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:42:58.082Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-10.png",
+      "shows": "Payout table at risk low with 10 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:00.037Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-11.png",
+      "shows": "Payout table at risk low with 11 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:44:30.428Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-12.png",
+      "shows": "Payout table at risk low with 12 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:44:33.863Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-13.png",
+      "shows": "Payout table at risk low with 13 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:05.794Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-14.png",
+      "shows": "Payout table at risk low with 14 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:07.724Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-15.png",
+      "shows": "Payout table at risk low with 15 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:09.677Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-16.png",
+      "shows": "Payout table at risk low with 16 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:11.604Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-08.png",
+      "shows": "Payout table at risk medium with 8 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:14.969Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-09.png",
+      "shows": "Payout table at risk medium with 9 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:16.803Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-10.png",
+      "shows": "Payout table at risk medium with 10 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:18.718Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-11.png",
+      "shows": "Payout table at risk medium with 11 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:44:38.784Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-12.png",
+      "shows": "Payout table at risk medium with 12 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:44:42.206Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-13.png",
+      "shows": "Payout table at risk medium with 13 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:24.504Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-14.png",
+      "shows": "Payout table at risk medium with 14 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:26.441Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-15.png",
+      "shows": "Payout table at risk medium with 15 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:28.358Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-16.png",
+      "shows": "Payout table at risk medium with 16 rows",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:43:30.300Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "file": "03-game-logic/04d-stated-rtp.png",
+      "shows": "The Description tab under the game: Stake states an RTP of 99.00 %",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-28T00:12:50.486Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:52:03.606Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:52:09.246Z",
+      "pageTitle": "Plinko Gambling Game - Play the Original Stake Plinko Online"
+    }
+  ]
+}

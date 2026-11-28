@@ -1,0 +1,19 @@
+{
+  "settings": 40,
+  "inputsPerFloat": 4294967296,
+  "inputsPerIndexFirstDraw": {
+    "107374182": 24,
+    "107374183": 16
+  },
+  "maxRelativeDeviation": 8.265488138370358e-8,
+  "minRtp": 0.986538379996242,
+  "maxRtp": 0.9906887213355013,
+  "lowest": [
+    "medium 2",
+    "high 2"
+  ],
+  "highest": [
+    "low 9"
+  ],
+  "maxMultiplier": 1000
+}

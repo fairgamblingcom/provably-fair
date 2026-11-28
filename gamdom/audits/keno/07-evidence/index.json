@@ -1,0 +1,791 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:44:50.224Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:51:12.977Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:51:22.634Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:54:31.310Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:54:23.378Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the draw: the picked and the drawn numbers, the hits and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:45:30.995Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the draw: the picked and the drawn numbers, the hits and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:51:00.152Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of bet 1 with Fairness opened: amount, multiplier, payout, the result, the revealed server seed, its hash, the client seed and nonce 1. The bet ID is at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:54:00.007Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of bet 2 with Fairness opened: amount, multiplier, payout, the result, the revealed server seed, its hash, the client seed and nonce 2. The bet ID is at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:53:50.815Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of bet 3 with Fairness opened: amount, multiplier, payout, the result, the revealed server seed, its hash, the client seed and nonce 3. The bet ID is at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:53:41.632Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of bet 4 with Fairness opened: amount, multiplier, payout, the result, the revealed server seed, its hash, the client seed and nonce 4. The bet ID is at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:53:32.451Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of bet 5 with Fairness opened: amount, multiplier, payout, the result, the revealed server seed, its hash, the client seed and nonce 5. The bet ID is at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:53:23.237Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of bet 6 with Fairness opened: amount, multiplier, payout, the result, the revealed server seed, its hash, the client seed and nonce 6. The bet ID is at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:53:14.044Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of bet 7 with Fairness opened: amount, multiplier, payout, the result, the revealed server seed, its hash, the client seed and nonce 7. The bet ID is at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:53:04.849Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of bet 8 with Fairness opened: amount, multiplier, payout, the result, the revealed server seed, its hash, the client seed and nonce 8. The bet ID is at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:52:55.688Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of bet 9 with Fairness opened: amount, multiplier, payout, the result, the revealed server seed, its hash, the client seed and nonce 9. The bet ID is at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:52:46.477Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of bet 10 with Fairness opened: amount, multiplier, payout, the result, the revealed server seed, its hash, the client seed and nonce 10. The bet ID is at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:52:37.285Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of bet 11 with Fairness opened: amount, multiplier, payout, the result, the revealed server seed, its hash, the client seed and nonce 11. The bet ID is at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:52:28.148Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of bet 12 with Fairness opened: amount, multiplier, payout, the result, the revealed server seed, its hash, the client seed and nonce 12. The bet ID is at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:52:18.972Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of bet 13 with Fairness opened: amount, multiplier, payout, the result, the revealed server seed, its hash, the client seed and nonce 13. The bet ID is at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:52:09.780Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of bet 14 with Fairness opened: amount, multiplier, payout, the result, the revealed server seed, its hash, the client seed and nonce 14. The bet ID is at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:52:00.616Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of bet 15 with Fairness opened: amount, multiplier, payout, the result, the revealed server seed, its hash, the client seed and nonce 15. The bet ID is at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:51:51.421Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:55:44.240Z",
+      "pageTitle": "React App"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Gamdom's verifier, the CodeSandbox the Verify bet link of the bet record opens, shows the drawn numbers and the tables. It shows no calculation steps."
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:55:50.492Z",
+      "pageTitle": "React App"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Gamdom's verifier, the CodeSandbox the Verify bet link of the bet record opens, shows the drawn numbers and the tables. It shows no calculation steps."
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Gamdom's verifier for the third input: the revealed server seed of the session, client seed fairgambling, nonce 1. It shows the 10 drawn numbers, the same as our code. The verifier shows no calculation steps",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:55:56.806Z",
+      "pageTitle": "React App"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T14:03:32.067Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:42:51.733Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:44:17.057Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:44.623Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-02.png",
+      "shows": "The payout row at Classic risk with 2 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:42:53.664Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-03.png",
+      "shows": "The payout row at Classic risk with 3 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:42:55.602Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-04.png",
+      "shows": "The payout row at Classic risk with 4 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:42:57.649Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-05.png",
+      "shows": "The payout row at Classic risk with 5 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:42:59.598Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-06.png",
+      "shows": "The payout row at Classic risk with 6 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:01.550Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-07.png",
+      "shows": "The payout row at Classic risk with 7 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:03.489Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-08.png",
+      "shows": "The payout row at Classic risk with 8 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:05.414Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-09.png",
+      "shows": "The payout row at Classic risk with 9 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:07.371Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-10.png",
+      "shows": "The payout row at Classic risk with 10 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:09.315Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-01.png",
+      "shows": "The payout row at High risk with 1 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:59.315Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-02.png",
+      "shows": "The payout row at High risk with 2 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:44:01.330Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-03.png",
+      "shows": "The payout row at High risk with 3 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:44:03.295Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-04.png",
+      "shows": "The payout row at High risk with 4 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:44:05.280Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-05.png",
+      "shows": "The payout row at High risk with 5 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:44:07.243Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-06.png",
+      "shows": "The payout row at High risk with 6 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:44:09.191Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-07.png",
+      "shows": "The payout row at High risk with 7 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:44:11.158Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-08.png",
+      "shows": "The payout row at High risk with 8 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:44:13.120Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-09.png",
+      "shows": "The payout row at High risk with 9 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:44:15.089Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-01.png",
+      "shows": "The payout row at Low risk with 1 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:14.176Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-02.png",
+      "shows": "The payout row at Low risk with 2 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:16.129Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-03.png",
+      "shows": "The payout row at Low risk with 3 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:18.110Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-04.png",
+      "shows": "The payout row at Low risk with 4 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:20.088Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-05.png",
+      "shows": "The payout row at Low risk with 5 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:22.068Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-06.png",
+      "shows": "The payout row at Low risk with 6 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:24.029Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-07.png",
+      "shows": "The payout row at Low risk with 7 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:25.998Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-08.png",
+      "shows": "The payout row at Low risk with 8 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:27.968Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-09.png",
+      "shows": "The payout row at Low risk with 9 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:29.932Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-10.png",
+      "shows": "The payout row at Low risk with 10 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:31.916Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-01.png",
+      "shows": "The payout row at Medium risk with 1 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:36.754Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-02.png",
+      "shows": "The payout row at Medium risk with 2 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:38.711Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-03.png",
+      "shows": "The payout row at Medium risk with 3 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:40.676Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-04.png",
+      "shows": "The payout row at Medium risk with 4 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:42.637Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-06.png",
+      "shows": "The payout row at Medium risk with 6 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:46.616Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-07.png",
+      "shows": "The payout row at Medium risk with 7 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:48.588Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-08.png",
+      "shows": "The payout row at Medium risk with 8 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:50.556Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-09.png",
+      "shows": "The payout row at Medium risk with 9 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:52.516Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-10.png",
+      "shows": "The payout row at Medium risk with 10 numbers picked and a bet amount of 0.1: the multiplier for every count of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:43:54.477Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:54:40.584Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T12:54:49.842Z",
+      "pageTitle": "Play Online Keno - Pick Numbers & Win!"
+    }
+  ]
+}

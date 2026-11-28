@@ -1,0 +1,553 @@
+[
+  {
+    "id": "documentation-example",
+    "source": "https://help.shuffle.com/en/articles/9286069-provably-fair-game-events, section Dice, read 2026-11-20: client seed abc, server seed def, nonce 1 gives float 0.43053962965495884 and roll 43.05",
+    "serverSeed": "def",
+    "clientSeed": "abc",
+    "nonce": 1,
+    "expected": {
+      "float": 0.43053962965495884,
+      "roll": 43.05
+    }
+  },
+  {
+    "id": "client-library-123",
+    "source": "Shuffle's client library (the code behind https://shuffle.com/provably-fair/verify), run on 2026-07-23 with server seed 123, client seed 123, nonce 1",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "roll": 46.62
+    }
+  },
+  {
+    "id": "client-library-nonce-24",
+    "source": "Shuffle's client library, run on 2026-07-23 with server seed 123212, client seed 1232, nonce 24",
+    "serverSeed": "123212",
+    "clientSeed": "1232",
+    "nonce": 24,
+    "expected": {
+      "roll": 22.99
+    }
+  },
+  {
+    "id": "client-library-nonce-11",
+    "source": "Shuffle's client library, run on 2026-07-23 with server seed 33, client seed 22, nonce 11",
+    "serverSeed": "33",
+    "clientSeed": "22",
+    "nonce": 11,
+    "expected": {
+      "roll": 28.64
+    }
+  },
+  {
+    "id": "client-library-nonce-0",
+    "source": "Shuffle's client library, run on 2026-07-23 with server seed 34343434, client seed 43543543543543543, nonce 0",
+    "serverSeed": "34343434",
+    "clientSeed": "43543543543543543",
+    "nonce": 0,
+    "expected": {
+      "roll": 46.74
+    }
+  },
+  {
+    "id": "verifier-123",
+    "source": "Shuffle's verifier with server seed 123, client seed 123 and nonce 1: 02-rng/02a-verifier-123.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "roll": 46.62
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Shuffle's verifier: 02-rng/06-precision-test.png. All four bytes give a roll of 35.12. The first three alone would give 35.11.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "dicetest",
+    "nonce": 686,
+    "expected": {
+      "roll": 35.12
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-22. The roll on the slider, the settings and the balance: 02-rng/01b-bet-01.png. Bet record: 02-rng/01c-bet-01-record.png, with the seeds and the nonce on 01d-bet-01-nonce.png. Shuffle's verifier for this bet: 02-rng/02-verifier-first.png.",
+    "serverSeedHash": "1a75b564309a175c2b32021ae01de87827346fd21d49e5731bbad073d0d160d5",
+    "serverSeed": "6e87b9eb88c64e2be600720e86e1c3d560286abb0e0c1d48b3ac8f5d92d3cceb",
+    "clientSeed": "fgdice20261122n0w2",
+    "nonce": 1,
+    "bet": {
+      "target": 50.5,
+      "direction": "over",
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 79.07,
+      "rollShownInGame": 79.07,
+      "digest": "ca6b9535ec053c5a88d38a453faa6f6a320df69854aa66cbc74b90e11f5583cf",
+      "win": true,
+      "multiplier": 2,
+      "multiplierShownBeforeTheBet": 2,
+      "chanceShown": 49.5,
+      "settingsOnRecord": {
+        "multiplier": 2,
+        "target": 50.5,
+        "chance": 49.5
+      },
+      "payout": 0.02,
+      "payoutSent": 0.02,
+      "balanceChange": 0.01,
+      "betId": "ChJMVou2NEWHmJ4cCMEHB"
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-22. The roll on the slider, the settings and the balance: 02-rng/01b-bet-02.png. Bet record: 02-rng/01c-bet-02-record.png, with the seeds and the nonce on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "1a75b564309a175c2b32021ae01de87827346fd21d49e5731bbad073d0d160d5",
+    "serverSeed": "6e87b9eb88c64e2be600720e86e1c3d560286abb0e0c1d48b3ac8f5d92d3cceb",
+    "clientSeed": "fgdice20261122n0w2",
+    "nonce": 2,
+    "bet": {
+      "target": 49.5,
+      "direction": "under",
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 1.73,
+      "rollShownInGame": 1.73,
+      "digest": "0473c1023139054295f58451972cc6d7969c494c6d5de0aa6695cd6f8d9479be",
+      "win": true,
+      "multiplier": 2,
+      "multiplierShownBeforeTheBet": 2,
+      "chanceShown": 49.5,
+      "settingsOnRecord": {
+        "multiplier": 2,
+        "target": 49.5,
+        "chance": 49.5
+      },
+      "payout": 0.02,
+      "payoutSent": 0.02,
+      "balanceChange": 0.01,
+      "betId": "ChJMa9iVa64P7ndy6xjGP"
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-22. The roll on the slider, the settings and the balance: 02-rng/01b-bet-03.png. Bet record: 02-rng/01c-bet-03-record.png, with the seeds and the nonce on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "1a75b564309a175c2b32021ae01de87827346fd21d49e5731bbad073d0d160d5",
+    "serverSeed": "6e87b9eb88c64e2be600720e86e1c3d560286abb0e0c1d48b3ac8f5d92d3cceb",
+    "clientSeed": "fgdice20261122n0w2",
+    "nonce": 3,
+    "bet": {
+      "target": 2,
+      "direction": "over",
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 85.81,
+      "rollShownInGame": 85.81,
+      "digest": "dba706c1291a2bb33e2a21487d69dabbb80e09b9adacd68ea46a967015280d33",
+      "win": true,
+      "multiplier": 1.0102,
+      "multiplierShownBeforeTheBet": 1.0102,
+      "chanceShown": 98,
+      "settingsOnRecord": {
+        "multiplier": 1.0102,
+        "target": 2,
+        "chance": 98
+      },
+      "payout": 0.010102,
+      "payoutSent": 0.010102,
+      "balanceChange": 0.000102,
+      "betId": "ChJMcLxj7xv9DoVMSxRsA"
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-22. The roll on the slider, the settings and the balance: 02-rng/01b-bet-04.png. Bet record: 02-rng/01c-bet-04-record.png, with the seeds and the nonce on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "1a75b564309a175c2b32021ae01de87827346fd21d49e5731bbad073d0d160d5",
+    "serverSeed": "6e87b9eb88c64e2be600720e86e1c3d560286abb0e0c1d48b3ac8f5d92d3cceb",
+    "clientSeed": "fgdice20261122n0w2",
+    "nonce": 4,
+    "bet": {
+      "target": 98,
+      "direction": "under",
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 34.63,
+      "rollShownInGame": 34.63,
+      "digest": "58a7dead0df8be3c4b21825162cff9cbddda6781d7414d208bd9bfab573eec5d",
+      "win": true,
+      "multiplier": 1.0102,
+      "multiplierShownBeforeTheBet": 1.0102,
+      "chanceShown": 98,
+      "settingsOnRecord": {
+        "multiplier": 1.0102,
+        "target": 98,
+        "chance": 98
+      },
+      "payout": 0.010102,
+      "payoutSent": 0.010102,
+      "balanceChange": 0.000102,
+      "betId": "ChJMdxmYcsyio5i4849s5"
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-22. The roll on the slider, the settings and the balance: 02-rng/01b-bet-05.png. Bet record: 02-rng/01c-bet-05-record.png, with the seeds and the nonce on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "1a75b564309a175c2b32021ae01de87827346fd21d49e5731bbad073d0d160d5",
+    "serverSeed": "6e87b9eb88c64e2be600720e86e1c3d560286abb0e0c1d48b3ac8f5d92d3cceb",
+    "clientSeed": "fgdice20261122n0w2",
+    "nonce": 5,
+    "bet": {
+      "target": 10,
+      "direction": "over",
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 26.18,
+      "rollShownInGame": 26.18,
+      "digest": "430940d10a74199bfbc4dd90610d4849413ee9b8ae9a716893eefe6c3ba341ce",
+      "win": true,
+      "multiplier": 1.1,
+      "multiplierShownBeforeTheBet": 1.1,
+      "chanceShown": 90,
+      "settingsOnRecord": {
+        "multiplier": 1.1,
+        "target": 10,
+        "chance": 90
+      },
+      "payout": 0.011,
+      "payoutSent": 0.011,
+      "balanceChange": 0.001,
+      "betId": "ChJMfaVeS7okt8dfXGhn2"
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-22. The roll on the slider, the settings and the balance: 02-rng/01b-bet-06.png. Bet record: 02-rng/01c-bet-06-record.png, with the seeds and the nonce on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "1a75b564309a175c2b32021ae01de87827346fd21d49e5731bbad073d0d160d5",
+    "serverSeed": "6e87b9eb88c64e2be600720e86e1c3d560286abb0e0c1d48b3ac8f5d92d3cceb",
+    "clientSeed": "fgdice20261122n0w2",
+    "nonce": 6,
+    "bet": {
+      "target": 75,
+      "direction": "under",
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 51.74,
+      "rollShownInGame": 51.74,
+      "digest": "84741ea500121bb82355331b22fba9c1b6dee8096e3e1345e9f63433bfd4492a",
+      "win": true,
+      "multiplier": 1.32,
+      "multiplierShownBeforeTheBet": 1.32,
+      "chanceShown": 75,
+      "settingsOnRecord": {
+        "multiplier": 1.32,
+        "target": 75,
+        "chance": 75
+      },
+      "payout": 0.0132,
+      "payoutSent": 0.0132,
+      "balanceChange": 0.0032,
+      "betId": "ChJMhCA31LToXaPG3YEcb"
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-22. The roll on the slider, the settings and the balance: 02-rng/01b-bet-07.png. Bet record: 02-rng/01c-bet-07-record.png, with the seeds and the nonce on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "1a75b564309a175c2b32021ae01de87827346fd21d49e5731bbad073d0d160d5",
+    "serverSeed": "6e87b9eb88c64e2be600720e86e1c3d560286abb0e0c1d48b3ac8f5d92d3cceb",
+    "clientSeed": "fgdice20261122n0w2",
+    "nonce": 7,
+    "bet": {
+      "target": 33.34,
+      "direction": "over",
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 54.24,
+      "rollShownInGame": 54.24,
+      "digest": "8ad82dbcaca6b50c7b3137080204afa5f26803853f6353877ded5aeb00c96f36",
+      "win": true,
+      "multiplier": 1.4851,
+      "multiplierShownBeforeTheBet": 1.4851,
+      "chanceShown": 66.66,
+      "settingsOnRecord": {
+        "multiplier": 1.4851,
+        "target": 33.34,
+        "chance": 66.66
+      },
+      "payout": 0.014851,
+      "payoutSent": 0.014851,
+      "balanceChange": 0.004851,
+      "betId": "ChJMionw74EbUemefEoMc"
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-22. The roll on the slider, the settings and the balance: 02-rng/01b-bet-08.png. Bet record: 02-rng/01c-bet-08-record.png, with the seeds and the nonce on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "1a75b564309a175c2b32021ae01de87827346fd21d49e5731bbad073d0d160d5",
+    "serverSeed": "6e87b9eb88c64e2be600720e86e1c3d560286abb0e0c1d48b3ac8f5d92d3cceb",
+    "clientSeed": "fgdice20261122n0w2",
+    "nonce": 8,
+    "bet": {
+      "target": 33.33,
+      "direction": "under",
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 21.76,
+      "rollShownInGame": 21.76,
+      "digest": "37b3fa863cef027e23ef462baf2ae6fca2c6f81ba11b20873134a3691c0d575f",
+      "win": true,
+      "multiplier": 2.9703,
+      "multiplierShownBeforeTheBet": 2.9703,
+      "chanceShown": 33.33,
+      "settingsOnRecord": {
+        "multiplier": 2.9703,
+        "target": 33.33,
+        "chance": 33.33
+      },
+      "payout": 0.029703,
+      "payoutSent": 0.029703,
+      "balanceChange": 0.019703,
+      "betId": "ChJMkRvMKgN3KPoVus5tE"
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-22. The roll on the slider, the settings and the balance: 02-rng/01b-bet-09.png. Bet record: 02-rng/01c-bet-09-record.png, with the seeds and the nonce on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "1a75b564309a175c2b32021ae01de87827346fd21d49e5731bbad073d0d160d5",
+    "serverSeed": "6e87b9eb88c64e2be600720e86e1c3d560286abb0e0c1d48b3ac8f5d92d3cceb",
+    "clientSeed": "fgdice20261122n0w2",
+    "nonce": 9,
+    "bet": {
+      "target": 75,
+      "direction": "over",
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 46.72,
+      "rollShownInGame": 46.72,
+      "digest": "779d0bf31fe25a6f5021a0cda6549ab78da6f75d3126979c63547795cb64fe1e",
+      "win": false,
+      "multiplier": 0,
+      "multiplierShownBeforeTheBet": 3.96,
+      "chanceShown": 25,
+      "settingsOnRecord": {
+        "multiplier": 3.96,
+        "target": 75,
+        "chance": 25
+      },
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJMn3fhDbYu97dvF2N5f"
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-22. The roll on the slider, the settings and the balance: 02-rng/01b-bet-10.png. Bet record: 02-rng/01c-bet-10-record.png, with the seeds and the nonce on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "1a75b564309a175c2b32021ae01de87827346fd21d49e5731bbad073d0d160d5",
+    "serverSeed": "6e87b9eb88c64e2be600720e86e1c3d560286abb0e0c1d48b3ac8f5d92d3cceb",
+    "clientSeed": "fgdice20261122n0w2",
+    "nonce": 10,
+    "bet": {
+      "target": 10,
+      "direction": "under",
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 83.78,
+      "rollShownInGame": 83.78,
+      "digest": "d677eddf8edb7b709fad4b199183aac865f958c47751fbe5de9a53e71411683c",
+      "win": false,
+      "multiplier": 0,
+      "multiplierShownBeforeTheBet": 9.9,
+      "chanceShown": 10,
+      "settingsOnRecord": {
+        "multiplier": 9.9,
+        "target": 10,
+        "chance": 10
+      },
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJMofR3BRFz24hxSTfpS"
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-22. The roll on the slider, the settings and the balance: 02-rng/01b-bet-11.png. Bet record: 02-rng/01c-bet-11-record.png, with the seeds and the nonce on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "1a75b564309a175c2b32021ae01de87827346fd21d49e5731bbad073d0d160d5",
+    "serverSeed": "6e87b9eb88c64e2be600720e86e1c3d560286abb0e0c1d48b3ac8f5d92d3cceb",
+    "clientSeed": "fgdice20261122n0w2",
+    "nonce": 11,
+    "bet": {
+      "target": 95,
+      "direction": "over",
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 36.8,
+      "rollShownInGame": 36.8,
+      "digest": "5e38e3e1822e9027be91cf880cae5865ee3e0a6dc8baa9c13ff47e156e1d2f12",
+      "win": false,
+      "multiplier": 0,
+      "multiplierShownBeforeTheBet": 19.8,
+      "chanceShown": 5,
+      "settingsOnRecord": {
+        "multiplier": 19.8,
+        "target": 95,
+        "chance": 5
+      },
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJMqH8QQWtCokwnzebDC"
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-22. The roll on the slider, the settings and the balance: 02-rng/01b-bet-12.png. Bet record: 02-rng/01c-bet-12-record.png, with the seeds and the nonce on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "1a75b564309a175c2b32021ae01de87827346fd21d49e5731bbad073d0d160d5",
+    "serverSeed": "6e87b9eb88c64e2be600720e86e1c3d560286abb0e0c1d48b3ac8f5d92d3cceb",
+    "clientSeed": "fgdice20261122n0w2",
+    "nonce": 12,
+    "bet": {
+      "target": 1,
+      "direction": "under",
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 62.41,
+      "rollShownInGame": 62.41,
+      "digest": "9fc674dd4dd54044ba95efbb7c555f06de71ddac0dba33d7353ced4e397ad99c",
+      "win": false,
+      "multiplier": 0,
+      "multiplierShownBeforeTheBet": 99,
+      "chanceShown": 1,
+      "settingsOnRecord": {
+        "multiplier": 99,
+        "target": 1,
+        "chance": 1
+      },
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJMru3AxLx2iDWkdtovD"
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-22. The roll on the slider, the settings and the balance: 02-rng/01b-bet-13.png. Bet record: 02-rng/01c-bet-13-record.png, with the seeds and the nonce on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "1a75b564309a175c2b32021ae01de87827346fd21d49e5731bbad073d0d160d5",
+    "serverSeed": "6e87b9eb88c64e2be600720e86e1c3d560286abb0e0c1d48b3ac8f5d92d3cceb",
+    "clientSeed": "fgdice20261122n0w2",
+    "nonce": 13,
+    "bet": {
+      "target": 99.5,
+      "direction": "over",
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 65.95,
+      "rollShownInGame": 65.95,
+      "digest": "a8d654041b4ec602b612b4b8f5c5686c6797118116866cfe8906d43162dfb04c",
+      "win": false,
+      "multiplier": 0,
+      "multiplierShownBeforeTheBet": 198,
+      "chanceShown": 0.5,
+      "settingsOnRecord": {
+        "multiplier": 198,
+        "target": 99.5,
+        "chance": 0.5
+      },
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJMtWpFc1FwEDyJhVqDL"
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-22. The roll on the slider, the settings and the balance: 02-rng/01b-bet-14.png. Bet record: 02-rng/01c-bet-14-record.png, with the seeds and the nonce on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "1a75b564309a175c2b32021ae01de87827346fd21d49e5731bbad073d0d160d5",
+    "serverSeed": "6e87b9eb88c64e2be600720e86e1c3d560286abb0e0c1d48b3ac8f5d92d3cceb",
+    "clientSeed": "fgdice20261122n0w2",
+    "nonce": 14,
+    "bet": {
+      "target": 0.01,
+      "direction": "under",
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 38.38,
+      "rollShownInGame": 38.38,
+      "digest": "6240dd57d241a44f7b5c4a35a0778e9ebd52cbe5ecd036f350fb9d034e74f0a5",
+      "win": false,
+      "multiplier": 0,
+      "multiplierShownBeforeTheBet": 9900,
+      "chanceShown": 0.01,
+      "settingsOnRecord": {
+        "multiplier": 9900,
+        "target": 0.01,
+        "chance": 0.01
+      },
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJMv8d58AZ1Et49yfyVb"
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-22. The roll on the slider, the settings and the balance: 02-rng/01b-bet-15.png. Bet record: 02-rng/01c-bet-15-record.png, with the seeds and the nonce on 01d-bet-15-nonce.png. Shuffle's verifier for this bet: 02-rng/04-verifier-last.png.",
+    "serverSeedHash": "1a75b564309a175c2b32021ae01de87827346fd21d49e5731bbad073d0d160d5",
+    "serverSeed": "6e87b9eb88c64e2be600720e86e1c3d560286abb0e0c1d48b3ac8f5d92d3cceb",
+    "clientSeed": "fgdice20261122n0w2",
+    "nonce": 15,
+    "bet": {
+      "target": 50.5,
+      "direction": "over",
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 18.27,
+      "rollShownInGame": 18.27,
+      "digest": "2ec9090506ed8269ddcc6953ed55bf57d44b49e40c611a0320115917a647c4eb",
+      "win": false,
+      "multiplier": 0,
+      "multiplierShownBeforeTheBet": 2,
+      "chanceShown": 49.5,
+      "settingsOnRecord": {
+        "multiplier": 2,
+        "target": 50.5,
+        "chance": 49.5
+      },
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJMwkny4fkny38wdcctz"
+    }
+  }
+]

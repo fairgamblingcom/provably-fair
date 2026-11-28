@@ -1,0 +1,768 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:22:34.572Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:29:36.612Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino 🔊"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:29:43.003Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:35:55.602Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:31:51.113Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 7 down to 1 of the session, the newest at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:31:52.520Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the roll: the result on the slider, the settings and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:23:43.607Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the roll: the result on the slider, the settings and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:24:30.669Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the roll: the result on the slider, the settings and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:25:00.466Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the roll: the result on the slider, the settings and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:25:22.410Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the roll: the result on the slider, the settings and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:25:44.292Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the roll: the result on the slider, the settings and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:26:06.218Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the roll: the result on the slider, the settings and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:26:28.150Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the roll: the result on the slider, the settings and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:26:50.134Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino 🔊"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the roll: the result on the slider, the settings and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:27:12.079Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino 🔊"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the roll: the result on the slider, the settings and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:27:34.008Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino 🔊"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the roll: the result on the slider, the settings and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:27:55.917Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino 🔊"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the roll: the result on the slider, the settings and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:28:17.853Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino 🔊"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the roll: the result on the slider, the settings and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:28:39.818Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino 🔊"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the roll: the result on the slider, the settings and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:29:01.756Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino 🔊"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the roll: the result on the slider, the settings and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:29:23.822Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino 🔊"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the roll on the slider with the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:35:18.585Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the roll on the slider with the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:35:06.695Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the roll on the slider with the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:34:54.745Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the roll on the slider with the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:34:42.826Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the roll on the slider with the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:34:30.909Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the roll on the slider with the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:34:18.984Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the roll on the slider with the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:34:07.046Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the roll on the slider with the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:33:55.144Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the roll on the slider with the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:33:43.264Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the roll on the slider with the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:33:31.441Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the roll on the slider with the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:33:19.621Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the roll on the slider with the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:33:07.647Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the roll on the slider with the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:32:55.844Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the roll on the slider with the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:32:43.962Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the result, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:32:19.766Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 1 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:35:23.164Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 2 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:35:11.292Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 3 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:34:59.356Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 4 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:34:47.428Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 5 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:34:35.515Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 6 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:34:23.596Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 7 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:34:11.653Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 8 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:33:59.753Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 9 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:33:47.865Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 10 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:33:36.003Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 11 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:33:24.181Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 12 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:33:12.277Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 13 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:33:00.387Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 14 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:32:48.546Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 15 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:32:24.372Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:36:30.560Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02a-verifier-123.png",
+      "shows": "Shuffle's verifier for server seed 123, client seed 123 and nonce 1: the roll",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:36:46.493Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:36:26.608Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:36:51.943Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:37:18.907Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:38:06.712Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:38:09.912Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/03a-limit-test-1.png",
+      "shows": "Limit test with a bet amount of 0.01 and a chance typed as 99.99: the settings the game shows and what happens on Bet",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:37:37.996Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/03a-limit-test-2.png",
+      "shows": "Limit test with a bet amount of 0.01 and a chance typed as 99: the settings the game shows and what happens on Bet",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:37:42.354Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/03a-limit-test-3.png",
+      "shows": "Limit test with a bet amount of 0.01 and a chance typed as 98.99: the settings the game shows and what happens on Bet",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:37:46.736Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/03a-limit-test-4.png",
+      "shows": "Limit test with a bet amount of 0.01 and a chance typed as 0.001: the settings the game shows and what happens on Bet",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:37:51.129Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:38:13.055Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-description.png",
+      "shows": "The description under the game: released December 2022, edge 1.00 %, and the start of Shuffle's text about the game",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:04:29.546Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:35:44.010Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T17:35:51.101Z",
+      "pageTitle": "Play Dice Casino Game Online | Shuffle - VIP Crypto Casino"
+    }
+  ]
+}

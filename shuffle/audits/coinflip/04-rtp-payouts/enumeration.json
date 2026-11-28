@@ -1,0 +1,14 @@
+{
+  "settings": 157,
+  "targetSettings": 137,
+  "classicCalls": 20,
+  "minRtp": 0.98,
+  "maxRtp": 0.98,
+  "maxMultiplier": 1027604.48,
+  "highestChanceTheGameTakesInTarget": 0.84912109375,
+  "lowestChanceTheGameRefusesInTarget": 0.85546875,
+  "rtpIfTheStatedMultiplierWerePaid": {
+    "min": 0.9799706542968749,
+    "max": 0.980039404296875
+  }
+}

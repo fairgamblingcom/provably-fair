@@ -1,0 +1,8 @@
+{
+  "statedRtp": {
+    "value": 100,
+    "range": null,
+    "byBet": null,
+    "source": "The game states an RTP of 100 % for the base game and the bonus game (03-game-logic/01a-rules.png); Duel's Zero Edge statement (duel/docs/provably-fair-2026-11-24.md, section \"Zero Edge\")"
+  }
+}

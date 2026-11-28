@@ -1,0 +1,159 @@
+{
+  "statedRtp": {
+    "value": 99,
+    "range": null,
+    "byBet": null,
+    "source": "The description under the game states an edge of 1.00 % and \"Limbo has a 99% RTP, and that figure is the same at every target\" (03-game-logic/04b-description.png)"
+  },
+  "rule": {
+    "result": "0.99 × 2^24 / (2^24 × float + 1), cut off after two decimals",
+    "win": "the bet wins when the result is at least the target multiplier, and pays the stake times the target",
+    "statedChance": "99 divided by the target, in percent with eight decimals"
+  },
+  "source": {
+    "formula": "shuffle/docs/provably-fair-2026-11-22.md, Game Events, section Limbo. The server sends the result with 20 decimals with every bet, and all 15 of the session follow from this formula.",
+    "game": "The game shows the chance for every target: 03-game-logic/02-lowest.png, 03-highest.png and 04-odd.png. The bet records of the session show what was paid.",
+    "statedRtp": "The description under the game states an edge of 1.00 % (03-game-logic/04b-description.png) and, further down in the same text, a 99% RTP that is the same at every target.",
+    "notStated": "whether a result equal to the target wins; no bet of the session had a result equal to its target"
+  },
+  "limits": {
+    "minTarget": 1.01,
+    "maxTarget": 1000000,
+    "maxBetAtMaxTarget": 0.2,
+    "evidence": [
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/03-highest.png",
+      "03-game-logic/03a-limit-test-1.png",
+      "03-game-logic/03a-limit-test-2.png",
+      "03-game-logic/03a-limit-test-3.png"
+    ],
+    "settings": [
+      {
+        "screenshot": "03-game-logic/02-lowest.png",
+        "target": "1.01",
+        "chance": "98.01980198",
+        "bet": "0.10000000",
+        "profit": "0.00100000",
+        "betLocked": false,
+        "messages": []
+      },
+      {
+        "screenshot": "03-game-logic/03-highest.png",
+        "target": "1000000.00",
+        "chance": "0.00009900",
+        "bet": "0.10000000",
+        "profit": "99,999.90000000",
+        "betLocked": false,
+        "messages": []
+      },
+      {
+        "screenshot": "03-game-logic/04-odd.png",
+        "target": "3.33",
+        "chance": "29.72972973",
+        "bet": "0.10000000",
+        "profit": "0.23300000",
+        "betLocked": false,
+        "messages": []
+      }
+    ],
+    "tests": [
+      {
+        "screenshot": "03-game-logic/03a-limit-test-1.png",
+        "target": "1.00",
+        "chance": "99.00000000",
+        "bet": "0.10000000",
+        "profit": "0.00000000",
+        "betLocked": true,
+        "messages": [
+          "Minimum is 1.01",
+          "Maximum is 98.01980198"
+        ]
+      },
+      {
+        "screenshot": "03-game-logic/03a-limit-test-2.png",
+        "target": "1000000.01",
+        "chance": "0.00009900",
+        "bet": "0.10000000",
+        "profit": "99,999.90100000",
+        "betLocked": true,
+        "messages": [
+          "Maximum is 1000000",
+          "Minimum is 0.000099"
+        ]
+      },
+      {
+        "screenshot": "03-game-logic/03a-limit-test-3.png",
+        "target": "1000000.00",
+        "chance": "0.00009900",
+        "bet": "1.00000000",
+        "profit": "999,999.00000000",
+        "betLocked": true,
+        "messages": [
+          "The maximum bet amount is 0.20000000 USDT"
+        ]
+      }
+    ]
+  },
+  "configurations": [
+    {
+      "target": 1.01
+    },
+    {
+      "target": 1.02
+    },
+    {
+      "target": 1.1
+    },
+    {
+      "target": 1.25
+    },
+    {
+      "target": 1.5
+    },
+    {
+      "target": 2
+    },
+    {
+      "target": 3.33
+    },
+    {
+      "target": 4
+    },
+    {
+      "target": 5
+    },
+    {
+      "target": 10
+    },
+    {
+      "target": 25
+    },
+    {
+      "target": 50
+    },
+    {
+      "target": 100
+    },
+    {
+      "target": 1000
+    },
+    {
+      "target": 10000
+    },
+    {
+      "target": 100000
+    },
+    {
+      "target": 250000
+    },
+    {
+      "target": 500000
+    },
+    {
+      "target": 750000
+    },
+    {
+      "target": 1000000
+    }
+  ]
+}

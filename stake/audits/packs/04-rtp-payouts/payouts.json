@@ -1,0 +1,1571 @@
+{
+  "statedRtp": {
+    "value": 98.0,
+    "range": null,
+    "byBet": null,
+    "source": "The Description tab under the game on stake.com: \"RTP: 98.00%\", read on 2026-11-28 (03-game-logic/04d-stated-rtp.png)"
+  },
+  "rule": {
+    "pack": "five cards, each drawn on its own from the same 240 cards",
+    "card": "one float per card picks a card by its range: the ranges run from card 240 with the lowest multiplier to card 1 with the highest",
+    "payout": "bet amount times the sum of the five card multipliers"
+  },
+  "limits": {
+    "settings": "none",
+    "cards": 240,
+    "minMultiplier": 0.05,
+    "maxMultiplier": 50000,
+    "evidence": [
+      "03-game-logic/01b-pay-table-1.png"
+    ]
+  },
+  "source": "The pay table of the game, read on 2026-11-21, gives the 26 multipliers with the chance of each: 03-game-logic/01b-pay-table-1.png to 01b-pay-table-6.png. The range of every single card is read from the text of the probability mapping on Stake's calculation page, all 240 rows. The mapping scrolls in a small frame, so only its start and its end are on screenshots: 02-rng/02b-probability-mapping-start.png and 02b-probability-mapping-end.png. For every multiplier the ranges of its cards add up to the chance in the pay table of the game.",
+  "payTable": [
+    {
+      "multiplier": 0.01,
+      "statedChancePercent": 36
+    },
+    {
+      "multiplier": 0.02,
+      "statedChancePercent": 22
+    },
+    {
+      "multiplier": 0.03,
+      "statedChancePercent": 15
+    },
+    {
+      "multiplier": 0.04,
+      "statedChancePercent": 10
+    },
+    {
+      "multiplier": 0.1,
+      "statedChancePercent": 3
+    },
+    {
+      "multiplier": 0.15,
+      "statedChancePercent": 3
+    },
+    {
+      "multiplier": 0.2,
+      "statedChancePercent": 3
+    },
+    {
+      "multiplier": 0.3,
+      "statedChancePercent": 2
+    },
+    {
+      "multiplier": 0.5,
+      "statedChancePercent": 2
+    },
+    {
+      "multiplier": 0.8,
+      "statedChancePercent": 2
+    },
+    {
+      "multiplier": 1,
+      "statedChancePercent": 0.3
+    },
+    {
+      "multiplier": 1.2,
+      "statedChancePercent": 0.3
+    },
+    {
+      "multiplier": 2,
+      "statedChancePercent": 0.3
+    },
+    {
+      "multiplier": 3,
+      "statedChancePercent": 0.3
+    },
+    {
+      "multiplier": 4,
+      "statedChancePercent": 0.3
+    },
+    {
+      "multiplier": 8,
+      "statedChancePercent": 0.15
+    },
+    {
+      "multiplier": 10,
+      "statedChancePercent": 0.1
+    },
+    {
+      "multiplier": 12,
+      "statedChancePercent": 0.1
+    },
+    {
+      "multiplier": 15,
+      "statedChancePercent": 0.1
+    },
+    {
+      "multiplier": 50,
+      "statedChancePercent": 0.03
+    },
+    {
+      "multiplier": 75,
+      "statedChancePercent": 0.012
+    },
+    {
+      "multiplier": 150,
+      "statedChancePercent": 0.005
+    },
+    {
+      "multiplier": 500,
+      "statedChancePercent": 0.0015
+    },
+    {
+      "multiplier": 650,
+      "statedChancePercent": 0.001
+    },
+    {
+      "multiplier": 1000,
+      "statedChancePercent": 0.00049
+    },
+    {
+      "multiplier": 10000,
+      "statedChancePercent": 1e-05
+    }
+  ],
+  "mapping": [
+    {
+      "id": 240,
+      "from": "0.00000000",
+      "to": "0.01200000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 239,
+      "from": "0.01200001",
+      "to": "0.02400000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 238,
+      "from": "0.02400001",
+      "to": "0.03600000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 237,
+      "from": "0.03600001",
+      "to": "0.04800000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 236,
+      "from": "0.04800001",
+      "to": "0.06000000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 235,
+      "from": "0.06000001",
+      "to": "0.07200000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 234,
+      "from": "0.07200001",
+      "to": "0.08400000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 233,
+      "from": "0.08400001",
+      "to": "0.09600000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 232,
+      "from": "0.09600001",
+      "to": "0.10800000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 231,
+      "from": "0.10800001",
+      "to": "0.12000000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 230,
+      "from": "0.12000001",
+      "to": "0.13200000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 229,
+      "from": "0.13200001",
+      "to": "0.14400000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 228,
+      "from": "0.14400001",
+      "to": "0.15600000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 227,
+      "from": "0.15600001",
+      "to": "0.16800000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 226,
+      "from": "0.16800001",
+      "to": "0.18000000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 225,
+      "from": "0.18000001",
+      "to": "0.19200000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 224,
+      "from": "0.19200001",
+      "to": "0.20400000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 223,
+      "from": "0.20400001",
+      "to": "0.21600000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 222,
+      "from": "0.21600001",
+      "to": "0.22800000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 221,
+      "from": "0.22800001",
+      "to": "0.24000000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 220,
+      "from": "0.24000001",
+      "to": "0.25200000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 219,
+      "from": "0.25200001",
+      "to": "0.26400000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 218,
+      "from": "0.26400001",
+      "to": "0.27600000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 217,
+      "from": "0.27600001",
+      "to": "0.28800000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 216,
+      "from": "0.28800001",
+      "to": "0.30000000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 215,
+      "from": "0.30000001",
+      "to": "0.31200000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 214,
+      "from": "0.31200001",
+      "to": "0.32400000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 213,
+      "from": "0.32400001",
+      "to": "0.33600000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 212,
+      "from": "0.33600001",
+      "to": "0.34800000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 211,
+      "from": "0.34800001",
+      "to": "0.36000000",
+      "multiplier": 0.01
+    },
+    {
+      "id": 210,
+      "from": "0.36000001",
+      "to": "0.37100000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 209,
+      "from": "0.37100001",
+      "to": "0.38200000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 208,
+      "from": "0.38200001",
+      "to": "0.39300000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 207,
+      "from": "0.39300001",
+      "to": "0.40400000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 206,
+      "from": "0.40400001",
+      "to": "0.41500000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 205,
+      "from": "0.41500001",
+      "to": "0.42600000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 204,
+      "from": "0.42600001",
+      "to": "0.43700000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 203,
+      "from": "0.43700001",
+      "to": "0.44800000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 202,
+      "from": "0.44800001",
+      "to": "0.45900000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 201,
+      "from": "0.45900001",
+      "to": "0.47000000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 200,
+      "from": "0.47000001",
+      "to": "0.48100000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 199,
+      "from": "0.48100001",
+      "to": "0.49200000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 198,
+      "from": "0.49200001",
+      "to": "0.50300000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 197,
+      "from": "0.50300001",
+      "to": "0.51400000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 196,
+      "from": "0.51400001",
+      "to": "0.52500000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 195,
+      "from": "0.52500001",
+      "to": "0.53600000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 194,
+      "from": "0.53600001",
+      "to": "0.54700000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 193,
+      "from": "0.54700001",
+      "to": "0.55800000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 192,
+      "from": "0.55800001",
+      "to": "0.56900000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 191,
+      "from": "0.56900001",
+      "to": "0.58000000",
+      "multiplier": 0.02
+    },
+    {
+      "id": 190,
+      "from": "0.58000001",
+      "to": "0.58500000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 189,
+      "from": "0.58500001",
+      "to": "0.59000000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 188,
+      "from": "0.59000001",
+      "to": "0.59500000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 187,
+      "from": "0.59500001",
+      "to": "0.60000000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 186,
+      "from": "0.60000001",
+      "to": "0.60500000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 185,
+      "from": "0.60500001",
+      "to": "0.61000000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 184,
+      "from": "0.61000001",
+      "to": "0.61500000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 183,
+      "from": "0.61500001",
+      "to": "0.62000000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 182,
+      "from": "0.62000001",
+      "to": "0.62500000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 181,
+      "from": "0.62500001",
+      "to": "0.63000000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 180,
+      "from": "0.63000001",
+      "to": "0.63500000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 179,
+      "from": "0.63500001",
+      "to": "0.64000000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 178,
+      "from": "0.64000001",
+      "to": "0.64500000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 177,
+      "from": "0.64500001",
+      "to": "0.65000000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 176,
+      "from": "0.65000001",
+      "to": "0.65500000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 175,
+      "from": "0.65500001",
+      "to": "0.66000000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 174,
+      "from": "0.66000001",
+      "to": "0.66500000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 173,
+      "from": "0.66500001",
+      "to": "0.67000000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 172,
+      "from": "0.67000001",
+      "to": "0.67500000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 171,
+      "from": "0.67500001",
+      "to": "0.68000000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 170,
+      "from": "0.68000001",
+      "to": "0.68500000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 169,
+      "from": "0.68500001",
+      "to": "0.69000000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 168,
+      "from": "0.69000001",
+      "to": "0.69500000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 167,
+      "from": "0.69500001",
+      "to": "0.70000000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 166,
+      "from": "0.70000001",
+      "to": "0.70500000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 165,
+      "from": "0.70500001",
+      "to": "0.71000000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 164,
+      "from": "0.71000001",
+      "to": "0.71500000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 163,
+      "from": "0.71500001",
+      "to": "0.72000000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 162,
+      "from": "0.72000001",
+      "to": "0.72500000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 161,
+      "from": "0.72500001",
+      "to": "0.73000000",
+      "multiplier": 0.03
+    },
+    {
+      "id": 160,
+      "from": "0.73000001",
+      "to": "0.73500000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 159,
+      "from": "0.73500001",
+      "to": "0.74000000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 158,
+      "from": "0.74000001",
+      "to": "0.74500000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 157,
+      "from": "0.74500001",
+      "to": "0.75000000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 156,
+      "from": "0.75000001",
+      "to": "0.75500000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 155,
+      "from": "0.75500001",
+      "to": "0.76000000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 154,
+      "from": "0.76000001",
+      "to": "0.76500000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 153,
+      "from": "0.76500001",
+      "to": "0.77000000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 152,
+      "from": "0.77000001",
+      "to": "0.77500000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 151,
+      "from": "0.77500001",
+      "to": "0.78000000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 150,
+      "from": "0.78000001",
+      "to": "0.78500000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 149,
+      "from": "0.78500001",
+      "to": "0.79000000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 148,
+      "from": "0.79000001",
+      "to": "0.79500000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 147,
+      "from": "0.79500001",
+      "to": "0.80000000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 146,
+      "from": "0.80000001",
+      "to": "0.80500000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 145,
+      "from": "0.80500001",
+      "to": "0.81000000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 144,
+      "from": "0.81000001",
+      "to": "0.81500000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 143,
+      "from": "0.81500001",
+      "to": "0.82000000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 142,
+      "from": "0.82000001",
+      "to": "0.82500000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 141,
+      "from": "0.82500001",
+      "to": "0.83000000",
+      "multiplier": 0.04
+    },
+    {
+      "id": 140,
+      "from": "0.83000001",
+      "to": "0.83300000",
+      "multiplier": 0.1
+    },
+    {
+      "id": 139,
+      "from": "0.83300001",
+      "to": "0.83600000",
+      "multiplier": 0.1
+    },
+    {
+      "id": 138,
+      "from": "0.83600001",
+      "to": "0.83900000",
+      "multiplier": 0.1
+    },
+    {
+      "id": 137,
+      "from": "0.83900001",
+      "to": "0.84200000",
+      "multiplier": 0.1
+    },
+    {
+      "id": 136,
+      "from": "0.84200001",
+      "to": "0.84500000",
+      "multiplier": 0.1
+    },
+    {
+      "id": 135,
+      "from": "0.84500001",
+      "to": "0.84800000",
+      "multiplier": 0.1
+    },
+    {
+      "id": 134,
+      "from": "0.84800001",
+      "to": "0.85100000",
+      "multiplier": 0.1
+    },
+    {
+      "id": 133,
+      "from": "0.85100001",
+      "to": "0.85400000",
+      "multiplier": 0.1
+    },
+    {
+      "id": 132,
+      "from": "0.85400001",
+      "to": "0.85700000",
+      "multiplier": 0.1
+    },
+    {
+      "id": 131,
+      "from": "0.85700001",
+      "to": "0.86000000",
+      "multiplier": 0.1
+    },
+    {
+      "id": 130,
+      "from": "0.86000001",
+      "to": "0.86300000",
+      "multiplier": 0.15
+    },
+    {
+      "id": 129,
+      "from": "0.86300001",
+      "to": "0.86600000",
+      "multiplier": 0.15
+    },
+    {
+      "id": 128,
+      "from": "0.86600001",
+      "to": "0.86900000",
+      "multiplier": 0.15
+    },
+    {
+      "id": 127,
+      "from": "0.86900001",
+      "to": "0.87200000",
+      "multiplier": 0.15
+    },
+    {
+      "id": 126,
+      "from": "0.87200001",
+      "to": "0.87500000",
+      "multiplier": 0.15
+    },
+    {
+      "id": 125,
+      "from": "0.87500001",
+      "to": "0.87800000",
+      "multiplier": 0.15
+    },
+    {
+      "id": 124,
+      "from": "0.87800001",
+      "to": "0.88100000",
+      "multiplier": 0.15
+    },
+    {
+      "id": 123,
+      "from": "0.88100001",
+      "to": "0.88400000",
+      "multiplier": 0.15
+    },
+    {
+      "id": 122,
+      "from": "0.88400001",
+      "to": "0.88700000",
+      "multiplier": 0.15
+    },
+    {
+      "id": 121,
+      "from": "0.88700001",
+      "to": "0.89000000",
+      "multiplier": 0.15
+    },
+    {
+      "id": 120,
+      "from": "0.89000001",
+      "to": "0.89300000",
+      "multiplier": 0.2
+    },
+    {
+      "id": 119,
+      "from": "0.89300001",
+      "to": "0.89600000",
+      "multiplier": 0.2
+    },
+    {
+      "id": 118,
+      "from": "0.89600001",
+      "to": "0.89900000",
+      "multiplier": 0.2
+    },
+    {
+      "id": 117,
+      "from": "0.89900001",
+      "to": "0.90200000",
+      "multiplier": 0.2
+    },
+    {
+      "id": 116,
+      "from": "0.90200001",
+      "to": "0.90500000",
+      "multiplier": 0.2
+    },
+    {
+      "id": 115,
+      "from": "0.90500001",
+      "to": "0.90800000",
+      "multiplier": 0.2
+    },
+    {
+      "id": 114,
+      "from": "0.90800001",
+      "to": "0.91100000",
+      "multiplier": 0.2
+    },
+    {
+      "id": 113,
+      "from": "0.91100001",
+      "to": "0.91400000",
+      "multiplier": 0.2
+    },
+    {
+      "id": 112,
+      "from": "0.91400001",
+      "to": "0.91700000",
+      "multiplier": 0.2
+    },
+    {
+      "id": 111,
+      "from": "0.91700001",
+      "to": "0.92000000",
+      "multiplier": 0.2
+    },
+    {
+      "id": 110,
+      "from": "0.92000001",
+      "to": "0.92200000",
+      "multiplier": 0.3
+    },
+    {
+      "id": 109,
+      "from": "0.92200001",
+      "to": "0.92400000",
+      "multiplier": 0.3
+    },
+    {
+      "id": 108,
+      "from": "0.92400001",
+      "to": "0.92600000",
+      "multiplier": 0.3
+    },
+    {
+      "id": 107,
+      "from": "0.92600001",
+      "to": "0.92800000",
+      "multiplier": 0.3
+    },
+    {
+      "id": 106,
+      "from": "0.92800001",
+      "to": "0.93000000",
+      "multiplier": 0.3
+    },
+    {
+      "id": 105,
+      "from": "0.93000001",
+      "to": "0.93200000",
+      "multiplier": 0.3
+    },
+    {
+      "id": 104,
+      "from": "0.93200001",
+      "to": "0.93400000",
+      "multiplier": 0.3
+    },
+    {
+      "id": 103,
+      "from": "0.93400001",
+      "to": "0.93600000",
+      "multiplier": 0.3
+    },
+    {
+      "id": 102,
+      "from": "0.93600001",
+      "to": "0.93800000",
+      "multiplier": 0.3
+    },
+    {
+      "id": 101,
+      "from": "0.93800001",
+      "to": "0.94000000",
+      "multiplier": 0.3
+    },
+    {
+      "id": 100,
+      "from": "0.94000001",
+      "to": "0.94200000",
+      "multiplier": 0.5
+    },
+    {
+      "id": 99,
+      "from": "0.94200001",
+      "to": "0.94400000",
+      "multiplier": 0.5
+    },
+    {
+      "id": 98,
+      "from": "0.94400001",
+      "to": "0.94600000",
+      "multiplier": 0.5
+    },
+    {
+      "id": 97,
+      "from": "0.94600001",
+      "to": "0.94800000",
+      "multiplier": 0.5
+    },
+    {
+      "id": 96,
+      "from": "0.94800001",
+      "to": "0.95000000",
+      "multiplier": 0.5
+    },
+    {
+      "id": 95,
+      "from": "0.95000001",
+      "to": "0.95200000",
+      "multiplier": 0.5
+    },
+    {
+      "id": 94,
+      "from": "0.95200001",
+      "to": "0.95400000",
+      "multiplier": 0.5
+    },
+    {
+      "id": 93,
+      "from": "0.95400001",
+      "to": "0.95600000",
+      "multiplier": 0.5
+    },
+    {
+      "id": 92,
+      "from": "0.95600001",
+      "to": "0.95800000",
+      "multiplier": 0.5
+    },
+    {
+      "id": 91,
+      "from": "0.95800001",
+      "to": "0.96000000",
+      "multiplier": 0.5
+    },
+    {
+      "id": 90,
+      "from": "0.96000001",
+      "to": "0.96200000",
+      "multiplier": 0.8
+    },
+    {
+      "id": 89,
+      "from": "0.96200001",
+      "to": "0.96400000",
+      "multiplier": 0.8
+    },
+    {
+      "id": 88,
+      "from": "0.96400001",
+      "to": "0.96600000",
+      "multiplier": 0.8
+    },
+    {
+      "id": 87,
+      "from": "0.96600001",
+      "to": "0.96800000",
+      "multiplier": 0.8
+    },
+    {
+      "id": 86,
+      "from": "0.96800001",
+      "to": "0.97000000",
+      "multiplier": 0.8
+    },
+    {
+      "id": 85,
+      "from": "0.97000001",
+      "to": "0.97200000",
+      "multiplier": 0.8
+    },
+    {
+      "id": 84,
+      "from": "0.97200001",
+      "to": "0.97400000",
+      "multiplier": 0.8
+    },
+    {
+      "id": 83,
+      "from": "0.97400001",
+      "to": "0.97600000",
+      "multiplier": 0.8
+    },
+    {
+      "id": 82,
+      "from": "0.97600001",
+      "to": "0.97800000",
+      "multiplier": 0.8
+    },
+    {
+      "id": 81,
+      "from": "0.97800001",
+      "to": "0.98000000",
+      "multiplier": 0.8
+    },
+    {
+      "id": 80,
+      "from": "0.98000001",
+      "to": "0.98030000",
+      "multiplier": 1
+    },
+    {
+      "id": 79,
+      "from": "0.98030001",
+      "to": "0.98060000",
+      "multiplier": 1
+    },
+    {
+      "id": 78,
+      "from": "0.98060001",
+      "to": "0.98090000",
+      "multiplier": 1
+    },
+    {
+      "id": 77,
+      "from": "0.98090001",
+      "to": "0.98120000",
+      "multiplier": 1
+    },
+    {
+      "id": 76,
+      "from": "0.98120001",
+      "to": "0.98150000",
+      "multiplier": 1
+    },
+    {
+      "id": 75,
+      "from": "0.98150001",
+      "to": "0.98180000",
+      "multiplier": 1
+    },
+    {
+      "id": 74,
+      "from": "0.98180001",
+      "to": "0.98210000",
+      "multiplier": 1
+    },
+    {
+      "id": 73,
+      "from": "0.98210001",
+      "to": "0.98240000",
+      "multiplier": 1
+    },
+    {
+      "id": 72,
+      "from": "0.98240001",
+      "to": "0.98270000",
+      "multiplier": 1
+    },
+    {
+      "id": 71,
+      "from": "0.98270001",
+      "to": "0.98300000",
+      "multiplier": 1
+    },
+    {
+      "id": 70,
+      "from": "0.98300001",
+      "to": "0.98330000",
+      "multiplier": 1.2
+    },
+    {
+      "id": 69,
+      "from": "0.98330001",
+      "to": "0.98360000",
+      "multiplier": 1.2
+    },
+    {
+      "id": 68,
+      "from": "0.98360001",
+      "to": "0.98390000",
+      "multiplier": 1.2
+    },
+    {
+      "id": 67,
+      "from": "0.98390001",
+      "to": "0.98420000",
+      "multiplier": 1.2
+    },
+    {
+      "id": 66,
+      "from": "0.98420001",
+      "to": "0.98450000",
+      "multiplier": 1.2
+    },
+    {
+      "id": 65,
+      "from": "0.98450001",
+      "to": "0.98480000",
+      "multiplier": 1.2
+    },
+    {
+      "id": 64,
+      "from": "0.98480001",
+      "to": "0.98510000",
+      "multiplier": 1.2
+    },
+    {
+      "id": 63,
+      "from": "0.98510001",
+      "to": "0.98540000",
+      "multiplier": 1.2
+    },
+    {
+      "id": 62,
+      "from": "0.98540001",
+      "to": "0.98570000",
+      "multiplier": 1.2
+    },
+    {
+      "id": 61,
+      "from": "0.98570001",
+      "to": "0.98600000",
+      "multiplier": 1.2
+    },
+    {
+      "id": 60,
+      "from": "0.98600001",
+      "to": "0.98660000",
+      "multiplier": 2
+    },
+    {
+      "id": 59,
+      "from": "0.98660001",
+      "to": "0.98720000",
+      "multiplier": 2
+    },
+    {
+      "id": 58,
+      "from": "0.98720001",
+      "to": "0.98780000",
+      "multiplier": 2
+    },
+    {
+      "id": 57,
+      "from": "0.98780001",
+      "to": "0.98840000",
+      "multiplier": 2
+    },
+    {
+      "id": 56,
+      "from": "0.98840001",
+      "to": "0.98900000",
+      "multiplier": 2
+    },
+    {
+      "id": 55,
+      "from": "0.98900001",
+      "to": "0.98960000",
+      "multiplier": 3
+    },
+    {
+      "id": 54,
+      "from": "0.98960001",
+      "to": "0.99020000",
+      "multiplier": 3
+    },
+    {
+      "id": 53,
+      "from": "0.99020001",
+      "to": "0.99080000",
+      "multiplier": 3
+    },
+    {
+      "id": 52,
+      "from": "0.99080001",
+      "to": "0.99140000",
+      "multiplier": 3
+    },
+    {
+      "id": 51,
+      "from": "0.99140001",
+      "to": "0.99200000",
+      "multiplier": 3
+    },
+    {
+      "id": 50,
+      "from": "0.99200001",
+      "to": "0.99260000",
+      "multiplier": 4
+    },
+    {
+      "id": 49,
+      "from": "0.99260001",
+      "to": "0.99320000",
+      "multiplier": 4
+    },
+    {
+      "id": 48,
+      "from": "0.99320001",
+      "to": "0.99380000",
+      "multiplier": 4
+    },
+    {
+      "id": 47,
+      "from": "0.99380001",
+      "to": "0.99440000",
+      "multiplier": 4
+    },
+    {
+      "id": 46,
+      "from": "0.99440001",
+      "to": "0.99500000",
+      "multiplier": 4
+    },
+    {
+      "id": 45,
+      "from": "0.99500001",
+      "to": "0.99530000",
+      "multiplier": 8
+    },
+    {
+      "id": 44,
+      "from": "0.99530001",
+      "to": "0.99560000",
+      "multiplier": 8
+    },
+    {
+      "id": 43,
+      "from": "0.99560001",
+      "to": "0.99590000",
+      "multiplier": 8
+    },
+    {
+      "id": 42,
+      "from": "0.99590001",
+      "to": "0.99620000",
+      "multiplier": 8
+    },
+    {
+      "id": 41,
+      "from": "0.99620001",
+      "to": "0.99650000",
+      "multiplier": 8
+    },
+    {
+      "id": 40,
+      "from": "0.99650001",
+      "to": "0.99670000",
+      "multiplier": 10
+    },
+    {
+      "id": 39,
+      "from": "0.99670001",
+      "to": "0.99690000",
+      "multiplier": 10
+    },
+    {
+      "id": 38,
+      "from": "0.99690001",
+      "to": "0.99710000",
+      "multiplier": 10
+    },
+    {
+      "id": 37,
+      "from": "0.99710001",
+      "to": "0.99730000",
+      "multiplier": 10
+    },
+    {
+      "id": 36,
+      "from": "0.99730001",
+      "to": "0.99750000",
+      "multiplier": 10
+    },
+    {
+      "id": 35,
+      "from": "0.99750001",
+      "to": "0.99770000",
+      "multiplier": 12
+    },
+    {
+      "id": 34,
+      "from": "0.99770001",
+      "to": "0.99790000",
+      "multiplier": 12
+    },
+    {
+      "id": 33,
+      "from": "0.99790001",
+      "to": "0.99810000",
+      "multiplier": 12
+    },
+    {
+      "id": 32,
+      "from": "0.99810001",
+      "to": "0.99830000",
+      "multiplier": 12
+    },
+    {
+      "id": 31,
+      "from": "0.99830001",
+      "to": "0.99850000",
+      "multiplier": 12
+    },
+    {
+      "id": 30,
+      "from": "0.99850001",
+      "to": "0.99870000",
+      "multiplier": 15
+    },
+    {
+      "id": 29,
+      "from": "0.99870001",
+      "to": "0.99890000",
+      "multiplier": 15
+    },
+    {
+      "id": 28,
+      "from": "0.99890001",
+      "to": "0.99910000",
+      "multiplier": 15
+    },
+    {
+      "id": 27,
+      "from": "0.99910001",
+      "to": "0.99930000",
+      "multiplier": 15
+    },
+    {
+      "id": 26,
+      "from": "0.99930001",
+      "to": "0.99950000",
+      "multiplier": 15
+    },
+    {
+      "id": 25,
+      "from": "0.99950001",
+      "to": "0.99956000",
+      "multiplier": 50
+    },
+    {
+      "id": 24,
+      "from": "0.99956001",
+      "to": "0.99962000",
+      "multiplier": 50
+    },
+    {
+      "id": 23,
+      "from": "0.99962001",
+      "to": "0.99968000",
+      "multiplier": 50
+    },
+    {
+      "id": 22,
+      "from": "0.99968001",
+      "to": "0.99974000",
+      "multiplier": 50
+    },
+    {
+      "id": 21,
+      "from": "0.99974001",
+      "to": "0.99980000",
+      "multiplier": 50
+    },
+    {
+      "id": 20,
+      "from": "0.99980001",
+      "to": "0.99982400",
+      "multiplier": 75
+    },
+    {
+      "id": 19,
+      "from": "0.99982401",
+      "to": "0.99984800",
+      "multiplier": 75
+    },
+    {
+      "id": 18,
+      "from": "0.99984801",
+      "to": "0.99987200",
+      "multiplier": 75
+    },
+    {
+      "id": 17,
+      "from": "0.99987201",
+      "to": "0.99989600",
+      "multiplier": 75
+    },
+    {
+      "id": 16,
+      "from": "0.99989601",
+      "to": "0.99992000",
+      "multiplier": 75
+    },
+    {
+      "id": 15,
+      "from": "0.99992001",
+      "to": "0.99993000",
+      "multiplier": 150
+    },
+    {
+      "id": 14,
+      "from": "0.99993001",
+      "to": "0.99994000",
+      "multiplier": 150
+    },
+    {
+      "id": 13,
+      "from": "0.99994001",
+      "to": "0.99995000",
+      "multiplier": 150
+    },
+    {
+      "id": 12,
+      "from": "0.99995001",
+      "to": "0.99996000",
+      "multiplier": 150
+    },
+    {
+      "id": 11,
+      "from": "0.99996001",
+      "to": "0.99997000",
+      "multiplier": 150
+    },
+    {
+      "id": 10,
+      "from": "0.99997001",
+      "to": "0.99997300",
+      "multiplier": 500
+    },
+    {
+      "id": 9,
+      "from": "0.99997301",
+      "to": "0.99997600",
+      "multiplier": 500
+    },
+    {
+      "id": 8,
+      "from": "0.99997601",
+      "to": "0.99997900",
+      "multiplier": 500
+    },
+    {
+      "id": 7,
+      "from": "0.99997901",
+      "to": "0.99998200",
+      "multiplier": 500
+    },
+    {
+      "id": 6,
+      "from": "0.99998201",
+      "to": "0.99998500",
+      "multiplier": 500
+    },
+    {
+      "id": 5,
+      "from": "0.99998501",
+      "to": "0.99999000",
+      "multiplier": 650
+    },
+    {
+      "id": 4,
+      "from": "0.99999001",
+      "to": "0.99999500",
+      "multiplier": 650
+    },
+    {
+      "id": 3,
+      "from": "0.99999501",
+      "to": "0.99999745",
+      "multiplier": 1000
+    },
+    {
+      "id": 2,
+      "from": "0.99999746",
+      "to": "0.99999990",
+      "multiplier": 1000
+    },
+    {
+      "id": 1,
+      "from": "0.99999991",
+      "to": "1.00000000",
+      "multiplier": 10000
+    }
+  ]
+}

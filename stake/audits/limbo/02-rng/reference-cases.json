@@ -1,0 +1,436 @@
+[
+ {
+  "id": "calculation-page-123",
+  "source": "Stake's calculation page with server seed 123, client seed 123, nonce 1: 02-rng/02a-calculation-123.png",
+  "serverSeed": "123",
+  "clientSeed": "123",
+  "nonce": 1,
+  "expected": {
+   "k": 2002521871,
+   "raw": 2.1233314264844148,
+   "shown": 2.12
+  }
+ },
+ {
+  "id": "precision-test",
+  "source": "Stake's calculation page with server seed fairgambling, client seed limbotest, nonce 105972125: 02-rng/06-precision-test.png. The four bytes give 1,021,873.97; the first three bytes alone would give 977,026.10",
+  "serverSeed": "fairgambling",
+  "clientSeed": "limbotest",
+  "nonce": 105972125,
+  "expected": {
+   "k": 4160,
+   "raw": 1021873.9781398701,
+   "shown": 1021873.97
+  }
+ },
+ {
+  "id": "session-1-nonce-1",
+  "source": "Session of 2026-11-27. The result, the target and the balance: 02-rng/01b-bet-01.png. Bet record: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png. Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+  "serverSeedHash": "2f3a3dd29ac36a76f6261fda09abea8eface468792042cc94a59739f26a48bd8",
+  "serverSeed": "e71a2ea2f1fd0d984a16a5b2a2d6539fcd1998e085c1e1bd9a016cb3cd69b17e",
+  "clientSeed": "fglimbo202611271vip",
+  "nonce": 1,
+  "bet": {
+   "amount": 0.01,
+   "target": 2
+  },
+  "expected": {
+   "raw": 8.196504069101147,
+   "shown": 8.19,
+   "win": true,
+   "statedChancePercent": 49.5,
+   "payout": 0.02,
+   "betId": "537,427,993,202",
+   "balanceBefore": "5.32292853",
+   "balanceAfter": "5.33292853"
+  }
+ },
+ {
+  "id": "session-1-nonce-2",
+  "source": "Session of 2026-11-27. The result, the target and the balance: 02-rng/01b-bet-02.png. Bet record: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png.",
+  "serverSeedHash": "2f3a3dd29ac36a76f6261fda09abea8eface468792042cc94a59739f26a48bd8",
+  "serverSeed": "e71a2ea2f1fd0d984a16a5b2a2d6539fcd1998e085c1e1bd9a016cb3cd69b17e",
+  "clientSeed": "fglimbo202611271vip",
+  "nonce": 2,
+  "bet": {
+   "amount": 0.01,
+   "target": 1.01
+  },
+  "expected": {
+   "raw": 1.2679056253244954,
+   "shown": 1.26,
+   "win": true,
+   "statedChancePercent": 98.01980198,
+   "payout": 0.0101,
+   "betId": "537,428,096,524",
+   "balanceBefore": "5.33292853",
+   "balanceAfter": "5.33302853"
+  }
+ },
+ {
+  "id": "session-1-nonce-3",
+  "source": "Session of 2026-11-27. The result, the target and the balance: 02-rng/01b-bet-03.png. Bet record: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png.",
+  "serverSeedHash": "2f3a3dd29ac36a76f6261fda09abea8eface468792042cc94a59739f26a48bd8",
+  "serverSeed": "e71a2ea2f1fd0d984a16a5b2a2d6539fcd1998e085c1e1bd9a016cb3cd69b17e",
+  "clientSeed": "fglimbo202611271vip",
+  "nonce": 3,
+  "bet": {
+   "amount": 0.01,
+   "target": 1.02
+  },
+  "expected": {
+   "raw": 1.166390041500537,
+   "shown": 1.16,
+   "win": true,
+   "statedChancePercent": 97.05882353,
+   "payout": 0.0102,
+   "betId": "537,428,167,355",
+   "balanceBefore": "5.33302853",
+   "balanceAfter": "5.33322853"
+  }
+ },
+ {
+  "id": "session-1-nonce-4",
+  "source": "Session of 2026-11-27. The result, the target and the balance: 02-rng/01b-bet-04.png. Bet record: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png.",
+  "serverSeedHash": "2f3a3dd29ac36a76f6261fda09abea8eface468792042cc94a59739f26a48bd8",
+  "serverSeed": "e71a2ea2f1fd0d984a16a5b2a2d6539fcd1998e085c1e1bd9a016cb3cd69b17e",
+  "clientSeed": "fglimbo202611271vip",
+  "nonce": 4,
+  "bet": {
+   "amount": 0.01,
+   "target": 1.1
+  },
+  "expected": {
+   "raw": 7.747046552391001,
+   "shown": 7.74,
+   "win": true,
+   "statedChancePercent": 90,
+   "payout": 0.011,
+   "betId": "537,428,238,088",
+   "balanceBefore": "5.33322853",
+   "balanceAfter": "5.33422853"
+  }
+ },
+ {
+  "id": "session-1-nonce-5",
+  "source": "Session of 2026-11-27. The result, the target and the balance: 02-rng/01b-bet-05.png. Bet record: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png.",
+  "serverSeedHash": "2f3a3dd29ac36a76f6261fda09abea8eface468792042cc94a59739f26a48bd8",
+  "serverSeed": "e71a2ea2f1fd0d984a16a5b2a2d6539fcd1998e085c1e1bd9a016cb3cd69b17e",
+  "clientSeed": "fglimbo202611271vip",
+  "nonce": 5,
+  "bet": {
+   "amount": 0.01,
+   "target": 1.25
+  },
+  "expected": {
+   "raw": 2.0886077419569036,
+   "shown": 2.08,
+   "win": true,
+   "statedChancePercent": 79.2,
+   "payout": 0.0125,
+   "betId": "537,428,309,714",
+   "balanceBefore": "5.33422853",
+   "balanceAfter": "5.33672853"
+  }
+ },
+ {
+  "id": "session-1-nonce-6",
+  "source": "Session of 2026-11-27. The result, the target and the balance: 02-rng/01b-bet-06.png. Bet record: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png.",
+  "serverSeedHash": "2f3a3dd29ac36a76f6261fda09abea8eface468792042cc94a59739f26a48bd8",
+  "serverSeed": "e71a2ea2f1fd0d984a16a5b2a2d6539fcd1998e085c1e1bd9a016cb3cd69b17e",
+  "clientSeed": "fglimbo202611271vip",
+  "nonce": 6,
+  "bet": {
+   "amount": 0.01,
+   "target": 1.5
+  },
+  "expected": {
+   "raw": 1.2122665722328225,
+   "shown": 1.21,
+   "win": false,
+   "statedChancePercent": 66,
+   "payout": 0,
+   "betId": "537,428,605,269",
+   "balanceBefore": "5.33672853",
+   "balanceAfter": "5.32672853"
+  }
+ },
+ {
+  "id": "session-1-nonce-7",
+  "source": "Session of 2026-11-27. The result, the target and the balance: 02-rng/01b-bet-07.png. Bet record: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png.",
+  "serverSeedHash": "2f3a3dd29ac36a76f6261fda09abea8eface468792042cc94a59739f26a48bd8",
+  "serverSeed": "e71a2ea2f1fd0d984a16a5b2a2d6539fcd1998e085c1e1bd9a016cb3cd69b17e",
+  "clientSeed": "fglimbo202611271vip",
+  "nonce": 7,
+  "bet": {
+   "amount": 0.01,
+   "target": 3.33
+  },
+  "expected": {
+   "raw": 2.5249217670840913,
+   "shown": 2.52,
+   "win": false,
+   "statedChancePercent": 29.72972973,
+   "payout": 0,
+   "betId": "537,428,677,998",
+   "balanceBefore": "5.32672853",
+   "balanceAfter": "5.31672853"
+  }
+ },
+ {
+  "id": "session-1-nonce-8",
+  "source": "Session of 2026-11-27. The result, the target and the balance: 02-rng/01b-bet-08.png. Bet record: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png.",
+  "serverSeedHash": "2f3a3dd29ac36a76f6261fda09abea8eface468792042cc94a59739f26a48bd8",
+  "serverSeed": "e71a2ea2f1fd0d984a16a5b2a2d6539fcd1998e085c1e1bd9a016cb3cd69b17e",
+  "clientSeed": "fglimbo202611271vip",
+  "nonce": 8,
+  "bet": {
+   "amount": 0.01,
+   "target": 4
+  },
+  "expected": {
+   "raw": 4.596758271437903,
+   "shown": 4.59,
+   "win": true,
+   "statedChancePercent": 24.75,
+   "payout": 0.04,
+   "betId": "537,428,749,848",
+   "balanceBefore": "5.31672853",
+   "balanceAfter": "5.34672853"
+  }
+ },
+ {
+  "id": "session-1-nonce-9",
+  "source": "Session of 2026-11-27. The result, the target and the balance: 02-rng/01b-bet-09.png. Bet record: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png.",
+  "serverSeedHash": "2f3a3dd29ac36a76f6261fda09abea8eface468792042cc94a59739f26a48bd8",
+  "serverSeed": "e71a2ea2f1fd0d984a16a5b2a2d6539fcd1998e085c1e1bd9a016cb3cd69b17e",
+  "clientSeed": "fglimbo202611271vip",
+  "nonce": 9,
+  "bet": {
+   "amount": 0.01,
+   "target": 5
+  },
+  "expected": {
+   "raw": 1.6624162724318399,
+   "shown": 1.66,
+   "win": false,
+   "statedChancePercent": 19.8,
+   "payout": 0,
+   "betId": "537,428,822,159",
+   "balanceBefore": "5.34672853",
+   "balanceAfter": "5.33672853"
+  }
+ },
+ {
+  "id": "session-1-nonce-10",
+  "source": "Session of 2026-11-27. The result, the target and the balance: 02-rng/01b-bet-10.png. Bet record: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png.",
+  "serverSeedHash": "2f3a3dd29ac36a76f6261fda09abea8eface468792042cc94a59739f26a48bd8",
+  "serverSeed": "e71a2ea2f1fd0d984a16a5b2a2d6539fcd1998e085c1e1bd9a016cb3cd69b17e",
+  "clientSeed": "fglimbo202611271vip",
+  "nonce": 10,
+  "bet": {
+   "amount": 0.01,
+   "target": 10
+  },
+  "expected": {
+   "raw": 2.789474711726549,
+   "shown": 2.78,
+   "win": false,
+   "statedChancePercent": 9.9,
+   "payout": 0,
+   "betId": "537,428,894,439",
+   "balanceBefore": "5.33672853",
+   "balanceAfter": "5.32672853"
+  }
+ },
+ {
+  "id": "session-1-nonce-11",
+  "source": "Session of 2026-11-27. The result, the target and the balance: 02-rng/01b-bet-11.png. Bet record: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png.",
+  "serverSeedHash": "2f3a3dd29ac36a76f6261fda09abea8eface468792042cc94a59739f26a48bd8",
+  "serverSeed": "e71a2ea2f1fd0d984a16a5b2a2d6539fcd1998e085c1e1bd9a016cb3cd69b17e",
+  "clientSeed": "fglimbo202611271vip",
+  "nonce": 11,
+  "bet": {
+   "amount": 0.01,
+   "target": 25
+  },
+  "expected": {
+   "raw": 3.119969724033203,
+   "shown": 3.11,
+   "win": false,
+   "statedChancePercent": 3.96,
+   "payout": 0,
+   "betId": "537,428,991,013",
+   "balanceBefore": "5.32672853",
+   "balanceAfter": "5.31672853"
+  }
+ },
+ {
+  "id": "session-1-nonce-12",
+  "source": "Session of 2026-11-27. The result, the target and the balance: 02-rng/01b-bet-12.png. Bet record: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png.",
+  "serverSeedHash": "2f3a3dd29ac36a76f6261fda09abea8eface468792042cc94a59739f26a48bd8",
+  "serverSeed": "e71a2ea2f1fd0d984a16a5b2a2d6539fcd1998e085c1e1bd9a016cb3cd69b17e",
+  "clientSeed": "fglimbo202611271vip",
+  "nonce": 12,
+  "bet": {
+   "amount": 0.01,
+   "target": 50
+  },
+  "expected": {
+   "raw": 6.389929672232591,
+   "shown": 6.38,
+   "win": false,
+   "statedChancePercent": 1.98,
+   "payout": 0,
+   "betId": "537,429,063,360",
+   "balanceBefore": "5.31672853",
+   "balanceAfter": "5.30672853"
+  }
+ },
+ {
+  "id": "session-1-nonce-13",
+  "source": "Session of 2026-11-27. The result, the target and the balance: 02-rng/01b-bet-13.png. Bet record: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png.",
+  "serverSeedHash": "2f3a3dd29ac36a76f6261fda09abea8eface468792042cc94a59739f26a48bd8",
+  "serverSeed": "e71a2ea2f1fd0d984a16a5b2a2d6539fcd1998e085c1e1bd9a016cb3cd69b17e",
+  "clientSeed": "fglimbo202611271vip",
+  "nonce": 13,
+  "bet": {
+   "amount": 0.01,
+   "target": 100
+  },
+  "expected": {
+   "raw": 1.577845017114636,
+   "shown": 1.57,
+   "win": false,
+   "statedChancePercent": 0.99,
+   "payout": 0,
+   "betId": "537,429,135,054",
+   "balanceBefore": "5.30672853",
+   "balanceAfter": "5.29672853"
+  }
+ },
+ {
+  "id": "session-1-nonce-14",
+  "source": "Session of 2026-11-27. The result, the target and the balance: 02-rng/01b-bet-14.png. Bet record: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png.",
+  "serverSeedHash": "2f3a3dd29ac36a76f6261fda09abea8eface468792042cc94a59739f26a48bd8",
+  "serverSeed": "e71a2ea2f1fd0d984a16a5b2a2d6539fcd1998e085c1e1bd9a016cb3cd69b17e",
+  "clientSeed": "fglimbo202611271vip",
+  "nonce": 14,
+  "bet": {
+   "amount": 0.01,
+   "target": 1000
+  },
+  "expected": {
+   "raw": 1.0195461954000127,
+   "shown": 1.01,
+   "win": false,
+   "statedChancePercent": 0.099,
+   "payout": 0,
+   "betId": "537,429,206,544",
+   "balanceBefore": "5.29672853",
+   "balanceAfter": "5.28672853"
+  }
+ },
+ {
+  "id": "session-1-nonce-15",
+  "source": "Session of 2026-11-27. The result, the target and the balance: 02-rng/01b-bet-15.png. Bet record: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png. Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+  "serverSeedHash": "2f3a3dd29ac36a76f6261fda09abea8eface468792042cc94a59739f26a48bd8",
+  "serverSeed": "e71a2ea2f1fd0d984a16a5b2a2d6539fcd1998e085c1e1bd9a016cb3cd69b17e",
+  "clientSeed": "fglimbo202611271vip",
+  "nonce": 15,
+  "bet": {
+   "amount": 0.01,
+   "target": 1000000
+  },
+  "expected": {
+   "raw": 4.5784736547641955,
+   "shown": 4.57,
+   "win": false,
+   "statedChancePercent": 0.000099,
+   "payout": 0,
+   "betId": "537,429,277,770",
+   "balanceBefore": "5.28672853",
+   "balanceAfter": "5.27672853"
+  }
+ },
+ {
+  "id": "zero-stake-nonce-1",
+  "source": "A bet with a stake of 0 on 2026-11-26, placed to check the live game after the calculation page had changed. The result is the full value from the server's answer. The seed pair was revealed by the rotation of 2026-11-27 and read from the bet record. There is no screenshot of its hash before these bets.",
+  "serverSeedHash": "8f9ca2be1eec690e1992864453023b9d5f25bb0efd2f76227f0d89c70ae2ee26",
+  "serverSeed": "0645f5076e92c586d4c75e85f5b4f9fcd1f72fc144e9289715d62985c884f123",
+  "clientSeed": "fgbluesamurai20261122lumx",
+  "nonce": 1,
+  "bet": {
+   "amount": 0,
+   "target": 2
+  },
+  "expected": {
+   "raw": 2.3621035432374025,
+   "win": true
+  }
+ },
+ {
+  "id": "zero-stake-nonce-2",
+  "source": "A bet with a stake of 0 on 2026-11-26, placed to check the live game after the calculation page had changed. The result is the full value from the server's answer. The seed pair was revealed by the rotation of 2026-11-27 and read from the bet record. There is no screenshot of its hash before these bets.",
+  "serverSeedHash": "8f9ca2be1eec690e1992864453023b9d5f25bb0efd2f76227f0d89c70ae2ee26",
+  "serverSeed": "0645f5076e92c586d4c75e85f5b4f9fcd1f72fc144e9289715d62985c884f123",
+  "clientSeed": "fgbluesamurai20261122lumx",
+  "nonce": 2,
+  "bet": {
+   "amount": 0,
+   "target": 1.01
+  },
+  "expected": {
+   "raw": 1.1571995080983002,
+   "win": true
+  }
+ },
+ {
+  "id": "zero-stake-nonce-3",
+  "source": "A bet with a stake of 0 on 2026-11-26, placed to check the live game after the calculation page had changed. The result is the full value from the server's answer. The seed pair was revealed by the rotation of 2026-11-27 and read from the bet record. There is no screenshot of its hash before these bets.",
+  "serverSeedHash": "8f9ca2be1eec690e1992864453023b9d5f25bb0efd2f76227f0d89c70ae2ee26",
+  "serverSeed": "0645f5076e92c586d4c75e85f5b4f9fcd1f72fc144e9289715d62985c884f123",
+  "clientSeed": "fgbluesamurai20261122lumx",
+  "nonce": 3,
+  "bet": {
+   "amount": 0,
+   "target": 10
+  },
+  "expected": {
+   "raw": 1.2954174272112,
+   "win": false
+  }
+ },
+ {
+  "id": "zero-stake-nonce-4",
+  "source": "A bet with a stake of 0 on 2026-11-26, placed to check the live game after the calculation page had changed. The result is the full value from the server's answer. The seed pair was revealed by the rotation of 2026-11-27 and read from the bet record. There is no screenshot of its hash before these bets.",
+  "serverSeedHash": "8f9ca2be1eec690e1992864453023b9d5f25bb0efd2f76227f0d89c70ae2ee26",
+  "serverSeed": "0645f5076e92c586d4c75e85f5b4f9fcd1f72fc144e9289715d62985c884f123",
+  "clientSeed": "fgbluesamurai20261122lumx",
+  "nonce": 4,
+  "bet": {
+   "amount": 0,
+   "target": 100
+  },
+  "expected": {
+   "raw": 11.469972633141776,
+   "win": false
+  }
+ },
+ {
+  "id": "zero-stake-nonce-5",
+  "source": "A bet with a stake of 0 on 2026-11-26, placed to check the live game after the calculation page had changed. The result is the full value from the server's answer. The seed pair was revealed by the rotation of 2026-11-27 and read from the bet record. There is no screenshot of its hash before these bets.",
+  "serverSeedHash": "8f9ca2be1eec690e1992864453023b9d5f25bb0efd2f76227f0d89c70ae2ee26",
+  "serverSeed": "0645f5076e92c586d4c75e85f5b4f9fcd1f72fc144e9289715d62985c884f123",
+  "clientSeed": "fgbluesamurai20261122lumx",
+  "nonce": 5,
+  "bet": {
+   "amount": 0,
+   "target": 1000000
+  },
+  "expected": {
+   "raw": 1.2245180031189538,
+   "win": false
+  }
+ }
+]

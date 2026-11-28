@@ -1,0 +1,216 @@
+{
+  "guesses": 26,
+  "minRtp": 1,
+  "maxRtp": 1,
+  "note": "A round multiplies the factors of its guesses; the cards are independent, so every way of playing a round returns the product of these RTPs.",
+  "perGuess": [
+    {
+      "card": "A",
+      "guess": "Higher",
+      "chance": 0.9230769230769231,
+      "factor": 1.0833333333333333,
+      "shown": "1.08x",
+      "rtp": 1
+    },
+    {
+      "card": "A",
+      "guess": "Same",
+      "chance": 0.07692307692307693,
+      "factor": 13,
+      "shown": "13.00x",
+      "rtp": 1
+    },
+    {
+      "card": "2",
+      "guess": "Higher or Same",
+      "chance": 0.9230769230769231,
+      "factor": 1.0833333333333333,
+      "shown": "1.08x",
+      "rtp": 1
+    },
+    {
+      "card": "2",
+      "guess": "Lower or Same",
+      "chance": 0.15384615384615385,
+      "factor": 6.5,
+      "shown": "6.50x",
+      "rtp": 1
+    },
+    {
+      "card": "3",
+      "guess": "Higher or Same",
+      "chance": 0.8461538461538461,
+      "factor": 1.1818181818181819,
+      "shown": "1.18x",
+      "rtp": 1
+    },
+    {
+      "card": "3",
+      "guess": "Lower or Same",
+      "chance": 0.23076923076923078,
+      "factor": 4.333333333333333,
+      "shown": "4.33x",
+      "rtp": 1
+    },
+    {
+      "card": "4",
+      "guess": "Higher or Same",
+      "chance": 0.7692307692307693,
+      "factor": 1.3,
+      "shown": "1.30x",
+      "rtp": 1
+    },
+    {
+      "card": "4",
+      "guess": "Lower or Same",
+      "chance": 0.3076923076923077,
+      "factor": 3.25,
+      "shown": "3.25x",
+      "rtp": 1
+    },
+    {
+      "card": "5",
+      "guess": "Higher or Same",
+      "chance": 0.6923076923076923,
+      "factor": 1.4444444444444444,
+      "shown": "1.44x",
+      "rtp": 1
+    },
+    {
+      "card": "5",
+      "guess": "Lower or Same",
+      "chance": 0.38461538461538464,
+      "factor": 2.6,
+      "shown": "2.60x",
+      "rtp": 1
+    },
+    {
+      "card": "6",
+      "guess": "Higher or Same",
+      "chance": 0.6153846153846154,
+      "factor": 1.625,
+      "shown": "1.62x",
+      "rtp": 1
+    },
+    {
+      "card": "6",
+      "guess": "Lower or Same",
+      "chance": 0.46153846153846156,
+      "factor": 2.1666666666666665,
+      "shown": "2.16x",
+      "rtp": 1
+    },
+    {
+      "card": "7",
+      "guess": "Higher or Same",
+      "chance": 0.5384615384615384,
+      "factor": 1.8571428571428572,
+      "shown": "1.85x",
+      "rtp": 1
+    },
+    {
+      "card": "7",
+      "guess": "Lower or Same",
+      "chance": 0.5384615384615384,
+      "factor": 1.8571428571428572,
+      "shown": "1.85x",
+      "rtp": 1
+    },
+    {
+      "card": "8",
+      "guess": "Higher or Same",
+      "chance": 0.46153846153846156,
+      "factor": 2.1666666666666665,
+      "shown": "2.16x",
+      "rtp": 1
+    },
+    {
+      "card": "8",
+      "guess": "Lower or Same",
+      "chance": 0.6153846153846154,
+      "factor": 1.625,
+      "shown": "1.62x",
+      "rtp": 1
+    },
+    {
+      "card": "9",
+      "guess": "Higher or Same",
+      "chance": 0.38461538461538464,
+      "factor": 2.6,
+      "shown": "2.60x",
+      "rtp": 1
+    },
+    {
+      "card": "9",
+      "guess": "Lower or Same",
+      "chance": 0.6923076923076923,
+      "factor": 1.4444444444444444,
+      "shown": "1.44x",
+      "rtp": 1
+    },
+    {
+      "card": "10",
+      "guess": "Higher or Same",
+      "chance": 0.3076923076923077,
+      "factor": 3.25,
+      "shown": "3.25x",
+      "rtp": 1
+    },
+    {
+      "card": "10",
+      "guess": "Lower or Same",
+      "chance": 0.7692307692307693,
+      "factor": 1.3,
+      "shown": "1.30x",
+      "rtp": 1
+    },
+    {
+      "card": "J",
+      "guess": "Higher or Same",
+      "chance": 0.23076923076923078,
+      "factor": 4.333333333333333,
+      "shown": "4.33x",
+      "rtp": 1
+    },
+    {
+      "card": "J",
+      "guess": "Lower or Same",
+      "chance": 0.8461538461538461,
+      "factor": 1.1818181818181819,
+      "shown": "1.18x",
+      "rtp": 1
+    },
+    {
+      "card": "Q",
+      "guess": "Higher or Same",
+      "chance": 0.15384615384615385,
+      "factor": 6.5,
+      "shown": "6.50x",
+      "rtp": 1
+    },
+    {
+      "card": "Q",
+      "guess": "Lower or Same",
+      "chance": 0.9230769230769231,
+      "factor": 1.0833333333333333,
+      "shown": "1.08x",
+      "rtp": 1
+    },
+    {
+      "card": "K",
+      "guess": "Same",
+      "chance": 0.07692307692307693,
+      "factor": 13,
+      "shown": "13.00x",
+      "rtp": 1
+    },
+    {
+      "card": "K",
+      "guess": "Lower",
+      "chance": 0.9230769230769231,
+      "factor": 1.0833333333333333,
+      "shown": "1.08x",
+      "rtp": 1
+    }
+  ]
+}

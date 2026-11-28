@@ -1,0 +1,1056 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:04:29.882Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:10:51.222Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:10:55.260Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:15:46.214Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:10:29.516Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01a-history-continued-2.png",
+      "shows": "Bet history, continued: the oldest bets of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:10:33.093Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:10:31.184Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:05:25.581Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:06:02.189Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:06:15.208Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:06:26.363Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:06:35.851Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:06:52.245Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:07:13.885Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:07:24.958Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:07:34.486Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:07:44.028Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:07:58.546Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:08:08.013Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:08:20.979Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:08:32.112Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:08:41.597Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-16.png",
+      "shows": "Bet 16 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:08:51.074Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-17.png",
+      "shows": "Bet 17 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:09:14.037Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-18.png",
+      "shows": "Bet 18 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:09:23.537Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-19.png",
+      "shows": "Bet 19 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:09:33.077Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-20.png",
+      "shows": "Bet 20 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:09:46.963Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-21.png",
+      "shows": "Bet 21 after the round: the tower with every egg revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:09:58.937Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:11:11.159Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:11:21.854Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:11:32.580Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:11:43.277Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:11:53.956Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:12:04.613Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:12:15.273Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:12:25.945Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:12:36.599Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:12:47.296Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:12:57.983Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:13:08.637Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:13:19.316Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:13:29.997Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:13:40.672Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-16-record.png",
+      "shows": "Bet record of the bet with nonce 16: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:13:51.377Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-17-record.png",
+      "shows": "Bet record of the bet with nonce 17: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:14:02.056Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-18-record.png",
+      "shows": "Bet record of the bet with nonce 18: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:14:12.718Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-19-record.png",
+      "shows": "Bet record of the bet with nonce 19: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:14:23.384Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-20-record.png",
+      "shows": "Bet record of the bet with nonce 20: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:14:34.079Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-21-record.png",
+      "shows": "Bet record of the bet with nonce 21: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:14:44.734Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 1, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:11:16.205Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 2, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:11:26.906Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 3, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:11:37.610Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 4, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:11:48.309Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 5, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:11:58.975Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 6, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:12:09.632Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 7, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:12:20.273Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 8, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:12:30.959Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 9, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:12:41.636Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 10, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:12:52.318Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 11, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:13:02.996Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 12, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:13:13.667Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 13, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:13:24.332Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 14, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:13:35.040Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 15, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:13:45.727Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-16-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 16, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:13:56.406Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-17-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 17, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:14:07.058Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-18-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 18, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:14:17.732Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-19-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 19, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:14:28.428Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-20-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 20, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:14:39.095Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-21-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 21, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:14:49.786Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-01-level-1.png",
+      "shows": "Bet 1 during the round, after 1 level: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:04:59.924Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-01-level-2.png",
+      "shows": "Bet 1 during the round, after 2 levels: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:05:11.951Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-01-level-3.png",
+      "shows": "Bet 1 during the round, after 3 levels: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:05:21.548Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-03-level-1.png",
+      "shows": "Bet 3 during the round, after 1 level: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:06:08.568Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-06-level-1.png",
+      "shows": "Bet 6 during the round, after 1 level: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:06:42.134Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-06-level-2.png",
+      "shows": "Bet 6 during the round, after 2 levels: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:06:45.569Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-11-level-1.png",
+      "shows": "Bet 11 during the round, after 1 level: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:07:51.891Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-13-level-1.png",
+      "shows": "Bet 13 during the round, after 1 level: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:08:14.303Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-20-level-1.png",
+      "shows": "Bet 20 during the round, after 1 level: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:09:39.404Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-20-level-2.png",
+      "shows": "Bet 20 during the round, after 2 levels: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:09:42.904Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-21-level-1.png",
+      "shows": "Bet 21 during the round, after 1 level: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:09:54.907Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:16:06.295Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake 🔇"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page with server seed 123, client seed 123, nonce 1 and difficulty easy: final result and breakdown",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:16:26.137Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:16:08.055Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake 🔇"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:16:16.166Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:16:17.910Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:16:34.386Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:16:44.376Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:10:22.135Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:04:36.818Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:10:24.239Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "file": "03-game-logic/04d-stated-rtp.png",
+      "shows": "The Description tab under the game: Stake states an RTP of 98.00 %",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-28T00:11:16.624Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:10:37.032Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:10:42.918Z",
+      "pageTitle": "Play Dragon Tower Online - Casino Games on Stake.com 🔇"
+    }
+  ]
+}

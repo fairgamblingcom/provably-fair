@@ -1,0 +1,83 @@
+{
+ "source": "The multiplier after each row, read on 2026-11-27 from the game's own code (https://rainbet.com/_next/static/chunks/30a4e1j3euhag.js). The same code computes the multiplier of row n as (tiles / safe tiles)^(n-1) * (tiles * 0.96 / safe tiles), rounded down to two decimals, which gives the same table. The game shows only the multiplier of the next row; the rules have no payout table. Every multiplier of the session (easy rows 1 to 5, medium rows 1 and 2, hard rows 1 and 2, the first rows of expert and master) is in the server's answers",
+ "maxPayout": 1000000,
+ "betLimits": {
+  "min": 0.1,
+  "max": 10000
+ },
+ "statedRtp": 0.96,
+ "tiles": {
+  "easy": {
+   "tiles": 4,
+   "safe": 3
+  },
+  "medium": {
+   "tiles": 3,
+   "safe": 2
+  },
+  "hard": {
+   "tiles": 2,
+   "safe": 1
+  },
+  "expert": {
+   "tiles": 3,
+   "safe": 1
+  },
+  "master": {
+   "tiles": 4,
+   "safe": 1
+  }
+ },
+ "ladder": {
+  "easy": [
+   1.28,
+   1.7,
+   2.27,
+   3.03,
+   4.04,
+   5.39,
+   7.19,
+   9.58
+  ],
+  "medium": [
+   1.44,
+   2.16,
+   3.24,
+   4.86,
+   7.29,
+   10.93,
+   16.4,
+   24.6
+  ],
+  "hard": [
+   1.92,
+   3.84,
+   7.68,
+   15.36,
+   30.72,
+   61.44,
+   122.88,
+   245.76
+  ],
+  "expert": [
+   2.88,
+   8.64,
+   25.92,
+   77.76,
+   233.28,
+   699.84,
+   2099.52,
+   6298.56
+  ],
+  "master": [
+   3.84,
+   15.36,
+   61.44,
+   245.76,
+   983.04,
+   3932.16,
+   15728.64,
+   62914.56
+  ]
+ }
+}

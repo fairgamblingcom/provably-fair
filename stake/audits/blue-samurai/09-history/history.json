@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-11-22",
+    "event": "Audit started",
+    "detail": "Algorithm written with the chances of the symbols read from the symbol lookup on Stake's calculation page and the rules, the pay tables and the lines read from the game. Exact RTP computed with and without the special game from bonus rounds, 10,000,000 bets simulated."
+  },
+  {
+    "date": "2026-11-22",
+    "event": "First session",
+    "detail": "134 bets on client seed fgbluesamurai20261122q6pg, nonces 1 to 134, with three bonus rounds and one special game. Seed commitment, rotation and all 169 rounds reproduce, with every symbol and every winning line. 13 standard screenshots and 199 extras taken, including the account's bet list with all bets, the bet records of 24 bets with every round, the symbol lookups at every border, the rules, the pay tables and the lines of the game, Stake's calculation for seven rounds and the precision test. Three standard screenshots do not apply."
+  }
+]

@@ -1,0 +1,618 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:43:03.235Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:05:24.693Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:05:29.822Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:08:25.015Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:05:36.093Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round: Easy, the lanes crossed, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:44:43.784Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the round: Easy, the lanes crossed, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:46:43.786Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round: Medium, the lanes crossed, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:47:40.949Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the round: Medium, the lanes crossed, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:49:10.899Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round: Hard, the lanes crossed, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:49:50.704Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round: Hard, the lanes crossed, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:50:45.659Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round: Expert, the lanes crossed, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:51:55.073Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round: Expert, the lanes crossed, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:52:50.058Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round: Easy, the lanes crossed, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:55:51.194Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round: Medium, the lanes crossed, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:57:41.836Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round: Hard, the lanes crossed, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:59:14.536Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round: Expert, the lanes crossed, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:00:11.654Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round: Easy, the lanes crossed, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:01:26.557Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round: Medium, the lanes crossed, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:02:41.453Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: Easy, the lanes crossed, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:05:07.099Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of bet 6: the lanes crossed, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:07:33.764Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of bet 7: the lanes crossed, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:07:21.600Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of bet 8: the lanes crossed, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:07:09.467Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of bet 9: the lanes crossed, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:06:57.308Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of bet 10: the lanes crossed, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:06:45.164Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of bet 11: the lanes crossed, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:06:32.996Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of bet 12: the lanes crossed, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:06:20.837Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of bet 13: the lanes crossed, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:06:08.649Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of bet 14: the lanes crossed, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:05:56.452Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of bet 15: the lanes crossed, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:05:44.296Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:07:37.728Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:07:25.579Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:07:13.442Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:07:01.283Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:06:49.133Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:06:36.979Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:06:24.815Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:06:12.623Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:06:00.439Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:05:48.262Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Rainbet's verifier for the first bet (nonce 0, Easy): the highest multiplier the round could have paid, 3.00x",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:08:50.470Z",
+      "pageTitle": "Provably Fair Chicken Cross - Rainbet 🔇"
+    },
+    {
+      "file": "02-rng/02a-verifier-123.png",
+      "shows": "Rainbet's verifier for server seed 123, client seed 123 and nonce 1",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:09:11.298Z",
+      "pageTitle": "Provably Fair Chicken Cross - Rainbet"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Rainbet's verifier for the first bet, scrolled to the code it runs. The verifier shows the highest payable multiplier and the code, not the single steps. The address bar holds the full revealed server seed",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:08:51.624Z",
+      "pageTitle": "Provably Fair Chicken Cross - Rainbet"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Rainbet's verifier for the last bet (nonce 14, Easy): the highest multiplier the round could have paid, 1.60x",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:09:00.881Z",
+      "pageTitle": "Provably Fair Chicken Cross - Rainbet"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Rainbet's verifier for the last bet, scrolled to the code it runs. The verifier shows the highest payable multiplier and the code, not the single steps. The address bar holds the full revealed server seed",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:09:02.015Z",
+      "pageTitle": "Provably Fair Chicken Cross - Rainbet"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Rainbet's verifier for server seed fairgambling, client seed chickentest, nonce 1 on Easy: 2.67x. Our code gives the hidden multiplier 2.7344 and the same highest lane, 2.67x",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:09:20.530Z",
+      "pageTitle": "Provably Fair Chicken Cross - Rainbet"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:10:08.277Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "file": "03-game-logic/01a-rules.png",
+      "shows": "The game rules of Rainbet Chicken Cross, opened with the info button next to Fair Play",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:42:53.249Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "The lowest risk: Easy, 24 lanes. The first lanes pay 1.00x, 1.04x, 1.09x and so on",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:09:42.779Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "The highest risk: Expert, 15 lanes. The first six lanes pay 1.60x, 2.74x, 4.85x, 8.90x, 16.98x and 33.97x",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:09:46.293Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "Hard, 20 lanes, with the multipliers of the first lanes",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:09:49.797Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "file": "03-game-logic/04b-board-medium.png",
+      "shows": "Medium, 22 lanes, with the multipliers of the first lanes",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:09:53.322Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:08:33.096Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T15:08:41.189Z",
+      "pageTitle": "Play Chicken Cross Game - Rainbet Casino 🔇"
+    }
+  ]
+}

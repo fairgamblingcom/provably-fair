@@ -1,0 +1,664 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123, nonce 1 and difficulty easy: 02-rng/02a-calculation-page-123.png. The page states rotation 0.466, distance 0.959 and normalized distance 0.490, and draws the dart at these values.",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "expected": {
+      "rotationShown": 0.466,
+      "floatShown": 0.959,
+      "distanceShown": 0.49,
+      "dart": {
+        "distance": 0.4895671516862541,
+        "rotation": -0.21624845615588129
+      }
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Stake's calculation page: 02-rng/06-precision-test.png. All four bytes give the rotation 0.498500013, which the page states as 0.499. The first three alone would give 0.498499990, stated as 0.498.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "dartstest",
+    "nonce": 99725,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "expected": {
+      "rotationShown": 0.499,
+      "floatShown": 0.584,
+      "distanceShown": 0.382,
+      "dart": {
+        "distance": 0.3821804764042347,
+        "rotation": -0.24850001325830817
+      }
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-21. The multiplier of this bet is the lower one at the top right of 02-rng/01b-bet-02.png. Bet record with the dart on the board: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png. Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 1,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 8.5,
+      "dart": {
+        "distance": 0.04307206288641443,
+        "rotation": -0.5242809008341283
+      },
+      "payout": 0.085,
+      "balanceChange": 0.075
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-21. The multiplier and the balance after the throw: 02-rng/01b-bet-02.png. Bet record with the dart on the board: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 2,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.5,
+      "dart": {
+        "distance": 0.1321083986430547,
+        "rotation": -0.2532137227244675
+      },
+      "payout": 0.005,
+      "balanceChange": -0.005
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-03.png. Bet record with the dart on the board: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 3,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 1.2,
+      "dart": {
+        "distance": 0.4097460765654285,
+        "rotation": -0.23233739309944212
+      },
+      "payout": 0.012,
+      "balanceChange": 0.002
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-04.png. Bet record with the dart on the board: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 4,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 1.2,
+      "dart": {
+        "distance": 0.4418080207013669,
+        "rotation": -0.2340998442377895
+      },
+      "payout": 0.012,
+      "balanceChange": 0.002
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-05.png. Bet record with the dart on the board: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 5,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 1.5,
+      "dart": {
+        "distance": 0.4277159030128548,
+        "rotation": -0.28664913051761687
+      },
+      "payout": 0.015,
+      "balanceChange": 0.005
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-06.png. Bet record with the dart on the board: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 6,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.8,
+      "dart": {
+        "distance": 0.32236992519084984,
+        "rotation": 0.0764256299007684
+      },
+      "payout": 0.008,
+      "balanceChange": -0.002
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-07.png. Bet record with the dart on the board: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 7,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 2.7,
+      "dart": {
+        "distance": 0.4263708275152719,
+        "rotation": -0.14422998717054725
+      },
+      "payout": 0.027,
+      "balanceChange": 0.017
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-08.png. Bet record with the dart on the board: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 8,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.5,
+      "dart": {
+        "distance": 0.4956020279351481,
+        "rotation": -0.6526055857539177
+      },
+      "payout": 0.005,
+      "balanceChange": -0.005
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-09.png. Bet record with the dart on the board: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 9,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.4,
+      "dart": {
+        "distance": 0.4450847701961762,
+        "rotation": 0.03314506518654525
+      },
+      "payout": 0.004,
+      "balanceChange": -0.006
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-10.png. Bet record with the dart on the board: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 10,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.4,
+      "dart": {
+        "distance": 0.4737228716562744,
+        "rotation": 0.0018551468383520842
+      },
+      "payout": 0.004,
+      "balanceChange": -0.006
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-11.png. Bet record with the dart on the board: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 11,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.6,
+      "dart": {
+        "distance": 0.2851945573937904,
+        "rotation": -0.6847579551395029
+      },
+      "payout": 0.006,
+      "balanceChange": -0.004
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-12.png. Bet record with the dart on the board: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 12,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.6,
+      "dart": {
+        "distance": 0.22690730843003598,
+        "rotation": -0.5782680085394531
+      },
+      "payout": 0.006,
+      "balanceChange": -0.004
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-13.png. Bet record with the dart on the board: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 13,
+    "settings": {
+      "difficulty": "hard"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 2.5,
+      "dart": {
+        "distance": 0.3691846065079507,
+        "rotation": -0.1141812892165035
+      },
+      "payout": 0.025,
+      "balanceChange": 0.015
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-14.png. Bet record with the dart on the board: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 14,
+    "settings": {
+      "difficulty": "hard"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.2,
+      "dart": {
+        "distance": 0.4233055608225922,
+        "rotation": 0.23037124169059098
+      },
+      "payout": 0.002,
+      "balanceChange": -0.008
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-15.png. Bet record with the dart on the board: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 15,
+    "settings": {
+      "difficulty": "hard"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.5,
+      "dart": {
+        "distance": 0.2057697514775179,
+        "rotation": -0.17147300112992525
+      },
+      "payout": 0.005,
+      "balanceChange": -0.005
+    }
+  },
+  {
+    "id": "session-1-nonce-16",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-16.png. Bet record with the dart on the board: 02-rng/01c-bet-16-record.png, with the nonce and the seeds on 01d-bet-16-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 16,
+    "settings": {
+      "difficulty": "hard"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.2,
+      "dart": {
+        "distance": 0.3931476765189428,
+        "rotation": -0.4708040882833302
+      },
+      "payout": 0.002,
+      "balanceChange": -0.008
+    }
+  },
+  {
+    "id": "session-1-nonce-17",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-17.png. Bet record with the dart on the board: 02-rng/01c-bet-17-record.png, with the nonce and the seeds on 01d-bet-17-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 17,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.1,
+      "dart": {
+        "distance": 0.15613918938646512,
+        "rotation": -0.09701157943345606
+      },
+      "payout": 0.001,
+      "balanceChange": -0.009
+    }
+  },
+  {
+    "id": "session-1-nonce-18",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-18.png. Bet record with the dart on the board: 02-rng/01c-bet-18-record.png, with the nonce and the seeds on 01d-bet-18-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 18,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.1,
+      "dart": {
+        "distance": 0.24451815323769902,
+        "rotation": -0.5348822078667581
+      },
+      "payout": 0.001,
+      "balanceChange": -0.009
+    }
+  },
+  {
+    "id": "session-1-nonce-19",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-19.png. Bet record with the dart on the board: 02-rng/01c-bet-19-record.png, with the nonce and the seeds on 01d-bet-19-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 19,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.1,
+      "dart": {
+        "distance": 0.06983303384556747,
+        "rotation": -0.6932532493956387
+      },
+      "payout": 0.001,
+      "balanceChange": -0.009
+    }
+  },
+  {
+    "id": "session-1-nonce-20",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-20.png. Bet record with the dart on the board: 02-rng/01c-bet-20-record.png, with the nonce and the seeds on 01d-bet-20-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 20,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.1,
+      "dart": {
+        "distance": 0.44775694451658465,
+        "rotation": -0.2881094589829445
+      },
+      "payout": 0.001,
+      "balanceChange": -0.009
+    }
+  },
+  {
+    "id": "session-1-nonce-21",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-21.png. Bet record with the dart on the board: 02-rng/01c-bet-21-record.png, with the nonce and the seeds on 01d-bet-21-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 21,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.6,
+      "dart": {
+        "distance": 0.33696247604727686,
+        "rotation": -0.4485473199747503
+      },
+      "payout": 0.006,
+      "balanceChange": -0.004
+    }
+  },
+  {
+    "id": "session-1-nonce-22",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-22.png. Bet record with the dart on the board: 02-rng/01c-bet-22-record.png, with the nonce and the seeds on 01d-bet-22-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 22,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.4,
+      "dart": {
+        "distance": 0.14245982316302797,
+        "rotation": -0.38368242722935975
+      },
+      "payout": 0.004,
+      "balanceChange": -0.006
+    }
+  },
+  {
+    "id": "session-1-nonce-23",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-23.png. Bet record with the dart on the board: 02-rng/01c-bet-23-record.png, with the nonce and the seeds on 01d-bet-23-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 23,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.4,
+      "dart": {
+        "distance": 0.4879011023818916,
+        "rotation": 0.22651286888867617
+      },
+      "payout": 0.004,
+      "balanceChange": -0.006
+    }
+  },
+  {
+    "id": "session-1-nonce-24",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-24.png. Bet record with the dart on the board: 02-rng/01c-bet-24-record.png, with the nonce and the seeds on 01d-bet-24-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 24,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.4,
+      "dart": {
+        "distance": 0.22076534506110937,
+        "rotation": 0.11957127810455859
+      },
+      "payout": 0.004,
+      "balanceChange": -0.006
+    }
+  },
+  {
+    "id": "session-1-nonce-25",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-25.png. Bet record with the dart on the board: 02-rng/01c-bet-25-record.png, with the nonce and the seeds on 01d-bet-25-nonce.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 25,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.4,
+      "dart": {
+        "distance": 0.4017504110649007,
+        "rotation": -0.6038337133359164
+      },
+      "payout": 0.004,
+      "balanceChange": -0.006
+    }
+  },
+  {
+    "id": "session-1-nonce-26",
+    "source": "Session of 2026-11-21. The dart on the board, the multiplier and the balance: 02-rng/01b-bet-26.png. Bet record with the dart on the board: 02-rng/01c-bet-26-record.png, with the nonce and the seeds on 01d-bet-26-nonce.png. Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonce": 26,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.6,
+      "dart": {
+        "distance": 0.24034304009927016,
+        "rotation": -0.4618898283224553
+      },
+      "payout": 0.006,
+      "balanceChange": -0.004
+    }
+  }
+]

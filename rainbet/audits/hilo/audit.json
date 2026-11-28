@@ -1,0 +1,32 @@
+{
+  "auditId": "FG-PF-2026-11-RBT-HILO-001",
+  "casino": "rainbet",
+  "game": "hilo",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-27",
+  "statedRtp": 96,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 1000000,
+  "screenshots": 50,
+  "notApplicable": [
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Hilo has no setting to choose: the two payouts follow the card on the table (03-game-logic/01-default.png shows them). The payout of every card and guess is in 04-rtp-payouts/first-guess.csv"
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Hilo has no setting to choose: the two payouts follow the card on the table (03-game-logic/01-default.png shows them). The payout of every card and guess is in 04-rtp-payouts/first-guess.csv"
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Hilo has no setting to choose: the two payouts follow the card on the table (03-game-logic/01-default.png shows them). The payout of every card and guess is in 04-rtp-payouts/first-guess.csv"
+    }
+  ],
+  "files": 66,
+  "bundleHash": "92867cfdeb6d32f811f4911eaa5a2ec38a829ebf6b08ce4ac2f5f6a449c1576f"
+}

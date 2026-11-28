@@ -1,0 +1,371 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "",
+      "na": "Crash runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal. The chain is checked in 02-rng instead: the hash of every round with a bet leads back to the hash of the round before it."
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "",
+      "na": "Crash runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal. The chain is checked in 02-rng instead: the hash of every round with a bet leads back to the hash of the round before it."
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "",
+      "na": "Crash runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal. The chain is checked in 02-rng instead: the hash of every round with a bet leads back to the hash of the round before it."
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "",
+      "na": "Crash runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal. The chain is checked in 02-rng instead: the hash of every round with a bet leads back to the hash of the round before it."
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "",
+      "na": "Not part of this audit. Every bet is in its bet record (02-rng/01e-bet-01-record.png to 01e-bet-04-record.png)."
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "After bet 1: the balance and the list of the last rounds, the round of the bet is the one at 2.25x",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:26:27.006Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "After bet 2: the balance and the list of the last rounds",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:41:35.777Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "After bet 3: the balance and the list of the last rounds",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T10:48:15.993Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "After bet 4: the balance and the list of the last rounds",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "capturedAt": "2026-11-25T10:43:32.488Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-01-round.png",
+      "shows": "The record of the round of bet 1, game 4210911: the multiplier of 2.25x and the bets of the round. The game number is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:26:46.084Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-02-round.png",
+      "shows": "The record of the round of bet 2, game 4213034: its multiplier. The game number is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:42:42.217Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-03-round.png",
+      "shows": "The record of the round of bet 3, game 4215651: its multiplier. The game number is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T10:48:31.228Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-04-round.png",
+      "shows": "The record of the round of bet 4, game 4218755: its multiplier. The game number is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "capturedAt": "2026-11-25T10:45:19.137Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-01-hash.png",
+      "shows": "The record of game 4210911 with Provably Fair opened: the hash of the round and the seed, which is the hash of Bitcoin block 779588",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:27:01.342Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-02-hash.png",
+      "shows": "The record of game 4213034 with Provably Fair opened: the hash of the round and the seed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:42:46.527Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-03-hash.png",
+      "shows": "The record of game 4215651 with Provably Fair opened: the hash of the round and the seed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T10:48:35.533Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-04-hash.png",
+      "shows": "The record of game 4218755 with Provably Fair opened: the hash of the round and the seed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "capturedAt": "2026-11-25T10:45:23.500Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-01-record.png",
+      "shows": "Bet record of bet 1: 0.01 USDT, cashed out at 2.00x, payout 0.02. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:27:29.040Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-02-record.png",
+      "shows": "Bet record of bet 2: 0.01 USDT at 2.00x, the result of the round and the payout. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:41:45.878Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-03-record.png",
+      "shows": "Bet record of bet 3: 0.01 USDT at 2.00x, the result of the round and the payout. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T10:48:25.883Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-04-record.png",
+      "shows": "Bet record of bet 4: 0.01 USDT at 2.00x, the result of the round and the payout. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "capturedAt": "2026-11-25T10:45:13.813Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "",
+      "na": "Not part of this audit. Every round on file is checked from its hash against our code in 02-rng/reference-cases.json."
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Not part of this audit."
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "",
+      "na": "Not part of this audit. Every round on file is checked from its hash against our code in 02-rng/reference-cases.json."
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Not part of this audit."
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "",
+      "na": "Not part of this audit. The precision of the formula is checked in 04-rtp-payouts/rtp.mjs over every target from 1.01x to 1,000,000x, see 04-rtp-payouts/enumeration.json."
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:40:28.133Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "Not part of this audit: the lowest cash-out target the game accepts. The exact RTP of every target from 1.01x to 1,000,000x is in 04-rtp-payouts/enumeration.json."
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "Not part of this audit: the highest cash-out target the game accepts. The exact RTP of every target from 1.01x to 1,000,000x is in 04-rtp-payouts/enumeration.json."
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "",
+      "na": "Not part of this audit: an odd cash-out target. The exact RTP of every target from 1.01x to 1,000,000x is in 04-rtp-payouts/enumeration.json."
+    },
+    {
+      "file": "03-game-logic/04d-stated-edge.png",
+      "shows": "The description under the game: Released Dec 2022, Edge: 1.00%",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-27T23:57:04.708Z",
+      "pageTitle": "Play Crash Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "",
+      "na": "The bet record of a winning bet is 02-rng/01e-bet-01-record.png (bet 1, target 2.00x, round 2.25x)."
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "",
+      "na": "The bet record of a losing bet is 02-rng/01e-bet-02-record.png (bet 2, target 2.00x, round 1.87x)."
+    }
+  ]
+}

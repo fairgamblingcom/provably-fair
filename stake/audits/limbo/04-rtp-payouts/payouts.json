@@ -1,0 +1,86 @@
+{
+ "statedRtp": {
+  "value": 99,
+  "range": null,
+  "byBet": null,
+  "source": "Stake's documentation: \"Game event translation with houseEdge of 0.99 (1%)\" (stake/docs/provably-fair-2026-11-20.md, section Limbo)"
+ },
+ "rule": {
+  "result": "k = the first four bytes of HMAC-SHA256(serverSeed, clientSeed:nonce:0) as one 32-bit number; raw = 2^32 / (k + 1) × (1 − 0.01); shown cut to two decimals, at least 1.00",
+  "statedChance": "99 divided by the target, in percent",
+  "win": "the result is at least the target",
+  "payout": "bet amount times the target"
+ },
+ "limits": {
+  "minTarget": 1.01,
+  "maxTarget": 1000000,
+  "maxChance": 98.01980198,
+  "minChance": 0.000099,
+  "evidence": [
+   "03-game-logic/02-lowest.png",
+   "03-game-logic/03a-limit-test-1.png",
+   "03-game-logic/03-highest.png",
+   "03-game-logic/03a-limit-test-2.png"
+  ]
+ },
+ "source": "The formula is the one Stake's calculation page writes out under Raw to Edged. Stake's documentation states 1e8 / (float × 1e8) × houseEdge, see the README.",
+ "configurations": [
+  {
+   "target": 1.01
+  },
+  {
+   "target": 1.02
+  },
+  {
+   "target": 1.1
+  },
+  {
+   "target": 1.25
+  },
+  {
+   "target": 1.5
+  },
+  {
+   "target": 2
+  },
+  {
+   "target": 3.33
+  },
+  {
+   "target": 4
+  },
+  {
+   "target": 5
+  },
+  {
+   "target": 10
+  },
+  {
+   "target": 25
+  },
+  {
+   "target": 50
+  },
+  {
+   "target": 100
+  },
+  {
+   "target": 1000
+  },
+  {
+   "target": 10000
+  },
+  {
+   "target": 100000
+  },
+  {
+   "target": 500000
+  },
+  {
+   "target": 999769.02
+  },
+  {
+   "target": 1000000
+  }
+ ]
+}

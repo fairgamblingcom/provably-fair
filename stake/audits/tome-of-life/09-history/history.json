@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-11-22",
+    "event": "Audit started",
+    "detail": "Stake's calculation page shows the reels of Scarab Spin for this game, and the game shows the same rules, pay table and lines, so the algorithm of Scarab Spin is used. Exact RTP computed for every number of lines and for a bought bonus, 10,000,000 bets simulated."
+  },
+  {
+    "date": "2026-11-22",
+    "event": "First session",
+    "detail": "33 bets on client seed fgtomeoflife20261122ah1r, nonces 1 to 33, on 1, 7, 13 and 20 lines, with one bonus round of 15 free spins and one bought bonus that ran for 30 free spins. Seed commitment, rotation and all 77 rounds reproduce, with every winning line. 16 standard screenshots and 164 extras taken, including the reels after every bet, the bet record of every bet, every round of both bonus rounds, the rules, the pay table and the lines of the game, Stake's calculation for six rounds and the precision test."
+  }
+]

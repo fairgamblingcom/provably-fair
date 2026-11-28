@@ -1,0 +1,14 @@
+[
+  {
+    "serverSeedHash": "75d0da9960928fce5aed995d3173ddbcf09db5a13fa348a757cb07f044abc2be",
+    "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+    "clientSeed": "fgwar20261127hb9v",
+    "nonces": "0 to 14",
+    "nonceAfterPlay": 15,
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "10e3a810bd4177cad6c73d2123c42fb9387d5ebb1c624e8a0d50b06a0638aff5",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png",
+    "note": "The client seed of this session was set by the rotation at the end of the Baccarat session"
+  }
+]

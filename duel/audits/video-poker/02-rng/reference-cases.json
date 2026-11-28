@@ -1,0 +1,587 @@
+[
+  {
+    "id": "hand-1",
+    "source": "Hand 1 of the session of 2026-11-25, bet EwwBCV1hZjV3V5dVlZ4: record 02-rng/01c-bet-01-record.png, Verify tab 02-rng/01d-bet-01-nonce.png",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 0,
+    "hold": [
+      0,
+      3
+    ],
+    "expected": {
+      "dealt": [
+        "AS",
+        "3C",
+        "8C",
+        "QS",
+        "4D"
+      ],
+      "final": [
+        "AS",
+        "10S",
+        "5S",
+        "QS",
+        "6H"
+      ],
+      "multiplierOnRecord": null,
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.928635657570053400",
+        "cashoutable_balance": "0.937758105622237896"
+      }
+    },
+    "serverSeedHash": "c9a4670ad0bb8ff52919ce7770e32de8177c8daae2a8df3dfcfc649f964d2045"
+  },
+  {
+    "id": "hand-2",
+    "source": "Hand 2 of the session of 2026-11-25, bet 0dd18utTmvKPjSPPZo: record 02-rng/01c-bet-02-record.png, Verify tab 02-rng/01d-bet-02-nonce.png",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 1,
+    "hold": [
+      1,
+      2
+    ],
+    "expected": {
+      "dealt": [
+        "5H",
+        "KS",
+        "KD",
+        "QS",
+        "7C"
+      ],
+      "final": [
+        "8H",
+        "KS",
+        "KD",
+        "9C",
+        "8S"
+      ],
+      "multiplierOnRecord": "2.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.918619631929027800",
+        "cashoutable_balance": "0.937758105622237896"
+      },
+      "balanceAfterTheDraw": {
+        "uncashoutable_balance": "3.918619631929027800",
+        "cashoutable_balance": "0.957790156904289096"
+      }
+    }
+  },
+  {
+    "id": "hand-3",
+    "source": "Hand 3 of the session of 2026-11-25, bet 1OOdeKu7RfcO7eMVhE: record 02-rng/01c-bet-03-record.png, Verify tab 02-rng/01d-bet-03-nonce.png",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 2,
+    "hold": [
+      2,
+      4
+    ],
+    "expected": {
+      "dealt": [
+        "6D",
+        "9D",
+        "JC",
+        "AS",
+        "JS"
+      ],
+      "final": [
+        "8H",
+        "8D",
+        "JC",
+        "4S",
+        "JS"
+      ],
+      "multiplierOnRecord": "2.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.908603606288002200",
+        "cashoutable_balance": "0.957790156904289096"
+      },
+      "balanceAfterTheDraw": {
+        "uncashoutable_balance": "3.908603606288002200",
+        "cashoutable_balance": "0.977822208186340296"
+      }
+    }
+  },
+  {
+    "id": "hand-4",
+    "source": "Hand 4 of the session of 2026-11-25, bet oPPi7yhldx3TKZydXcx: record 02-rng/01c-bet-04-record.png, Verify tab 02-rng/01d-bet-04-nonce.png",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 3,
+    "hold": [
+      0
+    ],
+    "expected": {
+      "dealt": [
+        "AH",
+        "9S",
+        "10S",
+        "4D",
+        "8C"
+      ],
+      "final": [
+        "AH",
+        "KS",
+        "KC",
+        "AD",
+        "3H"
+      ],
+      "multiplierOnRecord": "2.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.898587580646976600",
+        "cashoutable_balance": "0.977822208186340296"
+      },
+      "balanceAfterTheDraw": {
+        "uncashoutable_balance": "3.898587580646976600",
+        "cashoutable_balance": "0.997854259468391496"
+      }
+    }
+  },
+  {
+    "id": "hand-5",
+    "source": "Hand 5 of the session of 2026-11-25, bet T447e401RcheODXhPTN: record 02-rng/01c-bet-05-record.png, Verify tab 02-rng/01d-bet-05-nonce.png",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 4,
+    "hold": [
+      2,
+      3
+    ],
+    "expected": {
+      "dealt": [
+        "6H",
+        "7D",
+        "10S",
+        "10H",
+        "8C"
+      ],
+      "final": [
+        "QH",
+        "9S",
+        "10S",
+        "10H",
+        "3S"
+      ],
+      "multiplierOnRecord": null,
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.888571555005951000",
+        "cashoutable_balance": "0.997854259468391496"
+      }
+    }
+  },
+  {
+    "id": "hand-6",
+    "source": "Hand 6 of the session of 2026-11-25, bet W77T8mv0aa8zWHbnXQ: record 02-rng/01c-bet-06-record.png, Verify tab 02-rng/01d-bet-06-nonce.png",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 5,
+    "hold": [
+      3,
+      4
+    ],
+    "expected": {
+      "dealt": [
+        "8C",
+        "AS",
+        "4S",
+        "KC",
+        "JS"
+      ],
+      "final": [
+        "5C",
+        "JH",
+        "2D",
+        "KC",
+        "JS"
+      ],
+      "multiplierOnRecord": "1.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.878555529364925400",
+        "cashoutable_balance": "0.997854259468391496"
+      },
+      "balanceAfterTheDraw": {
+        "uncashoutable_balance": "3.878555529364925400",
+        "cashoutable_balance": "1.007870285109417096"
+      }
+    }
+  },
+  {
+    "id": "hand-7",
+    "source": "Hand 7 of the session of 2026-11-25, bet 2BBESblYpGEED9Oa9C: record 02-rng/01c-bet-07-record.png, Verify tab 02-rng/01d-bet-07-nonce.png",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 6,
+    "hold": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "expected": {
+      "dealt": [
+        "8S",
+        "4S",
+        "KS",
+        "AS",
+        "QS"
+      ],
+      "final": [
+        "8S",
+        "4S",
+        "KS",
+        "AS",
+        "QS"
+      ],
+      "multiplierOnRecord": "6.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.868539503723899800",
+        "cashoutable_balance": "1.007870285109417096"
+      },
+      "balanceAfterTheDraw": {
+        "uncashoutable_balance": "3.868539503723899800",
+        "cashoutable_balance": "1.067966438955570696"
+      }
+    }
+  },
+  {
+    "id": "hand-8",
+    "source": "Hand 8 of the session of 2026-11-25, bet pQQKuickeaMJ2Ztb3u3: record 02-rng/01c-bet-08-record.png, Verify tab 02-rng/01d-bet-08-nonce.png",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 7,
+    "hold": [
+      0,
+      4
+    ],
+    "expected": {
+      "dealt": [
+        "7S",
+        "KH",
+        "2C",
+        "AS",
+        "7C"
+      ],
+      "final": [
+        "7S",
+        "3S",
+        "6D",
+        "5D",
+        "7C"
+      ],
+      "multiplierOnRecord": null,
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.858523478082874200",
+        "cashoutable_balance": "1.067966438955570696"
+      }
+    }
+  },
+  {
+    "id": "hand-9",
+    "source": "Hand 9 of the session of 2026-11-25, bet EwwBvNth50l3512HKb: record 02-rng/01c-bet-09-record.png, Verify tab 02-rng/01d-bet-09-nonce.png",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 8,
+    "hold": [
+      1,
+      2
+    ],
+    "expected": {
+      "dealt": [
+        "KC",
+        "QD",
+        "JH",
+        "5S",
+        "AD"
+      ],
+      "final": [
+        "6S",
+        "QD",
+        "JH",
+        "9H",
+        "3C"
+      ],
+      "multiplierOnRecord": null,
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.848507452441848600",
+        "cashoutable_balance": "1.067966438955570696"
+      }
+    }
+  },
+  {
+    "id": "hand-10",
+    "source": "Hand 10 of the session of 2026-11-25, bet lNNDOEkiqjsUZJT72Y: record 02-rng/01c-bet-10-record.png, Verify tab 02-rng/01d-bet-10-nonce.png",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 9,
+    "hold": [
+      3
+    ],
+    "expected": {
+      "dealt": [
+        "3D",
+        "2C",
+        "6H",
+        "KD",
+        "10H"
+      ],
+      "final": [
+        "3C",
+        "AC",
+        "AS",
+        "KD",
+        "6S"
+      ],
+      "multiplierOnRecord": "1.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.838491426800823000",
+        "cashoutable_balance": "1.067966438955570696"
+      },
+      "balanceAfterTheDraw": {
+        "uncashoutable_balance": "3.838491426800823000",
+        "cashoutable_balance": "1.077982464596596296"
+      }
+    }
+  },
+  {
+    "id": "hand-11",
+    "source": "Hand 11 of the session of 2026-11-25, bet Aee8jOOsGx23AjVUc3: record 02-rng/01c-bet-11-record.png, Verify tab 02-rng/01d-bet-11-nonce.png",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 10,
+    "hold": [
+      0,
+      2
+    ],
+    "expected": {
+      "dealt": [
+        "QS",
+        "6S",
+        "QC",
+        "KC",
+        "3C"
+      ],
+      "final": [
+        "QS",
+        "7S",
+        "QC",
+        "8C",
+        "JD"
+      ],
+      "multiplierOnRecord": "1.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.828475401159797400",
+        "cashoutable_balance": "1.077982464596596296"
+      },
+      "balanceAfterTheDraw": {
+        "uncashoutable_balance": "3.828475401159797400",
+        "cashoutable_balance": "1.087998490237621896"
+      }
+    }
+  },
+  {
+    "id": "hand-12",
+    "source": "Hand 12 of the session of 2026-11-25, bet eVVgFNC6w8qIvDJjMFF: record 02-rng/01c-bet-12-record.png, Verify tab 02-rng/01d-bet-12-nonce.png",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 11,
+    "hold": [],
+    "expected": {
+      "dealt": [
+        "4S",
+        "3D",
+        "2H",
+        "10S",
+        "8D"
+      ],
+      "final": [
+        "JH",
+        "10H",
+        "6S",
+        "5D",
+        "AH"
+      ],
+      "multiplierOnRecord": null,
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.818459375518771800",
+        "cashoutable_balance": "1.087998490237621896"
+      }
+    }
+  },
+  {
+    "id": "hand-13",
+    "source": "Hand 13 of the session of 2026-11-25, bet 8ggefjiR7I2rhUscdCO: record 02-rng/01c-bet-13-record.png, Verify tab 02-rng/01d-bet-13-nonce.png",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 12,
+    "hold": [
+      1,
+      3,
+      4
+    ],
+    "expected": {
+      "dealt": [
+        "AH",
+        "6S",
+        "4H",
+        "6C",
+        "6D"
+      ],
+      "final": [
+        "2D",
+        "6S",
+        "10D",
+        "6C",
+        "6D"
+      ],
+      "multiplierOnRecord": "3.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.808443349877746200",
+        "cashoutable_balance": "1.087998490237621896"
+      },
+      "balanceAfterTheDraw": {
+        "uncashoutable_balance": "3.808443349877746200",
+        "cashoutable_balance": "1.118046567160698696"
+      }
+    }
+  },
+  {
+    "id": "hand-14",
+    "source": "Hand 14 of the session of 2026-11-25, bet wGG9iw2fpL4RMTlTGd1: record 02-rng/01c-bet-14-record.png, Verify tab 02-rng/01d-bet-14-nonce.png",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 13,
+    "hold": [
+      2,
+      4
+    ],
+    "expected": {
+      "dealt": [
+        "4H",
+        "5S",
+        "9D",
+        "6S",
+        "9C"
+      ],
+      "final": [
+        "10D",
+        "10H",
+        "9D",
+        "8C",
+        "9C"
+      ],
+      "multiplierOnRecord": "2.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.798427324236720600",
+        "cashoutable_balance": "1.118046567160698696"
+      },
+      "balanceAfterTheDraw": {
+        "uncashoutable_balance": "3.798427324236720600",
+        "cashoutable_balance": "1.138078618442749896"
+      }
+    }
+  },
+  {
+    "id": "hand-15",
+    "source": "Hand 15 of the session of 2026-11-25, bet EwwBxgRheTPQ0dL7W0: record 02-rng/01c-bet-15-record.png, Verify tab 02-rng/01d-bet-15-nonce.png, the hand after the draw 02-rng/01b-bet-15.png",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 14,
+    "hold": [
+      1,
+      2
+    ],
+    "expected": {
+      "dealt": [
+        "9H",
+        "JS",
+        "QC",
+        "2H",
+        "8C"
+      ],
+      "final": [
+        "KD",
+        "JS",
+        "QC",
+        "6S",
+        "10S"
+      ],
+      "multiplierOnRecord": null,
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.788411298595695000",
+        "cashoutable_balance": "1.138078618442749896"
+      }
+    }
+  },
+  {
+    "id": "verifier-nonce-0",
+    "source": "Duel's verifier, 02-rng/02-verifier-first.png: the first five cards and the next five for nonce 0",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 0,
+    "expected": {
+      "initialRanks": [
+        "A",
+        "3",
+        "8",
+        "Q",
+        "4"
+      ],
+      "nextFiveRanks": [
+        "10",
+        "5",
+        "6",
+        "9",
+        "10"
+      ]
+    }
+  },
+  {
+    "id": "verifier-nonce-14",
+    "source": "Duel's verifier, 02-rng/04-verifier-last.png: the first five cards and the next five for nonce 14",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 14,
+    "expected": {
+      "initialRanks": [
+        "9",
+        "J",
+        "Q",
+        "2",
+        "8"
+      ],
+      "nextFiveRanks": [
+        "K",
+        "6",
+        "10",
+        "5",
+        "4"
+      ]
+    }
+  },
+  {
+    "id": "verifier-nonce-6",
+    "source": "Duel's verifier, 02-rng/06-precision-test.png: the first five cards and the next five for nonce 6",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonce": 6,
+    "expected": {
+      "initialRanks": [
+        "8",
+        "4",
+        "K",
+        "A",
+        "Q"
+      ],
+      "nextFiveRanks": [
+        "4",
+        "6",
+        "9",
+        "6",
+        "7"
+      ]
+    }
+  }
+]

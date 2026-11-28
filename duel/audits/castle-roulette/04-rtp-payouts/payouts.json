@@ -1,0 +1,17 @@
+{
+  "statedRtp": {
+    "value": 100,
+    "range": null,
+    "byBet": null,
+    "source": "Duel's Zero Edge statement presents its originals as zero house edge (duel/docs/provably-fair-2026-11-24.md, section \"Zero Edge\"). Castle Roulette takes no edge: every sector returns 100 % in the game itself."
+  },
+  "rule": "A bet on a sector pays the multiplier of the sector times the stake when the result lies in that sector, otherwise nothing. The bet amount 0.01 USD is taken as 0.0100135182 USDT.",
+  "measured": {
+    "source": "WebSocket balance frames after every bet and after every payout; the rakeback pool from /api/v2/user/rakeback",
+    "stakePerBet": "0.010013518249637000",
+    "rakebackPoolBefore": "0.002989189759159902",
+    "rakebackPoolBeforeSource": "read after the last Crash bet on 2026-11-25 at about 00:50 (duel/audits/crash/04-rtp-payouts/payouts.json); no bet was placed between that and round 1",
+    "rakebackPoolAfterRound1": "0.002989189759159902",
+    "rakebackPoolAfterRound3": "0.002989189759159902"
+  }
+}

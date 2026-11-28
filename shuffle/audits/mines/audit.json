@@ -1,0 +1,28 @@
+{
+  "auditId": "FG-PF-2026-11-SHF-MINES-001",
+  "casino": "shuffle",
+  "game": "mines",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-22",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 99,
+  "notApplicable": [
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    }
+  ],
+  "files": 115,
+  "bundleHash": "b51a408a07fba972bf6d4fb992f7a4ea8e97a7ccb7efa726b6381c34e5b130ab"
+}

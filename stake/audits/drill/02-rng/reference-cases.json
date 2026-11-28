@@ -1,0 +1,529 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123, nonce 1: 02-rng/02a-calculation-page-123.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "shown": [
+        1.83,
+        23.73,
+        5.26
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Stake's calculation page: 02-rng/06-precision-test.png and 06a-precision-test-result.png. All four bytes take the first drill to 109,482.84×, the first three alone would take it to 108,885.24×. The page shows multipliers this high without decimals, as 109,482×.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "drilltest",
+    "nonce": 84751,
+    "expected": {
+      "shown": [
+        null,
+        1.21,
+        4.02
+      ],
+      "shownWithoutDecimals": [
+        109482,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "id": "precision-test-normal-range",
+    "source": "Stake's calculation page: 02-rng/06b-precision-test-normal-range.png. All four bytes take the first drill to 4.95×, the first three alone would take it to 4.94×.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "drilltest",
+    "nonce": 15444,
+    "expected": {
+      "shown": [
+        4.95,
+        3.1,
+        24.69
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-01.png. Bet record: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png. Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 1,
+    "bet": {
+      "target": 1.5,
+      "drill": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        1.38,
+        1.3,
+        11.79
+      ],
+      "win": false,
+      "statedChancePercent": 65.33333333,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-02.png. Bet record: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 2,
+    "bet": {
+      "target": 1.5,
+      "drill": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        1.11,
+        2.31,
+        1
+      ],
+      "win": false,
+      "statedChancePercent": 65.33333333,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-03.png. Bet record: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 3,
+    "bet": {
+      "target": 1.5,
+      "drill": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        1.14,
+        1.23,
+        2.12
+      ],
+      "win": false,
+      "statedChancePercent": 65.33333333,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-04.png. Bet record: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 4,
+    "bet": {
+      "target": 2,
+      "drill": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        1.78,
+        1.53,
+        12.61
+      ],
+      "win": false,
+      "statedChancePercent": 49,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-05.png. Bet record: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 5,
+    "bet": {
+      "target": 2,
+      "drill": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        34.85,
+        1.34,
+        1.04
+      ],
+      "win": false,
+      "statedChancePercent": 49,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-06.png. Bet record: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 6,
+    "bet": {
+      "target": 2,
+      "drill": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        4.55,
+        1.87,
+        1.08
+      ],
+      "win": false,
+      "statedChancePercent": 49,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-07.png. Bet record: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 7,
+    "bet": {
+      "target": 3.33,
+      "drill": 3,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        2.28,
+        2.3,
+        1.03
+      ],
+      "win": false,
+      "statedChancePercent": 29.42942943,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-08.png. Bet record: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 8,
+    "bet": {
+      "target": 3.33,
+      "drill": 3,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        2.36,
+        1.36,
+        1.16
+      ],
+      "win": false,
+      "statedChancePercent": 29.42942943,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-09.png. Bet record: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 9,
+    "bet": {
+      "target": 3.33,
+      "drill": 3,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        20.38,
+        1.3,
+        1.1
+      ],
+      "win": false,
+      "statedChancePercent": 29.42942943,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-10.png. Bet record: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 10,
+    "bet": {
+      "target": 10,
+      "drill": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        2.01,
+        11.84,
+        1.15
+      ],
+      "win": false,
+      "statedChancePercent": 9.8,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-11.png. Bet record: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 11,
+    "bet": {
+      "target": 10,
+      "drill": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        2.28,
+        1.05,
+        2.11
+      ],
+      "win": false,
+      "statedChancePercent": 9.8,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-12.png. Bet record: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 12,
+    "bet": {
+      "target": 10,
+      "drill": 3,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        2.42,
+        2.5,
+        1.79
+      ],
+      "win": false,
+      "statedChancePercent": 9.8,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-13.png. Bet record: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 13,
+    "bet": {
+      "target": 1.01,
+      "drill": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        19.32,
+        1.08,
+        5.47
+      ],
+      "win": true,
+      "statedChancePercent": 97.02970297,
+      "payout": 0.0101
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-14.png. Bet record: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 14,
+    "bet": {
+      "target": 1.01,
+      "drill": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        2.96,
+        4.18,
+        1.39
+      ],
+      "win": true,
+      "statedChancePercent": 97.02970297,
+      "payout": 0.0101
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-15.png. Bet record: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 15,
+    "bet": {
+      "target": 1.01,
+      "drill": 3,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        1.13,
+        2.97,
+        1.83
+      ],
+      "win": true,
+      "statedChancePercent": 97.02970297,
+      "payout": 0.0101
+    }
+  },
+  {
+    "id": "session-1-nonce-16",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-16.png. Bet record: 02-rng/01c-bet-16-record.png, with the nonce and the seeds on 01d-bet-16-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 16,
+    "bet": {
+      "target": 1.5,
+      "drill": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        28.83,
+        1.99,
+        2.18
+      ],
+      "win": true,
+      "statedChancePercent": 65.33333333,
+      "payout": 0.015
+    }
+  },
+  {
+    "id": "session-1-nonce-17",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-17.png. Bet record: 02-rng/01c-bet-17-record.png, with the nonce and the seeds on 01d-bet-17-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 17,
+    "bet": {
+      "target": 1.5,
+      "drill": 3,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        33.72,
+        1,
+        1.66
+      ],
+      "win": true,
+      "statedChancePercent": 65.33333333,
+      "payout": 0.015
+    }
+  },
+  {
+    "id": "session-1-nonce-18",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-18.png. Bet record: 02-rng/01c-bet-18-record.png, with the nonce and the seeds on 01d-bet-18-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 18,
+    "bet": {
+      "target": 3.33,
+      "drill": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        1.38,
+        1.12,
+        13.26
+      ],
+      "win": false,
+      "statedChancePercent": 29.42942943,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-19",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-19.png. Bet record: 02-rng/01c-bet-19-record.png, with the nonce and the seeds on 01d-bet-19-nonce.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 19,
+    "bet": {
+      "target": 3.33,
+      "drill": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        1.17,
+        3.37,
+        7.69
+      ],
+      "win": true,
+      "statedChancePercent": 29.42942943,
+      "payout": 0.0333
+    }
+  },
+  {
+    "id": "session-1-nonce-20",
+    "source": "Session of 2026-11-21. The three drills, the selected drill and the balance: 02-rng/01b-bet-20.png. Bet record: 02-rng/01c-bet-20-record.png, with the nonce and the seeds on 01d-bet-20-nonce.png. Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonce": 20,
+    "bet": {
+      "target": 3.33,
+      "drill": 3,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "shown": [
+        1.88,
+        8.14,
+        44.74
+      ],
+      "win": true,
+      "statedChancePercent": 29.42942943,
+      "payout": 0.0333
+    }
+  }
+]

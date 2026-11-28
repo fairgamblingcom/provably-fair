@@ -1,0 +1,7 @@
+[
+  {
+    "date": "2026-11-27",
+    "event": "Audit started and first session",
+    "detail": "Algorithm written from Rainbet's verifier code and checked against it. Multiplier ladder read from the game's code. 15 bets of 0.10 on client seed fgtower20261127hagi, nonces 0 to 14, on all five risk levels. Seed commitment, rotation, all 120 rows and every multiplier reproduce. Exact RTP of all 40 plans and the effect of the maximum payout computed, 1,000,000 rounds simulated. 16 standard screenshots and 43 extras taken."
+  }
+]

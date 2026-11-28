@@ -1,0 +1,607 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:43:18.523Z",
+      "pageTitle": "Limbo | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:46:27.570Z",
+      "pageTitle": "Limbo | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:46:34.029Z",
+      "pageTitle": "Limbo | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:49:25.645Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:49:17.874Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round: the result, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:43:29.260Z",
+      "pageTitle": "Limbo | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: the result, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:45:18.488Z",
+      "pageTitle": "Limbo | Duel 🔇",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of bet 1: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:49:02.256Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of bet 2: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:48:52.854Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of bet 3: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:48:43.434Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of bet 4: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:48:34.029Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of bet 5: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:48:24.592Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of bet 6: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:48:15.163Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of bet 7: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:48:05.717Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of bet 8: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:47:56.253Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of bet 9: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:47:46.791Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of bet 10: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:47:37.348Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of bet 11: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:47:27.884Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of bet 12: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:47:18.477Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of bet 13: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:47:09.024Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of bet 14: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:46:59.615Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of bet 15: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:46:50.155Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The Verify tab of the record of bet 1: the client seed, the revealed server seed and nonce 0",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:49:05.057Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The Verify tab of the record of bet 2: the client seed, the revealed server seed and nonce 1",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:48:55.666Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The Verify tab of the record of bet 3: the client seed, the revealed server seed and nonce 2",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:48:46.228Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The Verify tab of the record of bet 4: the client seed, the revealed server seed and nonce 3",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:48:36.839Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The Verify tab of the record of bet 5: the client seed, the revealed server seed and nonce 4",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:48:27.407Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The Verify tab of the record of bet 6: the client seed, the revealed server seed and nonce 5",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:48:17.969Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The Verify tab of the record of bet 7: the client seed, the revealed server seed and nonce 6",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:48:08.536Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The Verify tab of the record of bet 8: the client seed, the revealed server seed and nonce 7",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:47:59.075Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The Verify tab of the record of bet 9: the client seed, the revealed server seed and nonce 8",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:47:49.625Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The Verify tab of the record of bet 10: the client seed, the revealed server seed and nonce 9",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:47:40.171Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The Verify tab of the record of bet 11: the client seed, the revealed server seed and nonce 10",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:47:30.704Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The Verify tab of the record of bet 12: the client seed, the revealed server seed and nonce 11",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:47:21.278Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The Verify tab of the record of bet 13: the client seed, the revealed server seed and nonce 12",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:47:11.845Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The Verify tab of the record of bet 14: the client seed, the revealed server seed and nonce 13",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:47:02.423Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The Verify tab of the record of bet 15: the client seed, the revealed server seed and nonce 14",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:46:52.983Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:50:28.581Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Duel's verifier shows the result and the code it runs on one screen: 02-verifier-first.png and 04-verifier-last.png."
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:50:34.996Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Duel's verifier shows the result and the code it runs on one screen: 02-verifier-first.png and 04-verifier-last.png."
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:51:03.837Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-25",
+      "capturedAt": "2026-11-25T11:28:19.932Z",
+      "pageTitle": "Limbo | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:46:19.960Z",
+      "pageTitle": "Limbo | Duel 🔇",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:46:17.168Z",
+      "pageTitle": "Limbo | Duel 🔇",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/03a-limit-test-1.png",
+      "shows": "A target of 100,001x at a bet of 0.01: the game locks the Place Bet button",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:46:14.342Z",
+      "pageTitle": "Limbo | Duel 🔇",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:46:22.770Z",
+      "pageTitle": "Limbo | Duel 🔇",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:49:36.374Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T21:49:47.140Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    }
+  ]
+}

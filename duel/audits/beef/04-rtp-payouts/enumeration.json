@@ -1,0 +1,434 @@
+{
+  "steps": 61,
+  "minRtp": 0.9919999999999995,
+  "maxRtp": 0.9920000000000001,
+  "perStep": [
+    {
+      "difficulty": "easy",
+      "step": 1,
+      "multiplier": 1.0442105263157895,
+      "chance": 0.95,
+      "rtp": 0.992
+    },
+    {
+      "difficulty": "easy",
+      "step": 2,
+      "multiplier": 1.1022222222222222,
+      "chance": 0.8999999999999999,
+      "rtp": 0.9919999999999999
+    },
+    {
+      "difficulty": "easy",
+      "step": 3,
+      "multiplier": 1.1670588235294117,
+      "chance": 0.8499999999999999,
+      "rtp": 0.9919999999999998
+    },
+    {
+      "difficulty": "easy",
+      "step": 4,
+      "multiplier": 1.24,
+      "chance": 0.7999999999999998,
+      "rtp": 0.9919999999999998
+    },
+    {
+      "difficulty": "easy",
+      "step": 5,
+      "multiplier": 1.3226666666666667,
+      "chance": 0.7499999999999998,
+      "rtp": 0.9919999999999997
+    },
+    {
+      "difficulty": "easy",
+      "step": 6,
+      "multiplier": 1.417142857142857,
+      "chance": 0.6999999999999998,
+      "rtp": 0.9919999999999997
+    },
+    {
+      "difficulty": "easy",
+      "step": 7,
+      "multiplier": 1.5261538461538462,
+      "chance": 0.6499999999999999,
+      "rtp": 0.9919999999999999
+    },
+    {
+      "difficulty": "easy",
+      "step": 8,
+      "multiplier": 1.6533333333333333,
+      "chance": 0.6,
+      "rtp": 0.992
+    },
+    {
+      "difficulty": "easy",
+      "step": 9,
+      "multiplier": 1.8036363636363637,
+      "chance": 0.5499999999999999,
+      "rtp": 0.9919999999999999
+    },
+    {
+      "difficulty": "easy",
+      "step": 10,
+      "multiplier": 1.984,
+      "chance": 0.49999999999999994,
+      "rtp": 0.9919999999999999
+    },
+    {
+      "difficulty": "easy",
+      "step": 11,
+      "multiplier": 2.2044444444444444,
+      "chance": 0.44999999999999996,
+      "rtp": 0.9919999999999999
+    },
+    {
+      "difficulty": "easy",
+      "step": 12,
+      "multiplier": 2.48,
+      "chance": 0.3999999999999999,
+      "rtp": 0.9919999999999998
+    },
+    {
+      "difficulty": "easy",
+      "step": 13,
+      "multiplier": 2.834285714285714,
+      "chance": 0.3499999999999999,
+      "rtp": 0.9919999999999997
+    },
+    {
+      "difficulty": "easy",
+      "step": 14,
+      "multiplier": 3.3066666666666666,
+      "chance": 0.29999999999999993,
+      "rtp": 0.9919999999999998
+    },
+    {
+      "difficulty": "easy",
+      "step": 15,
+      "multiplier": 3.968,
+      "chance": 0.24999999999999994,
+      "rtp": 0.9919999999999998
+    },
+    {
+      "difficulty": "easy",
+      "step": 16,
+      "multiplier": 4.96,
+      "chance": 0.19999999999999996,
+      "rtp": 0.9919999999999998
+    },
+    {
+      "difficulty": "easy",
+      "step": 17,
+      "multiplier": 6.613333333333333,
+      "chance": 0.14999999999999997,
+      "rtp": 0.9919999999999998
+    },
+    {
+      "difficulty": "easy",
+      "step": 18,
+      "multiplier": 9.92,
+      "chance": 0.09999999999999998,
+      "rtp": 0.9919999999999998
+    },
+    {
+      "difficulty": "easy",
+      "step": 19,
+      "multiplier": 19.84,
+      "chance": 0.04999999999999999,
+      "rtp": 0.9919999999999998
+    },
+    {
+      "difficulty": "medium",
+      "step": 1,
+      "multiplier": 1.1670588235294117,
+      "chance": 0.85,
+      "rtp": 0.9919999999999999
+    },
+    {
+      "difficulty": "medium",
+      "step": 2,
+      "multiplier": 1.3858823529411766,
+      "chance": 0.7157894736842104,
+      "rtp": 0.9919999999999999
+    },
+    {
+      "difficulty": "medium",
+      "step": 3,
+      "multiplier": 1.6630588235294117,
+      "chance": 0.5964912280701754,
+      "rtp": 0.9919999999999999
+    },
+    {
+      "difficulty": "medium",
+      "step": 4,
+      "multiplier": 2.0194285714285716,
+      "chance": 0.49122807017543857,
+      "rtp": 0.992
+    },
+    {
+      "difficulty": "medium",
+      "step": 5,
+      "multiplier": 2.4854505494505497,
+      "chance": 0.3991228070175438,
+      "rtp": 0.992
+    },
+    {
+      "difficulty": "medium",
+      "step": 6,
+      "multiplier": 3.106813186813187,
+      "chance": 0.3192982456140351,
+      "rtp": 0.992
+    },
+    {
+      "difficulty": "medium",
+      "step": 7,
+      "multiplier": 3.9541258741258742,
+      "chance": 0.25087719298245614,
+      "rtp": 0.992
+    },
+    {
+      "difficulty": "medium",
+      "step": 8,
+      "multiplier": 5.140363636363636,
+      "chance": 0.1929824561403509,
+      "rtp": 0.9920000000000001
+    },
+    {
+      "difficulty": "medium",
+      "step": 9,
+      "multiplier": 6.853818181818182,
+      "chance": 0.14473684210526316,
+      "rtp": 0.9920000000000001
+    },
+    {
+      "difficulty": "medium",
+      "step": 10,
+      "multiplier": 9.424,
+      "chance": 0.10526315789473685,
+      "rtp": 0.992
+    },
+    {
+      "difficulty": "medium",
+      "step": 11,
+      "multiplier": 13.462857142857143,
+      "chance": 0.0736842105263158,
+      "rtp": 0.9920000000000001
+    },
+    {
+      "difficulty": "medium",
+      "step": 12,
+      "multiplier": 20.194285714285716,
+      "chance": 0.04912280701754386,
+      "rtp": 0.9920000000000001
+    },
+    {
+      "difficulty": "medium",
+      "step": 13,
+      "multiplier": 32.310857142857145,
+      "chance": 0.03070175438596491,
+      "rtp": 0.992
+    },
+    {
+      "difficulty": "medium",
+      "step": 14,
+      "multiplier": 56.544,
+      "chance": 0.017543859649122806,
+      "rtp": 0.9919999999999999
+    },
+    {
+      "difficulty": "medium",
+      "step": 15,
+      "multiplier": 113.088,
+      "chance": 0.008771929824561403,
+      "rtp": 0.9919999999999999
+    },
+    {
+      "difficulty": "medium",
+      "step": 16,
+      "multiplier": 282.72,
+      "chance": 0.0035087719298245615,
+      "rtp": 0.9920000000000001
+    },
+    {
+      "difficulty": "medium",
+      "step": 17,
+      "multiplier": 1130.88,
+      "chance": 0.0008771929824561404,
+      "rtp": 0.9920000000000001
+    },
+    {
+      "difficulty": "hard",
+      "step": 1,
+      "multiplier": 1.3226666666666667,
+      "chance": 0.75,
+      "rtp": 0.992
+    },
+    {
+      "difficulty": "hard",
+      "step": 2,
+      "multiplier": 1.795047619047619,
+      "chance": 0.5526315789473684,
+      "rtp": 0.9919999999999999
+    },
+    {
+      "difficulty": "hard",
+      "step": 3,
+      "multiplier": 2.4854505494505497,
+      "chance": 0.3991228070175438,
+      "rtp": 0.992
+    },
+    {
+      "difficulty": "hard",
+      "step": 4,
+      "multiplier": 3.521054945054945,
+      "chance": 0.28173374613003094,
+      "rtp": 0.9919999999999999
+    },
+    {
+      "difficulty": "hard",
+      "step": 5,
+      "multiplier": 5.121534465534466,
+      "chance": 0.19369195046439627,
+      "rtp": 0.992
+    },
+    {
+      "difficulty": "hard",
+      "step": 6,
+      "multiplier": 7.682301698301698,
+      "chance": 0.12912796697626416,
+      "rtp": 0.9919999999999998
+    },
+    {
+      "difficulty": "hard",
+      "step": 7,
+      "multiplier": 11.950247086247087,
+      "chance": 0.08301083591331268,
+      "rtp": 0.9919999999999999
+    },
+    {
+      "difficulty": "hard",
+      "step": 8,
+      "multiplier": 19.419151515151515,
+      "chance": 0.05108359133126934,
+      "rtp": 0.9919999999999999
+    },
+    {
+      "difficulty": "hard",
+      "step": 9,
+      "multiplier": 33.289974025974026,
+      "chance": 0.029798761609907118,
+      "rtp": 0.9919999999999999
+    },
+    {
+      "difficulty": "hard",
+      "step": 10,
+      "multiplier": 61.031619047619046,
+      "chance": 0.016253869969040245,
+      "rtp": 0.9919999999999998
+    },
+    {
+      "difficulty": "hard",
+      "step": 11,
+      "multiplier": 122.06323809523809,
+      "chance": 0.008126934984520122,
+      "rtp": 0.9919999999999998
+    },
+    {
+      "difficulty": "hard",
+      "step": 12,
+      "multiplier": 274.6422857142857,
+      "chance": 0.003611971104231165,
+      "rtp": 0.9919999999999998
+    },
+    {
+      "difficulty": "hard",
+      "step": 13,
+      "multiplier": 732.3794285714285,
+      "chance": 0.001354489164086687,
+      "rtp": 0.9919999999999997
+    },
+    {
+      "difficulty": "hard",
+      "step": 14,
+      "multiplier": 2563.328,
+      "chance": 0.00038699690402476766,
+      "rtp": 0.9919999999999997
+    },
+    {
+      "difficulty": "hard",
+      "step": 15,
+      "multiplier": 15379.968,
+      "chance": 0.00006449948400412793,
+      "rtp": 0.9919999999999995
+    },
+    {
+      "difficulty": "extreme",
+      "step": 1,
+      "multiplier": 1.984,
+      "chance": 0.5,
+      "rtp": 0.992
+    },
+    {
+      "difficulty": "extreme",
+      "step": 2,
+      "multiplier": 4.188444444444444,
+      "chance": 0.23684210526315788,
+      "rtp": 0.992
+    },
+    {
+      "difficulty": "extreme",
+      "step": 3,
+      "multiplier": 9.424,
+      "chance": 0.10526315789473684,
+      "rtp": 0.9919999999999999
+    },
+    {
+      "difficulty": "extreme",
+      "step": 4,
+      "multiplier": 22.886857142857142,
+      "chance": 0.04334365325077399,
+      "rtp": 0.9919999999999999
+    },
+    {
+      "difficulty": "extreme",
+      "step": 5,
+      "multiplier": 61.031619047619046,
+      "chance": 0.016253869969040245,
+      "rtp": 0.9919999999999998
+    },
+    {
+      "difficulty": "extreme",
+      "step": 6,
+      "multiplier": 183.09485714285714,
+      "chance": 0.005417956656346748,
+      "rtp": 0.9919999999999997
+    },
+    {
+      "difficulty": "extreme",
+      "step": 7,
+      "multiplier": 640.832,
+      "chance": 0.0015479876160990706,
+      "rtp": 0.9919999999999997
+    },
+    {
+      "difficulty": "extreme",
+      "step": 8,
+      "multiplier": 2776.9386666666664,
+      "chance": 0.00035722791140747786,
+      "rtp": 0.9919999999999997
+    },
+    {
+      "difficulty": "extreme",
+      "step": 9,
+      "multiplier": 16661.632,
+      "chance": 0.00005953798523457964,
+      "rtp": 0.9919999999999997
+    },
+    {
+      "difficulty": "extreme",
+      "step": 10,
+      "multiplier": 183277.952,
+      "chance": 0.000005412544112234513,
+      "rtp": 0.9919999999999997
+    }
+  ]
+}

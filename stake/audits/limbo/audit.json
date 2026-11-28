@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-STK-LIMBO-001",
+  "casino": "stake",
+  "game": "limbo",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-27",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 65,
+  "notApplicable": [],
+  "files": 80,
+  "bundleHash": "04e7977e770da80f36d929d5fc029649bc3fed6d1c3d5e4b7ca8c07d9eca29d0"
+}

@@ -1,0 +1,440 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123, nonce 1 and difficulty easy: 02-rng/02a-calculation-page-123.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "expected": {
+      "deathPositions": [
+        10
+      ],
+      "deathPoint": 10
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Stake's calculation page: 02-rng/06-precision-test.png. All four bytes give death point 2. The first three alone would give 1.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "chickentest",
+    "nonce": 830306,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "expected": {
+      "deathPositions": [
+        2
+      ],
+      "deathPoint": 2
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-21. Bet record with the difficulty and the death point: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png. The game after the round: 02-rng/01b-bet-01.png. The multiplier and the profit after every step: 02-rng/01e-bet-01-step-1.png to 01e-bet-01-step-2.png. Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+    "serverSeedHash": "f098cc77ed639c21e8b8ac73a87de54084a2483292009feedc1d8bc32c162b59",
+    "serverSeed": "75fcfdecb253533a0c38bdf487984e109e32ef0c76e19a61fd3f3b498f920d7d",
+    "clientSeed": "fgchicken20261121cjiu",
+    "nonce": 1,
+    "settings": {
+      "difficulty": "hard"
+    },
+    "bet": {
+      "steps": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "deathPositions": [
+        3,
+        6,
+        8,
+        10,
+        19
+      ],
+      "deathPoint": 3,
+      "cashedOut": true,
+      "multipliersShown": [
+        "1.31",
+        "1.77"
+      ],
+      "payout": 0.01773333
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-21. Bet record with the difficulty and the death point: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png. The game after the round: 02-rng/01b-bet-02.png. The multiplier and the profit after every step: 02-rng/01e-bet-02-step-1.png.",
+    "serverSeedHash": "f098cc77ed639c21e8b8ac73a87de54084a2483292009feedc1d8bc32c162b59",
+    "serverSeed": "75fcfdecb253533a0c38bdf487984e109e32ef0c76e19a61fd3f3b498f920d7d",
+    "clientSeed": "fgchicken20261121cjiu",
+    "nonce": 2,
+    "settings": {
+      "difficulty": "hard"
+    },
+    "bet": {
+      "steps": 3,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "deathPoint": 2,
+      "cashedOut": false,
+      "multipliersShown": [
+        "1.31"
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-21. Bet record with the difficulty and the death point: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png. The game after the round: 02-rng/01b-bet-03.png. The multiplier and the profit after every step: 02-rng/01e-bet-03-step-1.png to 01e-bet-03-step-4.png.",
+    "serverSeedHash": "f098cc77ed639c21e8b8ac73a87de54084a2483292009feedc1d8bc32c162b59",
+    "serverSeed": "75fcfdecb253533a0c38bdf487984e109e32ef0c76e19a61fd3f3b498f920d7d",
+    "clientSeed": "fgchicken20261121cjiu",
+    "nonce": 3,
+    "settings": {
+      "difficulty": "hard"
+    },
+    "bet": {
+      "steps": 4,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "deathPoint": 7,
+      "cashedOut": true,
+      "multipliersShown": [
+        "1.31",
+        "1.77",
+        "2.46",
+        "3.48"
+      ],
+      "payout": 0.03478462
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-21. Bet record with the difficulty and the death point: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png. The game after the round: 02-rng/01b-bet-04.png. The multiplier and the profit after every step: 02-rng/01e-bet-04-step-1.png to 01e-bet-04-step-3.png.",
+    "serverSeedHash": "f098cc77ed639c21e8b8ac73a87de54084a2483292009feedc1d8bc32c162b59",
+    "serverSeed": "75fcfdecb253533a0c38bdf487984e109e32ef0c76e19a61fd3f3b498f920d7d",
+    "clientSeed": "fgchicken20261121cjiu",
+    "nonce": 4,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "steps": 3,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "deathPoint": 9,
+      "cashedOut": true,
+      "multipliersShown": [
+        "1.03",
+        "1.09",
+        "1.15"
+      ],
+      "payout": 0.01152941
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-21. Bet record with the difficulty and the death point: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png. The game after the round: 02-rng/01b-bet-05.png. The multiplier and the profit after every step: 02-rng/01e-bet-05-step-1.png to 01e-bet-05-step-6.png.",
+    "serverSeedHash": "f098cc77ed639c21e8b8ac73a87de54084a2483292009feedc1d8bc32c162b59",
+    "serverSeed": "75fcfdecb253533a0c38bdf487984e109e32ef0c76e19a61fd3f3b498f920d7d",
+    "clientSeed": "fgchicken20261121cjiu",
+    "nonce": 5,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "steps": 6,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "deathPoint": 16,
+      "cashedOut": true,
+      "multipliersShown": [
+        "1.03",
+        "1.09",
+        "1.15",
+        "1.23",
+        "1.31",
+        "1.40"
+      ],
+      "payout": 0.014
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-21. Bet record with the difficulty and the death point: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png. The game after the round: 02-rng/01b-bet-06.png. The multiplier and the profit after every step: 02-rng/01e-bet-06-step-1.png to 01e-bet-06-step-10.png.",
+    "serverSeedHash": "f098cc77ed639c21e8b8ac73a87de54084a2483292009feedc1d8bc32c162b59",
+    "serverSeed": "75fcfdecb253533a0c38bdf487984e109e32ef0c76e19a61fd3f3b498f920d7d",
+    "clientSeed": "fgchicken20261121cjiu",
+    "nonce": 6,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "steps": 10,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "deathPoint": 11,
+      "cashedOut": true,
+      "multipliersShown": [
+        "1.03",
+        "1.09",
+        "1.15",
+        "1.23",
+        "1.31",
+        "1.40",
+        "1.51",
+        "1.63",
+        "1.78",
+        "1.96"
+      ],
+      "payout": 0.0196
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-21. Bet record with the difficulty and the death point: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png. The game after the round: 02-rng/01b-bet-07.png. The multiplier and the profit after every step: 02-rng/01e-bet-07-step-1.png to 01e-bet-07-step-2.png.",
+    "serverSeedHash": "f098cc77ed639c21e8b8ac73a87de54084a2483292009feedc1d8bc32c162b59",
+    "serverSeed": "75fcfdecb253533a0c38bdf487984e109e32ef0c76e19a61fd3f3b498f920d7d",
+    "clientSeed": "fgchicken20261121cjiu",
+    "nonce": 7,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "steps": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "deathPoint": 8,
+      "cashedOut": true,
+      "multipliersShown": [
+        "1.15",
+        "1.37"
+      ],
+      "payout": 0.01369118
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-21. Bet record with the difficulty and the death point: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png. The game after the round: 02-rng/01b-bet-08.png. The multiplier and the profit after every step: 02-rng/01e-bet-08-step-1.png to 01e-bet-08-step-2.png.",
+    "serverSeedHash": "f098cc77ed639c21e8b8ac73a87de54084a2483292009feedc1d8bc32c162b59",
+    "serverSeed": "75fcfdecb253533a0c38bdf487984e109e32ef0c76e19a61fd3f3b498f920d7d",
+    "clientSeed": "fgchicken20261121cjiu",
+    "nonce": 8,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "steps": 4,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "deathPoint": 3,
+      "cashedOut": false,
+      "multipliersShown": [
+        "1.15",
+        "1.37"
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-21. Bet record with the difficulty and the death point: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png. The game after the round: 02-rng/01b-bet-09.png. The multiplier and the profit after every step: 02-rng/01e-bet-09-step-1.png to 01e-bet-09-step-6.png.",
+    "serverSeedHash": "f098cc77ed639c21e8b8ac73a87de54084a2483292009feedc1d8bc32c162b59",
+    "serverSeed": "75fcfdecb253533a0c38bdf487984e109e32ef0c76e19a61fd3f3b498f920d7d",
+    "clientSeed": "fgchicken20261121cjiu",
+    "nonce": 9,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "steps": 6,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "deathPoint": 9,
+      "cashedOut": true,
+      "multipliersShown": [
+        "1.15",
+        "1.37",
+        "1.64",
+        "2.00",
+        "2.46",
+        "3.07"
+      ],
+      "payout": 0.03069231
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-21. Bet record with the difficulty and the death point: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png. The game after the round: 02-rng/01b-bet-10.png.",
+    "serverSeedHash": "f098cc77ed639c21e8b8ac73a87de54084a2483292009feedc1d8bc32c162b59",
+    "serverSeed": "75fcfdecb253533a0c38bdf487984e109e32ef0c76e19a61fd3f3b498f920d7d",
+    "clientSeed": "fgchicken20261121cjiu",
+    "nonce": 10,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "steps": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "deathPoint": 1,
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-21. Bet record with the difficulty and the death point: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png. The game after the round: 02-rng/01b-bet-11.png.",
+    "serverSeedHash": "f098cc77ed639c21e8b8ac73a87de54084a2483292009feedc1d8bc32c162b59",
+    "serverSeed": "75fcfdecb253533a0c38bdf487984e109e32ef0c76e19a61fd3f3b498f920d7d",
+    "clientSeed": "fgchicken20261121cjiu",
+    "nonce": 11,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "steps": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "deathPoint": 1,
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-21. Bet record with the difficulty and the death point: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png. The game after the round: 02-rng/01b-bet-12.png. The multiplier and the profit after every step: 02-rng/01e-bet-12-step-1.png to 01e-bet-12-step-2.png.",
+    "serverSeedHash": "f098cc77ed639c21e8b8ac73a87de54084a2483292009feedc1d8bc32c162b59",
+    "serverSeed": "75fcfdecb253533a0c38bdf487984e109e32ef0c76e19a61fd3f3b498f920d7d",
+    "clientSeed": "fgchicken20261121cjiu",
+    "nonce": 12,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "steps": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "deathPoint": 3,
+      "cashedOut": true,
+      "multipliersShown": [
+        "1.96",
+        "4.14"
+      ],
+      "payout": 0.04137778
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-21. Bet record with the difficulty and the death point: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png. The game after the round: 02-rng/01b-bet-13.png. The multiplier and the profit after every step: 02-rng/01e-bet-13-step-1.png to 01e-bet-13-step-3.png.",
+    "serverSeedHash": "f098cc77ed639c21e8b8ac73a87de54084a2483292009feedc1d8bc32c162b59",
+    "serverSeed": "75fcfdecb253533a0c38bdf487984e109e32ef0c76e19a61fd3f3b498f920d7d",
+    "clientSeed": "fgchicken20261121cjiu",
+    "nonce": 13,
+    "settings": {
+      "difficulty": "hard"
+    },
+    "bet": {
+      "steps": 6,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "deathPoint": 4,
+      "cashedOut": false,
+      "multipliersShown": [
+        "1.31",
+        "1.77",
+        "2.46"
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-21. Bet record with the difficulty and the death point: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png. The game after the round: 02-rng/01b-bet-14.png. The multiplier and the profit after every step: 02-rng/01e-bet-14-step-1.png.",
+    "serverSeedHash": "f098cc77ed639c21e8b8ac73a87de54084a2483292009feedc1d8bc32c162b59",
+    "serverSeed": "75fcfdecb253533a0c38bdf487984e109e32ef0c76e19a61fd3f3b498f920d7d",
+    "clientSeed": "fgchicken20261121cjiu",
+    "nonce": 14,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "steps": 8,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "deathPoint": 2,
+      "cashedOut": false,
+      "multipliersShown": [
+        "1.15"
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-21. Bet record with the difficulty and the death point: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png. The game after the round: 02-rng/01b-bet-15.png. The multiplier and the profit after every step: 02-rng/01e-bet-15-step-1.png to 01e-bet-15-step-2.png. Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "f098cc77ed639c21e8b8ac73a87de54084a2483292009feedc1d8bc32c162b59",
+    "serverSeed": "75fcfdecb253533a0c38bdf487984e109e32ef0c76e19a61fd3f3b498f920d7d",
+    "clientSeed": "fgchicken20261121cjiu",
+    "nonce": 15,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "steps": 3,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "deathPositions": [
+        3,
+        5,
+        8,
+        9,
+        12,
+        13,
+        14,
+        17,
+        18,
+        20
+      ],
+      "deathPoint": 3,
+      "cashedOut": false,
+      "multipliersShown": [
+        "1.96",
+        "4.14"
+      ],
+      "payout": 0
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-STK-MOLES-001",
+  "casino": "stake",
+  "game": "moles",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 104,
+  "notApplicable": [],
+  "files": 120,
+  "bundleHash": "13e876a2df9eb40299d9fde22190e5dbbb7f671bf43c84666f3cc413321cd8e4"
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "bet-1",
+    "source": "Bet 1 of 2026-11-22, placed at 18:05 CET, bet ID 536,106,718,932. Screenshots: 02-rng/01b-bet-01-list.png, 02-rng/01b-bet-01.png, 02-rng/01c-bet-01-record.png, 02-rng/01d-bet-01-hash.png, 02-rng/01e-bet-01-added.png.",
+    "hash": "53c74cad58a74faf90d57a316e6b8161843cce95441be13217043b43ba7d1e23",
+    "seed": "00000000000000000000644330e1340fc6e894a95c37060bdd180ed11d068944",
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT",
+      "target": 2
+    },
+    "expected": {
+      "multiplier": 1.61,
+      "paidMultiplier": 0,
+      "payout": 0,
+      "balanceBefore": "5.31292853",
+      "balanceAfter": "5.30292853"
+    }
+  },
+  {
+    "id": "bet-2",
+    "source": "Bet 2 of 2026-11-23, placed at 16:10 CET, bet ID 536,328,560,585. Screenshots: 02-rng/01b-bet-02-list.png, 02-rng/01c-bet-02-record.png, 02-rng/01d-bet-02-hash.png, 02-rng/01e-bet-02-added.png.",
+    "hash": "7186ca2fdc303907f643ba4e58a71fc32382fbb27d07a0db2568ed201fdbe612",
+    "seed": "00000000000000000000644330e1340fc6e894a95c37060bdd180ed11d068944",
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT",
+      "target": 2
+    },
+    "expected": {
+      "multiplier": 2.42,
+      "paidMultiplier": 2,
+      "payout": 0.02,
+      "balanceBefore": "5.29292853",
+      "balanceAfter": "5.30292853"
+    }
+  },
+  {
+    "id": "bet-3",
+    "source": "Bet 3 of 2026-11-24, placed at 11:55 CET, bet ID 536,549,973,234. Screenshots: 02-rng/01e-bet-03-added.png, 02-rng/01b-bet-03-list.png, 02-rng/01c-bet-03-record.png, 02-rng/01d-bet-03-hash.png.",
+    "hash": "e51e7bd8c750b94dc07636a18917f819ad57999ec2a49b96ceff8a8de05cb87f",
+    "seed": "00000000000000000000644330e1340fc6e894a95c37060bdd180ed11d068944",
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT",
+      "target": 2
+    },
+    "expected": {
+      "multiplier": 3,
+      "paidMultiplier": 2,
+      "payout": 0.02,
+      "balanceBefore": "5.29292853",
+      "balanceAfter": "5.30292853"
+    }
+  },
+  {
+    "id": "bet-4",
+    "source": "Bet 4 of 2026-11-25, placed at 11:40 CET, bet ID 536,815,953,056. Screenshots: 02-rng/01b-bet-04-list.png, 02-rng/01c-bet-04-record.png, 02-rng/01d-bet-04-hash.png, 02-rng/01e-bet-04-added.png.",
+    "hash": "57f5b5d8e695c5cf0ebd91823c2640887de796da5b407cdd551c50c0c2eadbca",
+    "seed": "00000000000000000000644330e1340fc6e894a95c37060bdd180ed11d068944",
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT",
+      "target": 2
+    },
+    "expected": {
+      "multiplier": 2.63,
+      "paidMultiplier": 2,
+      "payout": 0.02,
+      "balanceBefore": "5.31292853",
+      "balanceAfter": "5.32292853"
+    }
+  }
+]

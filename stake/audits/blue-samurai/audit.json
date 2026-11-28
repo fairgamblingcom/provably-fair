@@ -1,0 +1,32 @@
+{
+  "auditId": "FG-PF-2026-11-STK-BLUE-SAMURAI-001",
+  "casino": "stake",
+  "game": "blue-samurai",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-22",
+  "statedRtp": 96.7,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 212,
+  "notApplicable": [
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Blue Samurai has no settings besides the bet amount: all 40 lines are played on every spin. The game with a bet amount of 0.1 is on 03-game-logic/01a-bet-amount.png, the pay tables are on 03-game-logic/01e-game-info-pay-table.png and following."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Blue Samurai has no settings besides the bet amount: all 40 lines are played on every spin. The game with a bet amount of 0.1 is on 03-game-logic/01a-bet-amount.png, the pay tables are on 03-game-logic/01e-game-info-pay-table.png and following."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Blue Samurai has no settings besides the bet amount: all 40 lines are played on every spin. The game with a bet amount of 0.1 is on 03-game-logic/01a-bet-amount.png, the pay tables are on 03-game-logic/01e-game-info-pay-table.png and following."
+    }
+  ],
+  "files": 228,
+  "bundleHash": "02d3a4b28bb694b58f7f966b8d09f312394151e962e17dfd42e12f98366d4f6e"
+}

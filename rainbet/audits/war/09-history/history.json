@@ -1,0 +1,7 @@
+[
+  {
+    "date": "2026-11-27",
+    "event": "Audit started and first session",
+    "detail": "Algorithm written from Rainbet's verifier code and checked against it. Deal order read from the session, payouts from the rules. 15 rounds with a main bet of 0.10 on client seed fgwar20261127hb9v, nonces 0 to 14, two of them with a war. Seed commitment, rotation and every card reproduce. Exact chances of the tie chains and exact RTP of the main bet and both side bets computed, 1,000,000 rounds simulated. 13 standard screenshots, 3 not applicable and 40 extras taken."
+  }
+]

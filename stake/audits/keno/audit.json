@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-STK-KENO-001",
+  "casino": "stake",
+  "game": "keno",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 104,
+  "notApplicable": [],
+  "files": 120,
+  "bundleHash": "8134ffe30f7dbf49f4a743a17d57f1422bf7fdbaf7cb2b40a40a2175b65e32bb"
+}

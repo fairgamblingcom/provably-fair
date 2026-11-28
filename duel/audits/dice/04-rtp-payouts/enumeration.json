@@ -1,0 +1,7 @@
+{
+  "outcomes": 10001,
+  "settings": 19598,
+  "minRtp": 0.9989999999999998,
+  "maxRtp": 0.9990000000000001,
+  "note": "every roll has the same chance; the RTP is 0.999 before the Zero Edge rakeback"
+}

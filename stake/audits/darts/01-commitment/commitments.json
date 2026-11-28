@@ -1,0 +1,12 @@
+[
+  {
+    "serverSeedHash": "e054e519863e0c3b25113fe69b6a1e2b5818bebe8fade230d7d248b78330c360",
+    "serverSeed": "bb4cd3475c33e4230b1f84c651c1b9dbb17e6f8ce89c058bd2b9026d97667702",
+    "clientSeed": "fgdarts202611211881",
+    "nonces": "1 to 26",
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "d4c016812f3a2d6d6383aefc9d025c90dc875b8a16c1e99a6a9b5913c28b6071",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png"
+  }
+]

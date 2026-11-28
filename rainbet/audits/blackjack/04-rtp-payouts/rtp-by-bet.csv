@@ -1,0 +1,8 @@
+bet,rtp,stated
+"main bet, basic strategy, best rule set",0.995673,0.996
+"main bet, double after split, resplit to 4 hands",0.995673,0.996
+"main bet, double after split, no resplit",0.995123,0.996
+"main bet, no double after split, resplit to 4 hands",0.994259,0.996
+"main bet, no double after split, no resplit",0.993909,0.996
+"Perfect Pairs",0.9590361445783127,0.959
+"21+3",0.9629608735947469,0.963

@@ -1,0 +1,32 @@
+{
+  "auditId": "FG-PF-2026-11-STK-BACCARAT-001",
+  "casino": "stake",
+  "game": "baccarat",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 98.9,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 84,
+  "notApplicable": [
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Baccarat has no settings. The three fields Player, Tie and Banker are on 03-game-logic/01-default.png and, with chips on them, on the screenshots of the bets."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Baccarat has no settings. The three fields Player, Tie and Banker are on 03-game-logic/01-default.png and, with chips on them, on the screenshots of the bets."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Baccarat has no settings. The three fields Player, Tie and Banker are on 03-game-logic/01-default.png and, with chips on them, on the screenshots of the bets."
+    }
+  ],
+  "files": 100,
+  "bundleHash": "1aadd0913959418219768600bb88e2e69bca7c2df3ce4869b8be0039507ca9f0"
+}

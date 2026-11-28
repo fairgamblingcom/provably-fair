@@ -1,0 +1,7 @@
+[
+  {
+    "date": "2026-11-27",
+    "event": "Audit started and first session",
+    "detail": "Algorithm written from Rainbet's verifier code and checked against it. All 36 tables read from the game. 15 bets of 0.10 on client seed fgplinko20261127sj0m, nonces 0 to 14, on all risk levels. Seed commitment, rotation and every path reproduce. Exact RTP of the 27 tables of Low, Medium and High, 1,000,000 drops simulated. 16 standard screenshots and 73 extras taken."
+  }
+]

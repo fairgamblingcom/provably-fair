@@ -1,0 +1,1163 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:18:41.368Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:24:05.521Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:24:10.107Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:28:21.609Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:23:57.813Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 10 down to 1 of the session, the newest at the top. The rows below bet 1 are bets of an earlier session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:23:59.591Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:20:06.388Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:20:16.303Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:20:26.210Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:20:37.049Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:20:47.795Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:20:58.601Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:21:19.294Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:21:32.749Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:21:42.596Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:21:52.482Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:22:03.201Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:22:13.976Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:22:23.892Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:22:33.778Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:22:46.368Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-16.png",
+      "shows": "Bet 16 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:22:58.021Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-17.png",
+      "shows": "Bet 17 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:23:09.726Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-18.png",
+      "shows": "Bet 18 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:23:19.608Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-19.png",
+      "shows": "Bet 19 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:23:30.382Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-20.png",
+      "shows": "Bet 20 after the draw: the final five cards, the winning line of the pay table if there is one, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:23:42.074Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:28:06.412Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:27:55.419Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:27:44.431Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:27:33.467Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:27:22.498Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:27:11.552Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:27:00.624Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:26:49.569Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:26:38.574Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:26:27.639Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:26:14.864Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:26:03.892Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:25:52.902Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:25:41.870Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:25:30.936Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-16-record.png",
+      "shows": "Bet record of the bet with nonce 16: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:25:19.993Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-17-record.png",
+      "shows": "Bet record of the bet with nonce 17: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:25:08.918Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-18-record.png",
+      "shows": "Bet record of the bet with nonce 18: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:24:58.012Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-19-record.png",
+      "shows": "Bet record of the bet with nonce 19: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:24:47.087Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-20-record.png",
+      "shows": "Bet record of the bet with nonce 20: the first five cards and the final hand, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:24:36.155Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 1. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:28:11.354Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 2. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:28:00.391Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 3. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:27:49.415Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 4. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:27:38.444Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 5. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:27:27.486Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 6. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:27:16.515Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 7. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:27:05.582Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 8. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:26:54.519Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 9. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:26:43.580Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 10. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:26:32.604Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 11. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:26:19.817Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 12. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:26:08.870Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 13. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:25:57.886Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 14. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:25:46.854Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 15. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:25:35.904Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-16-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 16. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:25:24.964Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-17-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 17. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:25:13.869Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-18-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 18. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:25:02.951Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-19-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 19. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:24:52.030Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-20-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 20. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:24:41.128Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-01-dealt.png",
+      "shows": "Bet 1 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:19:09.786Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-02-dealt.png",
+      "shows": "Bet 2 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:20:11.743Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-03-dealt.png",
+      "shows": "Bet 3 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:20:21.667Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-04-dealt.png",
+      "shows": "Bet 4 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:20:32.451Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-05-dealt.png",
+      "shows": "Bet 5 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:20:43.254Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-06-dealt.png",
+      "shows": "Bet 6 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:20:54.026Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-07-dealt.png",
+      "shows": "Bet 7 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:21:14.753Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-08-dealt.png",
+      "shows": "Bet 8 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:21:28.195Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-09-dealt.png",
+      "shows": "Bet 9 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:21:38.055Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-10-dealt.png",
+      "shows": "Bet 10 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:21:47.924Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-11-dealt.png",
+      "shows": "Bet 11 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:21:58.668Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-12-dealt.png",
+      "shows": "Bet 12 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:22:09.401Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-13-dealt.png",
+      "shows": "Bet 13 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:22:19.325Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-14-dealt.png",
+      "shows": "Bet 14 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:22:29.234Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-15-dealt.png",
+      "shows": "Bet 15 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:22:41.772Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-16-dealt.png",
+      "shows": "Bet 16 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:22:53.483Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-17-dealt.png",
+      "shows": "Bet 17 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:23:05.123Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-18-dealt.png",
+      "shows": "Bet 18 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:23:15.021Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-19-dealt.png",
+      "shows": "Bet 19 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:23:25.813Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-20-dealt.png",
+      "shows": "Bet 20 after the first five cards, with the cards to keep marked Hold, before the draw",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:23:37.493Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:31:55.958Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 1: the first five cards of the shuffled deck are the initial hand, the next five are the coming cards",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:32:40.185Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:31:57.548Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/03a-verifier-first-numbers.png",
+      "shows": "Calculation of the first bet, scrolled to the conversion of the bytes: the first card is one of 52, the second one of 51, the third one of 50 and so on",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:32:09.071Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/03b-verifier-first-shuffle.png",
+      "shows": "Calculation of the first bet, scrolled to the shuffle: every number picks a card from the cards that are left",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:32:10.583Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:32:31.702Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:32:33.225Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:32:47.348Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06a-precision-test-result.png",
+      "shows": "The precision test input on Stake's calculation page, top of the page: the first card of the initial hand is the 3 of diamonds",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:32:48.855Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06b-precision-test-bytes.png",
+      "shows": "The precision test input scrolled to the conversion of the bytes: the sum of all four bytes of the first card gives index 4, the 3 of diamonds",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:32:50.377Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:33:17.406Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "03-game-logic/01a-pay-table.png",
+      "shows": "The pay table with a bet amount of 0.1: every line with its multiplier and what it pays",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:35:30.778Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "file": "03-game-logic/01b-description-rtp.png",
+      "shows": "The description of the game on Stake: RTP 99.00 %, a house edge of 1 % and a single deck of 52 cards",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:34:49.192Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "Video Poker has no settings. The pay table is on 03-game-logic/01-default.png, and with the payouts of a bet of 0.1 on 03-game-logic/01a-pay-table.png."
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "Video Poker has no settings. The pay table is on 03-game-logic/01-default.png, and with the payouts of a bet of 0.1 on 03-game-logic/01a-pay-table.png."
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "",
+      "na": "Video Poker has no settings. The pay table is on 03-game-logic/01-default.png, and with the payouts of a bet of 0.1 on 03-game-logic/01a-pay-table.png."
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:28:28.077Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-21T23:28:34.548Z",
+      "pageTitle": "Play Video Poker Online - 1 Deck 99% RTP - Stake.com"
+    }
+  ]
+}

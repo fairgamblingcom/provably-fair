@@ -1,0 +1,7 @@
+[
+  {
+    "date": "2026-11-27",
+    "event": "Audit started and first session",
+    "detail": "Algorithm written from Rainbet's verifier code and checked against it. Payouts and stated RTPs read from the rules of the game. 15 rounds on client seed fgbaccarat20261127y34g, nonces 0 to 14, on every main bet and every side bet. Seed commitment, rotation and every deal reproduce. Exact RTP of all nine bets computed, 1,000,000 rounds simulated."
+  }
+]

@@ -1,0 +1,91 @@
+{
+ "statedRtp": {
+  "value": 99.43,
+  "range": null,
+  "byBet": null,
+  "source": "Stake gives an RTP of 99.43 % for Blackjack. The audit holds no screenshot of this figure. The 99.4296 % computed in enumeration.json for a dealer who stands on a soft 17 rounds to it."
+ },
+ "rule": {
+  "cards": "from an unlimited number of decks; cards 1 and 2 for the player, card 3 the dealer's open card, card 4 the dealer's hidden card, every further card in the order it is needed",
+  "payout": "a win pays 1 to 1, a blackjack 3 to 2, a push returns the stake, insurance costs half the bet and pays 2 to 1"
+ },
+ "limits": {
+  "settings": "none",
+  "evidence": [
+   "03-game-logic/01-default.png"
+  ]
+ },
+ "source": "The table states that blackjack pays 3 to 2 and insurance 2 to 1. Stake states an RTP of 99.43 % for the game. The other rules are read from the 42 hands of the session, and where the session did not show a rule, this file says so.",
+ "rules": [
+  {
+   "rule": "A win pays 1 to 1, a push returns the stake",
+   "status": "observed",
+   "evidence": "02-rng/01c-bet-01-record.png, 02-rng/01c-bet-07-record.png"
+  },
+  {
+   "rule": "The dealer draws on 16 or less and stands on a hard 17 or more",
+   "status": "observed",
+   "evidence": "02-rng/01c-bet-14-record.png, 02-rng/01c-bet-35-record.png"
+  },
+  {
+   "rule": "A double doubles the stake and draws exactly one card, on any first two cards",
+   "status": "observed",
+   "evidence": "02-rng/01c-bet-04-record.png"
+  },
+  {
+   "rule": "A split puts a second stake down and deals one card to each hand at once",
+   "status": "observed",
+   "evidence": "02-rng/01c-bet-42-record.png"
+  },
+  {
+   "rule": "Split aces get one card each and cannot be played on",
+   "status": "observed",
+   "evidence": "02-rng/01c-bet-03-record.png, 02-rng/01e-bet-03-step-2.png"
+  },
+  {
+   "rule": "A double is on offer after a split",
+   "status": "observed",
+   "evidence": "02-rng/01e-bet-42-step-2.png"
+  },
+  {
+   "rule": "Insurance is offered when the dealer's open card is an ace, costs half the bet and is lost when the dealer has no blackjack",
+   "status": "observed",
+   "evidence": "02-rng/01c-bet-10-record.png, 02-rng/01c-bet-17-record.png"
+  },
+  {
+   "rule": "With an ace open the dealer checks for blackjack before the player acts",
+   "status": "observed",
+   "evidence": "02-rng/01c-bet-21-record.png"
+  },
+  {
+   "rule": "When the player goes bust, the dealer's hidden card stays hidden",
+   "status": "observed",
+   "evidence": "02-rng/01c-bet-34-record.png"
+  },
+  {
+   "rule": "A blackjack pays 3 to 2",
+   "status": "stated on the table, not dealt in the session",
+   "evidence": "03-game-logic/01-default.png"
+  },
+  {
+   "rule": "Insurance pays 2 to 1 when the dealer has blackjack",
+   "status": "stated on the table, not seen in the session",
+   "evidence": "03-game-logic/01-default.png"
+  },
+  {
+   "rule": "The dealer stands on a soft 17",
+   "status": "not seen in the session; assumed because it gives exactly the RTP Stake states",
+   "evidence": ""
+  },
+  {
+   "rule": "With a ten-value card open the dealer checks for blackjack before the player acts",
+   "status": "not seen in the session; assumed",
+   "evidence": ""
+  },
+  {
+   "rule": "A hand can be split once",
+   "status": "not seen in the session; assumed",
+   "evidence": ""
+  }
+ ]
+}

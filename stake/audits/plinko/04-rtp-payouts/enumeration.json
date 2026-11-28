@@ -1,0 +1,16 @@
+{
+  "settings": 36,
+  "inputsPerFloat": 4294967296,
+  "inputsPerDirection": 2147483648,
+  "minRtp": 0.9890625,
+  "maxRtp": 0.9916015625,
+  "lowest": [
+    "medium 8",
+    "medium 10"
+  ],
+  "highest": [
+    "high 11"
+  ],
+  "maxMultiplier": 10000,
+  "minMultiplier": 0.1
+}

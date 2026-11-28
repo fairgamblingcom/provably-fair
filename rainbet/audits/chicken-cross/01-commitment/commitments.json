@@ -1,0 +1,14 @@
+[
+  {
+    "serverSeedHash": "befc372a41ad96e2bec04f9afe6ef4766a522def68b950d964466bb90a603e5b",
+    "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+    "clientSeed": "fgchicken20261127gpj1",
+    "nonces": "0 to 14",
+    "nonceAfterPlay": 15,
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "fae0c987f9ae88d5752eabd98944d2feffa4b304a063d2fb0f0f638d9b96e00e",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png",
+    "note": "The client seed of this session was set by the rotation at the end of the Tower session"
+  }
+]

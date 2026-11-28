@@ -1,0 +1,25 @@
+{
+  "statedRtp": {
+    "value": 100,
+    "range": null,
+    "byBet": null,
+    "source": "Duel's Zero Edge statement presents its originals as zero house edge (duel/docs/provably-fair-2026-11-24.md, section \"Zero Edge\"). With the best play the game itself pays 99.9 %, and Duel returns 0.1 % of every stake as rakeback."
+  },
+  "rule": {
+    "cards": "one deck of 52 in the order 2D, 2H, 2S, 2C, … AC, shuffled by Fisher-Yates with rejection sampling as in Mines; positions 0 to 4 are dealt, positions 5 to 9 replace the discarded cards from left to right",
+    "payTable": "Royal Flush 813, Straight Flush 58, 4 of a Kind 26, Full House 9, Flush 6, Straight 4, 3 of a Kind 3, 2 Pairs 2, Pair of Jacks or Better 1, as total return",
+    "payout": "the stake times the multiplier of the best combination, not rounded"
+  },
+  "measured": {
+    "balanceBeforeTheSession": {
+      "uncashoutable_balance": "3.938651683211079000",
+      "cashoutable_balance": "0.937758105622237896"
+    },
+    "rakebackPoolBefore": "0.001607104611605988",
+    "rakebackPoolAfter": "0.001757344996221378",
+    "zeroEdge": "Duel's data lists Video Poker with house_edge_percentage 0.1; the rakeback pool grew by exactly 0.1 % of the 15 stakes"
+  },
+  "limits": {
+    "minBet": 0.01
+  }
+}

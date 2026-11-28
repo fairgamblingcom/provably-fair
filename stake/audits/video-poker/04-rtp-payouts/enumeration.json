@@ -1,0 +1,36 @@
+{
+  "deck": "one deck of 52 cards, every order equally likely",
+  "firstHands": 2598960,
+  "waysToHold": 32,
+  "statedByStake": 0.99,
+  "rtpWithBestHolds": 0.9894447794391706,
+  "houseEdgeWithBestHolds": 0.01055522056082936,
+  "belowStated": 0.0005552205608293503,
+  "rtpKeepingAllFiveCards": 0.3362852833441069,
+  "rtpDrawingFiveNewCards": 0.336285283344611,
+  "chanceByLineWithBestHolds": {
+    "royalFlush": 0.000024783895594563252,
+    "straightFlush": 0.00010981309899132183,
+    "fourOfAKind": 0.0023625456858544554,
+    "fullHouse": 0.011512207336241516,
+    "flush": 0.011021515833549406,
+    "straight": 0.011219885045270392,
+    "threeOfAKind": 0.07444900610436403,
+    "twoPair": 0.12927982506998034,
+    "jacksOrBetter": 0.2145277022817728,
+    "nothing": 0.5454927156396597
+  },
+  "firstHandsByNumberOfCardsTheBestHoldKeeps": [
+    84360,
+    403968,
+    1651440,
+    147624,
+    292728,
+    18840
+  ],
+  "maxMultiplier": 800,
+  "inputsPerPickOfFirstCard": {
+    "min": 82595524,
+    "max": 82595525
+  }
+}

@@ -1,0 +1,1856 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123, nonce 1 and one mole: 02-rng/02a-calculation-page-123.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "settings": {
+      "moles": 1
+    },
+    "expected": {
+      "roundsInDrawOrder": [
+        [
+          3
+        ],
+        [
+          6
+        ],
+        [
+          5
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          3
+        ],
+        [
+          0
+        ],
+        [
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Stake's calculation page: 02-rng/06-precision-test.png. All four bytes put the mole of the first round into hole 1. The first three alone would put it into hole 0.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "molestest",
+    "nonce": 82820,
+    "settings": {
+      "moles": 1
+    },
+    "expected": {
+      "roundsInDrawOrder": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          0
+        ],
+        [
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-01.png. Bet record with the moles of all rounds: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png. Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 1,
+    "settings": {
+      "moles": 3
+    },
+    "bet": {
+      "picks": [
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "roundsWon": 0,
+      "cashedOut": false,
+      "totalsShown": [],
+      "profitsShown": [],
+      "nextShown": [],
+      "payout": 0,
+      "balanceChange": -0.01,
+      "roundsInDrawOrder": [
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          5,
+          6,
+          4
+        ],
+        [
+          0,
+          6,
+          3
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          4,
+          6,
+          0
+        ],
+        [
+          6,
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-02.png. The total multiplier and the total profit after every round won: 02-rng/01e-bet-02-round-1.png to 01e-bet-02-round-2.png. Bet record with the moles of all rounds: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 2,
+    "settings": {
+      "moles": 6
+    },
+    "bet": {
+      "picks": [
+        3,
+        3,
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "roundsWon": 2,
+      "cashedOut": false,
+      "totalsShown": [
+        1.14,
+        1.33
+      ],
+      "profitsShown": [
+        0.00143333,
+        0.00333889
+      ],
+      "nextShown": [
+        1.33,
+        1.56
+      ],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-03.png. Bet record with the moles of all rounds: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 3,
+    "settings": {
+      "moles": 6
+    },
+    "bet": {
+      "picks": [
+        3,
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "roundsWon": 0,
+      "cashedOut": false,
+      "totalsShown": [],
+      "profitsShown": [],
+      "nextShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-04.png. Bet record with the moles of all rounds: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 4,
+    "settings": {
+      "moles": 6
+    },
+    "bet": {
+      "picks": [
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      ],
+      "roundsWon": 0,
+      "cashedOut": false,
+      "totalsShown": [],
+      "profitsShown": [],
+      "nextShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-05.png. The total multiplier and the total profit after every round won: 02-rng/01e-bet-05-round-1.png to 01e-bet-05-round-2.png. Bet record with the moles of all rounds: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 5,
+    "settings": {
+      "moles": 5
+    },
+    "bet": {
+      "picks": [
+        3,
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "roundsWon": 2,
+      "cashedOut": true,
+      "totalsShown": [
+        1.37,
+        1.92
+      ],
+      "profitsShown": [
+        0.00372,
+        0.009208
+      ],
+      "nextShown": [
+        1.92,
+        2.69
+      ],
+      "payout": 0.019208,
+      "balanceChange": 0.009208
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-06.png. The total multiplier and the total profit after every round won: 02-rng/01e-bet-06-round-1.png to 01e-bet-06-round-2.png. Bet record with the moles of all rounds: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 6,
+    "settings": {
+      "moles": 5
+    },
+    "bet": {
+      "picks": [
+        0,
+        0
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "roundsWon": 2,
+      "cashedOut": true,
+      "totalsShown": [
+        1.37,
+        1.92
+      ],
+      "profitsShown": [
+        0.00372,
+        0.009208
+      ],
+      "nextShown": [
+        1.92,
+        2.69
+      ],
+      "payout": 0.019208,
+      "balanceChange": 0.009208
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-07.png. Bet record with the moles of all rounds: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 7,
+    "settings": {
+      "moles": 4
+    },
+    "bet": {
+      "picks": [
+        3,
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          0,
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          6
+        ],
+        [
+          0,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          3,
+          5,
+          6
+        ]
+      ],
+      "roundsWon": 0,
+      "cashedOut": false,
+      "totalsShown": [],
+      "profitsShown": [],
+      "nextShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-08.png. The total multiplier and the total profit after the round won: 02-rng/01e-bet-08-round-1.png. Bet record with the moles of all rounds: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 8,
+    "settings": {
+      "moles": 4
+    },
+    "bet": {
+      "picks": [
+        1,
+        1
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          0,
+          1,
+          3,
+          5
+        ],
+        [
+          0,
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          3,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ]
+      ],
+      "roundsWon": 1,
+      "cashedOut": false,
+      "totalsShown": [
+        1.72
+      ],
+      "profitsShown": [
+        0.00715
+      ],
+      "nextShown": [
+        3
+      ],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-09.png. Bet record with the moles of all rounds: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 9,
+    "settings": {
+      "moles": 3
+    },
+    "bet": {
+      "picks": [
+        3,
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "roundsWon": 0,
+      "cashedOut": false,
+      "totalsShown": [],
+      "profitsShown": [],
+      "nextShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-10.png. Bet record with the moles of all rounds: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 10,
+    "settings": {
+      "moles": 3
+    },
+    "bet": {
+      "picks": [
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          2,
+          6
+        ]
+      ],
+      "roundsWon": 0,
+      "cashedOut": false,
+      "totalsShown": [],
+      "profitsShown": [],
+      "nextShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-11.png. The total multiplier and the total profit after the round won: 02-rng/01e-bet-11-round-1.png. Bet record with the moles of all rounds: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 11,
+    "settings": {
+      "moles": 2
+    },
+    "bet": {
+      "picks": [
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "roundsWon": 1,
+      "cashedOut": true,
+      "totalsShown": [
+        3.43
+      ],
+      "profitsShown": [
+        0.0243
+      ],
+      "nextShown": [
+        12.01
+      ],
+      "payout": 0.0343,
+      "balanceChange": 0.0243
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-12.png. Bet record with the moles of all rounds: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 12,
+    "settings": {
+      "moles": 2
+    },
+    "bet": {
+      "picks": [
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          0,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "roundsWon": 0,
+      "cashedOut": false,
+      "totalsShown": [],
+      "profitsShown": [],
+      "nextShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-13.png. Bet record with the moles of all rounds: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 13,
+    "settings": {
+      "moles": 1
+    },
+    "bet": {
+      "picks": [
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          5
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "roundsWon": 0,
+      "cashedOut": false,
+      "totalsShown": [],
+      "profitsShown": [],
+      "nextShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-14.png. Bet record with the moles of all rounds: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 14,
+    "settings": {
+      "moles": 1
+    },
+    "bet": {
+      "picks": [
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          2
+        ],
+        [
+          6
+        ],
+        [
+          5
+        ],
+        [
+          3
+        ]
+      ],
+      "roundsWon": 0,
+      "cashedOut": false,
+      "totalsShown": [],
+      "profitsShown": [],
+      "nextShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-15.png. Bet record with the moles of all rounds: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 15,
+    "settings": {
+      "moles": 1
+    },
+    "bet": {
+      "picks": [
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ]
+      ],
+      "roundsWon": 0,
+      "cashedOut": false,
+      "totalsShown": [],
+      "profitsShown": [],
+      "nextShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-16",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-16.png. The total multiplier and the total profit after every round won: 02-rng/01e-bet-16-round-1.png to 01e-bet-16-round-3.png. Bet record with the moles of all rounds: 02-rng/01c-bet-16-record.png, with the nonce and the seeds on 01d-bet-16-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 16,
+    "settings": {
+      "moles": 6
+    },
+    "bet": {
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "roundsWon": 3,
+      "cashedOut": true,
+      "totalsShown": [
+        1.14,
+        1.33,
+        1.56
+      ],
+      "profitsShown": [
+        0.00143333,
+        0.00333889,
+        0.00556204
+      ],
+      "nextShown": [
+        1.33,
+        1.56,
+        1.82
+      ],
+      "payout": 0.01556204,
+      "balanceChange": 0.00556204
+    }
+  },
+  {
+    "id": "session-1-nonce-17",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-17.png. Bet record with the moles of all rounds: 02-rng/01c-bet-17-record.png, with the nonce and the seeds on 01d-bet-17-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 17,
+    "settings": {
+      "moles": 3
+    },
+    "bet": {
+      "picks": [
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          1,
+          6
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "roundsWon": 0,
+      "cashedOut": false,
+      "totalsShown": [],
+      "profitsShown": [],
+      "nextShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-18",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-18.png. The total multiplier and the total profit after the round won: 02-rng/01e-bet-18-round-1.png. Bet record with the moles of all rounds: 02-rng/01c-bet-18-record.png, with the nonce and the seeds on 01d-bet-18-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 18,
+    "settings": {
+      "moles": 3
+    },
+    "bet": {
+      "picks": [
+        0
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ]
+      ],
+      "roundsWon": 1,
+      "cashedOut": true,
+      "totalsShown": [
+        2.29
+      ],
+      "profitsShown": [
+        0.01286667
+      ],
+      "nextShown": [
+        5.34
+      ],
+      "payout": 0.02286667,
+      "balanceChange": 0.01286666
+    }
+  },
+  {
+    "id": "session-1-nonce-19",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-19.png. The total multiplier and the total profit after the round won: 02-rng/01e-bet-19-round-1.png. Bet record with the moles of all rounds: 02-rng/01c-bet-19-record.png, with the nonce and the seeds on 01d-bet-19-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 19,
+    "settings": {
+      "moles": 1
+    },
+    "bet": {
+      "picks": [
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "roundsWon": 1,
+      "cashedOut": true,
+      "totalsShown": [
+        6.86
+      ],
+      "profitsShown": [
+        0.0586
+      ],
+      "nextShown": [
+        48.02
+      ],
+      "payout": 0.0686,
+      "balanceChange": 0.0586
+    }
+  },
+  {
+    "id": "session-1-nonce-20",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-20.png. Bet record with the moles of all rounds: 02-rng/01c-bet-20-record.png, with the nonce and the seeds on 01d-bet-20-nonce.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 20,
+    "settings": {
+      "moles": 1
+    },
+    "bet": {
+      "picks": [
+        0
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          1
+        ],
+        [
+          6
+        ],
+        [
+          3
+        ],
+        [
+          6
+        ]
+      ],
+      "roundsWon": 0,
+      "cashedOut": false,
+      "totalsShown": [],
+      "profitsShown": [],
+      "nextShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-21",
+    "source": "Session of 2026-11-21. The board after the game: 02-rng/01b-bet-21.png. Bet record with the moles of all rounds: 02-rng/01c-bet-21-record.png, with the nonce and the seeds on 01d-bet-21-nonce.png. Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "5cd461291645a0470ae2af1897bafc6884ac55daa729458bcbaaeda3666109a8",
+    "serverSeed": "33c599bdb9e8d8cc168b8800769bbaa875049ec91d03704cd2ba9d908376e86d",
+    "clientSeed": "fgmoles20261121sjv7",
+    "nonce": 21,
+    "settings": {
+      "moles": 4
+    },
+    "bet": {
+      "picks": [
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "rounds": [
+        [
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roundsWon": 0,
+      "cashedOut": false,
+      "totalsShown": [],
+      "profitsShown": [],
+      "nextShown": [],
+      "payout": 0,
+      "balanceChange": -0.01,
+      "roundsInDrawOrder": [
+        [
+          2,
+          1,
+          6,
+          4
+        ],
+        [
+          4,
+          0,
+          2,
+          5
+        ],
+        [
+          1,
+          4,
+          3,
+          5
+        ],
+        [
+          0,
+          5,
+          6,
+          1
+        ],
+        [
+          5,
+          4,
+          2,
+          6
+        ],
+        [
+          6,
+          2,
+          5,
+          4
+        ],
+        [
+          1,
+          3,
+          4,
+          0
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2,
+          0
+        ]
+      ]
+    }
+  }
+]

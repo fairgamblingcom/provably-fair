@@ -1,0 +1,649 @@
+[
+  {
+    "id": "documentation-example",
+    "source": "shuffle/docs/provably-fair-2026-11-22.md, Game Events, section Plinko: eight floats, the directions 1 1 0 1 0 1 1 0 and position 5 from the left. The documentation names client seed abc, server seed def and nonce 1 for them. They are the floats of nonce 0.",
+    "serverSeed": "def",
+    "clientSeed": "abc",
+    "nonce": 0,
+    "bet": {
+      "rows": 8
+    },
+    "expected": {
+      "floats": [
+        0.8320531346835196,
+        0.8531235849950463,
+        0.18227359023876488,
+        0.774284637067467,
+        0.18627392360940576,
+        0.6012540922965854,
+        0.608081541955471,
+        0.46018488449044526
+      ],
+      "path": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "bucket": 5
+    }
+  },
+  {
+    "id": "verifier-123",
+    "source": "Shuffle's verifier with server seed 123, client seed 123, nonce 1, high risk and 16 rows: 02-rng/02a-verifier-123.png and 02c-verifier-123-fields.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "bet": {
+      "risk": "high",
+      "rows": 16
+    },
+    "expected": {
+      "multiplier": 0.2
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-22. The board after the ball landed and the balance: 02-rng/01b-bet-01.png. Bet record with the multiplier, the risk and the rows: 02-rng/01c-bet-01-record.png, with the seeds and the nonce on 01d-bet-01-nonce.png. Shuffle's verifier for this bet: 02-rng/02-verifier-first.png and 02b-verifier-first-fields.png.",
+    "serverSeedHash": "7e53f9e191e5795cfacd01be3845dbd1ec7f59acae1aa7621fee8303d5ce2fcf",
+    "serverSeed": "904c80cc0342b15ee067253a67ecb9d04d95536ee8f3f0a039a6b78656664205",
+    "clientSeed": "fgplinko202611220a1n",
+    "nonce": 1,
+    "bet": {
+      "risk": "medium",
+      "rows": 8
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "path": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "multiplier": 1.3,
+      "multiplierInAction": 1.3,
+      "multiplierOnRecord": 1.3,
+      "multiplierOnBoardOfRecord": 1.3,
+      "riskOnRecord": "medium",
+      "rowsOnRecord": 8,
+      "payoutOnRecord": 0.013,
+      "payoutSent": 0.013,
+      "balanceChange": 0.003,
+      "betId": "ChJc4zFR7vn3ZfqgZPbVV",
+      "multiplierInVerifier": 1.3
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-22. The board after the ball landed and the balance: 02-rng/01b-bet-02.png. Bet record with the multiplier, the risk and the rows: 02-rng/01c-bet-02-record.png, with the seeds and the nonce on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "7e53f9e191e5795cfacd01be3845dbd1ec7f59acae1aa7621fee8303d5ce2fcf",
+    "serverSeed": "904c80cc0342b15ee067253a67ecb9d04d95536ee8f3f0a039a6b78656664205",
+    "clientSeed": "fgplinko202611220a1n",
+    "nonce": 2,
+    "bet": {
+      "risk": "low",
+      "rows": 8
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "path": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "multiplier": 1,
+      "multiplierInAction": 1,
+      "multiplierOnRecord": 1,
+      "multiplierOnBoardOfRecord": 1,
+      "riskOnRecord": "low",
+      "rowsOnRecord": 8,
+      "payoutOnRecord": 0.01,
+      "payoutSent": 0.01,
+      "balanceChange": 0,
+      "betId": "ChJc7RFsjbXmUTBzPG6jC"
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-22. The board after the ball landed and the balance: 02-rng/01b-bet-03.png. Bet record with the multiplier, the risk and the rows: 02-rng/01c-bet-03-record.png, with the seeds and the nonce on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "7e53f9e191e5795cfacd01be3845dbd1ec7f59acae1aa7621fee8303d5ce2fcf",
+    "serverSeed": "904c80cc0342b15ee067253a67ecb9d04d95536ee8f3f0a039a6b78656664205",
+    "clientSeed": "fgplinko202611220a1n",
+    "nonce": 3,
+    "bet": {
+      "risk": "high",
+      "rows": 8
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "path": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "multiplier": 0.3,
+      "multiplierInAction": 0.3,
+      "multiplierOnRecord": 0.3,
+      "multiplierOnBoardOfRecord": 0.3,
+      "riskOnRecord": "high",
+      "rowsOnRecord": 8,
+      "payoutOnRecord": 0.003,
+      "payoutSent": 0.003,
+      "balanceChange": -0.007,
+      "betId": "ChJcAHJUx7VHHwjV9HPda"
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-22. The board after the ball landed and the balance: 02-rng/01b-bet-04.png. Bet record with the multiplier, the risk and the rows: 02-rng/01c-bet-04-record.png, with the seeds and the nonce on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "7e53f9e191e5795cfacd01be3845dbd1ec7f59acae1aa7621fee8303d5ce2fcf",
+    "serverSeed": "904c80cc0342b15ee067253a67ecb9d04d95536ee8f3f0a039a6b78656664205",
+    "clientSeed": "fgplinko202611220a1n",
+    "nonce": 4,
+    "bet": {
+      "risk": "low",
+      "rows": 9
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "path": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "multiplier": 1,
+      "multiplierInAction": 1,
+      "multiplierOnRecord": 1,
+      "multiplierOnBoardOfRecord": 1,
+      "riskOnRecord": "low",
+      "rowsOnRecord": 9,
+      "payoutOnRecord": 0.01,
+      "payoutSent": 0.01,
+      "balanceChange": 0,
+      "betId": "ChJcBrNqngrbNM75gHJiB"
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-22. The board after the ball landed and the balance: 02-rng/01b-bet-05.png. Bet record with the multiplier, the risk and the rows: 02-rng/01c-bet-05-record.png, with the seeds and the nonce on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "7e53f9e191e5795cfacd01be3845dbd1ec7f59acae1aa7621fee8303d5ce2fcf",
+    "serverSeed": "904c80cc0342b15ee067253a67ecb9d04d95536ee8f3f0a039a6b78656664205",
+    "clientSeed": "fgplinko202611220a1n",
+    "nonce": 5,
+    "bet": {
+      "risk": "medium",
+      "rows": 10
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "path": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "multiplier": 0.4,
+      "multiplierInAction": 0.4,
+      "multiplierOnRecord": 0.4,
+      "multiplierOnBoardOfRecord": 0.4,
+      "riskOnRecord": "medium",
+      "rowsOnRecord": 10,
+      "payoutOnRecord": 0.004,
+      "payoutSent": 0.004,
+      "balanceChange": -0.006,
+      "betId": "ChJcErMgjkKH13aPq5nbR"
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-22. The board after the ball landed and the balance: 02-rng/01b-bet-06.png. Bet record with the multiplier, the risk and the rows: 02-rng/01c-bet-06-record.png, with the seeds and the nonce on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "7e53f9e191e5795cfacd01be3845dbd1ec7f59acae1aa7621fee8303d5ce2fcf",
+    "serverSeed": "904c80cc0342b15ee067253a67ecb9d04d95536ee8f3f0a039a6b78656664205",
+    "clientSeed": "fgplinko202611220a1n",
+    "nonce": 6,
+    "bet": {
+      "risk": "high",
+      "rows": 11
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "multiplier": 0.2,
+      "multiplierInAction": 0.2,
+      "multiplierOnRecord": 0.2,
+      "multiplierOnBoardOfRecord": 0.2,
+      "riskOnRecord": "high",
+      "rowsOnRecord": 11,
+      "payoutOnRecord": 0.002,
+      "payoutSent": 0.002,
+      "balanceChange": -0.008,
+      "betId": "ChJcGSYXLNeuCjEf2vmKR"
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-22. The board after the ball landed and the balance: 02-rng/01b-bet-07.png. Bet record with the multiplier, the risk and the rows: 02-rng/01c-bet-07-record.png, with the seeds and the nonce on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "7e53f9e191e5795cfacd01be3845dbd1ec7f59acae1aa7621fee8303d5ce2fcf",
+    "serverSeed": "904c80cc0342b15ee067253a67ecb9d04d95536ee8f3f0a039a6b78656664205",
+    "clientSeed": "fgplinko202611220a1n",
+    "nonce": 7,
+    "bet": {
+      "risk": "low",
+      "rows": 12
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "path": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "multiplier": 1.4,
+      "multiplierInAction": 1.4,
+      "multiplierOnRecord": 1.4,
+      "multiplierOnBoardOfRecord": 1.4,
+      "riskOnRecord": "low",
+      "rowsOnRecord": 12,
+      "payoutOnRecord": 0.014,
+      "payoutSent": 0.014,
+      "balanceChange": 0.004,
+      "betId": "ChJcJ3v3JZ7aez5AY4n7H"
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-22. The board after the ball landed and the balance: 02-rng/01b-bet-08.png. Bet record with the multiplier, the risk and the rows: 02-rng/01c-bet-08-record.png, with the seeds and the nonce on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "7e53f9e191e5795cfacd01be3845dbd1ec7f59acae1aa7621fee8303d5ce2fcf",
+    "serverSeed": "904c80cc0342b15ee067253a67ecb9d04d95536ee8f3f0a039a6b78656664205",
+    "clientSeed": "fgplinko202611220a1n",
+    "nonce": 8,
+    "bet": {
+      "risk": "medium",
+      "rows": 13
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "path": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "multiplier": 1.3,
+      "multiplierInAction": 1.3,
+      "multiplierOnRecord": 1.3,
+      "multiplierOnBoardOfRecord": 1.3,
+      "riskOnRecord": "medium",
+      "rowsOnRecord": 13,
+      "payoutOnRecord": 0.013,
+      "payoutSent": 0.013,
+      "balanceChange": 0.003,
+      "betId": "ChJcKdn2ye9A1XjuEv3mJ"
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-22. The board after the ball landed and the balance: 02-rng/01b-bet-09.png. Bet record with the multiplier, the risk and the rows: 02-rng/01c-bet-09-record.png, with the seeds and the nonce on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "7e53f9e191e5795cfacd01be3845dbd1ec7f59acae1aa7621fee8303d5ce2fcf",
+    "serverSeed": "904c80cc0342b15ee067253a67ecb9d04d95536ee8f3f0a039a6b78656664205",
+    "clientSeed": "fgplinko202611220a1n",
+    "nonce": 9,
+    "bet": {
+      "risk": "high",
+      "rows": 14
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "path": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "multiplier": 0.2,
+      "multiplierInAction": 0.2,
+      "multiplierOnRecord": 0.2,
+      "multiplierOnBoardOfRecord": 0.2,
+      "riskOnRecord": "high",
+      "rowsOnRecord": 14,
+      "payoutOnRecord": 0.002,
+      "payoutSent": 0.002,
+      "balanceChange": -0.008,
+      "betId": "ChJcMEDkNHxahQPugvxE4"
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-22. The board after the ball landed and the balance: 02-rng/01b-bet-10.png. Bet record with the multiplier, the risk and the rows: 02-rng/01c-bet-10-record.png, with the seeds and the nonce on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "7e53f9e191e5795cfacd01be3845dbd1ec7f59acae1aa7621fee8303d5ce2fcf",
+    "serverSeed": "904c80cc0342b15ee067253a67ecb9d04d95536ee8f3f0a039a6b78656664205",
+    "clientSeed": "fgplinko202611220a1n",
+    "nonce": 10,
+    "bet": {
+      "risk": "low",
+      "rows": 15
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "multiplier": 0.7,
+      "multiplierInAction": 0.7,
+      "multiplierOnRecord": 0.7,
+      "multiplierOnBoardOfRecord": 0.7,
+      "riskOnRecord": "low",
+      "rowsOnRecord": 15,
+      "payoutOnRecord": 0.007,
+      "payoutSent": 0.007,
+      "balanceChange": -0.003,
+      "betId": "ChJcNp8TrFP2aj2MWHbbv"
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-22. The board after the ball landed and the balance: 02-rng/01b-bet-11.png. Bet record with the multiplier, the risk and the rows: 02-rng/01c-bet-11-record.png, with the seeds and the nonce on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "7e53f9e191e5795cfacd01be3845dbd1ec7f59acae1aa7621fee8303d5ce2fcf",
+    "serverSeed": "904c80cc0342b15ee067253a67ecb9d04d95536ee8f3f0a039a6b78656664205",
+    "clientSeed": "fgplinko202611220a1n",
+    "nonce": 11,
+    "bet": {
+      "risk": "medium",
+      "rows": 16
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "path": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "multiplier": 3,
+      "multiplierInAction": 3,
+      "multiplierOnRecord": 3,
+      "multiplierOnBoardOfRecord": 3,
+      "riskOnRecord": "medium",
+      "rowsOnRecord": 16,
+      "payoutOnRecord": 0.03,
+      "payoutSent": 0.03,
+      "balanceChange": 0.02,
+      "betId": "ChJcQRSGd5qTErnJBFAMu"
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-22. The board after the ball landed and the balance: 02-rng/01b-bet-12.png. Bet record with the multiplier, the risk and the rows: 02-rng/01c-bet-12-record.png, with the seeds and the nonce on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "7e53f9e191e5795cfacd01be3845dbd1ec7f59acae1aa7621fee8303d5ce2fcf",
+    "serverSeed": "904c80cc0342b15ee067253a67ecb9d04d95536ee8f3f0a039a6b78656664205",
+    "clientSeed": "fgplinko202611220a1n",
+    "nonce": 12,
+    "bet": {
+      "risk": "high",
+      "rows": 16
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "path": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "multiplier": 0.2,
+      "multiplierInAction": 0.2,
+      "multiplierOnRecord": 0.2,
+      "multiplierOnBoardOfRecord": 0.2,
+      "riskOnRecord": "high",
+      "rowsOnRecord": 16,
+      "payoutOnRecord": 0.002,
+      "payoutSent": 0.002,
+      "balanceChange": -0.008,
+      "betId": "ChJcS34B7sucg7LGkjxTf"
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-22. The board after the ball landed and the balance: 02-rng/01b-bet-13.png. Bet record with the multiplier, the risk and the rows: 02-rng/01c-bet-13-record.png, with the seeds and the nonce on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "7e53f9e191e5795cfacd01be3845dbd1ec7f59acae1aa7621fee8303d5ce2fcf",
+    "serverSeed": "904c80cc0342b15ee067253a67ecb9d04d95536ee8f3f0a039a6b78656664205",
+    "clientSeed": "fgplinko202611220a1n",
+    "nonce": 13,
+    "bet": {
+      "risk": "low",
+      "rows": 16
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "multiplier": 1.1,
+      "multiplierInAction": 1.1,
+      "multiplierOnRecord": 1.1,
+      "multiplierOnBoardOfRecord": 1.1,
+      "riskOnRecord": "low",
+      "rowsOnRecord": 16,
+      "payoutOnRecord": 0.011,
+      "payoutSent": 0.011,
+      "balanceChange": 0.001,
+      "betId": "ChJcTeo2ZcvcZkJYUxNnW"
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-22. The board after the ball landed and the balance: 02-rng/01b-bet-14.png. Bet record with the multiplier, the risk and the rows: 02-rng/01c-bet-14-record.png, with the seeds and the nonce on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "7e53f9e191e5795cfacd01be3845dbd1ec7f59acae1aa7621fee8303d5ce2fcf",
+    "serverSeed": "904c80cc0342b15ee067253a67ecb9d04d95536ee8f3f0a039a6b78656664205",
+    "clientSeed": "fgplinko202611220a1n",
+    "nonce": 14,
+    "bet": {
+      "risk": "medium",
+      "rows": 12
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "path": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "multiplier": 0.6,
+      "multiplierInAction": 0.6,
+      "multiplierOnRecord": 0.6,
+      "multiplierOnBoardOfRecord": 0.6,
+      "riskOnRecord": "medium",
+      "rowsOnRecord": 12,
+      "payoutOnRecord": 0.006,
+      "payoutSent": 0.006,
+      "balanceChange": -0.004,
+      "betId": "ChJcVEzr9MCHTWjahzgLc"
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-22. The board after the ball landed and the balance: 02-rng/01b-bet-15.png. Bet record with the multiplier, the risk and the rows: 02-rng/01c-bet-15-record.png, with the seeds and the nonce on 01d-bet-15-nonce.png. Shuffle's verifier for this bet: 02-rng/04-verifier-last.png and 04a-verifier-last-fields.png.",
+    "serverSeedHash": "7e53f9e191e5795cfacd01be3845dbd1ec7f59acae1aa7621fee8303d5ce2fcf",
+    "serverSeed": "904c80cc0342b15ee067253a67ecb9d04d95536ee8f3f0a039a6b78656664205",
+    "clientSeed": "fgplinko202611220a1n",
+    "nonce": 15,
+    "bet": {
+      "risk": "high",
+      "rows": 10
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "path": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "multiplier": 0.3,
+      "multiplierInAction": 0.3,
+      "multiplierOnRecord": 0.3,
+      "multiplierOnBoardOfRecord": 0.3,
+      "riskOnRecord": "high",
+      "rowsOnRecord": 10,
+      "payoutOnRecord": 0.003,
+      "payoutSent": 0.003,
+      "balanceChange": -0.007,
+      "betId": "ChJcWpK6md5HM7hi8tQYD",
+      "multiplierInVerifier": 0.3
+    }
+  }
+]

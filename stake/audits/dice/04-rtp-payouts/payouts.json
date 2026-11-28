@@ -1,0 +1,79 @@
+{
+  "statedRtp": {
+    "value": 99.0,
+    "range": null,
+    "byBet": null,
+    "source": "The Description tab under the game on stake.com: \"RTP: 99.00%\", read on 2026-11-28 (03-game-logic/04d-stated-rtp.png)"
+  },
+  "rule": {
+    "statedChance": "the target (Roll Under) or 100 minus the target (Roll Over), in percent",
+    "multiplier": "99 divided by the stated chance, not rounded",
+    "win": "Roll Under T wins below T, Roll Over T wins above T, a roll equal to T loses"
+  },
+  "limits": {
+    "minChance": 0.01,
+    "maxChance": 98,
+    "minMultiplier": 1.0102,
+    "maxMultiplier": 9900,
+    "evidence": [
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/02a-above-98-rejected.png",
+      "03-game-logic/03-highest.png",
+      "03-game-logic/03a-below-0.01-rejected.png"
+    ]
+  },
+  "configurations": [
+    {
+      "target": 0.01,
+      "direction": "under"
+    },
+    {
+      "target": 2,
+      "direction": "under"
+    },
+    {
+      "target": 10,
+      "direction": "under"
+    },
+    {
+      "target": 25,
+      "direction": "under"
+    },
+    {
+      "target": 49.5,
+      "direction": "under"
+    },
+    {
+      "target": 50,
+      "direction": "under"
+    },
+    {
+      "target": 75,
+      "direction": "under"
+    },
+    {
+      "target": 98,
+      "direction": "under"
+    },
+    {
+      "target": 2,
+      "direction": "over"
+    },
+    {
+      "target": 50,
+      "direction": "over"
+    },
+    {
+      "target": 50.5,
+      "direction": "over"
+    },
+    {
+      "target": 90,
+      "direction": "over"
+    },
+    {
+      "target": 99.99,
+      "direction": "over"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" width="860" height="430" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" role="img" aria-label="Deviation of every outcome from its expected count">
+<rect width="860" height="430" rx="10" fill="#fcfcfb"/>
+<text x="70" y="30" font-size="16" font-weight="600" fill="#0b0b0b">Outcome Deviation</text>
+<text x="70" y="50" font-size="12.5" fill="#52514e">1,000 outcomes against the normal curve</text>
+<line x1="70" x2="820" y1="334" y2="334" stroke="#e6e5e0" stroke-width="1"/>
+<path d="M71.0,334.0 v0.0 q0,-2.272727272727252 2.272727272727252,-2.272727272727252 h16.9 q2.272727272727252,0 2.272727272727252,2.272727272727252 v0.0 z" fill="#2a78d6"/>
+<path d="M141.3,334.0 v-0.5 q0,-4 4,-4 h13.4 q4,0 4,4 v0.5 z" fill="#2a78d6"/>
+<path d="M188.2,334.0 v-7.4 q0,-4 4,-4 h13.4 q4,0 4,4 v7.4 z" fill="#2a78d6"/>
+<path d="M211.6,334.0 v-7.4 q0,-4 4,-4 h13.4 q4,0 4,4 v7.4 z" fill="#2a78d6"/>
+<path d="M235.1,334.0 v-21.0 q0,-4 4,-4 h13.4 q4,0 4,4 v21.0 z" fill="#2a78d6"/>
+<path d="M258.5,334.0 v-27.8 q0,-4 4,-4 h13.4 q4,0 4,4 v27.8 z" fill="#2a78d6"/>
+<path d="M281.9,334.0 v-55.1 q0,-4 4,-4 h13.4 q4,0 4,4 v55.1 z" fill="#2a78d6"/>
+<path d="M305.4,334.0 v-89.2 q0,-4 4,-4 h13.4 q4,0 4,4 v89.2 z" fill="#2a78d6"/>
+<path d="M328.8,334.0 v-132.4 q0,-4 4,-4 h13.4 q4,0 4,4 v132.4 z" fill="#2a78d6"/>
+<path d="M352.3,334.0 v-141.5 q0,-4 4,-4 h13.4 q4,0 4,4 v141.5 z" fill="#2a78d6"/>
+<path d="M375.7,334.0 v-189.2 q0,-4 4,-4 h13.4 q4,0 4,4 v189.2 z" fill="#2a78d6"/>
+<path d="M399.1,334.0 v-173.3 q0,-4 4,-4 h13.4 q4,0 4,4 v173.3 z" fill="#2a78d6"/>
+<path d="M422.6,334.0 v-205.1 q0,-4 4,-4 h13.4 q4,0 4,4 v205.1 z" fill="#2a78d6"/>
+<path d="M446.0,334.0 v-241.5 q0,-4 4,-4 h13.4 q4,0 4,4 v241.5 z" fill="#2a78d6"/>
+<path d="M469.4,334.0 v-216.5 q0,-4 4,-4 h13.4 q4,0 4,4 v216.5 z" fill="#2a78d6"/>
+<path d="M492.9,334.0 v-191.5 q0,-4 4,-4 h13.4 q4,0 4,4 v191.5 z" fill="#2a78d6"/>
+<path d="M516.3,334.0 v-139.2 q0,-4 4,-4 h13.4 q4,0 4,4 v139.2 z" fill="#2a78d6"/>
+<path d="M539.8,334.0 v-123.3 q0,-4 4,-4 h13.4 q4,0 4,4 v123.3 z" fill="#2a78d6"/>
+<path d="M563.2,334.0 v-77.8 q0,-4 4,-4 h13.4 q4,0 4,4 v77.8 z" fill="#2a78d6"/>
+<path d="M586.6,334.0 v-68.7 q0,-4 4,-4 h13.4 q4,0 4,4 v68.7 z" fill="#2a78d6"/>
+<path d="M610.1,334.0 v-36.9 q0,-4 4,-4 h13.4 q4,0 4,4 v36.9 z" fill="#2a78d6"/>
+<path d="M633.5,334.0 v-18.7 q0,-4 4,-4 h13.4 q4,0 4,4 v18.7 z" fill="#2a78d6"/>
+<path d="M656.9,334.0 v-2.8 q0,-4 4,-4 h13.4 q4,0 4,4 v2.8 z" fill="#2a78d6"/>
+<path d="M680.4,334.0 v-7.4 q0,-4 4,-4 h13.4 q4,0 4,4 v7.4 z" fill="#2a78d6"/>
+<path d="M703.8,334.0 v-0.5 q0,-4 4,-4 h13.4 q4,0 4,4 v0.5 z" fill="#2a78d6"/>
+<polyline points="70.0,333.9 79.4,333.9 88.8,333.8 98.1,333.8 107.5,333.7 116.9,333.5 126.3,333.3 135.6,333.0 145.0,332.6 154.4,332.1 163.8,331.5 173.1,330.6 182.5,329.5 191.9,328.1 201.3,326.3 210.6,324.0 220.0,321.3 229.4,317.9 238.8,313.8 248.1,309.0 257.5,303.3 266.9,296.7 276.3,289.1 285.6,280.6 295.0,271.0 304.4,260.4 313.8,248.9 323.1,236.6 332.5,223.7 341.9,210.2 351.3,196.5 360.6,182.8 370.0,169.4 379.4,156.6 388.8,144.7 398.1,134.0 407.5,124.8 416.9,117.3 426.3,111.8 435.6,108.5 445.0,107.3 454.4,108.5 463.8,111.8 473.1,117.3 482.5,124.8 491.9,134.0 501.3,144.7 510.6,156.6 520.0,169.4 529.4,182.8 538.8,196.5 548.1,210.2 557.5,223.7 566.9,236.6 576.3,248.9 585.6,260.4 595.0,271.0 604.4,280.6 613.8,289.1 623.1,296.7 632.5,303.3 641.9,309.0 651.3,313.8 660.6,317.9 670.0,321.3 679.4,324.0 688.8,326.3 698.1,328.1 707.5,329.5 716.9,330.6 726.3,331.5 735.6,332.1 745.0,332.6 754.4,333.0 763.8,333.3 773.1,333.5 782.5,333.7 791.9,333.8 801.3,333.8 810.6,333.9 820.0,333.9" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"/>
+<text x="70.0" y="352" font-size="11.5" fill="#52514e" text-anchor="middle">-4σ</text>
+<text x="163.8" y="352" font-size="11.5" fill="#52514e" text-anchor="middle">-3σ</text>
+<text x="257.5" y="352" font-size="11.5" fill="#52514e" text-anchor="middle">-2σ</text>
+<text x="351.3" y="352" font-size="11.5" fill="#52514e" text-anchor="middle">-1σ</text>
+<text x="445.0" y="352" font-size="11.5" fill="#52514e" text-anchor="middle">0</text>
+<text x="538.8" y="352" font-size="11.5" fill="#52514e" text-anchor="middle">+1σ</text>
+<text x="632.5" y="352" font-size="11.5" fill="#52514e" text-anchor="middle">+2σ</text>
+<text x="726.3" y="352" font-size="11.5" fill="#52514e" text-anchor="middle">+3σ</text>
+<text x="820.0" y="352" font-size="11.5" fill="#52514e" text-anchor="middle">+4σ</text>
+<rect x="70" y="369" width="12" height="10" rx="2" fill="#2a78d6"/><text x="88" y="378" font-size="11.5" fill="#52514e">outcomes in each quarter of a standard deviation</text>
+<line x1="400" x2="416" y1="374" y2="374" stroke="#eb6834" stroke-width="2"/><text x="422" y="378" font-size="11.5" fill="#52514e">normal curve</text>
+<text x="70" y="412" font-size="12" fill="#0b0b0b">67.3 % within 1σ · 95.6 % within 2σ · 99.7 % within 3σ   (a normal curve gives 68.3 %, 95.4 %, 99.7 %)</text>
+</svg>

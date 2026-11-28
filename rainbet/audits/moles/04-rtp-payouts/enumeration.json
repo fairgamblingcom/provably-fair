@@ -1,0 +1,69 @@
+{
+  "plans": 120,
+  "belowTheCap": {
+    "min": {
+      "moles": 6,
+      "rounds": 2,
+      "rtp": 0.9551020408163264
+    },
+    "max": 0.9600000000000001
+  },
+  "cappedPlans": 26,
+  "plansCappedAtMaxBet": 69,
+  "perMoles": [
+    {
+      "moles": 1,
+      "firstGuessMultiplier": 6.72,
+      "firstGuessRtp": 0.96,
+      "firstRoundCappedAt1000000x": 8,
+      "rtpAtThatRound": 0.17346652555743025,
+      "rtpAfter20Rounds": 1.2532542894196834e-11,
+      "firstRoundCappedAtMaxBet": 3
+    },
+    {
+      "moles": 2,
+      "firstGuessMultiplier": 3.36,
+      "firstGuessRtp": 0.96,
+      "firstRoundCappedAt1000000x": 12,
+      "rtpAtThatRound": 0.29592623435370025,
+      "rtpAfter20Rounds": 0.00001314132369782534,
+      "firstRoundCappedAtMaxBet": 4
+    },
+    {
+      "moles": 3,
+      "firstGuessMultiplier": 2.24,
+      "firstGuessRtp": 0.9600000000000001,
+      "firstRoundCappedAt1000000x": 17,
+      "rtpAtThatRound": 0.5551299388312475,
+      "rtpAfter20Rounds": 0.04369827506834892,
+      "firstRoundCappedAtMaxBet": 6
+    },
+    {
+      "moles": 4,
+      "firstGuessMultiplier": 1.68,
+      "firstGuessRtp": 0.96,
+      "firstRoundCappedAt1000000x": null,
+      "rtpAtThatRound": null,
+      "rtpAfter20Rounds": 0.9599998938616621,
+      "firstRoundCappedAtMaxBet": 9
+    },
+    {
+      "moles": 5,
+      "firstGuessMultiplier": 1.34,
+      "firstGuessRtp": 0.9571428571428572,
+      "firstRoundCappedAt1000000x": null,
+      "rtpAtThatRound": null,
+      "rtpAfter20Rounds": 0.9599937227294784,
+      "firstRoundCappedAtMaxBet": 14
+    },
+    {
+      "moles": 6,
+      "firstGuessMultiplier": 1.12,
+      "firstGuessRtp": 0.9600000000000001,
+      "firstRoundCappedAt1000000x": null,
+      "rtpAtThatRound": null,
+      "rtpAfter20Rounds": 0.9599491639155463,
+      "firstRoundCappedAtMaxBet": null
+    }
+  ]
+}

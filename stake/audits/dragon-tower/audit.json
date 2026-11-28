@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-STK-DRAGON-TOWER-001",
+  "casino": "stake",
+  "game": "dragon-tower",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 94,
+  "notApplicable": [],
+  "files": 110,
+  "bundleHash": "7ac04c7869174cac61f5b5a8bb82c9087da40efb2393e62b439894dca5b6a04f"
+}

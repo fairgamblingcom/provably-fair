@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-STK-CASES-001",
+  "casino": "stake",
+  "game": "cases",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 81,
+  "notApplicable": [],
+  "files": 96,
+  "bundleHash": "4e7c88e02d7f5a5dd2f890ba1ee8a664084ed34d32231f273db4e732f97b163b"
+}

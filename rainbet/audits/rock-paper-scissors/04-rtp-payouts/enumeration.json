@@ -1,0 +1,17 @@
+{
+  "manualBelowCap": {
+    "wins": "1 to 13",
+    "rtpMin": 0.98,
+    "rtpMax": 0.98
+  },
+  "multiplierCap": {
+    "fromWins": 14,
+    "rtp": 0.6103515625
+  },
+  "maxPayoutAtHighestBet": {
+    "fromWins": 5,
+    "capAppliesAboveBet": 15943.877551020409,
+    "rtp": 0.625
+  },
+  "autoModeOneRound": 0.98
+}

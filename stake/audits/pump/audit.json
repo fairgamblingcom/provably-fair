@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-STK-PUMP-001",
+  "casino": "stake",
+  "game": "pump",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 106,
+  "notApplicable": [],
+  "files": 122,
+  "bundleHash": "847e36cd3cd8dcdcef2573d1bb18ce29e705fc14db9811b7c19196f7a8c3c5fb"
+}

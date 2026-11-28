@@ -1,0 +1,417 @@
+[
+ {
+  "id": "verifier-first",
+  "source": "Rainbet's verifier for the first bet, Easy: the highest multiplier the round could have paid (02-rng/02-verifier-first.png)",
+  "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+  "clientSeed": "fgchicken20261127gpj1",
+  "nonce": 0,
+  "risk": "easy",
+  "expected": {
+   "highestPayable": 3
+  }
+ },
+ {
+  "id": "verifier-last",
+  "source": "Rainbet's verifier for the last bet, Easy (02-rng/04-verifier-last.png)",
+  "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+  "clientSeed": "fgchicken20261127gpj1",
+  "nonce": 14,
+  "risk": "easy",
+  "expected": {
+   "highestPayable": 1.6
+  }
+ },
+ {
+  "id": "verifier-123",
+  "source": "Rainbet's verifier, server seed 123, client seed 123, nonce 1, Easy (02-rng/02a-verifier-123.png)",
+  "serverSeed": "123",
+  "clientSeed": "123",
+  "nonce": 1,
+  "risk": "easy",
+  "expected": {
+   "highestPayable": 6
+  }
+ },
+ {
+  "id": "second-test",
+  "source": "Rainbet's verifier, server seed fairgambling, client seed chickentest, nonce 1, Easy (02-rng/06-precision-test.png)",
+  "serverSeed": "fairgambling",
+  "clientSeed": "chickentest",
+  "nonce": 1,
+  "risk": "easy",
+  "expected": {
+   "highestPayable": 2.67
+  }
+ },
+ {
+  "id": "session-1-nonce-0",
+  "source": "Session of 2026-11-27, bet 1: 02-rng/01b-bet-01.png.",
+  "serverSeedHash": "befc372a41ad96e2bec04f9afe6ef4766a522def68b950d964466bb90a603e5b",
+  "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+  "clientSeed": "fgchicken20261127gpj1",
+  "nonce": 0,
+  "risk": "easy",
+  "expected": {
+   "laneMultipliers": [
+    1,
+    1.04
+   ],
+   "winPercentages": [
+    96,
+    92.3076
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.04,
+   "payout": 0.104,
+   "betId": "9678283e-2799-4421-8651-fa98704fe635"
+  }
+ },
+ {
+  "id": "session-1-nonce-1",
+  "source": "Session of 2026-11-27, bet 2: 02-rng/01b-bet-02.png.",
+  "serverSeedHash": "befc372a41ad96e2bec04f9afe6ef4766a522def68b950d964466bb90a603e5b",
+  "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+  "clientSeed": "fgchicken20261127gpj1",
+  "nonce": 1,
+  "risk": "easy",
+  "expected": {
+   "laneMultipliers": [
+    1,
+    1.04,
+    1.09,
+    1.14
+   ],
+   "winPercentages": [
+    96,
+    92.3076,
+    88.0733,
+    84.2105
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.14,
+   "payout": 0.114,
+   "betId": "26e7b203-dfae-4de7-9b24-a026024b2f51"
+  }
+ },
+ {
+  "id": "session-1-nonce-2",
+  "source": "Session of 2026-11-27, bet 3: 02-rng/01b-bet-03.png.",
+  "serverSeedHash": "befc372a41ad96e2bec04f9afe6ef4766a522def68b950d964466bb90a603e5b",
+  "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+  "clientSeed": "fgchicken20261127gpj1",
+  "nonce": 2,
+  "risk": "medium",
+  "expected": {
+   "laneMultipliers": [
+    1.09
+   ],
+   "winPercentages": [
+    88.0733
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.09,
+   "payout": 0.109,
+   "betId": "7fb4d673-bac6-466d-8087-c4bbe5db45ee"
+  }
+ },
+ {
+  "id": "session-1-nonce-3",
+  "source": "Session of 2026-11-27, bet 4: 02-rng/01b-bet-04.png.",
+  "serverSeedHash": "befc372a41ad96e2bec04f9afe6ef4766a522def68b950d964466bb90a603e5b",
+  "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+  "clientSeed": "fgchicken20261127gpj1",
+  "nonce": 3,
+  "risk": "medium",
+  "expected": {
+   "laneMultipliers": [
+    1.09,
+    1.25,
+    1.43
+   ],
+   "winPercentages": [
+    88.0733,
+    76.8,
+    67.1328
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.43,
+   "payout": 0.143,
+   "betId": "dc7b3d2e-c60e-4542-b10b-001bb458f54a"
+  }
+ },
+ {
+  "id": "session-1-nonce-4",
+  "source": "Session of 2026-11-27, bet 5: 02-rng/01b-bet-05.png.",
+  "serverSeedHash": "befc372a41ad96e2bec04f9afe6ef4766a522def68b950d964466bb90a603e5b",
+  "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+  "clientSeed": "fgchicken20261127gpj1",
+  "nonce": 4,
+  "risk": "hard",
+  "expected": {
+   "laneMultipliers": [
+    0
+   ],
+   "winPercentages": [
+    80
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "35a010a1-edff-49e3-a2cf-6ca3c2c80fe3"
+  }
+ },
+ {
+  "id": "session-1-nonce-5",
+  "source": "Session of 2026-11-27, bet 6: 02-rng/01b-bet-06.png, bet record 02-rng/01c-bet-06-record.png and 01d-bet-06-nonce.png.",
+  "serverSeedHash": "befc372a41ad96e2bec04f9afe6ef4766a522def68b950d964466bb90a603e5b",
+  "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+  "clientSeed": "fgchicken20261127gpj1",
+  "nonce": 5,
+  "risk": "hard",
+  "expected": {
+   "laneMultipliers": [
+    1.2,
+    0
+   ],
+   "winPercentages": [
+    80,
+    63.1578
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "fa2b9e28-97bb-4ea2-a83e-c31b15832729"
+  }
+ },
+ {
+  "id": "session-1-nonce-6",
+  "source": "Session of 2026-11-27, bet 7: 02-rng/01b-bet-07.png, bet record 02-rng/01c-bet-07-record.png and 01d-bet-07-nonce.png.",
+  "serverSeedHash": "befc372a41ad96e2bec04f9afe6ef4766a522def68b950d964466bb90a603e5b",
+  "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+  "clientSeed": "fgchicken20261127gpj1",
+  "nonce": 6,
+  "risk": "expert",
+  "expected": {
+   "laneMultipliers": [
+    1.6
+   ],
+   "winPercentages": [
+    60
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.6,
+   "payout": 0.16,
+   "betId": "9f934ad8-f720-432c-8411-50ead1e1d2ab"
+  }
+ },
+ {
+  "id": "session-1-nonce-7",
+  "source": "Session of 2026-11-27, bet 8: 02-rng/01b-bet-08.png, bet record 02-rng/01c-bet-08-record.png and 01d-bet-08-nonce.png.",
+  "serverSeedHash": "befc372a41ad96e2bec04f9afe6ef4766a522def68b950d964466bb90a603e5b",
+  "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+  "clientSeed": "fgchicken20261127gpj1",
+  "nonce": 7,
+  "risk": "expert",
+  "expected": {
+   "laneMultipliers": [
+    1.6,
+    0
+   ],
+   "winPercentages": [
+    60,
+    35.0364
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "3aaeb242-4e1d-4595-8403-e465a8c837a9"
+  }
+ },
+ {
+  "id": "session-1-nonce-8",
+  "source": "Session of 2026-11-27, bet 9: 02-rng/01b-bet-09.png, bet record 02-rng/01c-bet-09-record.png and 01d-bet-09-nonce.png.",
+  "serverSeedHash": "befc372a41ad96e2bec04f9afe6ef4766a522def68b950d964466bb90a603e5b",
+  "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+  "clientSeed": "fgchicken20261127gpj1",
+  "nonce": 8,
+  "risk": "easy",
+  "expected": {
+   "laneMultipliers": [
+    1,
+    1.04,
+    1.09,
+    1.14,
+    1.2,
+    1.26,
+    1.33,
+    1.41
+   ],
+   "winPercentages": [
+    96,
+    92.3076,
+    88.0733,
+    84.2105,
+    80,
+    76.1904,
+    72.1804,
+    68.0851
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.41,
+   "payout": 0.141,
+   "betId": "f2361fd3-78bc-4114-92b1-f826a66da240"
+  }
+ },
+ {
+  "id": "session-1-nonce-9",
+  "source": "Session of 2026-11-27, bet 10: 02-rng/01b-bet-10.png, bet record 02-rng/01c-bet-10-record.png and 01d-bet-10-nonce.png.",
+  "serverSeedHash": "befc372a41ad96e2bec04f9afe6ef4766a522def68b950d964466bb90a603e5b",
+  "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+  "clientSeed": "fgchicken20261127gpj1",
+  "nonce": 9,
+  "risk": "medium",
+  "expected": {
+   "laneMultipliers": [
+    1.09,
+    1.25,
+    1.43,
+    1.66,
+    0
+   ],
+   "winPercentages": [
+    88.0733,
+    76.8,
+    67.1328,
+    57.8313,
+    49.4845
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "c760edec-68f5-4def-bb51-10c33cb1de7e"
+  }
+ },
+ {
+  "id": "session-1-nonce-10",
+  "source": "Session of 2026-11-27, bet 11: 02-rng/01b-bet-11.png, bet record 02-rng/01c-bet-11-record.png and 01d-bet-11-nonce.png.",
+  "serverSeedHash": "befc372a41ad96e2bec04f9afe6ef4766a522def68b950d964466bb90a603e5b",
+  "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+  "clientSeed": "fgchicken20261127gpj1",
+  "nonce": 10,
+  "risk": "hard",
+  "expected": {
+   "laneMultipliers": [
+    1.2,
+    1.52,
+    1.94
+   ],
+   "winPercentages": [
+    80,
+    63.1578,
+    49.4845
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.94,
+   "payout": 0.194,
+   "betId": "2b0d15e8-dde3-4105-a418-9735082d6bf3"
+  }
+ },
+ {
+  "id": "session-1-nonce-11",
+  "source": "Session of 2026-11-27, bet 12: 02-rng/01b-bet-12.png, bet record 02-rng/01c-bet-12-record.png and 01d-bet-12-nonce.png.",
+  "serverSeedHash": "befc372a41ad96e2bec04f9afe6ef4766a522def68b950d964466bb90a603e5b",
+  "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+  "clientSeed": "fgchicken20261127gpj1",
+  "nonce": 11,
+  "risk": "expert",
+  "expected": {
+   "laneMultipliers": [
+    1.6
+   ],
+   "winPercentages": [
+    60
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.6,
+   "payout": 0.16,
+   "betId": "72f04e29-94f8-45e6-bafd-875d65b3722f"
+  }
+ },
+ {
+  "id": "session-1-nonce-12",
+  "source": "Session of 2026-11-27, bet 13: 02-rng/01b-bet-13.png, bet record 02-rng/01c-bet-13-record.png and 01d-bet-13-nonce.png.",
+  "serverSeedHash": "befc372a41ad96e2bec04f9afe6ef4766a522def68b950d964466bb90a603e5b",
+  "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+  "clientSeed": "fgchicken20261127gpj1",
+  "nonce": 12,
+  "risk": "easy",
+  "expected": {
+   "laneMultipliers": [
+    1,
+    1.04
+   ],
+   "winPercentages": [
+    96,
+    92.3076
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.04,
+   "payout": 0.104,
+   "betId": "8a4e9463-3b75-4ea6-9f45-2ac8d32e14cf"
+  }
+ },
+ {
+  "id": "session-1-nonce-13",
+  "source": "Session of 2026-11-27, bet 14: 02-rng/01b-bet-14.png, bet record 02-rng/01c-bet-14-record.png and 01d-bet-14-nonce.png.",
+  "serverSeedHash": "befc372a41ad96e2bec04f9afe6ef4766a522def68b950d964466bb90a603e5b",
+  "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+  "clientSeed": "fgchicken20261127gpj1",
+  "nonce": 13,
+  "risk": "medium",
+  "expected": {
+   "laneMultipliers": [
+    1.09,
+    1.25
+   ],
+   "winPercentages": [
+    88.0733,
+    76.8
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.25,
+   "payout": 0.125,
+   "betId": "95a0353f-73ac-4a75-a201-0ed849fa8e63"
+  }
+ },
+ {
+  "id": "session-1-nonce-14",
+  "source": "Session of 2026-11-27, bet 15: 02-rng/01b-bet-15.png, bet record 02-rng/01c-bet-15-record.png and 01d-bet-15-nonce.png.",
+  "serverSeedHash": "befc372a41ad96e2bec04f9afe6ef4766a522def68b950d964466bb90a603e5b",
+  "serverSeed": "57d2a42f358a11a87f2a58d065ff151151fb69d9f752559d336bfc4bbe11a91c",
+  "clientSeed": "fgchicken20261127gpj1",
+  "nonce": 14,
+  "risk": "easy",
+  "expected": {
+   "laneMultipliers": [
+    1,
+    1.04,
+    1.09,
+    1.14,
+    1.2,
+    1.26
+   ],
+   "winPercentages": [
+    96,
+    92.3076,
+    88.0733,
+    84.2105,
+    80,
+    76.1904
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.26,
+   "payout": 0.126,
+   "betId": "04b190fe-3153-4fd5-a3b2-2e798b9908de"
+  }
+ }
+]

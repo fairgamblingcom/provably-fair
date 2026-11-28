@@ -1,0 +1,362 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123, nonce 1, high risk and 16 rows: 02-rng/02a-calculation-page-123.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "settings": {
+      "risk": "high",
+      "rows": 16
+    },
+    "expected": {
+      "path": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "multiplier": 0.2
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-21. Bet record with the result, the settings, the seeds and the nonce: 02-rng/01b-bet-01.png and 01c-bet-01-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 15 from the top). Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+    "serverSeedHash": "d50a082c1ff9e3439285931ff5ecfd5a919e9ead8a6c0406bc9bbfc485161341",
+    "serverSeed": "cbe841c57abf76ed1aca02041ca61a0bb8fa94eebba499c97f13366775e5d0cd",
+    "clientSeed": "fgplinko202611213uhx",
+    "nonce": 1,
+    "settings": {
+      "risk": "low",
+      "rows": 8
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "path": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "multiplier": 1.1,
+      "payout": 0.011
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-21. Bet record with the result, the settings, the seeds and the nonce: 02-rng/01b-bet-02.png and 01c-bet-02-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 14 from the top).",
+    "serverSeedHash": "d50a082c1ff9e3439285931ff5ecfd5a919e9ead8a6c0406bc9bbfc485161341",
+    "serverSeed": "cbe841c57abf76ed1aca02041ca61a0bb8fa94eebba499c97f13366775e5d0cd",
+    "clientSeed": "fgplinko202611213uhx",
+    "nonce": 2,
+    "settings": {
+      "risk": "low",
+      "rows": 8
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.5,
+      "payout": 0.005
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-21. Bet record with the result, the settings, the seeds and the nonce: 02-rng/01b-bet-03.png and 01c-bet-03-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 13 from the top).",
+    "serverSeedHash": "d50a082c1ff9e3439285931ff5ecfd5a919e9ead8a6c0406bc9bbfc485161341",
+    "serverSeed": "cbe841c57abf76ed1aca02041ca61a0bb8fa94eebba499c97f13366775e5d0cd",
+    "clientSeed": "fgplinko202611213uhx",
+    "nonce": 3,
+    "settings": {
+      "risk": "low",
+      "rows": 8
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 1.1,
+      "payout": 0.011
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-21. Bet record with the result, the settings, the seeds and the nonce: 02-rng/01b-bet-04.png and 01c-bet-04-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 12 from the top).",
+    "serverSeedHash": "d50a082c1ff9e3439285931ff5ecfd5a919e9ead8a6c0406bc9bbfc485161341",
+    "serverSeed": "cbe841c57abf76ed1aca02041ca61a0bb8fa94eebba499c97f13366775e5d0cd",
+    "clientSeed": "fgplinko202611213uhx",
+    "nonce": 4,
+    "settings": {
+      "risk": "medium",
+      "rows": 9
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.9,
+      "payout": 0.009
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-21. Bet record with the result, the settings, the seeds and the nonce: 02-rng/01b-bet-05.png and 01c-bet-05-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 11 from the top).",
+    "serverSeedHash": "d50a082c1ff9e3439285931ff5ecfd5a919e9ead8a6c0406bc9bbfc485161341",
+    "serverSeed": "cbe841c57abf76ed1aca02041ca61a0bb8fa94eebba499c97f13366775e5d0cd",
+    "clientSeed": "fgplinko202611213uhx",
+    "nonce": 5,
+    "settings": {
+      "risk": "medium",
+      "rows": 9
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.9,
+      "payout": 0.009
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-21. Bet record with the result, the settings, the seeds and the nonce: 02-rng/01b-bet-06.png and 01c-bet-06-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 10 from the top).",
+    "serverSeedHash": "d50a082c1ff9e3439285931ff5ecfd5a919e9ead8a6c0406bc9bbfc485161341",
+    "serverSeed": "cbe841c57abf76ed1aca02041ca61a0bb8fa94eebba499c97f13366775e5d0cd",
+    "clientSeed": "fgplinko202611213uhx",
+    "nonce": 6,
+    "settings": {
+      "risk": "medium",
+      "rows": 9
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.5,
+      "payout": 0.005
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-21. Bet record with the result, the settings, the seeds and the nonce: 02-rng/01b-bet-07.png and 01c-bet-07-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 9 from the top).",
+    "serverSeedHash": "d50a082c1ff9e3439285931ff5ecfd5a919e9ead8a6c0406bc9bbfc485161341",
+    "serverSeed": "cbe841c57abf76ed1aca02041ca61a0bb8fa94eebba499c97f13366775e5d0cd",
+    "clientSeed": "fgplinko202611213uhx",
+    "nonce": 7,
+    "settings": {
+      "risk": "high",
+      "rows": 11
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 1.4,
+      "payout": 0.014
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-21. Bet record with the result, the settings, the seeds and the nonce: 02-rng/01b-bet-08.png and 01c-bet-08-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 8 from the top).",
+    "serverSeedHash": "d50a082c1ff9e3439285931ff5ecfd5a919e9ead8a6c0406bc9bbfc485161341",
+    "serverSeed": "cbe841c57abf76ed1aca02041ca61a0bb8fa94eebba499c97f13366775e5d0cd",
+    "clientSeed": "fgplinko202611213uhx",
+    "nonce": 8,
+    "settings": {
+      "risk": "high",
+      "rows": 11
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.4,
+      "payout": 0.004
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-21. Bet record with the result, the settings, the seeds and the nonce: 02-rng/01b-bet-09.png and 01c-bet-09-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 7 from the top).",
+    "serverSeedHash": "d50a082c1ff9e3439285931ff5ecfd5a919e9ead8a6c0406bc9bbfc485161341",
+    "serverSeed": "cbe841c57abf76ed1aca02041ca61a0bb8fa94eebba499c97f13366775e5d0cd",
+    "clientSeed": "fgplinko202611213uhx",
+    "nonce": 9,
+    "settings": {
+      "risk": "high",
+      "rows": 11
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 1.4,
+      "payout": 0.014
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-21. Bet record with the result, the settings, the seeds and the nonce: 02-rng/01b-bet-10.png and 01c-bet-10-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 6 from the top).",
+    "serverSeedHash": "d50a082c1ff9e3439285931ff5ecfd5a919e9ead8a6c0406bc9bbfc485161341",
+    "serverSeed": "cbe841c57abf76ed1aca02041ca61a0bb8fa94eebba499c97f13366775e5d0cd",
+    "clientSeed": "fgplinko202611213uhx",
+    "nonce": 10,
+    "settings": {
+      "risk": "expert",
+      "rows": 16
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.1,
+      "payout": 0.001
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-21. Bet record with the result, the settings, the seeds and the nonce: 02-rng/01b-bet-11.png and 01c-bet-11-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 5 from the top).",
+    "serverSeedHash": "d50a082c1ff9e3439285931ff5ecfd5a919e9ead8a6c0406bc9bbfc485161341",
+    "serverSeed": "cbe841c57abf76ed1aca02041ca61a0bb8fa94eebba499c97f13366775e5d0cd",
+    "clientSeed": "fgplinko202611213uhx",
+    "nonce": 11,
+    "settings": {
+      "risk": "expert",
+      "rows": 16
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.1,
+      "payout": 0.001
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-21. Bet record with the result, the settings, the seeds and the nonce: 02-rng/01b-bet-12.png and 01c-bet-12-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 4 from the top).",
+    "serverSeedHash": "d50a082c1ff9e3439285931ff5ecfd5a919e9ead8a6c0406bc9bbfc485161341",
+    "serverSeed": "cbe841c57abf76ed1aca02041ca61a0bb8fa94eebba499c97f13366775e5d0cd",
+    "clientSeed": "fgplinko202611213uhx",
+    "nonce": 12,
+    "settings": {
+      "risk": "expert",
+      "rows": 16
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.1,
+      "payout": 0.001
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-21. Bet record with the result, the settings, the seeds and the nonce: 02-rng/01b-bet-13.png and 01c-bet-13-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 3 from the top).",
+    "serverSeedHash": "d50a082c1ff9e3439285931ff5ecfd5a919e9ead8a6c0406bc9bbfc485161341",
+    "serverSeed": "cbe841c57abf76ed1aca02041ca61a0bb8fa94eebba499c97f13366775e5d0cd",
+    "clientSeed": "fgplinko202611213uhx",
+    "nonce": 13,
+    "settings": {
+      "risk": "high",
+      "rows": 16
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 4.0,
+      "payout": 0.04
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-21. Bet record with the result, the settings, the seeds and the nonce: 02-rng/01b-bet-14.png and 01c-bet-14-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 2 from the top).",
+    "serverSeedHash": "d50a082c1ff9e3439285931ff5ecfd5a919e9ead8a6c0406bc9bbfc485161341",
+    "serverSeed": "cbe841c57abf76ed1aca02041ca61a0bb8fa94eebba499c97f13366775e5d0cd",
+    "clientSeed": "fgplinko202611213uhx",
+    "nonce": 14,
+    "settings": {
+      "risk": "high",
+      "rows": 16
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "multiplier": 0.2,
+      "payout": 0.002
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-21. Bet record with the result, the settings, the seeds and the nonce: 02-rng/01b-bet-15.png and 01c-bet-15-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 1 from the top). Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "d50a082c1ff9e3439285931ff5ecfd5a919e9ead8a6c0406bc9bbfc485161341",
+    "serverSeed": "cbe841c57abf76ed1aca02041ca61a0bb8fa94eebba499c97f13366775e5d0cd",
+    "clientSeed": "fgplinko202611213uhx",
+    "nonce": 15,
+    "settings": {
+      "risk": "high",
+      "rows": 16
+    },
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "path": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "multiplier": 2.0,
+      "payout": 0.02
+    }
+  }
+]

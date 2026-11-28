@@ -1,0 +1,924 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:29:54.757Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:34:09.533Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:34:14.134Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:39:08.247Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:34:01.860Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 10 down to 1 of the session, the newest at the top. The rows below bet 1 are bets of an earlier session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:34:03.633Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:31:05.922Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:31:12.122Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:31:18.009Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:31:33.373Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:31:40.929Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:31:46.833Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:31:55.462Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:32:01.326Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:32:08.842Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:32:18.998Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:32:25.781Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:32:32.531Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:32:42.727Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:32:49.596Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:32:56.365Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-16.png",
+      "shows": "Bet 16 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:33:13.370Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-17.png",
+      "shows": "Bet 17 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:33:21.762Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-18.png",
+      "shows": "Bet 18 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:33:32.007Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-19.png",
+      "shows": "Bet 19 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:33:40.343Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-20.png",
+      "shows": "Bet 20 after the round: the three drills with their multipliers, the selected drill, the target and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:33:48.763Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:38:52.983Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:38:42.057Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:38:31.109Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:38:20.217Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:38:09.327Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:37:58.421Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:37:47.534Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:37:36.610Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:37:25.609Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:36:50.685Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:36:39.748Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:36:28.834Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:36:17.927Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:36:07.058Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:35:56.153Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-16-record.png",
+      "shows": "Bet record of the bet with nonce 16: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:35:45.267Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-17-record.png",
+      "shows": "Bet record of the bet with nonce 17: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:35:34.391Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-18-record.png",
+      "shows": "Bet record of the bet with nonce 18: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:35:23.473Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-19-record.png",
+      "shows": "Bet record of the bet with nonce 19: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:35:12.527Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-20-record.png",
+      "shows": "Bet record of the bet with nonce 20: the multipliers of the three drills, the selected drill, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:35:01.616Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 1. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:38:57.979Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 2. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:38:47.063Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 3. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:38:36.114Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 4. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:38:25.188Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 5. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:38:14.294Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 6. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:38:03.401Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 7. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:37:52.483Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 8. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:37:41.614Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 9. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:37:30.599Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 10. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:36:55.666Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 11. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:36:44.729Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 12. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:36:33.850Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 13. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:36:22.898Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 14. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:36:12.015Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 15. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:36:01.158Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-16-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 16. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:35:50.245Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-17-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 17. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:35:39.340Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-18-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 18. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:35:28.461Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-19-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 19. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:35:17.524Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-20-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 20. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:35:06.588Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:40:07.104Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 1: the three multipliers 1.83×, 23.73× and 5.26×",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:40:23.800Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:40:08.631Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:40:15.468Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:40:16.993Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:40:30.692Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06a-precision-test-result.png",
+      "shows": "The precision test input above 100,000× on Stake's calculation page, top of the page: the first drill reaches 109,482×",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:40:32.226Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06b-precision-test-normal-range.png",
+      "shows": "A second precision test input in the normal range on Stake's calculation page: the first drill reaches 4.95×, with three bytes it would be 4.94×",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:40:39.542Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:41:15.629Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:30:24.549Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "03-game-logic/02a-below-minimum-rejected.png",
+      "shows": "A target multiplier of 1.00 with a bet amount of 0.1: the game answers that the minimum is 1.01",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:30:27.001Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:30:19.621Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "file": "03-game-logic/03a-above-maximum-rejected.png",
+      "shows": "A target multiplier of 3,000,000 with a bet amount of 0.1: the game answers that the maximum is 2000000",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:30:22.079Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:30:29.529Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:37:11.438Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:37:17.907Z",
+      "pageTitle": "Drill Casino Game by Stake Originals - Play Drill on Stake"
+    }
+  ]
+}

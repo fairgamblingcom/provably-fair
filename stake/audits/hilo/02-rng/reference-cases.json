@@ -1,0 +1,511 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123 and nonce 1: 02-rng/02a-calculation-page-123.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "cards": [
+        "♦8",
+        "♥A",
+        "♠Q",
+        "♠J",
+        "♠K",
+        "♣7"
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Stake's calculation page: 02-rng/06-precision-test.png, 06a-precision-test-result.png and 06b-precision-test-bytes.png. All four bytes make the first card the ♦5. The first three alone would make it the ♣4.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "hilotest",
+    "nonce": 224184,
+    "expected": {
+      "cards": [
+        "♦5",
+        "♠6",
+        "♦5",
+        "♣K",
+        "♠3",
+        "♠4"
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-21. The cards of the game and the balance after it: 02-rng/01b-bet-01.png. The total multiplier, the total profit and the next options after the step that did not end the game: 02-rng/01e-bet-01-step-1.png. Bet record with the start card, every card and every guess: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png. Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+    "serverSeedHash": "46886d553d9787e0f7ff59400cf8e8536c213b237b0ca4eff02fc4b347b15324",
+    "serverSeed": "382d7179b607570dec6f0c7316cb8236532b9e058b130b609c93b32976816948",
+    "clientSeed": "fghilo20261121jprc",
+    "nonce": 1,
+    "bet": {
+      "startCard": "♦Q",
+      "actions": [
+        "lower"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        "♥8"
+      ],
+      "cashedOut": true,
+      "profitsShown": [
+        0.000725
+      ],
+      "payout": 0.010725,
+      "balanceChange": 0.000725
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-21. The cards of the game and the balance after it: 02-rng/01b-bet-02.png. The total multiplier, the total profit and the next options after the step that did not end the game: 02-rng/01e-bet-02-step-1.png. Bet record with the start card, every card and every guess: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "46886d553d9787e0f7ff59400cf8e8536c213b237b0ca4eff02fc4b347b15324",
+    "serverSeed": "382d7179b607570dec6f0c7316cb8236532b9e058b130b609c93b32976816948",
+    "clientSeed": "fghilo20261121jprc",
+    "nonce": 2,
+    "bet": {
+      "startCard": "♥8",
+      "actions": [
+        "lower"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        "♦8"
+      ],
+      "cashedOut": true,
+      "profitsShown": [
+        0.0060875
+      ],
+      "payout": 0.0160875,
+      "balanceChange": 0.0060875
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-21. The cards of the game and the balance after it: 02-rng/01b-bet-03.png. The total multiplier, the total profit and the next options after every step that did not end the game: 02-rng/01e-bet-03-step-1.png to 01e-bet-03-step-2.png. Bet record with the start card, every card and every guess: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "46886d553d9787e0f7ff59400cf8e8536c213b237b0ca4eff02fc4b347b15324",
+    "serverSeed": "382d7179b607570dec6f0c7316cb8236532b9e058b130b609c93b32976816948",
+    "clientSeed": "fghilo20261121jprc",
+    "nonce": 3,
+    "bet": {
+      "startCard": "♦8",
+      "actions": [
+        "lower",
+        "lower"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        "♥8",
+        "♦A"
+      ],
+      "cashedOut": true,
+      "profitsShown": [
+        0.0060875,
+        0.01614219
+      ],
+      "payout": 0.02614219,
+      "balanceChange": 0.01614218
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-21. The cards of the game and the balance after it: 02-rng/01b-bet-04.png. The total multiplier, the total profit and the next options after every step that did not end the game: 02-rng/01e-bet-04-step-1.png to 01e-bet-04-step-2.png. Bet record with the start card, every card and every guess: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "46886d553d9787e0f7ff59400cf8e8536c213b237b0ca4eff02fc4b347b15324",
+    "serverSeed": "382d7179b607570dec6f0c7316cb8236532b9e058b130b609c93b32976816948",
+    "clientSeed": "fghilo20261121jprc",
+    "nonce": 4,
+    "bet": {
+      "startCard": "♦A",
+      "actions": [
+        "higher",
+        "higher",
+        "lower"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        "♥7",
+        "♣10",
+        "♣Q"
+      ],
+      "cashedOut": false,
+      "profitsShown": [
+        0.000725,
+        0.00991786
+      ],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-21. The cards of the game and the balance after it: 02-rng/01b-bet-05.png. The total multiplier, the total profit and the next options after the step that did not end the game: 02-rng/01e-bet-05-step-1.png. Bet record with the start card, every card and every guess: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "46886d553d9787e0f7ff59400cf8e8536c213b237b0ca4eff02fc4b347b15324",
+    "serverSeed": "382d7179b607570dec6f0c7316cb8236532b9e058b130b609c93b32976816948",
+    "clientSeed": "fghilo20261121jprc",
+    "nonce": 5,
+    "bet": {
+      "startCard": "♣Q",
+      "actions": [
+        "higher"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        "♣Q"
+      ],
+      "cashedOut": true,
+      "profitsShown": [
+        0.05435
+      ],
+      "payout": 0.06435,
+      "balanceChange": 0.05435
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-21. The cards of the game and the balance after it: 02-rng/01b-bet-06.png. The total multiplier, the total profit and the next options after every step that did not end the game: 02-rng/01e-bet-06-step-1.png to 01e-bet-06-step-3.png. Bet record with the start card, every card and every guess: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "46886d553d9787e0f7ff59400cf8e8536c213b237b0ca4eff02fc4b347b15324",
+    "serverSeed": "382d7179b607570dec6f0c7316cb8236532b9e058b130b609c93b32976816948",
+    "clientSeed": "fghilo20261121jprc",
+    "nonce": 6,
+    "bet": {
+      "startCard": "♣Q",
+      "actions": [
+        "lower",
+        "skip",
+        "lower"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        "♠A",
+        "♥K",
+        "♣5"
+      ],
+      "cashedOut": true,
+      "profitsShown": [
+        0.000725,
+        0.000725,
+        0.00161875
+      ],
+      "payout": 0.01161875,
+      "balanceChange": 0.00161875
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-21. The cards of the game and the balance after it: 02-rng/01b-bet-07.png. The total multiplier, the total profit and the next options after the step that did not end the game: 02-rng/01e-bet-07-step-1.png. Bet record with the start card, every card and every guess: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "46886d553d9787e0f7ff59400cf8e8536c213b237b0ca4eff02fc4b347b15324",
+    "serverSeed": "382d7179b607570dec6f0c7316cb8236532b9e058b130b609c93b32976816948",
+    "clientSeed": "fghilo20261121jprc",
+    "nonce": 7,
+    "bet": {
+      "startCard": "♣5",
+      "actions": [
+        "lower"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        "♦2"
+      ],
+      "cashedOut": true,
+      "profitsShown": [
+        0.01574
+      ],
+      "payout": 0.02574,
+      "balanceChange": 0.01574
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-21. The cards of the game and the balance after it: 02-rng/01b-bet-08.png. The total multiplier, the total profit and the next options after every step that did not end the game: 02-rng/01e-bet-08-step-1.png to 01e-bet-08-step-4.png. Bet record with the start card, every card and every guess: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "46886d553d9787e0f7ff59400cf8e8536c213b237b0ca4eff02fc4b347b15324",
+    "serverSeed": "382d7179b607570dec6f0c7316cb8236532b9e058b130b609c93b32976816948",
+    "clientSeed": "fghilo20261121jprc",
+    "nonce": 8,
+    "bet": {
+      "startCard": "♦2",
+      "actions": [
+        "higher",
+        "higher",
+        "higher",
+        "higher"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        "♦2",
+        "♠6",
+        "♣7",
+        "♥7"
+      ],
+      "cashedOut": true,
+      "profitsShown": [
+        0.000725,
+        0.00161875,
+        0.00888047,
+        0.02506373
+      ],
+      "payout": 0.03506373,
+      "balanceChange": 0.02506373
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-21. The cards of the game and the balance after it: 02-rng/01b-bet-09.png. The total multiplier, the total profit and the next options after every step that did not end the game: 02-rng/01e-bet-09-step-1.png to 01e-bet-09-step-2.png. Bet record with the start card, every card and every guess: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "46886d553d9787e0f7ff59400cf8e8536c213b237b0ca4eff02fc4b347b15324",
+    "serverSeed": "382d7179b607570dec6f0c7316cb8236532b9e058b130b609c93b32976816948",
+    "clientSeed": "fghilo20261121jprc",
+    "nonce": 9,
+    "bet": {
+      "startCard": "♥7",
+      "actions": [
+        "skip",
+        "higher"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        "♣2",
+        "♦7"
+      ],
+      "cashedOut": true,
+      "profitsShown": [
+        -0.0001,
+        0.000725
+      ],
+      "payout": 0.010725,
+      "balanceChange": 0.000725
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-21. The cards of the game and the balance after it: 02-rng/01b-bet-10.png. Bet record with the start card, every card and every guess: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "46886d553d9787e0f7ff59400cf8e8536c213b237b0ca4eff02fc4b347b15324",
+    "serverSeed": "382d7179b607570dec6f0c7316cb8236532b9e058b130b609c93b32976816948",
+    "clientSeed": "fghilo20261121jprc",
+    "nonce": 10,
+    "bet": {
+      "startCard": "♦7",
+      "actions": [
+        "lower"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        "♣8"
+      ],
+      "cashedOut": false,
+      "profitsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-21. The cards of the game and the balance after it: 02-rng/01b-bet-11.png. The total multiplier, the total profit and the next options after the step that did not end the game: 02-rng/01e-bet-11-step-1.png. Bet record with the start card, every card and every guess: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "46886d553d9787e0f7ff59400cf8e8536c213b237b0ca4eff02fc4b347b15324",
+    "serverSeed": "382d7179b607570dec6f0c7316cb8236532b9e058b130b609c93b32976816948",
+    "clientSeed": "fghilo20261121jprc",
+    "nonce": 11,
+    "bet": {
+      "startCard": "♣8",
+      "actions": [
+        "lower"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        "♠5"
+      ],
+      "cashedOut": true,
+      "profitsShown": [
+        0.0060875
+      ],
+      "payout": 0.0160875,
+      "balanceChange": 0.0060875
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-21. The cards of the game and the balance after it: 02-rng/01b-bet-12.png. The total multiplier, the total profit and the next options after every step that did not end the game: 02-rng/01e-bet-12-step-1.png to 01e-bet-12-step-2.png. Bet record with the start card, every card and every guess: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "46886d553d9787e0f7ff59400cf8e8536c213b237b0ca4eff02fc4b347b15324",
+    "serverSeed": "382d7179b607570dec6f0c7316cb8236532b9e058b130b609c93b32976816948",
+    "clientSeed": "fghilo20261121jprc",
+    "nonce": 12,
+    "bet": {
+      "startCard": "♠5",
+      "actions": [
+        "higher",
+        "lower"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        "♠Q",
+        "♦3"
+      ],
+      "cashedOut": true,
+      "profitsShown": [
+        0.0043,
+        0.00549167
+      ],
+      "payout": 0.01549167,
+      "balanceChange": 0.00549167
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-21. The cards of the game and the balance after it: 02-rng/01b-bet-13.png. The total multiplier, the total profit and the next options after the step that did not end the game: 02-rng/01e-bet-13-step-1.png. Bet record with the start card, every card and every guess: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "46886d553d9787e0f7ff59400cf8e8536c213b237b0ca4eff02fc4b347b15324",
+    "serverSeed": "382d7179b607570dec6f0c7316cb8236532b9e058b130b609c93b32976816948",
+    "clientSeed": "fghilo20261121jprc",
+    "nonce": 13,
+    "bet": {
+      "startCard": "♦3",
+      "actions": [
+        "lower"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        "♠A"
+      ],
+      "cashedOut": true,
+      "profitsShown": [
+        0.0329
+      ],
+      "payout": 0.0429,
+      "balanceChange": 0.0329
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-21. The cards of the game and the balance after it: 02-rng/01b-bet-14.png. The total multiplier, the total profit and the next options after the step that did not end the game: 02-rng/01e-bet-14-step-1.png. Bet record with the start card, every card and every guess: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "46886d553d9787e0f7ff59400cf8e8536c213b237b0ca4eff02fc4b347b15324",
+    "serverSeed": "382d7179b607570dec6f0c7316cb8236532b9e058b130b609c93b32976816948",
+    "clientSeed": "fghilo20261121jprc",
+    "nonce": 14,
+    "bet": {
+      "startCard": "♠A",
+      "actions": [
+        "higher",
+        "higher"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        "♣K",
+        "♣A"
+      ],
+      "cashedOut": false,
+      "profitsShown": [
+        0.000725
+      ],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-21. The cards of the game and the balance after it: 02-rng/01b-bet-15.png. The total multiplier, the total profit and the next options after every step that did not end the game: 02-rng/01e-bet-15-step-1.png to 01e-bet-15-step-4.png. Bet record with the start card, every card and every guess: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png.",
+    "serverSeedHash": "46886d553d9787e0f7ff59400cf8e8536c213b237b0ca4eff02fc4b347b15324",
+    "serverSeed": "382d7179b607570dec6f0c7316cb8236532b9e058b130b609c93b32976816948",
+    "clientSeed": "fghilo20261121jprc",
+    "nonce": 15,
+    "bet": {
+      "startCard": "♣A",
+      "actions": [
+        "higher",
+        "higher",
+        "higher",
+        "lower",
+        "higher"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        "♠4",
+        "♥5",
+        "♠9",
+        "♥6",
+        "♣4"
+      ],
+      "cashedOut": false,
+      "profitsShown": [
+        0.000725,
+        0.0039425,
+        0.01013917,
+        0.01908991
+      ],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-16",
+    "source": "Session of 2026-11-21. The cards of the game and the balance after it: 02-rng/01b-bet-16.png. The total multiplier, the total profit and the next options after every step that did not end the game: 02-rng/01e-bet-16-step-1.png to 01e-bet-16-step-2.png. Bet record with the start card, every card and every guess: 02-rng/01c-bet-16-record.png, with the nonce and the seeds on 01d-bet-16-nonce.png. Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "46886d553d9787e0f7ff59400cf8e8536c213b237b0ca4eff02fc4b347b15324",
+    "serverSeed": "382d7179b607570dec6f0c7316cb8236532b9e058b130b609c93b32976816948",
+    "clientSeed": "fghilo20261121jprc",
+    "nonce": 16,
+    "bet": {
+      "startCard": "♣4",
+      "actions": [
+        "skip",
+        "higher"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        "♥2",
+        "♦2"
+      ],
+      "cashedOut": true,
+      "profitsShown": [
+        -0.0001,
+        0.000725
+      ],
+      "payout": 0.010725,
+      "balanceChange": 0.000725
+    }
+  }
+]

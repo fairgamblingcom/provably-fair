@@ -1,0 +1,12 @@
+[
+  {
+    "serverSeedHash": "cdc8c7c001dab2f7cfea8a0804689c2b6b6436310440d947c5ebea90a3c8e14d",
+    "serverSeed": "76eb56db47be9a65859d08c73a353c0198b62283a1ff8a6e22de15cb1365c14b",
+    "clientSeed": "fgdiamonds202611212e4y",
+    "nonces": "1 to 15",
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "ee8ee98d7cac7999378c016671d8e3d4907a0444156fd3655f76c226329f1cb6",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png"
+  }
+]

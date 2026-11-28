@@ -1,0 +1,20 @@
+{
+  "pockets": 37,
+  "inputs": 4294967296,
+  "pocketsByInputCount": {
+    "116080197": 30,
+    "116080198": 7
+  },
+  "pocketsWithOneInputMore": [
+    0,
+    5,
+    10,
+    15,
+    21,
+    26,
+    31
+  ],
+  "bets": 151,
+  "minRtp": 0.9729729713872075,
+  "maxRtp": 0.9729729797691107
+}

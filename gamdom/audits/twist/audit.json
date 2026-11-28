@@ -1,0 +1,40 @@
+{
+  "auditId": "FG-PF-2026-11-GAM-TWIST-001",
+  "casino": "gamdom",
+  "game": "twist",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-24",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 28,
+  "notApplicable": [
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Gamdom's Twist verifier shows the weights of the state and the HMAC on the same screen as the result: 02-verifier-first.png and 04-verifier-last.png."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Gamdom's Twist verifier shows the weights of the state and the HMAC on the same screen as the result: 02-verifier-first.png and 04-verifier-last.png."
+    },
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Twist has no setting that changes its payouts. The 192 rows of weights are in the sample code and in 04-rtp-payouts."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Twist has no setting that changes its payouts. The 192 rows of weights are in the sample code and in 04-rtp-payouts."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Twist has no setting that changes its payouts. The 192 rows of weights are in the sample code and in 04-rtp-payouts."
+    }
+  ],
+  "files": 43,
+  "bundleHash": "d319798c4562c49a5f20dabbec2ca6baff67eb78d6ef20d0e693cb2c70eaaa19"
+}

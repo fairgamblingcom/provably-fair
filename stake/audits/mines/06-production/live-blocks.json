@@ -1,0 +1,106 @@
+{
+  "currency": "USDT",
+  "amount": "0.001001",
+  "blocks": [
+    {
+      "block": 1,
+      "clientSeed": "fgmines20261120gy9j",
+      "serverSeedHash": "3555b276b6276eae95f527c66b80ef61f23c8ddadbeda3ba9f11d2f76a31a59f",
+      "serverSeed": "ef1c9db22354a147520050f22ae1c5c5680628d6010bfa853f2c5d95453c44f9",
+      "nextServerSeedHash": "78a10c995269403928570b1835193972ce715fee7096be8bcf53376083f673e7",
+      "activeHashAfterRotation": "78a10c995269403928570b1835193972ce715fee7096be8bcf53376083f673e7",
+      "firstNonce": 1,
+      "lastNonce": 1000
+    },
+    {
+      "block": 2,
+      "clientSeed": "fgmines20261120jdtx",
+      "serverSeedHash": "78a10c995269403928570b1835193972ce715fee7096be8bcf53376083f673e7",
+      "serverSeed": "eb568360a078f7353dfc16dd6f2ad11304e052648de5d9c3f136edb97f57a5e5",
+      "nextServerSeedHash": "ca9c52bd351b31a3992c448c67db97709123661406a2e6f1241d6dafc9b590aa",
+      "activeHashAfterRotation": "ca9c52bd351b31a3992c448c67db97709123661406a2e6f1241d6dafc9b590aa",
+      "firstNonce": 1,
+      "lastNonce": 1000
+    },
+    {
+      "block": 3,
+      "clientSeed": "fgmines2026112021vu",
+      "serverSeedHash": "ca9c52bd351b31a3992c448c67db97709123661406a2e6f1241d6dafc9b590aa",
+      "serverSeed": "7e292df26c38837b8f89405b5d8e9f7182c3ca3fdc9d769df03c96ef99560b32",
+      "nextServerSeedHash": "079b9598ad281bab9d072baa36b06b8bfb2b137378835f6f67b837d188a57e58",
+      "activeHashAfterRotation": "079b9598ad281bab9d072baa36b06b8bfb2b137378835f6f67b837d188a57e58",
+      "firstNonce": 1,
+      "lastNonce": 1000
+    },
+    {
+      "block": 4,
+      "clientSeed": "fgmines20261120aptd",
+      "serverSeedHash": "079b9598ad281bab9d072baa36b06b8bfb2b137378835f6f67b837d188a57e58",
+      "serverSeed": "70748ed28e467344fdb125cadac68158c12219d85067bc726cd593f5a928d73c",
+      "nextServerSeedHash": "aa6154c3021ae8030b0162251cb6cfcf53cc54ebfdf5d4cd5474796022acb6f3",
+      "activeHashAfterRotation": "aa6154c3021ae8030b0162251cb6cfcf53cc54ebfdf5d4cd5474796022acb6f3",
+      "firstNonce": 1,
+      "lastNonce": 1000
+    },
+    {
+      "block": 5,
+      "clientSeed": "fgmines20261120vkut",
+      "serverSeedHash": "aa6154c3021ae8030b0162251cb6cfcf53cc54ebfdf5d4cd5474796022acb6f3",
+      "serverSeed": "e74ed92291b629c02f56be475b716f56d0e348299690e96622e50c73b44b3f6b",
+      "nextServerSeedHash": "9702e0e13b4a958e04ebeefb9491c3b754e03c8dff688eacb3660df1e39ff8fa",
+      "activeHashAfterRotation": "9702e0e13b4a958e04ebeefb9491c3b754e03c8dff688eacb3660df1e39ff8fa",
+      "firstNonce": 1,
+      "lastNonce": 1000
+    },
+    {
+      "block": 6,
+      "clientSeed": "fgmines20261120uwfu",
+      "serverSeedHash": "9702e0e13b4a958e04ebeefb9491c3b754e03c8dff688eacb3660df1e39ff8fa",
+      "serverSeed": "241a549afb15868e27b158098df3e166c4e205681e3f243fd0e7c96e756b9c91",
+      "nextServerSeedHash": "1099cbbe4db5e6b15c87f64e2f96a2253ca67e61937d7c2ff09d2b94e4ffad9e",
+      "activeHashAfterRotation": "1099cbbe4db5e6b15c87f64e2f96a2253ca67e61937d7c2ff09d2b94e4ffad9e",
+      "firstNonce": 1,
+      "lastNonce": 1000
+    },
+    {
+      "block": 7,
+      "clientSeed": "fgmines20261120lsuk",
+      "serverSeedHash": "1099cbbe4db5e6b15c87f64e2f96a2253ca67e61937d7c2ff09d2b94e4ffad9e",
+      "serverSeed": "252af703d3feabeb0d46e358b925b50d1a2251c2805407905e1afa09b3205364",
+      "nextServerSeedHash": "a3c544fb386de2864ac9dac9b80b3c885055442973c96097680fe96d4aa11d80",
+      "activeHashAfterRotation": "a3c544fb386de2864ac9dac9b80b3c885055442973c96097680fe96d4aa11d80",
+      "firstNonce": 1,
+      "lastNonce": 1000
+    },
+    {
+      "block": 8,
+      "clientSeed": "fgmines20261120unyp",
+      "serverSeedHash": "a3c544fb386de2864ac9dac9b80b3c885055442973c96097680fe96d4aa11d80",
+      "serverSeed": "6b9c56251f9b4680e9efaa75647881f161ad3f7a2a60841f32c34672558ebaba",
+      "nextServerSeedHash": "71f21f44abc3ea00f906481ebe7309b934e05d0a59665cbc8db6c74099b2ff7a",
+      "activeHashAfterRotation": "71f21f44abc3ea00f906481ebe7309b934e05d0a59665cbc8db6c74099b2ff7a",
+      "firstNonce": 1,
+      "lastNonce": 1000
+    },
+    {
+      "block": 9,
+      "clientSeed": "fgmines202611208txa",
+      "serverSeedHash": "71f21f44abc3ea00f906481ebe7309b934e05d0a59665cbc8db6c74099b2ff7a",
+      "serverSeed": "8d05574d469dd91a9169efe7ac97f134046cd9931f2714bb4479172c61d1a65e",
+      "nextServerSeedHash": "59736eaaf17c566054d0af7bdbdda1b2e9471c9d98fc3156fe36f0e5221f2263",
+      "activeHashAfterRotation": "59736eaaf17c566054d0af7bdbdda1b2e9471c9d98fc3156fe36f0e5221f2263",
+      "firstNonce": 1,
+      "lastNonce": 1000
+    },
+    {
+      "block": 10,
+      "clientSeed": "fgmines20261120rb6t",
+      "serverSeedHash": "59736eaaf17c566054d0af7bdbdda1b2e9471c9d98fc3156fe36f0e5221f2263",
+      "serverSeed": "bf0ee236bb8fb9a9c9da8026668a2fa72c9378154e70a650546eb5e78f401850",
+      "nextServerSeedHash": "e4d4785f2d4a88e79230b5ba11f1e4f1ff5e324ead4cc51b3f6f1cb4000cca66",
+      "activeHashAfterRotation": "e4d4785f2d4a88e79230b5ba11f1e4f1ff5e324ead4cc51b3f6f1cb4000cca66",
+      "firstNonce": 1,
+      "lastNonce": 1000
+    }
+  ]
+}

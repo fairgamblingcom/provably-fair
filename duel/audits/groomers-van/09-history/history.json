@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-11-25",
+    "event": "Audit started",
+    "detail": "Pay table read from the game, code written from the verifier. 15 spins at 0.20 USD: all 21 grids and tumbles, the six wins and the payouts reproduce, the rakeback pool did not change, the verifier reports Matching. 1,000,000 spins simulated."
+  },
+  {
+    "date": "2026-11-27",
+    "event": "Bought bonus and the free spin rules",
+    "detail": "Session 2 on client seed fggroomersvan202611276vu7: one bonus bought for 25.00 at the lowest stake of 0.20 (nonce 0) and one further spin at 0.20 (nonce 1). The trigger spin showed 4 bonus symbols (3x) and gave 10 free spins. All 10 free spins and their 24 grids and tumbles reproduce from round index 0 to 9 of the outcome of nonce 0, every multiplier value included; the bomb multiplier is the sum of the multiplier symbols on the final grid and multiplies the cluster wins of that free spin. Payout 22.02. The free spin model in the code is corrected (round index starts at 0), and both simulations are now seeded."
+  }
+]

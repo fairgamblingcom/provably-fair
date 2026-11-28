@@ -1,0 +1,426 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123 and nonce 1: 02-rng/02a-calculation-page-123.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "pocket": 17
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Stake's calculation page: 02-rng/06-precision-test.png. All four bytes give pocket 2. The first three alone would give pocket 1.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "roulettetest",
+    "nonce": 1658607,
+    "expected": {
+      "pocket": 2
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-21. The board after the spin, with the chips and the result: 02-rng/01b-bet-01.png. Bet record: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png. Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+    "serverSeedHash": "9226ebe36cb336c851c526a6bebf392f26ebad0025170d27716e2616042ba8c6",
+    "serverSeed": "a38c15548b6961044a243feeb15baa7e513cc1f9c8fef738889223eb63df1fa9",
+    "clientSeed": "fgroulette20261121acio",
+    "nonce": 1,
+    "bet": {
+      "chips": [
+        {
+          "field": "colorRed",
+          "amount": 0.01
+        }
+      ],
+      "currency": "USDT"
+    },
+    "expected": {
+      "pocket": 15,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-21. The board after the spin, with the chips and the result: 02-rng/01b-bet-02.png. Bet record: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "9226ebe36cb336c851c526a6bebf392f26ebad0025170d27716e2616042ba8c6",
+    "serverSeed": "a38c15548b6961044a243feeb15baa7e513cc1f9c8fef738889223eb63df1fa9",
+    "clientSeed": "fgroulette20261121acio",
+    "nonce": 2,
+    "bet": {
+      "chips": [
+        {
+          "field": "colorRed",
+          "amount": 0.01
+        }
+      ],
+      "currency": "USDT"
+    },
+    "expected": {
+      "pocket": 18,
+      "payout": 0.02
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-21. The board after the spin, with the chips and the result: 02-rng/01b-bet-03.png. Bet record: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "9226ebe36cb336c851c526a6bebf392f26ebad0025170d27716e2616042ba8c6",
+    "serverSeed": "a38c15548b6961044a243feeb15baa7e513cc1f9c8fef738889223eb63df1fa9",
+    "clientSeed": "fgroulette20261121acio",
+    "nonce": 3,
+    "bet": {
+      "chips": [
+        {
+          "field": "colorRed",
+          "amount": 0.01
+        }
+      ],
+      "currency": "USDT"
+    },
+    "expected": {
+      "pocket": 30,
+      "payout": 0.02
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-21. The board after the spin, with the chips and the result: 02-rng/01b-bet-04.png. Bet record: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "9226ebe36cb336c851c526a6bebf392f26ebad0025170d27716e2616042ba8c6",
+    "serverSeed": "a38c15548b6961044a243feeb15baa7e513cc1f9c8fef738889223eb63df1fa9",
+    "clientSeed": "fgroulette20261121acio",
+    "nonce": 4,
+    "bet": {
+      "chips": [
+        {
+          "field": "parityOdd",
+          "amount": 0.01
+        }
+      ],
+      "currency": "USDT"
+    },
+    "expected": {
+      "pocket": 0,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-21. The board after the spin, with the chips and the result: 02-rng/01b-bet-05.png. Bet record: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "9226ebe36cb336c851c526a6bebf392f26ebad0025170d27716e2616042ba8c6",
+    "serverSeed": "a38c15548b6961044a243feeb15baa7e513cc1f9c8fef738889223eb63df1fa9",
+    "clientSeed": "fgroulette20261121acio",
+    "nonce": 5,
+    "bet": {
+      "chips": [
+        {
+          "field": "parityOdd",
+          "amount": 0.01
+        }
+      ],
+      "currency": "USDT"
+    },
+    "expected": {
+      "pocket": 35,
+      "payout": 0.02
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-21. The board after the spin, with the chips and the result: 02-rng/01b-bet-06.png. Bet record: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "9226ebe36cb336c851c526a6bebf392f26ebad0025170d27716e2616042ba8c6",
+    "serverSeed": "a38c15548b6961044a243feeb15baa7e513cc1f9c8fef738889223eb63df1fa9",
+    "clientSeed": "fgroulette20261121acio",
+    "nonce": 6,
+    "bet": {
+      "chips": [
+        {
+          "field": "parityOdd",
+          "amount": 0.01
+        }
+      ],
+      "currency": "USDT"
+    },
+    "expected": {
+      "pocket": 25,
+      "payout": 0.02
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-21. The board after the spin, with the chips and the result: 02-rng/01b-bet-07.png. Bet record: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "9226ebe36cb336c851c526a6bebf392f26ebad0025170d27716e2616042ba8c6",
+    "serverSeed": "a38c15548b6961044a243feeb15baa7e513cc1f9c8fef738889223eb63df1fa9",
+    "clientSeed": "fgroulette20261121acio",
+    "nonce": 7,
+    "bet": {
+      "chips": [
+        {
+          "field": "range0112",
+          "amount": 0.01
+        }
+      ],
+      "currency": "USDT"
+    },
+    "expected": {
+      "pocket": 24,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-21. The board after the spin, with the chips and the result: 02-rng/01b-bet-08.png. Bet record: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "9226ebe36cb336c851c526a6bebf392f26ebad0025170d27716e2616042ba8c6",
+    "serverSeed": "a38c15548b6961044a243feeb15baa7e513cc1f9c8fef738889223eb63df1fa9",
+    "clientSeed": "fgroulette20261121acio",
+    "nonce": 8,
+    "bet": {
+      "chips": [
+        {
+          "field": "range0112",
+          "amount": 0.01
+        }
+      ],
+      "currency": "USDT"
+    },
+    "expected": {
+      "pocket": 8,
+      "payout": 0.03
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-21. The board after the spin, with the chips and the result: 02-rng/01b-bet-09.png. Bet record: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "9226ebe36cb336c851c526a6bebf392f26ebad0025170d27716e2616042ba8c6",
+    "serverSeed": "a38c15548b6961044a243feeb15baa7e513cc1f9c8fef738889223eb63df1fa9",
+    "clientSeed": "fgroulette20261121acio",
+    "nonce": 9,
+    "bet": {
+      "chips": [
+        {
+          "field": "range0112",
+          "amount": 0.01
+        }
+      ],
+      "currency": "USDT"
+    },
+    "expected": {
+      "pocket": 26,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-21. The board after the spin, with the chips and the result: 02-rng/01b-bet-10.png. Bet record: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "9226ebe36cb336c851c526a6bebf392f26ebad0025170d27716e2616042ba8c6",
+    "serverSeed": "a38c15548b6961044a243feeb15baa7e513cc1f9c8fef738889223eb63df1fa9",
+    "clientSeed": "fgroulette20261121acio",
+    "nonce": 10,
+    "bet": {
+      "chips": [
+        {
+          "field": "row1",
+          "amount": 0.01
+        }
+      ],
+      "currency": "USDT"
+    },
+    "expected": {
+      "pocket": 24,
+      "payout": 0.03
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-21. The board after the spin, with the chips and the result: 02-rng/01b-bet-11.png. Bet record: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "9226ebe36cb336c851c526a6bebf392f26ebad0025170d27716e2616042ba8c6",
+    "serverSeed": "a38c15548b6961044a243feeb15baa7e513cc1f9c8fef738889223eb63df1fa9",
+    "clientSeed": "fgroulette20261121acio",
+    "nonce": 11,
+    "bet": {
+      "chips": [
+        {
+          "field": "row1",
+          "amount": 0.01
+        }
+      ],
+      "currency": "USDT"
+    },
+    "expected": {
+      "pocket": 17,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-21. The board after the spin, with the chips and the result: 02-rng/01b-bet-12.png. Bet record: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "9226ebe36cb336c851c526a6bebf392f26ebad0025170d27716e2616042ba8c6",
+    "serverSeed": "a38c15548b6961044a243feeb15baa7e513cc1f9c8fef738889223eb63df1fa9",
+    "clientSeed": "fgroulette20261121acio",
+    "nonce": 12,
+    "bet": {
+      "chips": [
+        {
+          "field": "row1",
+          "amount": 0.01
+        }
+      ],
+      "currency": "USDT"
+    },
+    "expected": {
+      "pocket": 26,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-21. The board after the spin, with the chips and the result: 02-rng/01b-bet-13.png. Bet record: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "9226ebe36cb336c851c526a6bebf392f26ebad0025170d27716e2616042ba8c6",
+    "serverSeed": "a38c15548b6961044a243feeb15baa7e513cc1f9c8fef738889223eb63df1fa9",
+    "clientSeed": "fgroulette20261121acio",
+    "nonce": 13,
+    "bet": {
+      "chips": [
+        {
+          "field": "number17",
+          "amount": 0.01
+        }
+      ],
+      "currency": "USDT"
+    },
+    "expected": {
+      "pocket": 9,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-21. The board after the spin, with the chips and the result: 02-rng/01b-bet-14.png. Bet record: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "9226ebe36cb336c851c526a6bebf392f26ebad0025170d27716e2616042ba8c6",
+    "serverSeed": "a38c15548b6961044a243feeb15baa7e513cc1f9c8fef738889223eb63df1fa9",
+    "clientSeed": "fgroulette20261121acio",
+    "nonce": 14,
+    "bet": {
+      "chips": [
+        {
+          "field": "number17",
+          "amount": 0.01
+        }
+      ],
+      "currency": "USDT"
+    },
+    "expected": {
+      "pocket": 36,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-21. The board after the spin, with the chips and the result: 02-rng/01b-bet-15.png. Bet record: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png.",
+    "serverSeedHash": "9226ebe36cb336c851c526a6bebf392f26ebad0025170d27716e2616042ba8c6",
+    "serverSeed": "a38c15548b6961044a243feeb15baa7e513cc1f9c8fef738889223eb63df1fa9",
+    "clientSeed": "fgroulette20261121acio",
+    "nonce": 15,
+    "bet": {
+      "chips": [
+        {
+          "field": "number17",
+          "amount": 0.01
+        }
+      ],
+      "currency": "USDT"
+    },
+    "expected": {
+      "pocket": 13,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-16",
+    "source": "Session of 2026-11-21. The board after the spin, with the chips and the result: 02-rng/01b-bet-16.png. Bet record: 02-rng/01c-bet-16-record.png, with the nonce and the seeds on 01d-bet-16-nonce.png. Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "9226ebe36cb336c851c526a6bebf392f26ebad0025170d27716e2616042ba8c6",
+    "serverSeed": "a38c15548b6961044a243feeb15baa7e513cc1f9c8fef738889223eb63df1fa9",
+    "clientSeed": "fgroulette20261121acio",
+    "nonce": 16,
+    "bet": {
+      "chips": [
+        {
+          "field": "number0",
+          "amount": 0.01
+        },
+        {
+          "field": "number1",
+          "amount": 0.01
+        },
+        {
+          "field": "number2",
+          "amount": 0.01
+        },
+        {
+          "field": "number3",
+          "amount": 0.01
+        },
+        {
+          "field": "number4",
+          "amount": 0.01
+        },
+        {
+          "field": "number5",
+          "amount": 0.01
+        },
+        {
+          "field": "number6",
+          "amount": 0.01
+        },
+        {
+          "field": "number7",
+          "amount": 0.01
+        },
+        {
+          "field": "number8",
+          "amount": 0.01
+        },
+        {
+          "field": "number9",
+          "amount": 0.01
+        },
+        {
+          "field": "number10",
+          "amount": 0.01
+        },
+        {
+          "field": "number11",
+          "amount": 0.01
+        },
+        {
+          "field": "number12",
+          "amount": 0.01
+        },
+        {
+          "field": "number13",
+          "amount": 0.01
+        },
+        {
+          "field": "number14",
+          "amount": 0.01
+        },
+        {
+          "field": "number15",
+          "amount": 0.01
+        },
+        {
+          "field": "number16",
+          "amount": 0.01
+        },
+        {
+          "field": "number17",
+          "amount": 0.01
+        }
+      ],
+      "currency": "USDT"
+    },
+    "expected": {
+      "pocket": 8,
+      "payout": 0.36
+    }
+  }
+]

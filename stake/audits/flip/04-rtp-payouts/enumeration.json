@@ -1,0 +1,10 @@
+{
+  "settings": 20,
+  "inputsPerFloat": 4294967296,
+  "inputsForTails": 2147483649,
+  "inputsForHeads": 2147483647,
+  "minMultiplier": 1.96,
+  "maxMultiplier": 1027604.48,
+  "minRtp": 0.9799999908730388,
+  "maxRtp": 0.9800000091269612
+}

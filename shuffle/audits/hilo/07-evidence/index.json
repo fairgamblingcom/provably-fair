@@ -1,0 +1,1073 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:23:23.219Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:37:59.676Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:38:05.845Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:42:23.098Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:38:14.102Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01a-bet-01-start-card.png",
+      "shows": "Before bet 1: the start card the game shows before the bet is placed, and the chances of the two guesses",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:23:24.946Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01a-bet-02-start-card.png",
+      "shows": "Before bet 2: the start card the game shows before the bet is placed, and the chances of the two guesses",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:25:14.263Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01a-bet-03-start-card.png",
+      "shows": "Before bet 3: the start card the game shows before the bet is placed, and the chances of the two guesses",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:26:09.390Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01a-bet-04-start-card.png",
+      "shows": "Before bet 4: the start card the game shows before the bet is placed, and the chances of the two guesses",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:26:46.659Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01a-bet-05-start-card.png",
+      "shows": "Before bet 5: the start card the game shows before the bet is placed, and the chances of the two guesses",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:27:42.497Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01a-bet-06-start-card.png",
+      "shows": "Before bet 6: the start card the game shows before the bet is placed, and the chances of the two guesses",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:28:38.369Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01a-bet-07-start-card.png",
+      "shows": "Before bet 7: the start card the game shows before the bet is placed, and the chances of the two guesses",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:29:52.025Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01a-bet-08-start-card.png",
+      "shows": "Before bet 8: the start card the game shows before the bet is placed, and the chances of the two guesses",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:31:06.241Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01a-bet-09-start-card.png",
+      "shows": "Before bet 9: the start card the game shows before the bet is placed, and the chances of the two guesses",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:31:55.486Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01a-bet-10-start-card.png",
+      "shows": "Before bet 10: the start card the game shows before the bet is placed, and the chances of the two guesses",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:32:32.824Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01a-bet-11-start-card.png",
+      "shows": "Before bet 11: the start card the game shows before the bet is placed, and the chances of the two guesses",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:33:10.096Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01a-bet-12-start-card.png",
+      "shows": "Before bet 12: the start card the game shows before the bet is placed, and the chances of the two guesses",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:34:23.816Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01a-bet-13-start-card.png",
+      "shows": "Before bet 13: the start card the game shows before the bet is placed, and the chances of the two guesses",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:35:19.622Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01a-bet-14-start-card.png",
+      "shows": "Before bet 14: the start card the game shows before the bet is placed, and the chances of the two guesses",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:35:56.964Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01a-bet-15-start-card.png",
+      "shows": "Before bet 15: the start card the game shows before the bet is placed, and the chances of the two guesses",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:36:52.758Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 7 down to 1 of the session, the newest at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:38:15.464Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round: the cards of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:25:07.422Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the round: the cards of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:26:08.554Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round: the cards of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:26:45.813Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the round: the cards of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:27:41.648Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round: the cards of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:28:37.478Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round: the cards of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:29:51.219Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round: the cards of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:31:05.431Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round: the cards of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:31:42.611Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round: the cards of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:32:31.959Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round: the cards of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:33:09.225Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round: the cards of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:34:22.976Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round: the cards of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:35:18.770Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round: the cards of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:35:56.080Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round: the cards of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:36:51.936Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: the cards of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:37:29.160Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the cards of the round with the multiplier after every guess, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:41:18.635Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the cards of the round with the multiplier after every guess, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:41:06.879Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the cards of the round with the multiplier after every guess, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:40:55.103Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the cards of the round with the multiplier after every guess, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:40:43.343Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the cards of the round with the multiplier after every guess, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:40:31.514Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the cards of the round with the multiplier after every guess, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:40:19.759Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the cards of the round with the multiplier after every guess, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:40:07.996Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the cards of the round with the multiplier after every guess, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:39:56.218Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the cards of the round with the multiplier after every guess, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:39:44.332Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the cards of the round with the multiplier after every guess, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:39:32.574Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the cards of the round with the multiplier after every guess, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:39:20.824Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the cards of the round with the multiplier after every guess, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:39:09.033Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the cards of the round with the multiplier after every guess, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:38:57.303Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the cards of the round with the multiplier after every guess, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:38:45.524Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the cards of the round with the multiplier after every guess, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:38:33.767Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 1 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:41:23.181Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 2 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:41:11.418Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 3 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:40:59.636Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 4 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:40:47.880Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 5 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:40:36.080Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 6 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:40:24.297Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 7 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:40:12.534Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 8 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:40:00.765Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 9 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:39:48.936Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 10 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:39:37.114Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 11 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:39:25.364Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 12 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:39:13.566Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 13 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:39:01.822Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 14 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:38:50.065Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 15 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:38:38.305Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-01-card-01.png",
+      "shows": "Bet 1 after choice 1: the new card, the amount to cash out and the chances and multipliers of the next guess",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:24:30.026Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-01-card-02.png",
+      "shows": "Bet 1 after choice 2: the new card, the amount to cash out and the chances and multipliers of the next guess",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:24:48.664Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-02-card-01.png",
+      "shows": "Bet 2 after choice 1: the new card, the amount to cash out and the chances and multipliers of the next guess",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:25:49.843Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-04-card-01.png",
+      "shows": "Bet 4 after choice 1: the new card, the amount to cash out and the chances and multipliers of the next guess",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:27:22.247Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-05-card-01.png",
+      "shows": "Bet 5 after choice 1: the new card, the amount to cash out and the chances and multipliers of the next guess",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:28:18.100Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-06-card-01.png",
+      "shows": "Bet 6 after choice 1: the new card, the amount to cash out and the chances and multipliers of the next guess",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:29:13.969Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-06-card-02.png",
+      "shows": "Bet 6 after choice 2: the new card, the amount to cash out and the chances and multipliers of the next guess",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:29:32.506Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-07-card-01.png",
+      "shows": "Bet 7 after choice 1: the new card, the amount to cash out and the chances and multipliers of the next guess",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:30:27.586Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-07-card-02.png",
+      "shows": "Bet 7 after choice 2: the new card, the amount to cash out and the chances and multipliers of the next guess",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:30:46.089Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-11-card-01.png",
+      "shows": "Bet 11 after choice 1: the new card, the amount to cash out and the chances and multipliers of the next guess",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:33:45.709Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-11-card-02.png",
+      "shows": "Bet 11 after choice 2: the new card, the amount to cash out and the chances and multipliers of the next guess",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:34:04.231Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-12-card-01.png",
+      "shows": "Bet 12 after choice 1: the new card, the amount to cash out and the chances and multipliers of the next guess",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:34:59.427Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-14-card-01.png",
+      "shows": "Bet 14 after choice 1: the new card, the amount to cash out and the chances and multipliers of the next guess",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:36:32.556Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:42:36.671Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02a-verifier-123.png",
+      "shows": "Shuffle's verifier for server seed 123, client seed 123 and nonce 1: the result",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:42:45.965Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02b-verifier-first-fields.png",
+      "shows": "Shuffle's verifier for the first bet, scrolled down: the client seed, the revealed server seed and nonce 1",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:42:39.258Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02c-verifier-123-fields.png",
+      "shows": "Shuffle's verifier for server seed 123, client seed 123 and nonce 1, scrolled down to the fields",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:42:48.544Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:42:28.952Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/04a-verifier-last-fields.png",
+      "shows": "Shuffle's verifier for the last bet, scrolled down: the client seed, the revealed server seed and the nonce",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:42:31.525Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:42:55.239Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/06a-precision-test-fields.png",
+      "shows": "Shuffle's verifier for the precision test input, scrolled down: client seed hilotest, server seed fairgambling and nonce 96708",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:42:57.810Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:39:24.703Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:43:11.939Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:45:21.641Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:45:12.022Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04c-description.png",
+      "shows": "The description under the game: released May 2023, edge 1.00 %, and the start of Shuffle's text about the game",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:45:32.105Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:42:06.028Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T10:42:13.107Z",
+      "pageTitle": "Play Hilo Casino Game Online | Shuffle - VIP Crypto Casino"
+    }
+  ]
+}

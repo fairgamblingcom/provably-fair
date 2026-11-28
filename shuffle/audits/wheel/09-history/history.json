@@ -1,0 +1,17 @@
+[
+  {
+    "date": "2026-11-20",
+    "event": "Audit started",
+    "detail": "Algorithm written and checked against the example in Shuffle's documentation and four values from Shuffle's client library, exact RTP of all 15 configurations counted over all 2^32 inputs, 10,000,000 spins simulated."
+  },
+  {
+    "date": "2026-11-22",
+    "event": "First session",
+    "detail": "15 bets on client seed fgwheel202611225qx0, nonces 1 to 15, one at each combination of risk and segments. Seed commitment, rotation and all 15 bets reproduce, and the raw HMAC value Shuffle sends with every bet is the digest of our code. The chance the game states for each of the 51 multipliers of the 15 settings matches the tables. 13 standard screenshots and 99 extras taken. Two standard screenshots do not apply, the game in a private window is still missing, and so is the screenshot of the wheel after bet 12."
+  },
+  {
+    "date": "2026-11-23",
+    "event": "Private window",
+    "detail": "The last standard screenshot taken: the game as it opens in a browser profile without login, cookies or history."
+  }
+]

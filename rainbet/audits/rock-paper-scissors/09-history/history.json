@@ -1,0 +1,7 @@
+[
+  {
+    "date": "2026-11-27",
+    "event": "Audit started and first session",
+    "detail": "Algorithm written from Rainbet's verifier code and checked against it. Multiplier ladder read from the game. 15 bets of 0.10 in manual mode on client seed fgrps2026112740p8, nonces 0 to 14, 29 rounds. Seed commitment, rotation, every house hand, multiplier and payout reproduce. Exact RTP of cashing out after 1 to 20 wins with both caps computed, 1,000,000 bets simulated."
+  }
+]

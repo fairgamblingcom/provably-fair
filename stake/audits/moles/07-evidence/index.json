@@ -1,0 +1,1166 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:00:14.149Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino 🔇"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:05:30.819Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:05:35.435Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:10:18.856Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:05:23.131Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 11 down to 1 of the session, the newest at the top. The rows below bet 1 are bets of an earlier session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:05:24.899Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:01:20.663Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:01:37.059Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:01:55.831Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:02:01.603Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:02:19.418Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:02:36.297Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:02:43.211Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:02:53.805Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:03:00.853Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:03:06.605Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:03:19.880Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:03:25.628Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:03:32.500Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:03:38.266Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:03:44.033Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-16.png",
+      "shows": "Bet 16 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:04:21.733Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-17.png",
+      "shows": "Bet 17 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:04:28.591Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-18.png",
+      "shows": "Bet 18 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:04:40.726Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-19.png",
+      "shows": "Bet 19 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:04:53.973Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-20.png",
+      "shows": "Bet 20 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:04:59.846Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-21.png",
+      "shows": "Bet 21 after the game: the board, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:05:06.752Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:10:03.665Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:09:52.424Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:09:41.357Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:09:30.331Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:09:19.399Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:09:08.462Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:08:57.397Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:08:46.296Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:08:35.348Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:08:24.453Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:07:57.754Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:07:46.892Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:07:35.831Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:07:24.864Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:07:13.864Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-16-record.png",
+      "shows": "Bet record of the bet with nonce 16: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:07:02.885Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-17-record.png",
+      "shows": "Bet record of the bet with nonce 17: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:06:51.940Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-18-record.png",
+      "shows": "Bet record of the bet with nonce 18: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:06:40.941Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-19-record.png",
+      "shows": "Bet record of the bet with nonce 19: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:06:29.959Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-20-record.png",
+      "shows": "Bet record of the bet with nonce 20: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:06:18.970Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-21-record.png",
+      "shows": "Bet record of the bet with nonce 21: the nine rounds as dot patterns under the board, each with its moles and the pick, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:06:07.988Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 1. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:10:08.650Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 2. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:09:57.444Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 3. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:09:46.385Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 4. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:09:35.333Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 5. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:09:24.369Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 6. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:09:13.392Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 7. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:09:02.389Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 8. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:08:51.356Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 9. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:08:40.281Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 10. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:08:29.378Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 11. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:08:02.717Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 12. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:07:51.813Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 13. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:07:40.919Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 14. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:07:29.830Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 15. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:07:18.841Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-16-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 16. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:07:07.854Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-17-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 17. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:06:56.872Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-18-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 18. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:06:45.916Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-19-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 19. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:06:34.933Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-20-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 20. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:06:23.956Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-21-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 21. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:06:12.949Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-02-round-1.png",
+      "shows": "Bet 2 during the game, after round 1 was won: the total multiplier, the total profit on a bet of 0.01 and the multiplier of the next round. The dot pattern under the board shows the moles of the round and the pick",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:01:27.726Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-02-round-2.png",
+      "shows": "Bet 2 during the game, after round 2 was won: the total multiplier, the total profit on a bet of 0.01 and the multiplier of the next round. The dot pattern under the board shows the moles of the round and the pick",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:01:32.310Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-05-round-1.png",
+      "shows": "Bet 5 during the game, after round 1 was won: the total multiplier, the total profit on a bet of 0.01 and the multiplier of the next round. The dot pattern under the board shows the moles of the round and the pick",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:02:08.321Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-05-round-2.png",
+      "shows": "Bet 5 during the game, after round 2 was won: the total multiplier, the total profit on a bet of 0.01 and the multiplier of the next round. The dot pattern under the board shows the moles of the round and the pick",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:02:12.848Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-06-round-1.png",
+      "shows": "Bet 6 during the game, after round 1 was won: the total multiplier, the total profit on a bet of 0.01 and the multiplier of the next round. The dot pattern under the board shows the moles of the round and the pick",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:02:24.995Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-06-round-2.png",
+      "shows": "Bet 6 during the game, after round 2 was won: the total multiplier, the total profit on a bet of 0.01 and the multiplier of the next round. The dot pattern under the board shows the moles of the round and the pick",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:02:29.669Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-08-round-1.png",
+      "shows": "Bet 8 during the game, after round 1 was won: the total multiplier, the total profit on a bet of 0.01 and the multiplier of the next round. The dot pattern under the board shows the moles of the round and the pick",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:02:48.824Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-11-round-1.png",
+      "shows": "Bet 11 during the game, after round 1 was won: the total multiplier, the total profit on a bet of 0.01 and the multiplier of the next round. The dot pattern under the board shows the moles of the round and the pick",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:03:13.297Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-16-round-1.png",
+      "shows": "Bet 16 during the game, after round 1 was won: the total multiplier, the total profit on a bet of 0.01 and the multiplier of the next round. The dot pattern under the board shows the moles of the round and the pick",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:04:06.078Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-16-round-2.png",
+      "shows": "Bet 16 during the game, after round 2 was won: the total multiplier, the total profit on a bet of 0.01 and the multiplier of the next round. The dot pattern under the board shows the moles of the round and the pick",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:04:10.625Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-16-round-3.png",
+      "shows": "Bet 16 during the game, after round 3 was won: the total multiplier, the total profit on a bet of 0.01 and the multiplier of the next round. The dot pattern under the board shows the moles of the round and the pick",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:04:15.160Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-18-round-1.png",
+      "shows": "Bet 18 during the game, after round 1 was won: the total multiplier, the total profit on a bet of 0.01 and the multiplier of the next round. The dot pattern under the board shows the moles of the round and the pick",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:04:34.147Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-19-round-1.png",
+      "shows": "Bet 19 during the game, after round 1 was won: the total multiplier, the total profit on a bet of 0.01 and the multiplier of the next round. The dot pattern under the board shows the moles of the round and the pick",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:04:47.422Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01f-bet-05-before-cashout.png",
+      "shows": "Bet 5 before the cash-out: the multiplier of the next round, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:02:15.782Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01f-bet-06-before-cashout.png",
+      "shows": "Bet 6 before the cash-out: the multiplier of the next round, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:02:32.643Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01f-bet-11-before-cashout.png",
+      "shows": "Bet 11 before the cash-out: the multiplier of the next round, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:03:16.249Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01f-bet-16-before-cashout.png",
+      "shows": "Bet 16 before the cash-out: the multiplier of the next round, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:04:18.104Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01f-bet-18-before-cashout.png",
+      "shows": "Bet 18 before the cash-out: the multiplier of the next round, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:04:37.102Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "02-rng/01f-bet-19-before-cashout.png",
+      "shows": "Bet 19 before the cash-out: the multiplier of the next round, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:04:50.365Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:13:07.417Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 1 with one mole: the hole of the mole in each of the eight rounds",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:13:24.255Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:13:09.027Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:13:15.858Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:13:17.471Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:13:31.358Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:14:31.962Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:00:19.737Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:00:22.128Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:00:24.479Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "03-game-logic/04a-moles-2.png",
+      "shows": "The game with 2 moles and a bet amount of 0.1: the multiplier of the first round",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:00:26.799Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "03-game-logic/04b-moles-4.png",
+      "shows": "The game with 4 moles and a bet amount of 0.1: the multiplier of the first round",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:00:29.186Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "03-game-logic/04c-moles-5.png",
+      "shows": "The game with 5 moles and a bet amount of 0.1: the multiplier of the first round",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:00:31.561Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "file": "03-game-logic/04d-stated-rtp.png",
+      "shows": "The Description tab under the game: Stake states an RTP of 98.00 %",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-28T00:12:23.677Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino 🔇"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:10:25.306Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:10:31.813Z",
+      "pageTitle": "Moles Casino Game by Stake Originals - Play on Stake Casino"
+    }
+  ]
+}

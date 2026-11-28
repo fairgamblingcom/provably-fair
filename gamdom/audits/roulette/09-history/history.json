@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-11-24",
+    "event": "Audit started",
+    "detail": "One bet in game 12,403,514. Its round and the eight before it reproduce the colours the game showed, and the hash leads back to the end of the chain Gamdom published for Roulette."
+  },
+  {
+    "date": "2026-11-25",
+    "event": "Second bet",
+    "detail": "Second bet in game 12,406,614. Its round reproduces (8, red), and its hash leads back to the hash of the round of bet 1 in 3,100 steps."
+  }
+]

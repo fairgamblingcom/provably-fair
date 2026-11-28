@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-RBT-PLINKO-001",
+  "casino": "rainbet",
+  "game": "plinko",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-27",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 1000000,
+  "screenshots": 89,
+  "notApplicable": [],
+  "files": 106,
+  "bundleHash": "36b5895e5063d30f17d54f8bf1626506ba2f2942d39f43ae2c45996eb3b13d92"
+}

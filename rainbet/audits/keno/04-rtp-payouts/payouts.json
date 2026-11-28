@@ -1,0 +1,17 @@
+{
+  "statedRtp": {
+    "value": 99,
+    "range": [
+      98,
+      99
+    ],
+    "byBet": {
+      "classic": 99,
+      "low": 99,
+      "medium": 99,
+      "high": 99,
+      "extreme": 98
+    },
+    "source": "The rules state an RTP of 99.00 % for Classic, Low, Medium and High and 98.00 % for Extreme (rainbet/audits/keno/03-game-logic/01a-rules.png)"
+  }
+}

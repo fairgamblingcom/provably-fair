@@ -1,0 +1,2378 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:19:59.707Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:13:15.137Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online 🔇"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:13:20.177Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online 🔇"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:49:49.311Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:13:42.067Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online 🔇"
+    },
+    {
+      "file": "02-rng/01a-history-continued-2.png",
+      "shows": "Bet history, continued: bets 113 down to 102 of the session, the newest at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:13:46.397Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online 🔇"
+    },
+    {
+      "file": "02-rng/01a-history-continued-3.png",
+      "shows": "Bet history, continued: bets 102 down to 95 of the session, the newest at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:13:48.546Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online 🔇"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 124 down to 113 of the session, the newest at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:13:44.202Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:20:24.909Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:20:54.934Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:21:16.870Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:21:38.866Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:22:00.886Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:22:22.910Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:22:44.909Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:23:06.844Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:23:28.876Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:23:50.793Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-106.png",
+      "shows": "Bet 106 after its last round: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:03:00.548Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:24:12.798Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:24:34.762Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-127.png",
+      "shows": "Bet 127 after its last round: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:10:10.898Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:24:56.832Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-134.png",
+      "shows": "Bet 134 after its last round: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:12:45.316Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:25:19.141Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:25:41.354Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-16.png",
+      "shows": "Bet 16 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:26:03.459Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-17.png",
+      "shows": "Bet 17 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:26:25.538Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-18.png",
+      "shows": "Bet 18 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:26:47.504Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-19.png",
+      "shows": "Bet 19 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:27:09.566Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-20.png",
+      "shows": "Bet 20 after the spin: the symbols on the five reels, the winning lines and the total payout if there are any, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:27:31.733Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-55.png",
+      "shows": "Bet 55 after its ten bonus spins: the symbols of the last bonus spin, the total payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:43:58.177Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:25:48.999Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:25:35.783Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:25:22.576Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:25:09.371Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:24:53.170Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:24:39.913Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:24:26.368Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:24:13.028Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:23:59.587Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:23:46.335Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-106-record.png",
+      "shows": "Bet record of the bet with nonce 106: the symbols on the reels with the winning lines, the amounts and the bet ID, round 0 of the bet and its multiplier",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:17:48.033Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:23:33.016Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:23:19.640Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-127-record.png",
+      "shows": "Bet record of the bet with nonce 127: the symbols on the reels with the winning lines, the amounts and the bet ID, round 0 of the bet and its multiplier",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:16:47.822Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:23:06.371Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-134-record.png",
+      "shows": "Bet record of the bet with nonce 134: the symbols on the reels with the winning lines, the amounts and the bet ID, round 0 of the bet and its multiplier",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:16:14.557Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:22:52.352Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:22:36.069Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-16-record.png",
+      "shows": "Bet record of the bet with nonce 16: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:22:22.588Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-17-record.png",
+      "shows": "Bet record of the bet with nonce 17: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:22:09.025Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-18-record.png",
+      "shows": "Bet record of the bet with nonce 18: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:21:55.607Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-19-record.png",
+      "shows": "Bet record of the bet with nonce 19: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:21:42.127Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-20-record.png",
+      "shows": "Bet record of the bet with nonce 20: the symbols on the reels with the winning lines, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:21:28.769Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-55-record.png",
+      "shows": "Bet record of the bet with nonce 55: the symbols on the reels with the winning lines, the amounts and the bet ID, round 0 of the bet and its multiplier",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:18:55.723Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 1. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:25:54.269Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 2. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:25:40.893Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 3. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:25:27.706Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 4. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:25:14.534Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 5. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:24:58.399Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 6. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:24:45.090Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 7. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:24:31.677Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 8. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:24:18.154Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 9. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:24:04.817Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 10. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:23:51.511Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-106-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 106. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:18:33.227Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 11. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:23:38.194Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 12. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:23:24.933Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-127-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 127. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:17:34.060Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 13. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:23:11.626Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-134-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 134. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:16:39.630Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 14. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:22:57.768Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 15. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:22:41.241Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-16-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 16. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:22:27.892Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-17-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 17. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:22:14.267Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-18-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 18. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:22:00.815Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-19-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 19. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:21:47.263Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-20-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 20. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:21:33.906Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-55-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 55. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:19:40.498Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-106-entry-1.png",
+      "shows": "Bet 106 before step 2: the reels that won the extra rounds and the button \"Enter Bonus\"",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:02:29.167Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-127-entry-1.png",
+      "shows": "Bet 127 before step 2: the reels that won the extra rounds and the button \"Enter Bonus\"",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:09:43.521Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-134-entry-1.png",
+      "shows": "Bet 134 before step 2: the reels that won the extra rounds and the button \"Enter Special\"",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:12:25.335Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-55-entry-1.png",
+      "shows": "Bet 55 before step 2: the reels that won the extra rounds and the button \"Enter Bonus\"",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T15:43:14.570Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01f-bet-106-round-01.png",
+      "shows": "Bet record of the bet with nonce 106, round 1 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:17:52.035Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-106-round-02.png",
+      "shows": "Bet record of the bet with nonce 106, round 2 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:17:56.081Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-106-round-03.png",
+      "shows": "Bet record of the bet with nonce 106, round 3 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:18:00.007Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-106-round-04.png",
+      "shows": "Bet record of the bet with nonce 106, round 4 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:18:03.976Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-106-round-05.png",
+      "shows": "Bet record of the bet with nonce 106, round 5 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:18:07.945Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-106-round-06.png",
+      "shows": "Bet record of the bet with nonce 106, round 6 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:18:12.009Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-106-round-07.png",
+      "shows": "Bet record of the bet with nonce 106, round 7 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:18:15.977Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-106-round-08.png",
+      "shows": "Bet record of the bet with nonce 106, round 8 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:18:19.901Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-106-round-09.png",
+      "shows": "Bet record of the bet with nonce 106, round 9 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:18:23.948Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-106-round-10.png",
+      "shows": "Bet record of the bet with nonce 106, round 10 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:18:28.016Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-127-round-01.png",
+      "shows": "Bet record of the bet with nonce 127, round 1 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:16:51.921Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-127-round-02.png",
+      "shows": "Bet record of the bet with nonce 127, round 2 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:16:56.029Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-127-round-03.png",
+      "shows": "Bet record of the bet with nonce 127, round 3 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:17:00.045Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-127-round-04.png",
+      "shows": "Bet record of the bet with nonce 127, round 4 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:17:04.160Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-127-round-05.png",
+      "shows": "Bet record of the bet with nonce 127, round 5 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:17:08.298Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-127-round-06.png",
+      "shows": "Bet record of the bet with nonce 127, round 6 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:17:12.399Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-127-round-07.png",
+      "shows": "Bet record of the bet with nonce 127, round 7 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:17:16.511Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-127-round-08.png",
+      "shows": "Bet record of the bet with nonce 127, round 8 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:17:20.599Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-127-round-09.png",
+      "shows": "Bet record of the bet with nonce 127, round 9 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:17:24.773Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-127-round-10.png",
+      "shows": "Bet record of the bet with nonce 127, round 10 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:17:28.871Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-134-round-01.png",
+      "shows": "Bet record of the bet with nonce 134, round 1 of 5: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:16:18.507Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-134-round-02.png",
+      "shows": "Bet record of the bet with nonce 134, round 2 of 5: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:16:22.509Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-134-round-03.png",
+      "shows": "Bet record of the bet with nonce 134, round 3 of 5: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:16:26.433Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-134-round-04.png",
+      "shows": "Bet record of the bet with nonce 134, round 4 of 5: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:16:30.337Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-134-round-05.png",
+      "shows": "Bet record of the bet with nonce 134, round 5 of 5: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:16:34.282Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-55-round-01.png",
+      "shows": "Bet record of the bet with nonce 55, round 1 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:18:59.713Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-55-round-02.png",
+      "shows": "Bet record of the bet with nonce 55, round 2 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:19:03.691Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-55-round-03.png",
+      "shows": "Bet record of the bet with nonce 55, round 3 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:19:07.599Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-55-round-04.png",
+      "shows": "Bet record of the bet with nonce 55, round 4 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:19:11.564Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-55-round-05.png",
+      "shows": "Bet record of the bet with nonce 55, round 5 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:19:15.495Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-55-round-06.png",
+      "shows": "Bet record of the bet with nonce 55, round 6 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:19:19.445Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-55-round-07.png",
+      "shows": "Bet record of the bet with nonce 55, round 7 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:19:23.383Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-55-round-08.png",
+      "shows": "Bet record of the bet with nonce 55, round 8 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:19:27.342Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-55-round-09.png",
+      "shows": "Bet record of the bet with nonce 55, round 9 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:19:31.247Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01f-bet-55-round-10.png",
+      "shows": "Bet record of the bet with nonce 55, round 10 of 10: the symbols, the winning lines and the multiplier of this round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:19:35.225Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01h-bet-list-page-01.png",
+      "shows": "The account's list of casino bets, page 1: bets 134 down to 125 of the session with amount, multiplier, payout and bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:14:14.011Z",
+      "pageTitle": "My Bets - Stake.com 🔇"
+    },
+    {
+      "file": "02-rng/01h-bet-list-page-02.png",
+      "shows": "The account's list of casino bets, page 2: bets 124 down to 115 of the session with amount, multiplier, payout and bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:14:19.275Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01h-bet-list-page-03.png",
+      "shows": "The account's list of casino bets, page 3: bets 114 down to 105 of the session with amount, multiplier, payout and bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:14:24.681Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01h-bet-list-page-04.png",
+      "shows": "The account's list of casino bets, page 4: bets 104 down to 95 of the session with amount, multiplier, payout and bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:14:29.906Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01h-bet-list-page-05.png",
+      "shows": "The account's list of casino bets, page 5: bets 94 down to 85 of the session with amount, multiplier, payout and bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:14:35.136Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01h-bet-list-page-06.png",
+      "shows": "The account's list of casino bets, page 6: bets 84 down to 75 of the session with amount, multiplier, payout and bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:14:40.374Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01h-bet-list-page-07.png",
+      "shows": "The account's list of casino bets, page 7: bets 74 down to 65 of the session with amount, multiplier, payout and bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:14:45.592Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01h-bet-list-page-08.png",
+      "shows": "The account's list of casino bets, page 8: bets 64 down to 55 of the session with amount, multiplier, payout and bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:14:50.818Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01h-bet-list-page-09.png",
+      "shows": "The account's list of casino bets, page 9: bets 54 down to 45 of the session with amount, multiplier, payout and bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:14:55.969Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01h-bet-list-page-10.png",
+      "shows": "The account's list of casino bets, page 10: bets 44 down to 35 of the session with amount, multiplier, payout and bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:15:01.120Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01h-bet-list-page-11.png",
+      "shows": "The account's list of casino bets, page 11: bets 34 down to 25 of the session with amount, multiplier, payout and bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:15:06.537Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01h-bet-list-page-12.png",
+      "shows": "The account's list of casino bets, page 12: bets 24 down to 15 of the session with amount, multiplier, payout and bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:15:11.819Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01h-bet-list-page-13.png",
+      "shows": "The account's list of casino bets, page 13: bets 14 down to 5 of the session with amount, multiplier, payout and bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:15:17.029Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01h-bet-list-page-14.png",
+      "shows": "The account's list of casino bets, page 14: bets 4 down to 1 of the session with amount, multiplier, payout and bet ID. The rows below bet 1 are bets of an earlier session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:15:22.297Z",
+      "pageTitle": "My Bets - Stake.com"
+    },
+    {
+      "file": "02-rng/01i-public-bet-round-00.png",
+      "shows": "A bet of another player from the game's list of big wins, bet ID 246,707,791,469: a regular round with three scatters, followed by 30 bonus rounds in the same bet",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:56:13.952Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01i-public-bet-round-03.png",
+      "shows": "The same bet, bonus round 3: three or more scatters in a bonus round, which add ten bonus rounds",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:56:21.415Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01i-public-bet-round-20.png",
+      "shows": "The same bet, bonus round 20: three or more scatters in a bonus round, which add ten bonus rounds",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:56:47.713Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:43:01.723Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 1, round 0: the board of five reels",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:47:40.569Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02b-calculation-page-123-values.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 1, scrolled to the 18 floats in the shape of the board",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:47:43.109Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02c-verifier-first-values.png",
+      "shows": "Calculation of the first bet, scrolled to the 18 floats in the shape of the board: three for the first reel, four for each of the three middle reels, three for the fifth",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:43:26.798Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:43:29.790Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:43:41.722Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:43:45.347Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/05a-verifier-nonce-55-round-01.png",
+      "shows": "Stake's calculation of the bet with nonce 55, round 1: the first of its ten bonus rounds",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:43:53.808Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/05b-verifier-nonce-55-round-01-values.png",
+      "shows": "Calculation of round 1 of the bet with nonce 55, scrolled to its 18 floats: a round uses the floats after those of the rounds before it",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:43:56.879Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/05c-verifier-nonce-134-round-01.png",
+      "shows": "Stake's calculation of the bet with nonce 134, round 1, a special round after 0 special rounds: the twelve positions of the three middle reels",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:46:56.809Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/05c-verifier-nonce-134-round-05.png",
+      "shows": "Stake's calculation of the bet with nonce 134, round 5, a special round after 4 special rounds: the twelve positions of the three middle reels",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:47:12.106Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/05d-verifier-nonce-134-round-01-values.png",
+      "shows": "Calculation of special round 1 of the bet with nonce 134, scrolled to its twelve floats: a special round uses twelve floats, and they follow the floats of the rounds before it",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:47:00.045Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/05d-verifier-nonce-134-round-05-values.png",
+      "shows": "Calculation of special round 5 of the bet with nonce 134, scrolled to its twelve floats: a special round uses twelve floats, and they follow the floats of the rounds before it",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:47:15.504Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:47:50.594Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06a-precision-test-result.png",
+      "shows": "The precision test input on Stake's calculation page, top of the page: the top position of the first reel shows a wild",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:47:53.817Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06b-precision-test-bytes.png",
+      "shows": "The precision test input scrolled to the conversion of the bytes: the sum of all four bytes of the first position is 0.95000003, just above the border of 0.95 between samurai and wild",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:47:56.465Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06c-precision-test-lookup.png",
+      "shows": "Stake's symbol lookup with the first float of the precision test input, 0.9500000313855708, on the first or fifth reel: the symbol is wild",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:48:04.206Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06d-precision-test-lookup-three-bytes.png",
+      "shows": "Stake's symbol lookup with the float the first three bytes alone would give, 0.949999988079071: the symbol is samurai",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:48:31.795Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:50:40.695Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "03-game-logic/01a-bet-amount.png",
+      "shows": "The game with a bet amount of 0.1: the only setting is the amount, all 40 lines are always played",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:48:45.948Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "03-game-logic/01b-description-rtp.png",
+      "shows": "The description of the game on Stake: RTP 96.70 %",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:49:30.569Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "03-game-logic/01c-description-features.png",
+      "shows": "The description of the features: ten free spins for three scatters with a cap of 180, the special game, and the stated RTP of 96.70 % with a house edge of 3.30 %",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:49:33.202Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "03-game-logic/01d-game-info-rules.png",
+      "shows": "Game Info of the game, tab Rules: 40 lines on every spin, wilds, scatters on the three middle reels, ten bonus round spins for three scatters, the cap of 180, and the special game",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:48:53.013Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "03-game-logic/01e-game-info-pay-table.png",
+      "shows": "Game Info of the game, tab Pay Table for a regular spin, first part: what five, four, three and two symbols on a line pay as a multiple of the bet",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:48:57.650Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "03-game-logic/01f-game-info-pay-table-special.png",
+      "shows": "Game Info of the game, tab Pay Table, second part: wild, scatter and samurai in a regular spin, and what the special game pays for one to twelve samurais",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:48:59.413Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "03-game-logic/01g-game-info-pay-table-bonus.png",
+      "shows": "Game Info of the game, tab Pay Table with Bonus Round ticked, first part: what five, four, three and two symbols on a line pay in a bonus round",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:49:03.763Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "03-game-logic/01h-game-info-pay-table-bonus-continued.png",
+      "shows": "Game Info of the game, tab Pay Table with Bonus Round ticked, second part: wild, scatter and samurai in a bonus round",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:49:05.589Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "03-game-logic/01i-game-info-paylines.png",
+      "shows": "Game Info of the game, tab Paylines, first part: the lines with the row they cross on every reel",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:49:10.311Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "03-game-logic/01j-game-info-paylines-continued.png",
+      "shows": "Game Info of the game, tab Paylines, second part: the remaining lines up to line 40",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:49:12.126Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "Blue Samurai has no settings besides the bet amount: all 40 lines are played on every spin. The game with a bet amount of 0.1 is on 03-game-logic/01a-bet-amount.png, the pay tables are on 03-game-logic/01e-game-info-pay-table.png and following."
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "Blue Samurai has no settings besides the bet amount: all 40 lines are played on every spin. The game with a bet amount of 0.1 is on 03-game-logic/01a-bet-amount.png, the pay tables are on 03-game-logic/01e-game-info-pay-table.png and following."
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "",
+      "na": "Blue Samurai has no settings besides the bet amount: all 40 lines are played on every spin. The game with a bet amount of 0.1 is on 03-game-logic/01a-bet-amount.png, the pay tables are on 03-game-logic/01e-game-info-pay-table.png and following."
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-01-below.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.0749999990, just below 0.075: the symbol is s1",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:29:03.582Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-01-from.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.075: the symbol is s2",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:29:10.174Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-02-below.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.1499999990, just below 0.15: the symbol is s2",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:29:16.838Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-02-from.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.15: the symbol is s3",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:29:23.746Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-03-below.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.2299999990, just below 0.23: the symbol is s3",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:29:30.627Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-03-from.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.23: the symbol is s4",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:29:37.503Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-04-below.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.3099999990, just below 0.31: the symbol is s4",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:29:44.163Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-04-from.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.31: the symbol is s5",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:29:50.754Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-05-below.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.3899999990, just below 0.39: the symbol is s5",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:29:57.548Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-05-from.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.39: the symbol is s6",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:30:04.303Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-06-above.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.4700000010, just above 0.47: the symbol is s7",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:31:34.118Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-06-below.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.4699999990, just below 0.47: the symbol is s6",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:30:11.147Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-06-from.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.47: the symbol is s6",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:30:18.024Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-07-below.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.5499999990, just below 0.55: the symbol is s7",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:30:24.994Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-07-from.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.55: the symbol is s8",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:30:31.609Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-08-below.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.6299999990, just below 0.63: the symbol is s8",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:30:38.515Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-08-from.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.63: the symbol is s9",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:30:45.361Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-09-below.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.7799999990, just below 0.78: the symbol is s9",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:30:52.154Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-09-from.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.78: the symbol is samurai",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:30:58.909Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-10-above.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.9500000010, just above 0.95: the symbol is wild",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:31:40.752Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-10-below.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.9499999990, just below 0.95: the symbol is samurai",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:31:05.683Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04c-lookup-outer-10-from.png",
+      "shows": "Stake's symbol lookup for the first or fifth reel with the value 0.95: the symbol is samurai",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:31:12.496Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-01-below.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.0899999990, just below 0.09: the symbol is s1",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:31:55.980Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-01-from.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.09: the symbol is s2",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:32:02.362Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-02-below.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.1799999990, just below 0.18: the symbol is s2",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:32:09.127Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-02-from.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.18: the symbol is s3",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:32:15.824Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-03-below.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.2499999990, just below 0.25: the symbol is s3",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:32:22.472Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-03-from.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.25: the symbol is s4",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:32:29.238Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-04-below.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.3099999990, just below 0.31: the symbol is s4",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:32:35.920Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-04-from.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.31: the symbol is s5",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:32:42.502Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-05-below.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.3999999990, just below 0.4: the symbol is s5",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:32:49.290Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-05-from.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.4: the symbol is s6",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:32:55.938Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-06-above.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.4800000010, just above 0.48: the symbol is s7",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:34:23.353Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-06-below.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.4799999990, just below 0.48: the symbol is s6",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:33:02.647Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-06-from.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.48: the symbol is s6",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:33:09.357Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-07-below.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.5599999990, just below 0.56: the symbol is s7",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:33:16.073Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-07-from.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.56: the symbol is s8",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:33:22.683Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-08-below.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.6249999990, just below 0.625: the symbol is s8",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:33:29.559Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-08-from.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.625: the symbol is s9",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:33:36.135Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-09-below.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.7749999990, just below 0.775: the symbol is s9",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:33:42.851Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-09-from.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.775: the symbol is samurai",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:33:49.456Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-10-below.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.8949999990, just below 0.895: the symbol is samurai",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:33:56.121Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-10-from.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.895: the symbol is scatter",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:34:02.667Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-11-below.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.9349999990, just below 0.935: the symbol is scatter",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:34:09.492Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-lookup-inner-11-from.png",
+      "shows": "Stake's symbol lookup for the second, third or fourth reel with the value 0.935: the symbol is wild",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:34:16.411Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:49:56.664Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T16:50:03.778Z",
+      "pageTitle": "Blue Samurai Slot Game - Play Stake Original Games Online"
+    }
+  ]
+}

@@ -1,0 +1,972 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:18:15.807Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:23:00.189Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:23:04.804Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:27:28.350Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:22:52.450Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 11 down to 1 of the session, the newest at the top. The rows below bet 1 are bets of an earlier session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:22:54.210Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:19:03.707Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:19:13.819Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:19:23.910Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:19:34.061Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:19:44.182Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:19:54.336Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:20:04.425Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:20:14.587Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:20:25.423Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:20:36.290Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:20:47.139Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:20:58.660Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:21:09.464Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:21:20.276Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:21:30.453Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-16.png",
+      "shows": "Bet 16 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:21:49.156Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-17.png",
+      "shows": "Bet 17 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:21:59.265Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-18.png",
+      "shows": "Bet 18 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:22:09.380Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-19.png",
+      "shows": "Bet 19 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:22:19.532Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-20.png",
+      "shows": "Bet 20 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:22:29.693Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-21.png",
+      "shows": "Bet 21 after the round: the cards and the totals of player and banker, the chips on the fields and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:22:39.817Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:27:13.096Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:27:02.102Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:26:51.112Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:26:40.114Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:26:29.158Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:26:18.160Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:26:07.174Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:25:56.215Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:25:45.230Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:25:34.251Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:25:21.514Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:25:10.540Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:24:59.554Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:24:48.568Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:24:37.550Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-16-record.png",
+      "shows": "Bet record of the bet with nonce 16: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:24:26.573Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-17-record.png",
+      "shows": "Bet record of the bet with nonce 17: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:24:15.574Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-18-record.png",
+      "shows": "Bet record of the bet with nonce 18: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:24:04.612Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-19-record.png",
+      "shows": "Bet record of the bet with nonce 19: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:23:53.646Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-20-record.png",
+      "shows": "Bet record of the bet with nonce 20: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:23:42.708Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-21-record.png",
+      "shows": "Bet record of the bet with nonce 21: the cards and the totals of player and banker, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:23:31.737Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 1. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:27:18.059Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 2. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:27:07.109Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 3. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:26:56.090Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 4. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:26:45.105Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 5. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:26:34.107Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 6. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:26:23.170Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 7. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:26:12.164Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 8. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:26:01.193Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 9. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:25:50.215Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 10. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:25:39.233Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 11. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:25:26.478Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 12. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:25:15.513Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 13. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:25:04.553Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 14. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:24:53.544Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 15. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:24:42.553Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-16-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 16. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:24:31.546Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-17-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 17. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:24:20.594Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-18-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 18. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:24:09.587Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-19-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 19. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:23:58.626Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-20-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 20. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:23:47.672Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-21-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 21. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:23:36.710Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:28:24.102Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 1: player 8 and ace, banker queen and jack, no third card",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:28:41.012Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02b-third-card-banker-only.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 5: the player stands on 6 and the banker draws card 5",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:28:47.886Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02b-third-card-both.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 3: the player draws card 5 and the banker draws card 6",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:28:54.738Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02b-third-card-player-only.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 9: the player draws a 2 and the banker stands on 5",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:29:01.578Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02b-tie.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 12: both hands end on 1, a tie",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:29:08.355Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:28:25.706Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:28:32.588Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:28:34.199Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:29:15.222Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06a-precision-test-result.png",
+      "shows": "The precision test input on Stake's calculation page, top of the page: the first card is a 3 and the player wins 7 to 6",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:29:16.736Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:29:24.396Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "Baccarat has no settings. The three fields Player, Tie and Banker are on 03-game-logic/01-default.png and, with chips on them, on the screenshots of the bets."
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "Baccarat has no settings. The three fields Player, Tie and Banker are on 03-game-logic/01-default.png and, with chips on them, on the screenshots of the bets."
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "",
+      "na": "Baccarat has no settings. The three fields Player, Tie and Banker are on 03-game-logic/01-default.png and, with chips on them, on the screenshots of the bets."
+    },
+    {
+      "file": "03-game-logic/04d-stated-rtp.png",
+      "shows": "The Description tab under the game: Stake states an RTP of 98.90 %",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-28T00:09:29.672Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:27:34.816Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:27:41.288Z",
+      "pageTitle": "Play Baccarat Online - Stake Originals Baccarat Casino Game"
+    }
+  ]
+}

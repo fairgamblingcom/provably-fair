@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" role="img" aria-label="Running RTP of the simulation">
+<rect width="860" height="470" rx="10" fill="#fcfcfb"/>
+<text x="70" y="30" font-size="16" font-weight="600" fill="#0b0b0b">Running RTP of the Simulation</text>
+<text x="70" y="50" font-size="12.5" fill="#52514e">Hold nothing, draw five new cards (positions 6 to 10 of the deck)</text>
+<line x1="70" x2="700" y1="366.0" y2="366.0" stroke="#e6e5e0" stroke-width="1"/>
+<text x="62" y="370.0" font-size="11.5" fill="#52514e" text-anchor="end">25.80 %</text>
+<line x1="70" x2="700" y1="290.5" y2="290.5" stroke="#e6e5e0" stroke-width="1"/>
+<text x="62" y="294.5" font-size="11.5" fill="#52514e" text-anchor="end">29.76 %</text>
+<line x1="70" x2="700" y1="215.0" y2="215.0" stroke="#e6e5e0" stroke-width="1"/>
+<text x="62" y="219.0" font-size="11.5" fill="#52514e" text-anchor="end">33.72 %</text>
+<line x1="70" x2="700" y1="139.5" y2="139.5" stroke="#e6e5e0" stroke-width="1"/>
+<text x="62" y="143.5" font-size="11.5" fill="#52514e" text-anchor="end">37.69 %</text>
+<line x1="70" x2="700" y1="64.0" y2="64.0" stroke="#e6e5e0" stroke-width="1"/>
+<text x="62" y="68.0" font-size="11.5" fill="#52514e" text-anchor="end">41.65 %</text>
+<line x1="70.0" x2="70.0" y1="64" y2="366" stroke="#e6e5e0" stroke-width="1"/>
+<text x="70.0" y="384" font-size="11.5" fill="#52514e" text-anchor="middle">1K</text>
+<line x1="385.0" x2="385.0" y1="64" y2="366" stroke="#e6e5e0" stroke-width="1"/>
+<text x="385.0" y="384" font-size="11.5" fill="#52514e" text-anchor="middle">10K</text>
+<line x1="700.0" x2="700.0" y1="64" y2="366" stroke="#e6e5e0" stroke-width="1"/>
+<text x="700.0" y="384" font-size="11.5" fill="#52514e" text-anchor="middle">100K</text>
+<text x="385" y="404" font-size="11.5" fill="#52514e" text-anchor="middle">simulated rounds (log scale)</text>
+<polygon points="70.0,64.0 86.1,64.0 102.3,68.5 118.5,76.9 134.6,84.8 150.8,92.3 166.9,99.3 183.0,105.9 199.2,112.2 215.4,118.1 231.5,123.6 247.7,128.9 263.9,133.8 280.0,138.5 296.1,142.9 312.3,147.0 328.5,150.9 344.6,154.6 360.8,158.0 376.9,161.3 393.1,164.4 409.2,167.3 425.4,170.0 441.5,172.6 457.7,175.0 473.8,177.3 490.0,179.5 506.2,181.5 522.3,183.4 538.5,185.2 554.6,187.0 570.8,188.6 586.9,190.1 603.1,191.5 619.2,192.9 635.4,194.1 651.5,195.3 667.7,196.4 683.8,197.5 700.0,198.5 700.0,231.5 683.8,232.5 667.7,233.6 651.5,234.7 635.4,235.9 619.2,237.1 603.1,238.5 586.9,239.9 570.8,241.4 554.6,243.0 538.5,244.8 522.3,246.6 506.2,248.5 490.0,250.5 473.8,252.7 457.7,255.0 441.5,257.4 425.4,260.0 409.2,262.7 393.1,265.6 376.9,268.7 360.8,272.0 344.6,275.4 328.5,279.1 312.3,283.0 296.1,287.1 280.0,291.5 263.9,296.2 247.7,301.1 231.5,306.4 215.4,311.9 199.2,317.8 183.0,324.1 166.9,330.7 150.8,337.7 134.6,345.2 118.5,353.1 102.3,361.5 86.1,366.0 70.0,366.0" fill="#2a78d6" fill-opacity="0.12"/>
+<line x1="70" x2="700" y1="215.0" y2="215.0" stroke="#52514e" stroke-width="1"/>
+<text x="710" y="209.0" font-size="11.5" fill="#52514e">exact RTP 33.7238 %</text>
+<polyline points="70.0,198.3 86.1,207.2 102.3,204.4 118.5,206.4 134.6,219.7 150.8,209.4 166.9,217.7 183.0,170.5 199.2,184.9 215.4,173.5 231.5,162.6 247.7,177.1 263.9,188.3 280.0,198.8 296.1,175.4 312.3,175.2 328.5,168.6 344.6,169.6 360.8,189.8 376.9,187.3 393.1,190.7 409.2,186.3 425.4,198.9 441.5,204.7 457.7,206.1 473.8,209.4 490.0,207.7 506.2,206.8 522.3,206.8 538.5,207.9 554.6,208.9 570.8,208.3 586.9,208.1 603.1,205.4 619.2,206.8 635.4,208.3 651.5,206.7 667.7,205.2 683.8,208.1 700.0,212.8" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="700.0" cy="212.8" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="710" y="192.8" font-size="12.5" font-weight="600" fill="#0b0b0b">simulated 33.8390 %</text>
+<text x="70" y="434" font-size="11.5" fill="#52514e">100,000 rounds · shaded: where the running RTP is expected to stay (two standard errors)</text>
+</svg>

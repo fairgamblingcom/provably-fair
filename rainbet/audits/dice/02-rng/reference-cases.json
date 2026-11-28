@@ -1,0 +1,353 @@
+[
+ {
+  "id": "verifier-123",
+  "source": "Rainbet's verifier with server seed 123, client seed 123, nonce 1: 02-rng/02a-verifier-123.png",
+  "serverSeed": "123",
+  "clientSeed": "123",
+  "nonce": 1,
+  "expected": {
+   "roll": 72.35
+  }
+ },
+ {
+  "id": "precision-test",
+  "source": "Rainbet's verifier with server seed fairgambling, client seed dicetest, nonce 790600: 02-rng/06-precision-test.png. The first 32-bit number of the stream, 4,294,964,364, is at or above 4,294,960,000 and is skipped; taken modulo 10,000 it would give 43.64",
+  "serverSeed": "fairgambling",
+  "clientSeed": "dicetest",
+  "nonce": 790600,
+  "expected": {
+   "roll": 76.76,
+   "firstSkipped": true
+  }
+ },
+ {
+  "id": "session-1-nonce-0",
+  "source": "Session of 2026-11-27, bet 1. The roll, the target, the chance, the multiplier and the balance: 02-rng/01b-bet-01.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot. Rainbet's verifier: 02-rng/02-verifier-first.png.",
+  "serverSeedHash": "745478ddf4f3105636aca052355b3734d8cd0dad6e06918a4fd2deeb426cf5c4",
+  "serverSeed": "6ab26c8faa1fd943632bb37c42cdfbd67d8c7f63fc108c987eb0be454dc41583",
+  "clientSeed": "fgdice20261127itcz",
+  "nonce": 0,
+  "bet": {
+   "amount": 0.1,
+   "target": 50.5,
+   "over": true,
+   "multiplierShown": 2,
+   "chanceShown": 49.5
+  },
+  "expected": {
+   "value": 4625,
+   "roll": 46.25,
+   "win": false,
+   "payout": 0,
+   "betId": null
+  }
+ },
+ {
+  "id": "session-1-nonce-1",
+  "source": "Session of 2026-11-27, bet 2. The roll, the target, the chance, the multiplier and the balance: 02-rng/01b-bet-02.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "745478ddf4f3105636aca052355b3734d8cd0dad6e06918a4fd2deeb426cf5c4",
+  "serverSeed": "6ab26c8faa1fd943632bb37c42cdfbd67d8c7f63fc108c987eb0be454dc41583",
+  "clientSeed": "fgdice20261127itcz",
+  "nonce": 1,
+  "bet": {
+   "amount": 0.1,
+   "target": 49.5,
+   "over": false,
+   "multiplierShown": 2,
+   "chanceShown": 49.5
+  },
+  "expected": {
+   "value": 7786,
+   "roll": 77.86,
+   "win": false,
+   "payout": 0,
+   "betId": null
+  }
+ },
+ {
+  "id": "session-1-nonce-2",
+  "source": "Session of 2026-11-27, bet 3. The roll, the target, the chance, the multiplier and the balance: 02-rng/01b-bet-03.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "745478ddf4f3105636aca052355b3734d8cd0dad6e06918a4fd2deeb426cf5c4",
+  "serverSeed": "6ab26c8faa1fd943632bb37c42cdfbd67d8c7f63fc108c987eb0be454dc41583",
+  "clientSeed": "fgdice20261127itcz",
+  "nonce": 2,
+  "bet": {
+   "amount": 0.1,
+   "target": 2,
+   "over": true,
+   "multiplierShown": 1.0102,
+   "chanceShown": 98
+  },
+  "expected": {
+   "value": 446,
+   "roll": 4.46,
+   "win": true,
+   "payout": 0.101,
+   "betId": null
+  }
+ },
+ {
+  "id": "session-1-nonce-3",
+  "source": "Session of 2026-11-27, bet 4. The roll, the target, the chance, the multiplier and the balance: 02-rng/01b-bet-04.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "745478ddf4f3105636aca052355b3734d8cd0dad6e06918a4fd2deeb426cf5c4",
+  "serverSeed": "6ab26c8faa1fd943632bb37c42cdfbd67d8c7f63fc108c987eb0be454dc41583",
+  "clientSeed": "fgdice20261127itcz",
+  "nonce": 3,
+  "bet": {
+   "amount": 0.1,
+   "target": 90,
+   "over": false,
+   "multiplierShown": 1.1,
+   "chanceShown": 90
+  },
+  "expected": {
+   "value": 5589,
+   "roll": 55.89,
+   "win": true,
+   "payout": 0.11,
+   "betId": null
+  }
+ },
+ {
+  "id": "session-1-nonce-4",
+  "source": "Session of 2026-11-27, bet 5. The roll, the target, the chance, the multiplier and the balance: 02-rng/01b-bet-05.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "745478ddf4f3105636aca052355b3734d8cd0dad6e06918a4fd2deeb426cf5c4",
+  "serverSeed": "6ab26c8faa1fd943632bb37c42cdfbd67d8c7f63fc108c987eb0be454dc41583",
+  "clientSeed": "fgdice20261127itcz",
+  "nonce": 4,
+  "bet": {
+   "amount": 0.1,
+   "target": 25,
+   "over": true,
+   "multiplierShown": 1.32,
+   "chanceShown": 75
+  },
+  "expected": {
+   "value": 785,
+   "roll": 7.85,
+   "win": false,
+   "payout": 0,
+   "betId": null
+  }
+ },
+ {
+  "id": "session-1-nonce-5",
+  "source": "Session of 2026-11-27, bet 6. The roll, the target, the chance, the multiplier and the balance: 02-rng/01b-bet-06.png. Bet record: 02-rng/01c-bet-06-record.png, with the seeds and the nonce on 01d-bet-06-nonce.png.",
+  "serverSeedHash": "745478ddf4f3105636aca052355b3734d8cd0dad6e06918a4fd2deeb426cf5c4",
+  "serverSeed": "6ab26c8faa1fd943632bb37c42cdfbd67d8c7f63fc108c987eb0be454dc41583",
+  "clientSeed": "fgdice20261127itcz",
+  "nonce": 5,
+  "bet": {
+   "amount": 0.1,
+   "target": 66,
+   "over": false,
+   "multiplierShown": 1.5,
+   "chanceShown": 66
+  },
+  "expected": {
+   "value": 5468,
+   "roll": 54.68,
+   "win": true,
+   "payout": 0.15,
+   "betId": "600b659f-a23a-4a49-a526-43546484e159"
+  }
+ },
+ {
+  "id": "session-1-nonce-6",
+  "source": "Session of 2026-11-27, bet 7. The roll, the target, the chance, the multiplier and the balance: 02-rng/01b-bet-07.png. Bet record: 02-rng/01c-bet-07-record.png, with the seeds and the nonce on 01d-bet-07-nonce.png.",
+  "serverSeedHash": "745478ddf4f3105636aca052355b3734d8cd0dad6e06918a4fd2deeb426cf5c4",
+  "serverSeed": "6ab26c8faa1fd943632bb37c42cdfbd67d8c7f63fc108c987eb0be454dc41583",
+  "clientSeed": "fgdice20261127itcz",
+  "nonce": 6,
+  "bet": {
+   "amount": 0.1,
+   "target": 50,
+   "over": true,
+   "multiplierShown": 1.98,
+   "chanceShown": 50
+  },
+  "expected": {
+   "value": 2673,
+   "roll": 26.73,
+   "win": false,
+   "payout": 0,
+   "betId": "6a47d6b0-d2bb-4a25-b9c6-e60a215c9d2f"
+  }
+ },
+ {
+  "id": "session-1-nonce-7",
+  "source": "Session of 2026-11-27, bet 8. The roll, the target, the chance, the multiplier and the balance: 02-rng/01b-bet-08.png. Bet record: 02-rng/01c-bet-08-record.png, with the seeds and the nonce on 01d-bet-08-nonce.png.",
+  "serverSeedHash": "745478ddf4f3105636aca052355b3734d8cd0dad6e06918a4fd2deeb426cf5c4",
+  "serverSeed": "6ab26c8faa1fd943632bb37c42cdfbd67d8c7f63fc108c987eb0be454dc41583",
+  "clientSeed": "fgdice20261127itcz",
+  "nonce": 7,
+  "bet": {
+   "amount": 0.1,
+   "target": 33.33,
+   "over": false,
+   "multiplierShown": 2.9703,
+   "chanceShown": 33.33
+  },
+  "expected": {
+   "value": 9193,
+   "roll": 91.93,
+   "win": false,
+   "payout": 0,
+   "betId": "a5208670-922a-4080-a0e7-46a8c7770ca6"
+  }
+ },
+ {
+  "id": "session-1-nonce-8",
+  "source": "Session of 2026-11-27, bet 9. The roll, the target, the chance, the multiplier and the balance: 02-rng/01b-bet-09.png. Bet record: 02-rng/01c-bet-09-record.png, with the seeds and the nonce on 01d-bet-09-nonce.png.",
+  "serverSeedHash": "745478ddf4f3105636aca052355b3734d8cd0dad6e06918a4fd2deeb426cf5c4",
+  "serverSeed": "6ab26c8faa1fd943632bb37c42cdfbd67d8c7f63fc108c987eb0be454dc41583",
+  "clientSeed": "fgdice20261127itcz",
+  "nonce": 8,
+  "bet": {
+   "amount": 0.1,
+   "target": 75,
+   "over": true,
+   "multiplierShown": 3.96,
+   "chanceShown": 25
+  },
+  "expected": {
+   "value": 9230,
+   "roll": 92.3,
+   "win": true,
+   "payout": 0.396,
+   "betId": "045f8160-5daf-48ae-9e01-bfef02dae20e"
+  }
+ },
+ {
+  "id": "session-1-nonce-9",
+  "source": "Session of 2026-11-27, bet 10. The roll, the target, the chance, the multiplier and the balance: 02-rng/01b-bet-10.png. Bet record: 02-rng/01c-bet-10-record.png, with the seeds and the nonce on 01d-bet-10-nonce.png.",
+  "serverSeedHash": "745478ddf4f3105636aca052355b3734d8cd0dad6e06918a4fd2deeb426cf5c4",
+  "serverSeed": "6ab26c8faa1fd943632bb37c42cdfbd67d8c7f63fc108c987eb0be454dc41583",
+  "clientSeed": "fgdice20261127itcz",
+  "nonce": 9,
+  "bet": {
+   "amount": 0.1,
+   "target": 20,
+   "over": true,
+   "multiplierShown": 1.2375,
+   "chanceShown": 80
+  },
+  "expected": {
+   "value": 2845,
+   "roll": 28.45,
+   "win": true,
+   "payout": 0.1237,
+   "betId": "30fdbc91-5ce6-4288-b084-aed1fb04075e"
+  }
+ },
+ {
+  "id": "session-1-nonce-10",
+  "source": "Session of 2026-11-27, bet 11. The roll, the target, the chance, the multiplier and the balance: 02-rng/01b-bet-11.png. Bet record: 02-rng/01c-bet-11-record.png, with the seeds and the nonce on 01d-bet-11-nonce.png.",
+  "serverSeedHash": "745478ddf4f3105636aca052355b3734d8cd0dad6e06918a4fd2deeb426cf5c4",
+  "serverSeed": "6ab26c8faa1fd943632bb37c42cdfbd67d8c7f63fc108c987eb0be454dc41583",
+  "clientSeed": "fgdice20261127itcz",
+  "nonce": 10,
+  "bet": {
+   "amount": 0.1,
+   "target": 70,
+   "over": false,
+   "multiplierShown": 1.4143,
+   "chanceShown": 70
+  },
+  "expected": {
+   "value": 7376,
+   "roll": 73.76,
+   "win": false,
+   "payout": 0,
+   "betId": "199643cf-c1a4-4492-804d-1b76e2a364db"
+  }
+ },
+ {
+  "id": "session-1-nonce-11",
+  "source": "Session of 2026-11-27, bet 12. The roll, the target, the chance, the multiplier and the balance: 02-rng/01b-bet-12.png. Bet record: 02-rng/01c-bet-12-record.png, with the seeds and the nonce on 01d-bet-12-nonce.png.",
+  "serverSeedHash": "745478ddf4f3105636aca052355b3734d8cd0dad6e06918a4fd2deeb426cf5c4",
+  "serverSeed": "6ab26c8faa1fd943632bb37c42cdfbd67d8c7f63fc108c987eb0be454dc41583",
+  "clientSeed": "fgdice20261127itcz",
+  "nonce": 11,
+  "bet": {
+   "amount": 0.1,
+   "target": 40,
+   "over": true,
+   "multiplierShown": 1.65,
+   "chanceShown": 60
+  },
+  "expected": {
+   "value": 3146,
+   "roll": 31.46,
+   "win": false,
+   "payout": 0,
+   "betId": "6c8fcdd3-1608-4d5b-b261-fa36f4d2f298"
+  }
+ },
+ {
+  "id": "session-1-nonce-12",
+  "source": "Session of 2026-11-27, bet 13. The roll, the target, the chance, the multiplier and the balance: 02-rng/01b-bet-13.png. Bet record: 02-rng/01c-bet-13-record.png, with the seeds and the nonce on 01d-bet-13-nonce.png.",
+  "serverSeedHash": "745478ddf4f3105636aca052355b3734d8cd0dad6e06918a4fd2deeb426cf5c4",
+  "serverSeed": "6ab26c8faa1fd943632bb37c42cdfbd67d8c7f63fc108c987eb0be454dc41583",
+  "clientSeed": "fgdice20261127itcz",
+  "nonce": 12,
+  "bet": {
+   "amount": 0.1,
+   "target": 10,
+   "over": false,
+   "multiplierShown": 9.9,
+   "chanceShown": 10
+  },
+  "expected": {
+   "value": 4245,
+   "roll": 42.45,
+   "win": false,
+   "payout": 0,
+   "betId": "543d2adc-72b3-4675-b886-3286e5f0dbf0"
+  }
+ },
+ {
+  "id": "session-1-nonce-13",
+  "source": "Session of 2026-11-27, bet 14. The roll, the target, the chance, the multiplier and the balance: 02-rng/01b-bet-14.png. Bet record: 02-rng/01c-bet-14-record.png, with the seeds and the nonce on 01d-bet-14-nonce.png.",
+  "serverSeedHash": "745478ddf4f3105636aca052355b3734d8cd0dad6e06918a4fd2deeb426cf5c4",
+  "serverSeed": "6ab26c8faa1fd943632bb37c42cdfbd67d8c7f63fc108c987eb0be454dc41583",
+  "clientSeed": "fgdice20261127itcz",
+  "nonce": 13,
+  "bet": {
+   "amount": 0.1,
+   "target": 98,
+   "over": true,
+   "multiplierShown": 49.5,
+   "chanceShown": 2
+  },
+  "expected": {
+   "value": 867,
+   "roll": 8.67,
+   "win": false,
+   "payout": 0,
+   "betId": "8129c763-16f2-488e-b6dd-6f11649635ca"
+  }
+ },
+ {
+  "id": "session-1-nonce-14",
+  "source": "Session of 2026-11-27, bet 15. The roll, the target, the chance, the multiplier and the balance: 02-rng/01b-bet-15.png. Bet record: 02-rng/01c-bet-15-record.png, with the seeds and the nonce on 01d-bet-15-nonce.png. Rainbet's verifier: 02-rng/04-verifier-last.png.",
+  "serverSeedHash": "745478ddf4f3105636aca052355b3734d8cd0dad6e06918a4fd2deeb426cf5c4",
+  "serverSeed": "6ab26c8faa1fd943632bb37c42cdfbd67d8c7f63fc108c987eb0be454dc41583",
+  "clientSeed": "fgdice20261127itcz",
+  "nonce": 14,
+  "bet": {
+   "amount": 0.1,
+   "target": 0.5,
+   "over": false,
+   "multiplierShown": 198,
+   "chanceShown": 0.5
+  },
+  "expected": {
+   "value": 2985,
+   "roll": 29.85,
+   "win": false,
+   "payout": 0,
+   "betId": "e83886cd-20f0-49b9-bd86-2cd278a9c7c0"
+  }
+ }
+]

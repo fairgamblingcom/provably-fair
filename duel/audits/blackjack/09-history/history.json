@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-11-24",
+    "event": "Audit started",
+    "detail": "Session of 15 hands of 0.01, rotation, every card of every hand reproduced from the revealed seed, Duel's verifier shows the same 50 cards for three nonces, six balances match the payouts, the rakeback pool grew by 0.57 % of the base stakes, and the exact house edge of the rules is 0.5704 % with double after split."
+  },
+  {
+    "date": "2026-11-25",
+    "event": "Second session",
+    "detail": "50 hands with a new seed pair: one split hand, on which Double was offered after the split, and 15 hands with both side bets, four of which won. Every card and payout reproduces, the rakeback pool grew by 0.57 % of the base stakes. A split is offered only on two cards of the same rank."
+  }
+]

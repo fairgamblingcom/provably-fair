@@ -1,0 +1,28 @@
+{
+  "acceptedValues": 1000000000001,
+  "rolls": 1000000000,
+  "inputsPerRoll": {
+    "roll0": 1001,
+    "everyOtherRoll": 1000
+  },
+  "settings": 19599,
+  "minRtp": 0.9899999999990097,
+  "maxRtp": 0.99000000494901,
+  "lowest": {
+    "rollType": "OVER",
+    "rollOver": 475299999,
+    "winningValues": 524700000,
+    "chance": 0.5246999999994753,
+    "multiplier": 1.8867924528301883,
+    "rtp": 0.9899999999990097
+  },
+  "highest": {
+    "rollType": "UNDER",
+    "rollOver": 200000,
+    "winningValues": 200000,
+    "chance": 0.0002000000009998,
+    "multiplier": 4950,
+    "rtp": 0.99000000494901
+  },
+  "meanRtp": 0.9900000000035356
+}

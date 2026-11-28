@@ -1,0 +1,38 @@
+{
+  "statedRtp": {
+    "value": 100,
+    "range": null,
+    "byBet": null,
+    "source": "Duel's Zero Edge statement presents its originals as zero house edge (duel/docs/provably-fair-2026-11-24.md, section \"Zero Edge\"). The rules carry a house edge of 0.5704 % with the best play, and Duel returns 0.57 % of every base stake as rakeback."
+  },
+  "rule": {
+    "cards": "every card is an independent draw from a full deck of 52 (cards.mjs); cursor 0 player, 1 dealer up card, 2 player, 3 dealer hole card, then the player's cards, then the dealer's",
+    "dealer": "stands on every 17, draws only when the player stands on a live hand; a natural ends the hand at once",
+    "player": "double on any first two cards, one split, no hit on split aces, insurance offered on a dealer ace",
+    "payout": "a win returns 2 times the stake, a blackjack 2.5 times, a push the stake, not rounded"
+  },
+  "measured": {
+    "balanceBeforeTheSession": {
+      "uncashoutable_balance": "4.098867975205271000",
+      "cashoutable_balance": "0.827609404876230896"
+    },
+    "balanceAfterTheStakeOfHand1": {
+      "uncashoutable_balance": "4.088854456955634000",
+      "cashoutable_balance": "0.827609404876230896"
+    },
+    "rakebackPoolBefore": "0.000750948801262023",
+    "rakebackPoolAfter": "0.001607104611605988",
+    "rakeback": "the pool grew by 0.57 % of the 15 base stakes; the extra stake of the double in hand 9 added nothing. Duel's rakeback config for blackjack is 82.456140350877 %, which is 47/57: 0.47 % of the 0.57 % edge, plus the 0.1 % Zero Edge rakeback of every original",
+    "zeroEdge": "Duel's data lists Blackjack with house_edge_percentage 0.1; the economics changelog lists 0.10 % up to a base bet of 45,748 USD and 0.57 % at the maximum base bet",
+    "session2": {
+      "source": "The second session of 2026-11-25, hands 16 to 65: the rakeback pool before the first hand (read after the Castle Roulette session, with no bet in between) and after the last",
+      "rakebackPoolBefore": "0.002989189759159902",
+      "rakebackPoolAfter": "0.005842785289528152",
+      "stakeUnit": "0.010012615896028900"
+    }
+  },
+  "limits": {
+    "minBet": 0.01,
+    "sideBets": "Perfect Pairs and 21 + 3, not played in this session"
+  }
+}

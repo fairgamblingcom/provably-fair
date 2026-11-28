@@ -1,0 +1,424 @@
+[
+  {
+    "id": "bet-1",
+    "source": "Bet 1 of the session of 2026-11-24, bet ID 680879142: bet record 02-rng/01c-bet-01-record.png, game after the roll 02-rng/01b-bet-01.png.",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "serverSeedHash": "d270209e12a749523a23aa95f6a1069630a7014ecb09bb1ee4db50984cd969dd",
+    "clientSeed": "fgdice20261124j3k5",
+    "nonce": 1,
+    "bet": {
+      "betInUnit": 10000,
+      "rollType": "OVER",
+      "rollOver": 505000000,
+      "shown": {
+        "direction": "Roll Over",
+        "target": "50.50",
+        "chance": "49.50",
+        "multiplier": "2.00"
+      }
+    },
+    "expected": {
+      "rollResult": 376761386,
+      "rollShown": "37.67",
+      "win": false,
+      "winInUnit": 0
+    }
+  },
+  {
+    "id": "bet-2",
+    "source": "Bet 2 of the session of 2026-11-24, bet ID 680879975: bet record 02-rng/01c-bet-02-record.png.",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "serverSeedHash": "d270209e12a749523a23aa95f6a1069630a7014ecb09bb1ee4db50984cd969dd",
+    "clientSeed": "fgdice20261124j3k5",
+    "nonce": 2,
+    "bet": {
+      "betInUnit": 10000,
+      "rollType": "UNDER",
+      "rollOver": 100000000,
+      "shown": {
+        "direction": "Roll Under",
+        "target": "10.00",
+        "chance": "10.00",
+        "multiplier": "9.90"
+      }
+    },
+    "expected": {
+      "rollResult": 733440224,
+      "rollShown": "73.34",
+      "win": false,
+      "winInUnit": 0
+    }
+  },
+  {
+    "id": "bet-3",
+    "source": "Bet 3 of the session of 2026-11-24, bet ID 680880320: bet record 02-rng/01c-bet-03-record.png.",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "serverSeedHash": "d270209e12a749523a23aa95f6a1069630a7014ecb09bb1ee4db50984cd969dd",
+    "clientSeed": "fgdice20261124j3k5",
+    "nonce": 3,
+    "bet": {
+      "betInUnit": 10000,
+      "rollType": "OVER",
+      "rollOver": 249999999,
+      "shown": {
+        "direction": "Roll Over",
+        "target": "25.00",
+        "chance": "75.00",
+        "multiplier": "1.32"
+      }
+    },
+    "expected": {
+      "rollResult": 381463344,
+      "rollShown": "38.14",
+      "win": true,
+      "winInUnit": 13199,
+      "walletAfterInUnits": 4969132
+    }
+  },
+  {
+    "id": "bet-4",
+    "source": "Bet 4 of the session of 2026-11-24, bet ID 680880648: bet record 02-rng/01c-bet-04-record.png.",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "serverSeedHash": "d270209e12a749523a23aa95f6a1069630a7014ecb09bb1ee4db50984cd969dd",
+    "clientSeed": "fgdice20261124j3k5",
+    "nonce": 4,
+    "bet": {
+      "betInUnit": 10000,
+      "rollType": "OVER",
+      "rollOver": 504999999,
+      "shown": {
+        "direction": "Roll Over",
+        "target": "50.50",
+        "chance": "49.50",
+        "multiplier": "2.00"
+      }
+    },
+    "expected": {
+      "rollResult": 579708783,
+      "rollShown": "57.97",
+      "win": true,
+      "winInUnit": 20000,
+      "walletAfterInUnits": 4979132
+    }
+  },
+  {
+    "id": "bet-5",
+    "source": "Bet 5 of the session of 2026-11-24, bet ID 680880956: bet record 02-rng/01c-bet-05-record.png.",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "serverSeedHash": "d270209e12a749523a23aa95f6a1069630a7014ecb09bb1ee4db50984cd969dd",
+    "clientSeed": "fgdice20261124j3k5",
+    "nonce": 5,
+    "bet": {
+      "betInUnit": 10000,
+      "rollType": "UNDER",
+      "rollOver": 495000000,
+      "shown": {
+        "direction": "Roll Under",
+        "target": "49.50",
+        "chance": "49.50",
+        "multiplier": "2.00"
+      }
+    },
+    "expected": {
+      "rollResult": 895047263,
+      "rollShown": "89.50",
+      "win": false,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4969132
+    }
+  },
+  {
+    "id": "bet-6",
+    "source": "Bet 6 of the session of 2026-11-24, bet ID 680881048: bet record 02-rng/01c-bet-06-record.png, game after the roll 02-rng/01b-bet-06.png.",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "serverSeedHash": "d270209e12a749523a23aa95f6a1069630a7014ecb09bb1ee4db50984cd969dd",
+    "clientSeed": "fgdice20261124j3k5",
+    "nonce": 6,
+    "bet": {
+      "betInUnit": 10000,
+      "rollType": "OVER",
+      "rollOver": 999799999,
+      "shown": {
+        "direction": "Roll Over",
+        "target": "99.98",
+        "chance": "0.02",
+        "multiplier": "4950.00"
+      }
+    },
+    "expected": {
+      "rollResult": 389170711,
+      "rollShown": "38.91",
+      "win": false,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4959132
+    }
+  },
+  {
+    "id": "bet-7",
+    "source": "Bet 7 of the session of 2026-11-24, bet ID 680881189: bet record 02-rng/01c-bet-07-record.png.",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "serverSeedHash": "d270209e12a749523a23aa95f6a1069630a7014ecb09bb1ee4db50984cd969dd",
+    "clientSeed": "fgdice20261124j3k5",
+    "nonce": 7,
+    "bet": {
+      "betInUnit": 10000,
+      "rollType": "UNDER",
+      "rollOver": 980000000,
+      "shown": {
+        "direction": "Roll Under",
+        "target": "98.00",
+        "chance": "98.00",
+        "multiplier": "1.01"
+      }
+    },
+    "expected": {
+      "rollResult": 363424061,
+      "rollShown": "36.34",
+      "win": true,
+      "winInUnit": 10102,
+      "walletAfterInUnits": 4959234
+    }
+  },
+  {
+    "id": "bet-8",
+    "source": "Bet 8 of the session of 2026-11-24, bet ID 680881333: bet record 02-rng/01c-bet-08-record.png.",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "serverSeedHash": "d270209e12a749523a23aa95f6a1069630a7014ecb09bb1ee4db50984cd969dd",
+    "clientSeed": "fgdice20261124j3k5",
+    "nonce": 8,
+    "bet": {
+      "betInUnit": 10000,
+      "rollType": "OVER",
+      "rollOver": 966699999,
+      "shown": {
+        "direction": "Roll Over",
+        "target": "96.67",
+        "chance": "3.33",
+        "multiplier": "29.73"
+      }
+    },
+    "expected": {
+      "rollResult": 467051944,
+      "rollShown": "46.70",
+      "win": false,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4949234
+    }
+  },
+  {
+    "id": "bet-9",
+    "source": "Bet 9 of the session of 2026-11-24, bet ID 680881438: bet record 02-rng/01c-bet-09-record.png.",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "serverSeedHash": "d270209e12a749523a23aa95f6a1069630a7014ecb09bb1ee4db50984cd969dd",
+    "clientSeed": "fgdice20261124j3k5",
+    "nonce": 9,
+    "bet": {
+      "betInUnit": 10000,
+      "rollType": "UNDER",
+      "rollOver": 333300000,
+      "shown": {
+        "direction": "Roll Under",
+        "target": "33.33",
+        "chance": "33.33",
+        "multiplier": "2.97"
+      }
+    },
+    "expected": {
+      "rollResult": 952427674,
+      "rollShown": "95.24",
+      "win": false,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4939234
+    }
+  },
+  {
+    "id": "bet-10",
+    "source": "Bet 10 of the session of 2026-11-24, bet ID 680881528: bet record 02-rng/01c-bet-10-record.png.",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "serverSeedHash": "d270209e12a749523a23aa95f6a1069630a7014ecb09bb1ee4db50984cd969dd",
+    "clientSeed": "fgdice20261124j3k5",
+    "nonce": 10,
+    "bet": {
+      "betInUnit": 10000,
+      "rollType": "OVER",
+      "rollOver": 99999999,
+      "shown": {
+        "direction": "Roll Over",
+        "target": "10.00",
+        "chance": "90.00",
+        "multiplier": "1.10"
+      }
+    },
+    "expected": {
+      "rollResult": 493039515,
+      "rollShown": "49.30",
+      "win": true,
+      "winInUnit": 11000,
+      "walletAfterInUnits": 4940234
+    }
+  },
+  {
+    "id": "bet-11",
+    "source": "Bet 11 of the session of 2026-11-24, bet ID 680881606: bet record 02-rng/01c-bet-11-record.png.",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "serverSeedHash": "d270209e12a749523a23aa95f6a1069630a7014ecb09bb1ee4db50984cd969dd",
+    "clientSeed": "fgdice20261124j3k5",
+    "nonce": 11,
+    "bet": {
+      "betInUnit": 10000,
+      "rollType": "UNDER",
+      "rollOver": 5000000,
+      "shown": {
+        "direction": "Roll Under",
+        "target": "0.50",
+        "chance": "0.50",
+        "multiplier": "198.00"
+      }
+    },
+    "expected": {
+      "rollResult": 921825963,
+      "rollShown": "92.18",
+      "win": false,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4930234
+    }
+  },
+  {
+    "id": "bet-12",
+    "source": "Bet 12 of the session of 2026-11-24, bet ID 680881627: bet record 02-rng/01c-bet-12-record.png.",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "serverSeedHash": "d270209e12a749523a23aa95f6a1069630a7014ecb09bb1ee4db50984cd969dd",
+    "clientSeed": "fgdice20261124j3k5",
+    "nonce": 12,
+    "bet": {
+      "betInUnit": 10000,
+      "rollType": "OVER",
+      "rollOver": 333399999,
+      "shown": {
+        "direction": "Roll Over",
+        "target": "33.34",
+        "chance": "66.66",
+        "multiplier": "1.49"
+      }
+    },
+    "expected": {
+      "rollResult": 145883646,
+      "rollShown": "14.58",
+      "win": false,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4920234
+    }
+  },
+  {
+    "id": "bet-13",
+    "source": "Bet 13 of the session of 2026-11-24, bet ID 680881703: bet record 02-rng/01c-bet-13-record.png.",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "serverSeedHash": "d270209e12a749523a23aa95f6a1069630a7014ecb09bb1ee4db50984cd969dd",
+    "clientSeed": "fgdice20261124j3k5",
+    "nonce": 13,
+    "bet": {
+      "betInUnit": 10000,
+      "rollType": "UNDER",
+      "rollOver": 200000000,
+      "shown": {
+        "direction": "Roll Under",
+        "target": "20.00",
+        "chance": "20.00",
+        "multiplier": "4.95"
+      }
+    },
+    "expected": {
+      "rollResult": 797856105,
+      "rollShown": "79.78",
+      "win": false,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4910234
+    }
+  },
+  {
+    "id": "bet-14",
+    "source": "Bet 14 of the session of 2026-11-24, bet ID 680881770: bet record 02-rng/01c-bet-14-record.png.",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "serverSeedHash": "d270209e12a749523a23aa95f6a1069630a7014ecb09bb1ee4db50984cd969dd",
+    "clientSeed": "fgdice20261124j3k5",
+    "nonce": 14,
+    "bet": {
+      "betInUnit": 10000,
+      "rollType": "OVER",
+      "rollOver": 949999999,
+      "shown": {
+        "direction": "Roll Over",
+        "target": "95.00",
+        "chance": "5.00",
+        "multiplier": "19.80"
+      }
+    },
+    "expected": {
+      "rollResult": 988654416,
+      "rollShown": "98.86",
+      "win": true,
+      "winInUnit": 198000,
+      "walletAfterInUnits": 5098234
+    }
+  },
+  {
+    "id": "bet-15",
+    "source": "Bet 15 of the session of 2026-11-24, bet ID 680881788: bet record 02-rng/01c-bet-15-record.png, game after the roll 02-rng/01b-bet-15.png.",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "serverSeedHash": "d270209e12a749523a23aa95f6a1069630a7014ecb09bb1ee4db50984cd969dd",
+    "clientSeed": "fgdice20261124j3k5",
+    "nonce": 15,
+    "bet": {
+      "betInUnit": 10000,
+      "rollType": "UNDER",
+      "rollOver": 500000000,
+      "shown": {
+        "direction": "Roll Under",
+        "target": "50.00",
+        "chance": "50.00",
+        "multiplier": "1.98"
+      }
+    },
+    "expected": {
+      "rollResult": 793721207,
+      "rollShown": "79.37",
+      "win": false,
+      "winInUnit": 0,
+      "walletAfterInUnits": 5088234
+    }
+  },
+  {
+    "id": "verifier-first",
+    "source": "Gamdom's verifier (the CodeSandbox the Verify button of the game opens), 02-rng/02-verifier-first.png",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "clientSeed": "fgdice20261124j3k5",
+    "nonce": 1,
+    "expected": {
+      "rollResult": 376761386,
+      "rollShownInVerifier": "37.6761386"
+    }
+  },
+  {
+    "id": "verifier-last",
+    "source": "Gamdom's verifier, 02-rng/04-verifier-last.png",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "clientSeed": "fgdice20261124j3k5",
+    "nonce": 15,
+    "expected": {
+      "rollResult": 793721207,
+      "rollShownInVerifier": "79.3721207"
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Gamdom's verifier, 02-rng/06-precision-test.png. Client seed fairgambling, the revealed server seed of the session, nonce 1: the first 10 hex characters fa10ed9fa8 are 1,074,025,832,360, above 10^12, so the second 10 are used. Taking the first would give 2.5832360.",
+    "serverSeed": "3665be93a1b9a99fca963721d86c31f20130b1dc5057b07e36526fd245d9eaa1",
+    "clientSeed": "fairgambling",
+    "nonce": 1,
+    "expected": {
+      "step": 2,
+      "rollResult": 90875226,
+      "rollShownInVerifier": "9.0875226"
+    }
+  }
+]

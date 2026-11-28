@@ -1,0 +1,38 @@
+{
+  "statedRtp": {
+    "value": 98.0,
+    "range": null,
+    "byBet": null,
+    "source": "The Description tab under the game on stake.com: \"RTP: 98.00%\", read on 2026-11-28 (03-game-logic/04d-stated-rtp.png)"
+  },
+  "rule": {
+    "round": "the player picks rock, paper or scissors against the hand of the house; a win doubles the multiplier, a draw leaves it, a loss ends the game and pays nothing; the player can cash out after any round that was not lost",
+    "multiplier": "0.98 \u00d7 2^wins",
+    "payout": "bet amount times the multiplier"
+  },
+  "limits": {
+    "minMultiplier": "1.96",
+    "maxMultiplierOnTheLadder": "32112.64",
+    "evidence": [
+      "03-game-logic/01-default.png"
+    ]
+  },
+  "source": "The ladder was read from the game on 2026-11-21. It is on the screenshot of the game as it opens. Stake's documentation does not give the multipliers.",
+  "ladder": [
+    "1.96",
+    "3.92",
+    "7.84",
+    "15.68",
+    "31.36",
+    "62.72",
+    "125.44",
+    "250.88",
+    "501.76",
+    "1003.52",
+    "2007.04",
+    "4014.08",
+    "8028.16",
+    "16056.32",
+    "32112.64"
+  ]
+}

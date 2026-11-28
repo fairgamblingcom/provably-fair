@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" role="img" aria-label="Running RTP of the simulation">
+<rect width="860" height="470" rx="10" fill="#fcfcfb"/>
+<text x="70" y="30" font-size="16" font-weight="600" fill="#0b0b0b">Running RTP of the Simulation</text>
+<text x="70" y="50" font-size="12.5" fill="#52514e">Always tails, cash out after 3 flips</text>
+<line x1="70" x2="700" y1="366.0" y2="366.0" stroke="#e6e5e0" stroke-width="1"/>
+<text x="62" y="370.0" font-size="11.5" fill="#52514e" text-anchor="end">83.89 %</text>
+<line x1="70" x2="700" y1="290.5" y2="290.5" stroke="#e6e5e0" stroke-width="1"/>
+<text x="62" y="294.5" font-size="11.5" fill="#52514e" text-anchor="end">90.43 %</text>
+<line x1="70" x2="700" y1="215.0" y2="215.0" stroke="#e6e5e0" stroke-width="1"/>
+<text x="62" y="219.0" font-size="11.5" fill="#52514e" text-anchor="end">96.96 %</text>
+<line x1="70" x2="700" y1="139.5" y2="139.5" stroke="#e6e5e0" stroke-width="1"/>
+<text x="62" y="143.5" font-size="11.5" fill="#52514e" text-anchor="end">103.49 %</text>
+<line x1="70" x2="700" y1="64.0" y2="64.0" stroke="#e6e5e0" stroke-width="1"/>
+<text x="62" y="68.0" font-size="11.5" fill="#52514e" text-anchor="end">110.03 %</text>
+<line x1="70.0" x2="70.0" y1="64" y2="366" stroke="#e6e5e0" stroke-width="1"/>
+<text x="70.0" y="384" font-size="11.5" fill="#52514e" text-anchor="middle">1K</text>
+<line x1="227.5" x2="227.5" y1="64" y2="366" stroke="#e6e5e0" stroke-width="1"/>
+<text x="227.5" y="384" font-size="11.5" fill="#52514e" text-anchor="middle">10K</text>
+<line x1="385.0" x2="385.0" y1="64" y2="366" stroke="#e6e5e0" stroke-width="1"/>
+<text x="385.0" y="384" font-size="11.5" fill="#52514e" text-anchor="middle">100K</text>
+<line x1="542.5" x2="542.5" y1="64" y2="366" stroke="#e6e5e0" stroke-width="1"/>
+<text x="542.5" y="384" font-size="11.5" fill="#52514e" text-anchor="middle">1M</text>
+<line x1="700.0" x2="700.0" y1="64" y2="366" stroke="#e6e5e0" stroke-width="1"/>
+<text x="700.0" y="384" font-size="11.5" fill="#52514e" text-anchor="middle">10M</text>
+<text x="385" y="404" font-size="11.5" fill="#52514e" text-anchor="middle">simulated rounds (log scale)</text>
+<polygon points="70.0,64.0 86.1,64.0 102.3,64.0 118.5,70.0 134.6,84.8 150.8,98.0 166.9,109.7 183.1,120.1 199.2,129.3 215.4,137.5 231.5,144.8 247.7,151.3 263.8,157.0 280.0,162.2 296.2,166.7 312.3,170.7 328.5,174.3 344.6,177.5 360.8,180.4 376.9,182.9 393.1,185.1 409.2,187.1 425.4,188.9 441.5,190.5 457.7,191.8 473.8,193.1 490.0,194.2 506.2,195.2 522.3,196.0 538.5,196.8 554.6,197.5 570.8,198.1 586.9,198.7 603.1,199.1 619.2,199.6 635.4,199.9 651.5,200.3 667.7,200.6 683.8,200.9 700.0,201.1 700.0,204.9 683.8,205.1 667.7,205.4 651.5,205.7 635.4,206.0 619.2,206.4 603.1,206.8 586.9,207.3 570.8,207.9 554.6,208.5 538.5,209.2 522.3,209.9 506.2,210.8 490.0,211.8 473.8,212.9 457.7,214.1 441.5,215.5 425.4,217.1 409.2,218.9 393.1,220.9 376.9,223.1 360.8,225.6 344.6,228.4 328.5,231.6 312.3,235.2 296.2,239.3 280.0,243.8 263.8,248.9 247.7,254.7 231.5,261.2 215.4,268.5 199.2,276.7 183.1,285.9 166.9,296.3 150.8,308.0 134.6,321.1 118.5,336.0 102.3,352.6 86.1,366.0 70.0,366.0" fill="#2a78d6" fill-opacity="0.12"/>
+<line x1="70" x2="700" y1="203.0" y2="203.0" stroke="#52514e" stroke-width="1"/>
+<text x="710" y="197.0" font-size="11.5" fill="#52514e">exact RTP 98.0000 %</text>
+<polyline points="70.0,275.5 86.1,290.7 102.3,341.4 118.5,345.2 134.6,299.9 150.8,275.7 166.9,250.5 183.1,223.6 199.2,215.1 215.4,217.2 231.5,190.2 247.7,182.9 263.8,202.8 280.0,227.0 296.2,227.0 312.3,205.6 328.5,205.3 344.6,201.2 360.8,202.5 376.9,196.1 393.1,197.9 409.2,198.5 425.4,201.3 441.5,205.7 457.7,207.0 473.8,210.1 490.0,209.6 506.2,207.5 522.3,206.4 538.5,205.3 554.6,205.1 570.8,204.9 586.9,204.0 603.1,205.0 619.2,203.8 635.4,204.3 651.5,203.9 667.7,204.0 683.8,204.3 700.0,204.3" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="700.0" cy="204.3" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="710" y="220.3" font-size="12.5" font-weight="600" fill="#0b0b0b">simulated 97.8886 %</text>
+<text x="70" y="434" font-size="11.5" fill="#52514e">10,000,000 rounds · shaded: where the running RTP is expected to stay (two standard errors)</text>
+<text x="70" y="454" font-size="11.5" fill="#52514e">Distribution test: chi-squared 2045.8 on 2046 degrees of freedom, z -0.00, passed</text>
+</svg>

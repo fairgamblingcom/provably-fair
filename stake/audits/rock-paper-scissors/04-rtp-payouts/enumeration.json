@@ -1,0 +1,12 @@
+{
+  "settings": 15,
+  "inputsPerFloat": 4294967296,
+  "inputsPerHand": {
+    "rock": 1431655766,
+    "paper": 1431655765,
+    "scissors": 1431655765
+  },
+  "minRtp": 0.9799999948660842,
+  "maxRtp": 0.9800000051339157,
+  "maxMultiplier": 32112.64
+}

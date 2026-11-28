@@ -1,0 +1,127 @@
+{
+  "rtp": 0.99,
+  "guesses": [
+    {
+      "card": "A",
+      "up": "higher",
+      "upChance": 0.9230769230769231,
+      "upMultiplier": 1.0725,
+      "down": "same",
+      "downChance": 0.07692307692307693,
+      "downMultiplier": 12.87
+    },
+    {
+      "card": "2",
+      "up": "higher or same",
+      "upChance": 0.9230769230769231,
+      "upMultiplier": 1.0725,
+      "down": "lower or same",
+      "downChance": 0.15384615384615385,
+      "downMultiplier": 6.435
+    },
+    {
+      "card": "3",
+      "up": "higher or same",
+      "upChance": 0.8461538461538461,
+      "upMultiplier": 1.17,
+      "down": "lower or same",
+      "downChance": 0.23076923076923078,
+      "downMultiplier": 4.29
+    },
+    {
+      "card": "4",
+      "up": "higher or same",
+      "upChance": 0.7692307692307693,
+      "upMultiplier": 1.287,
+      "down": "lower or same",
+      "downChance": 0.3076923076923077,
+      "downMultiplier": 3.2175
+    },
+    {
+      "card": "5",
+      "up": "higher or same",
+      "upChance": 0.6923076923076923,
+      "upMultiplier": 1.43,
+      "down": "lower or same",
+      "downChance": 0.38461538461538464,
+      "downMultiplier": 2.574
+    },
+    {
+      "card": "6",
+      "up": "higher or same",
+      "upChance": 0.6153846153846154,
+      "upMultiplier": 1.60875,
+      "down": "lower or same",
+      "downChance": 0.46153846153846156,
+      "downMultiplier": 2.145
+    },
+    {
+      "card": "7",
+      "up": "higher or same",
+      "upChance": 0.5384615384615384,
+      "upMultiplier": 1.8385714285714285,
+      "down": "lower or same",
+      "downChance": 0.5384615384615384,
+      "downMultiplier": 1.8385714285714285
+    },
+    {
+      "card": "8",
+      "up": "higher or same",
+      "upChance": 0.46153846153846156,
+      "upMultiplier": 2.145,
+      "down": "lower or same",
+      "downChance": 0.6153846153846154,
+      "downMultiplier": 1.60875
+    },
+    {
+      "card": "9",
+      "up": "higher or same",
+      "upChance": 0.38461538461538464,
+      "upMultiplier": 2.574,
+      "down": "lower or same",
+      "downChance": 0.6923076923076923,
+      "downMultiplier": 1.43
+    },
+    {
+      "card": "10",
+      "up": "higher or same",
+      "upChance": 0.3076923076923077,
+      "upMultiplier": 3.2175,
+      "down": "lower or same",
+      "downChance": 0.7692307692307693,
+      "downMultiplier": 1.287
+    },
+    {
+      "card": "J",
+      "up": "higher or same",
+      "upChance": 0.23076923076923078,
+      "upMultiplier": 4.29,
+      "down": "lower or same",
+      "downChance": 0.8461538461538461,
+      "downMultiplier": 1.17
+    },
+    {
+      "card": "Q",
+      "up": "higher or same",
+      "upChance": 0.15384615384615385,
+      "upMultiplier": 6.435,
+      "down": "lower or same",
+      "downChance": 0.9230769230769231,
+      "downMultiplier": 1.0725
+    },
+    {
+      "card": "K",
+      "up": "same",
+      "upChance": 0.07692307692307693,
+      "upMultiplier": 12.87,
+      "down": "lower",
+      "downChance": 0.9230769230769231,
+      "downMultiplier": 1.0725
+    }
+  ],
+  "inputsPerCard": {
+    "min": 82595524,
+    "max": 82595525
+  },
+  "maxRelativeDeviationPerCard": 9.313225746154785e-10
+}

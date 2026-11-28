@@ -1,0 +1,69 @@
+{
+  "test": "the 5,013 finished rounds of Duel's history against the chances of the formula",
+  "bins": [
+    {
+      "from": 1,
+      "to": 1.01,
+      "observed": 54,
+      "expected": 54.59703023917973
+    },
+    {
+      "from": 1.01,
+      "to": 1.2,
+      "observed": 768,
+      "expected": 785.0804708346259
+    },
+    {
+      "from": 1.2,
+      "to": 1.5,
+      "observed": 825,
+      "expected": 834.6644990849309
+    },
+    {
+      "from": 1.5,
+      "to": 2,
+      "observed": 801,
+      "expected": 834.6645002521109
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observed": 882,
+      "expected": 834.6645002521109
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "observed": 662,
+      "expected": 667.7316002016887
+    },
+    {
+      "from": 5,
+      "to": 10,
+      "observed": 505,
+      "expected": 500.79870015126653
+    },
+    {
+      "from": 10,
+      "to": 100,
+      "observed": 471,
+      "expected": 450.71882931911387
+    },
+    {
+      "from": 100,
+      "to": null,
+      "observed": 45,
+      "expected": 50.07986966497265
+    }
+  ],
+  "chiSquared": {
+    "statistic": 6.044643888187832,
+    "df": 8,
+    "criticalAt0_1Percent": 26.12,
+    "pass": true
+  },
+  "drandBytesReplacedByU_FFFD": {
+    "mean": 20.546778376221823,
+    "of": 48
+  }
+}

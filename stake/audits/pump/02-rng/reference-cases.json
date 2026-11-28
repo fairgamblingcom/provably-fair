@@ -1,0 +1,433 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123, nonce 1 and difficulty easy: 02-rng/02a-calculation-page-123.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "expected": {
+      "popPositions": [
+        12
+      ],
+      "popPoint": 12
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Stake's calculation page: 02-rng/06-precision-test.png. All four bytes give pop point 16. The first three alone would give 15.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "pumptest",
+    "nonce": 2688605,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "expected": {
+      "popPositions": [
+        16
+      ],
+      "popPoint": 16
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-21. Bet record with the pop point: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png. The game after the round: 02-rng/01b-bet-01.png. The multiplier and the profit after every pump: 02-rng/01e-bet-01-pump-1.png to 01e-bet-01-pump-2.png. Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+    "serverSeedHash": "c470f88fedcd7af8acdb81ac23eb85f7fb225c907582b9a9cc4f3eb6c53e7444",
+    "serverSeed": "3b34753fec9ab32b4a3d1616ea39655d75dc9bb58fc9c18a7c647166f1492e63",
+    "clientSeed": "fgpump20261121785n",
+    "nonce": 1,
+    "settings": {
+      "difficulty": "hard"
+    },
+    "bet": {
+      "pumps": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "popPositions": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "popPoint": 3,
+      "cashedOut": true,
+      "multipliersShown": [
+        "1.23",
+        "1.55"
+      ],
+      "payout": 0.01547368
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-21. Bet record with the pop point: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png. The game after the round: 02-rng/01b-bet-02.png. The multiplier and the profit after every pump: 02-rng/01e-bet-02-pump-1.png to 01e-bet-02-pump-3.png.",
+    "serverSeedHash": "c470f88fedcd7af8acdb81ac23eb85f7fb225c907582b9a9cc4f3eb6c53e7444",
+    "serverSeed": "3b34753fec9ab32b4a3d1616ea39655d75dc9bb58fc9c18a7c647166f1492e63",
+    "clientSeed": "fgpump20261121785n",
+    "nonce": 2,
+    "settings": {
+      "difficulty": "hard"
+    },
+    "bet": {
+      "pumps": 3,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "popPoint": 6,
+      "cashedOut": true,
+      "multipliersShown": [
+        "1.23",
+        "1.55",
+        "1.98"
+      ],
+      "payout": 0.01977193
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-21. Bet record with the pop point: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png. The game after the round: 02-rng/01b-bet-03.png. The multiplier and the profit after every pump: 02-rng/01e-bet-03-pump-1.png to 01e-bet-03-pump-4.png.",
+    "serverSeedHash": "c470f88fedcd7af8acdb81ac23eb85f7fb225c907582b9a9cc4f3eb6c53e7444",
+    "serverSeed": "3b34753fec9ab32b4a3d1616ea39655d75dc9bb58fc9c18a7c647166f1492e63",
+    "clientSeed": "fgpump20261121785n",
+    "nonce": 3,
+    "settings": {
+      "difficulty": "hard"
+    },
+    "bet": {
+      "pumps": 4,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "popPoint": 7,
+      "cashedOut": true,
+      "multipliersShown": [
+        "1.23",
+        "1.55",
+        "1.98",
+        "2.56"
+      ],
+      "payout": 0.0255872
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-21. Bet record with the pop point: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png. The game after the round: 02-rng/01b-bet-04.png. The multiplier and the profit after every pump: 02-rng/01e-bet-04-pump-1.png to 01e-bet-04-pump-3.png.",
+    "serverSeedHash": "c470f88fedcd7af8acdb81ac23eb85f7fb225c907582b9a9cc4f3eb6c53e7444",
+    "serverSeed": "3b34753fec9ab32b4a3d1616ea39655d75dc9bb58fc9c18a7c647166f1492e63",
+    "clientSeed": "fgpump20261121785n",
+    "nonce": 4,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "pumps": 3,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "popPoint": 15,
+      "cashedOut": true,
+      "multipliersShown": [
+        "1.02",
+        "1.07",
+        "1.11"
+      ],
+      "payout": 0.01113636
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-21. Bet record with the pop point: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png. The game after the round: 02-rng/01b-bet-05.png.",
+    "serverSeedHash": "c470f88fedcd7af8acdb81ac23eb85f7fb225c907582b9a9cc4f3eb6c53e7444",
+    "serverSeed": "3b34753fec9ab32b4a3d1616ea39655d75dc9bb58fc9c18a7c647166f1492e63",
+    "clientSeed": "fgpump20261121785n",
+    "nonce": 5,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "pumps": 6,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "popPoint": 1,
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-21. Bet record with the pop point: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png. The game after the round: 02-rng/01b-bet-06.png. The multiplier and the profit after every pump: 02-rng/01e-bet-06-pump-1.png to 01e-bet-06-pump-8.png.",
+    "serverSeedHash": "c470f88fedcd7af8acdb81ac23eb85f7fb225c907582b9a9cc4f3eb6c53e7444",
+    "serverSeed": "3b34753fec9ab32b4a3d1616ea39655d75dc9bb58fc9c18a7c647166f1492e63",
+    "clientSeed": "fgpump20261121785n",
+    "nonce": 6,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "pumps": 10,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "popPoint": 9,
+      "cashedOut": false,
+      "multipliersShown": [
+        "1.02",
+        "1.07",
+        "1.11",
+        "1.17",
+        "1.23",
+        "1.29",
+        "1.36",
+        "1.44"
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-21. Bet record with the pop point: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png. The game after the round: 02-rng/01b-bet-07.png. The multiplier and the profit after every pump: 02-rng/01e-bet-07-pump-1.png to 01e-bet-07-pump-2.png.",
+    "serverSeedHash": "c470f88fedcd7af8acdb81ac23eb85f7fb225c907582b9a9cc4f3eb6c53e7444",
+    "serverSeed": "3b34753fec9ab32b4a3d1616ea39655d75dc9bb58fc9c18a7c647166f1492e63",
+    "clientSeed": "fgpump20261121785n",
+    "nonce": 7,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "pumps": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "popPoint": 9,
+      "cashedOut": true,
+      "multipliersShown": [
+        "1.11",
+        "1.27"
+      ],
+      "payout": 0.01272727
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-21. Bet record with the pop point: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png. The game after the round: 02-rng/01b-bet-08.png.",
+    "serverSeedHash": "c470f88fedcd7af8acdb81ac23eb85f7fb225c907582b9a9cc4f3eb6c53e7444",
+    "serverSeed": "3b34753fec9ab32b4a3d1616ea39655d75dc9bb58fc9c18a7c647166f1492e63",
+    "clientSeed": "fgpump20261121785n",
+    "nonce": 8,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "pumps": 3,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "popPoint": 1,
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-21. Bet record with the pop point: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png. The game after the round: 02-rng/01b-bet-09.png. The multiplier and the profit after every pump: 02-rng/01e-bet-09-pump-1.png to 01e-bet-09-pump-2.png.",
+    "serverSeedHash": "c470f88fedcd7af8acdb81ac23eb85f7fb225c907582b9a9cc4f3eb6c53e7444",
+    "serverSeed": "3b34753fec9ab32b4a3d1616ea39655d75dc9bb58fc9c18a7c647166f1492e63",
+    "clientSeed": "fgpump20261121785n",
+    "nonce": 9,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "pumps": 5,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "popPoint": 3,
+      "cashedOut": false,
+      "multipliersShown": [
+        "1.11",
+        "1.27"
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-21. Bet record with the pop point: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png. The game after the round: 02-rng/01b-bet-10.png. The multiplier and the profit after every pump: 02-rng/01e-bet-10-pump-1.png.",
+    "serverSeedHash": "c470f88fedcd7af8acdb81ac23eb85f7fb225c907582b9a9cc4f3eb6c53e7444",
+    "serverSeed": "3b34753fec9ab32b4a3d1616ea39655d75dc9bb58fc9c18a7c647166f1492e63",
+    "clientSeed": "fgpump20261121785n",
+    "nonce": 10,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "pumps": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "popPoint": 6,
+      "cashedOut": true,
+      "multipliersShown": [
+        "1.63"
+      ],
+      "payout": 0.01633333
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-21. Bet record with the pop point: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png. The game after the round: 02-rng/01b-bet-11.png. The multiplier and the profit after every pump: 02-rng/01e-bet-11-pump-1.png to 01e-bet-11-pump-2.png.",
+    "serverSeedHash": "c470f88fedcd7af8acdb81ac23eb85f7fb225c907582b9a9cc4f3eb6c53e7444",
+    "serverSeed": "3b34753fec9ab32b4a3d1616ea39655d75dc9bb58fc9c18a7c647166f1492e63",
+    "clientSeed": "fgpump20261121785n",
+    "nonce": 11,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "pumps": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "popPoint": 3,
+      "cashedOut": true,
+      "multipliersShown": [
+        "1.63",
+        "2.80"
+      ],
+      "payout": 0.028
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-21. Bet record with the pop point: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png. The game after the round: 02-rng/01b-bet-12.png. The multiplier and the profit after every pump: 02-rng/01e-bet-12-pump-1.png to 01e-bet-12-pump-2.png.",
+    "serverSeedHash": "c470f88fedcd7af8acdb81ac23eb85f7fb225c907582b9a9cc4f3eb6c53e7444",
+    "serverSeed": "3b34753fec9ab32b4a3d1616ea39655d75dc9bb58fc9c18a7c647166f1492e63",
+    "clientSeed": "fgpump20261121785n",
+    "nonce": 12,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "pumps": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "popPoint": 3,
+      "cashedOut": true,
+      "multipliersShown": [
+        "1.63",
+        "2.80"
+      ],
+      "payout": 0.028
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-21. Bet record with the pop point: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png. The game after the round: 02-rng/01b-bet-13.png. The multiplier and the profit after every pump: 02-rng/01e-bet-13-pump-1.png.",
+    "serverSeedHash": "c470f88fedcd7af8acdb81ac23eb85f7fb225c907582b9a9cc4f3eb6c53e7444",
+    "serverSeed": "3b34753fec9ab32b4a3d1616ea39655d75dc9bb58fc9c18a7c647166f1492e63",
+    "clientSeed": "fgpump20261121785n",
+    "nonce": 13,
+    "settings": {
+      "difficulty": "hard"
+    },
+    "bet": {
+      "pumps": 6,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "popPoint": 2,
+      "cashedOut": false,
+      "multipliersShown": [
+        "1.23"
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-21. Bet record with the pop point: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png. The game after the round: 02-rng/01b-bet-14.png. The multiplier and the profit after every pump: 02-rng/01e-bet-14-pump-1.png to 01e-bet-14-pump-8.png.",
+    "serverSeedHash": "c470f88fedcd7af8acdb81ac23eb85f7fb225c907582b9a9cc4f3eb6c53e7444",
+    "serverSeed": "3b34753fec9ab32b4a3d1616ea39655d75dc9bb58fc9c18a7c647166f1492e63",
+    "clientSeed": "fgpump20261121785n",
+    "nonce": 14,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "pumps": 8,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "popPoint": 15,
+      "cashedOut": true,
+      "multipliersShown": [
+        "1.11",
+        "1.27",
+        "1.46",
+        "1.69",
+        "1.98",
+        "2.33",
+        "2.76",
+        "3.31"
+      ],
+      "payout": 0.03314706
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-21. Bet record with the pop point: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png. The game after the round: 02-rng/01b-bet-15.png. Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "c470f88fedcd7af8acdb81ac23eb85f7fb225c907582b9a9cc4f3eb6c53e7444",
+    "serverSeed": "3b34753fec9ab32b4a3d1616ea39655d75dc9bb58fc9c18a7c647166f1492e63",
+    "clientSeed": "fgpump20261121785n",
+    "nonce": 15,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "pumps": 3,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "popPositions": [
+        1,
+        3,
+        6,
+        8,
+        9,
+        11,
+        14,
+        16,
+        20,
+        24
+      ],
+      "popPoint": 1,
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  }
+]

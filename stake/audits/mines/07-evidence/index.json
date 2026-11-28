@@ -1,0 +1,418 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:16:07.081Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:22:15.464Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:22:25.121Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:22:59.589Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:21:20.354Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: the older bets of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:21:22.042Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the cash-out: 1 mine, tile 13 opened, the board with the mine revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:17:38.059Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the round: 1 mine, the board with every mine revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:18:09.941Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round: 1 mine, the board with every mine revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:18:39.595Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the round: 3 mines, the board with every mine revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:18:48.116Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round: 3 mines, the board with every mine revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:18:55.424Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round: 3 mines, the board with every mine revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:19:02.704Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round: 7 mines, the board with every mine revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:19:24.166Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round: 7 mines, the board with every mine revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:19:43.611Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round: 7 mines, the board with every mine revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:20:01.562Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round: 12 mines, the board with every mine revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:20:09.703Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round: 12 mines, the board with every mine revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:20:15.781Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round: 12 mines, the board with every mine revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:20:21.903Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round: 24 mines, the board with every mine revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:20:40.418Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round: 24 mines, the board with every mine revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:20:46.132Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: 24 mines, the board with every mine revealed",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:20:51.881Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:24:57.301Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page with server seed 123, client seed 123, nonce 1 and 1 mine: final result and breakdown",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:25:49.315Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:24:59.052Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:25:14.961Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:25:24.605Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:25:40.621Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:36:16.733Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:16:30.666Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:16:46.782Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "03-game-logic/03a-highest-multiplier.png",
+      "shows": "12 mines: the highest multiplier of the game, with the profit on a bet of 0.1 and the chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:16:50.795Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:17:10.483Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "03-game-logic/04a-odd-multiplier-before-cash-out.png",
+      "shows": "7 mines with 3 tiles opened, before the cash-out: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:19:40.781Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "file": "03-game-logic/04d-stated-rtp.png",
+      "shows": "The Description tab under the game: Stake states an RTP of 99.00 %",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-28T00:12:10.238Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:21:48.080Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:22:00.172Z",
+      "pageTitle": "Mines Game - Play Stake Originals Minesweeper Casino Game"
+    }
+  ]
+}

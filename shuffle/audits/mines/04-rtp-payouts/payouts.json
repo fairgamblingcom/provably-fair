@@ -1,0 +1,38 @@
+{
+  "statedRtp": {
+    "value": 99,
+    "range": null,
+    "byBet": null,
+    "source": "The description under the game states an edge of 1.00 % and a 99% RTP on every mine count (03-game-logic/04c-description.png)"
+  },
+  "rule": {
+    "mines": "one float per mine: value = floor(float × tiles left), which counts through the tiles that hold no mine yet",
+    "multiplier": "after g safe tiles with m mines: 0.99 × (25 × 24 × … g factors) / ((25 − m) × (24 − m) × … g factors), which is 0.99 divided by the chance of g safe tiles in a row",
+    "payout": "the stake times the multiplier at the moment of the cash-out, nothing after a mine. The game shows the multiplier with two decimals, cut off, and pays on the full value."
+  },
+  "options": {
+    "mines": "1 to 24",
+    "tiles": 25
+  },
+  "source": {
+    "multipliers": "Shuffle's server sends the multiplier after every safe tile, and the game states the amount to cash out, the current multiplier and the multiplier of the next tile: 02-rng/01e-bet-NN-tile-KK.png. All 37 values of the session follow from the rule.",
+    "statedRtp": "The description under the game states an edge of 1.00 % (03-game-logic/04c-description.png) and, further down in the same text, a 99% RTP on every mine count from 1 to 24 and a maximum win of 5,148,297× the bet."
+  },
+  "settings": [
+    {
+      "screenshot": "03-game-logic/02-lowest.png",
+      "mines": 1,
+      "betAmount": "0.10000000"
+    },
+    {
+      "screenshot": "03-game-logic/03-highest.png",
+      "mines": 24,
+      "betAmount": "0.10000000"
+    },
+    {
+      "screenshot": "03-game-logic/04-odd.png",
+      "mines": 7,
+      "betAmount": "0.10000000"
+    }
+  ]
+}

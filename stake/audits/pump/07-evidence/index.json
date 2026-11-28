@@ -1,0 +1,1188 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:20:56.121Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:27:14.077Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:27:18.126Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:31:40.554Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:26:54.195Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: the older bets of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:26:55.891Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:21:37.976Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:22:14.571Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:22:37.296Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:22:57.731Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:23:07.708Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:23:49.483Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:24:16.508Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:24:26.477Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:24:44.349Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:24:56.723Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:25:11.460Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:25:26.230Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:25:41.588Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:26:21.838Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:26:33.363Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:27:38.233Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:27:48.952Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:27:59.670Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:28:46.493Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:28:57.153Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:29:07.864Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:29:18.572Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:29:29.234Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:29:39.936Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:29:50.654Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:30:01.397Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:30:12.099Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:30:22.795Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:30:33.456Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:30:44.163Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 1, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:27:43.294Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 2, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:27:53.994Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 3, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:28:04.713Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 4, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:28:51.524Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 5, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:29:02.199Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 6, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:29:12.913Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 7, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:29:23.615Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 8, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:29:34.282Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 9, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:29:44.989Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 10, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:29:55.733Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 11, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:30:06.418Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 12, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:30:17.154Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 13, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:30:27.828Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 14, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:30:38.495Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 15, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:30:49.219Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-01-pump-1.png",
+      "shows": "Bet 1 during the round, after 1 pump: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:21:22.229Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-01-pump-2.png",
+      "shows": "Bet 1 during the round, after 2 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:21:34.117Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-02-pump-1.png",
+      "shows": "Bet 2 during the round, after 1 pump: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:22:02.631Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-02-pump-2.png",
+      "shows": "Bet 2 during the round, after 2 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:22:06.606Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-02-pump-3.png",
+      "shows": "Bet 2 during the round, after 3 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:22:10.583Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-03-pump-1.png",
+      "shows": "Bet 3 during the round, after 1 pump: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:22:21.422Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-03-pump-2.png",
+      "shows": "Bet 3 during the round, after 2 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:22:25.410Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-03-pump-3.png",
+      "shows": "Bet 3 during the round, after 3 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:22:29.381Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-03-pump-4.png",
+      "shows": "Bet 3 during the round, after 4 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:22:33.342Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-04-pump-1.png",
+      "shows": "Bet 4 during the round, after 1 pump: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:22:45.747Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-04-pump-2.png",
+      "shows": "Bet 4 during the round, after 2 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:22:49.745Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-04-pump-3.png",
+      "shows": "Bet 4 during the round, after 3 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:22:53.745Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-06-pump-1.png",
+      "shows": "Bet 6 during the round, after 1 pump: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:23:14.571Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-06-pump-2.png",
+      "shows": "Bet 6 during the round, after 2 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:23:18.543Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-06-pump-3.png",
+      "shows": "Bet 6 during the round, after 3 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:23:22.513Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-06-pump-4.png",
+      "shows": "Bet 6 during the round, after 4 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:23:26.502Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-06-pump-5.png",
+      "shows": "Bet 6 during the round, after 5 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:23:30.472Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-06-pump-6.png",
+      "shows": "Bet 6 during the round, after 6 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:23:34.466Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-06-pump-7.png",
+      "shows": "Bet 6 during the round, after 7 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:23:38.430Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-06-pump-8.png",
+      "shows": "Bet 6 during the round, after 8 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:23:42.404Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-07-pump-1.png",
+      "shows": "Bet 7 during the round, after 1 pump: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:24:08.551Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-07-pump-2.png",
+      "shows": "Bet 7 during the round, after 2 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:24:12.529Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-09-pump-1.png",
+      "shows": "Bet 9 during the round, after 1 pump: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:24:33.310Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-09-pump-2.png",
+      "shows": "Bet 9 during the round, after 2 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:24:37.262Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-10-pump-1.png",
+      "shows": "Bet 10 during the round, after 1 pump: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:24:52.770Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-11-pump-1.png",
+      "shows": "Bet 11 during the round, after 1 pump: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:25:03.544Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-11-pump-2.png",
+      "shows": "Bet 11 during the round, after 2 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:25:07.515Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-12-pump-1.png",
+      "shows": "Bet 12 during the round, after 1 pump: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:25:18.291Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-12-pump-2.png",
+      "shows": "Bet 12 during the round, after 2 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:25:22.286Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-13-pump-1.png",
+      "shows": "Bet 13 during the round, after 1 pump: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:25:34.532Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-14-pump-1.png",
+      "shows": "Bet 14 during the round, after 1 pump: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:25:49.987Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-14-pump-2.png",
+      "shows": "Bet 14 during the round, after 2 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:25:53.945Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-14-pump-3.png",
+      "shows": "Bet 14 during the round, after 3 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:25:57.911Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-14-pump-4.png",
+      "shows": "Bet 14 during the round, after 4 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:26:01.912Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-14-pump-5.png",
+      "shows": "Bet 14 during the round, after 5 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:26:05.908Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-14-pump-6.png",
+      "shows": "Bet 14 during the round, after 6 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:26:09.894Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-14-pump-7.png",
+      "shows": "Bet 14 during the round, after 7 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:26:13.879Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "02-rng/01e-bet-14-pump-8.png",
+      "shows": "Bet 14 during the round, after 8 pumps: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:26:17.875Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:31:59.514Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page with server seed 123, client seed 123, nonce 1 and difficulty easy: final result and breakdown",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:32:19.325Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:32:01.272Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:32:09.318Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:32:11.070Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:32:27.486Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:32:37.176Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:21:01.071Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:21:03.185Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:21:05.209Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "03-game-logic/04b-ladder-easy.png",
+      "shows": "The multiplier ladder at difficulty easy, as far as it fits on the screen",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:20:00.784Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "03-game-logic/04b-ladder-expert.png",
+      "shows": "The multiplier ladder at difficulty expert, as far as it fits on the screen",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:20:06.965Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "03-game-logic/04b-ladder-hard.png",
+      "shows": "The multiplier ladder at difficulty hard, as far as it fits on the screen",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:20:04.855Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "03-game-logic/04b-ladder-medium.png",
+      "shows": "The multiplier ladder at difficulty medium, as far as it fits on the screen",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:20:02.825Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "file": "03-game-logic/04d-stated-rtp.png",
+      "shows": "The Description tab under the game: Stake states an RTP of 98.00 %",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-28T00:13:17.219Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:26:59.846Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:27:05.726Z",
+      "pageTitle": "Pump Casino Game - Play Stake Original Games Online"
+    }
+  ]
+}

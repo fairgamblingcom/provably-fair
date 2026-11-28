@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-11-24",
+    "event": "Audit started",
+    "detail": "Two bets in games 12,210,764 and 12,210,770. Both rounds reproduce, their hashes lie six steps apart, and the first leads back to the end of the chain Gamdom published for Crash."
+  },
+  {
+    "date": "2026-11-25",
+    "event": "Third bet",
+    "detail": "Third bet in game 12,213,326. Its round reproduces (28.11×), and its hash leads back to the hash of the round of bet 2 in 2,556 steps."
+  }
+]

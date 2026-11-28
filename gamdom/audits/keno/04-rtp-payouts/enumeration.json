@@ -1,0 +1,257 @@
+{
+  "rows": 40,
+  "minRtp": {
+    "risk": "medium",
+    "picks": 2,
+    "rtp": 0.9865384615384616,
+    "maxMultiplier": 5.1
+  },
+  "maxRtp": {
+    "risk": "low",
+    "picks": 9,
+    "rtp": 0.9906886394502493,
+    "maxMultiplier": 1000
+  },
+  "perRow": [
+    {
+      "risk": "classic",
+      "picks": 1,
+      "rtp": 0.99,
+      "maxMultiplier": 3.96
+    },
+    {
+      "risk": "classic",
+      "picks": 2,
+      "rtp": 0.9903846153846154,
+      "maxMultiplier": 4.5
+    },
+    {
+      "risk": "classic",
+      "picks": 3,
+      "rtp": 0.9901821862348179,
+      "maxMultiplier": 10.4
+    },
+    {
+      "risk": "classic",
+      "picks": 4,
+      "rtp": 0.9896049896049895,
+      "maxMultiplier": 22.5
+    },
+    {
+      "risk": "classic",
+      "picks": 5,
+      "rtp": 0.9898580260422365,
+      "maxMultiplier": 36
+    },
+    {
+      "risk": "classic",
+      "picks": 6,
+      "rtp": 0.9896651712441188,
+      "maxMultiplier": 40
+    },
+    {
+      "risk": "classic",
+      "picks": 7,
+      "rtp": 0.9898153517890359,
+      "maxMultiplier": 60
+    },
+    {
+      "risk": "classic",
+      "picks": 8,
+      "rtp": 0.9902282806307575,
+      "maxMultiplier": 70
+    },
+    {
+      "risk": "classic",
+      "picks": 9,
+      "rtp": 0.9897533957131479,
+      "maxMultiplier": 85
+    },
+    {
+      "risk": "classic",
+      "picks": 10,
+      "rtp": 0.990373520730931,
+      "maxMultiplier": 100
+    },
+    {
+      "risk": "low",
+      "picks": 1,
+      "rtp": 0.9874999999999999,
+      "maxMultiplier": 1.85
+    },
+    {
+      "risk": "low",
+      "picks": 2,
+      "rtp": 0.9884615384615385,
+      "maxMultiplier": 3.8
+    },
+    {
+      "risk": "low",
+      "picks": 3,
+      "rtp": 0.9886639676113361,
+      "maxMultiplier": 26
+    },
+    {
+      "risk": "low",
+      "picks": 4,
+      "rtp": 0.9892220155378051,
+      "maxMultiplier": 90
+    },
+    {
+      "risk": "low",
+      "picks": 5,
+      "rtp": 0.9890305285042127,
+      "maxMultiplier": 300
+    },
+    {
+      "risk": "low",
+      "picks": 6,
+      "rtp": 0.9900837071889703,
+      "maxMultiplier": 700
+    },
+    {
+      "risk": "low",
+      "picks": 7,
+      "rtp": 0.9893875955021466,
+      "maxMultiplier": 700
+    },
+    {
+      "risk": "low",
+      "picks": 8,
+      "rtp": 0.9900417965433446,
+      "maxMultiplier": 800
+    },
+    {
+      "risk": "low",
+      "picks": 9,
+      "rtp": 0.9906886394502493,
+      "maxMultiplier": 1000
+    },
+    {
+      "risk": "low",
+      "picks": 10,
+      "rtp": 0.9875973711730976,
+      "maxMultiplier": 1000
+    },
+    {
+      "risk": "medium",
+      "picks": 1,
+      "rtp": 0.9875,
+      "maxMultiplier": 2.75
+    },
+    {
+      "risk": "medium",
+      "picks": 2,
+      "rtp": 0.9865384615384616,
+      "maxMultiplier": 5.1
+    },
+    {
+      "risk": "medium",
+      "picks": 3,
+      "rtp": 0.9898785425101214,
+      "maxMultiplier": 50
+    },
+    {
+      "risk": "medium",
+      "picks": 4,
+      "rtp": 0.9878268957216325,
+      "maxMultiplier": 100
+    },
+    {
+      "risk": "medium",
+      "picks": 5,
+      "rtp": 0.9894408578619105,
+      "maxMultiplier": 390
+    },
+    {
+      "risk": "medium",
+      "picks": 6,
+      "rtp": 0.988346646241383,
+      "maxMultiplier": 710
+    },
+    {
+      "risk": "medium",
+      "picks": 7,
+      "rtp": 0.9896178626828782,
+      "maxMultiplier": 800
+    },
+    {
+      "risk": "medium",
+      "picks": 8,
+      "rtp": 0.9892363514654537,
+      "maxMultiplier": 900
+    },
+    {
+      "risk": "medium",
+      "picks": 9,
+      "rtp": 0.9894201951090495,
+      "maxMultiplier": 1000
+    },
+    {
+      "risk": "medium",
+      "picks": 10,
+      "rtp": 0.9897431463270873,
+      "maxMultiplier": 1000
+    },
+    {
+      "risk": "high",
+      "picks": 1,
+      "rtp": 0.99,
+      "maxMultiplier": 3.96
+    },
+    {
+      "risk": "high",
+      "picks": 2,
+      "rtp": 0.9865384615384617,
+      "maxMultiplier": 17.1
+    },
+    {
+      "risk": "high",
+      "picks": 3,
+      "rtp": 0.9898785425101214,
+      "maxMultiplier": 81.5
+    },
+    {
+      "risk": "high",
+      "picks": 4,
+      "rtp": 0.9890578837947259,
+      "maxMultiplier": 259
+    },
+    {
+      "risk": "high",
+      "picks": 5,
+      "rtp": 0.9888937520516468,
+      "maxMultiplier": 450
+    },
+    {
+      "risk": "high",
+      "picks": 6,
+      "rtp": 0.9899879636721741,
+      "maxMultiplier": 710
+    },
+    {
+      "risk": "high",
+      "picks": 7,
+      "rtp": 0.989617862682878,
+      "maxMultiplier": 800
+    },
+    {
+      "risk": "high",
+      "picks": 8,
+      "rtp": 0.9895710514905562,
+      "maxMultiplier": 900
+    },
+    {
+      "risk": "high",
+      "picks": 9,
+      "rtp": 0.9896445596909994,
+      "maxMultiplier": 1000
+    },
+    {
+      "risk": "high",
+      "picks": 10,
+      "rtp": 0.9900832270439281,
+      "maxMultiplier": 1000
+    }
+  ]
+}

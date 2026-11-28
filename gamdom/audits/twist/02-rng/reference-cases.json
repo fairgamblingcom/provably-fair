@@ -1,0 +1,488 @@
+[
+  {
+    "id": "spin-1",
+    "source": "Spin 1 of the session of 2026-11-24. The bet record of the spin is 02-rng/01c-bet-01-record.png.",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "serverSeedHash": "be7c8f21be6d60c8ba1f43fbe8d68eb605ca2ce50eb0e0fe03bb2038a0e2fa90",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 1,
+    "stateBefore": {
+      "planet": 0,
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "star",
+      "stateAfter": {
+        "planet": 0,
+        "moon": 0,
+        "sun": 0
+      },
+      "spinMultiplier": 0,
+      "potentialMultiplier": 0,
+      "sessionStatus": "completed",
+      "walletAfterInUnits": 4744237
+    }
+  },
+  {
+    "id": "spin-2",
+    "source": "Spin 2 of the session of 2026-11-24. The bet record of the spin is 02-rng/01c-bet-02-record.png.",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "serverSeedHash": "be7c8f21be6d60c8ba1f43fbe8d68eb605ca2ce50eb0e0fe03bb2038a0e2fa90",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 2,
+    "stateBefore": {
+      "planet": 0,
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "skull",
+      "stateAfter": {
+        "planet": 0,
+        "moon": 0,
+        "sun": 0
+      },
+      "spinMultiplier": 0,
+      "potentialMultiplier": 0,
+      "sessionStatus": "completed",
+      "walletAfterInUnits": 4734237
+    }
+  },
+  {
+    "id": "spin-3",
+    "source": "Spin 3 of the session of 2026-11-24. The bet record of the spin is 02-rng/01c-bet-03-record.png.",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "serverSeedHash": "be7c8f21be6d60c8ba1f43fbe8d68eb605ca2ce50eb0e0fe03bb2038a0e2fa90",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 3,
+    "stateBefore": {
+      "planet": 0,
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "planet",
+      "stateAfter": {
+        "planet": 1,
+        "moon": 0,
+        "sun": 0
+      },
+      "spinMultiplier": 1.6,
+      "potentialMultiplier": 1.6,
+      "sessionStatus": "active",
+      "walletAfterInUnits": 4724237
+    }
+  },
+  {
+    "id": "spin-4",
+    "source": "Spin 4 of the session of 2026-11-24. The bet record of the spin is 02-rng/01c-bet-04-record.png.",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "serverSeedHash": "be7c8f21be6d60c8ba1f43fbe8d68eb605ca2ce50eb0e0fe03bb2038a0e2fa90",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 4,
+    "stateBefore": {
+      "planet": 1,
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "planet",
+      "stateAfter": {
+        "planet": 2,
+        "moon": 0,
+        "sun": 0
+      },
+      "spinMultiplier": 3.4,
+      "potentialMultiplier": 5,
+      "sessionStatus": "active",
+      "walletAfterInUnits": 4714237
+    }
+  },
+  {
+    "id": "spin-5",
+    "source": "Spin 5 of the session of 2026-11-24. The bet record of the spin is 02-rng/01c-bet-05-record.png.",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "serverSeedHash": "be7c8f21be6d60c8ba1f43fbe8d68eb605ca2ce50eb0e0fe03bb2038a0e2fa90",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 5,
+    "stateBefore": {
+      "planet": 2,
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "planet",
+      "stateAfter": {
+        "planet": 3,
+        "moon": 0,
+        "sun": 0
+      },
+      "spinMultiplier": 5.5,
+      "potentialMultiplier": 10.5,
+      "sessionStatus": "active",
+      "walletAfterInUnits": 4704237,
+      "cashout": {
+        "type": "all",
+        "amountInCoin": 158,
+        "amount": 105333
+      }
+    }
+  },
+  {
+    "id": "spin-6",
+    "source": "Spin 6 of the session of 2026-11-24. The bet record of the spin is 02-rng/01c-bet-06-record.png.",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "serverSeedHash": "be7c8f21be6d60c8ba1f43fbe8d68eb605ca2ce50eb0e0fe03bb2038a0e2fa90",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 6,
+    "stateBefore": {
+      "planet": 0,
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "skull",
+      "stateAfter": {
+        "planet": 0,
+        "moon": 0,
+        "sun": 0
+      },
+      "spinMultiplier": 0,
+      "potentialMultiplier": 0,
+      "sessionStatus": "completed",
+      "walletAfterInUnits": 4799570
+    }
+  },
+  {
+    "id": "spin-7",
+    "source": "Spin 7 of the session of 2026-11-24. The bet record of the spin is 02-rng/01c-bet-07-record.png.",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "serverSeedHash": "be7c8f21be6d60c8ba1f43fbe8d68eb605ca2ce50eb0e0fe03bb2038a0e2fa90",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 7,
+    "stateBefore": {
+      "planet": 0,
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "planet",
+      "stateAfter": {
+        "planet": 1,
+        "moon": 0,
+        "sun": 0
+      },
+      "spinMultiplier": 1.6,
+      "potentialMultiplier": 1.6,
+      "sessionStatus": "active",
+      "walletAfterInUnits": 4789570
+    }
+  },
+  {
+    "id": "spin-8",
+    "source": "Spin 8 of the session of 2026-11-24. The bet record of the spin is 02-rng/01c-bet-08-record.png.",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "serverSeedHash": "be7c8f21be6d60c8ba1f43fbe8d68eb605ca2ce50eb0e0fe03bb2038a0e2fa90",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 8,
+    "stateBefore": {
+      "planet": 1,
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "star",
+      "stateAfter": {
+        "planet": 1,
+        "moon": 0,
+        "sun": 0
+      },
+      "spinMultiplier": 0,
+      "potentialMultiplier": 1.6,
+      "sessionStatus": "active",
+      "walletAfterInUnits": 4779570,
+      "cashout": {
+        "type": "latest",
+        "amountInCoin": 24,
+        "amount": 16000
+      }
+    }
+  },
+  {
+    "id": "spin-9",
+    "source": "Spin 9 of the session of 2026-11-24. The bet record of the spin is 02-rng/01c-bet-09-record.png.",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "serverSeedHash": "be7c8f21be6d60c8ba1f43fbe8d68eb605ca2ce50eb0e0fe03bb2038a0e2fa90",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 9,
+    "stateBefore": {
+      "planet": 0,
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "star",
+      "stateAfter": {
+        "planet": 0,
+        "moon": 0,
+        "sun": 0
+      },
+      "spinMultiplier": 0,
+      "potentialMultiplier": 0,
+      "sessionStatus": "completed",
+      "walletAfterInUnits": 4785570
+    }
+  },
+  {
+    "id": "spin-10",
+    "source": "Spin 10 of the session of 2026-11-24. The bet record of the spin is 02-rng/01c-bet-10-record.png.",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "serverSeedHash": "be7c8f21be6d60c8ba1f43fbe8d68eb605ca2ce50eb0e0fe03bb2038a0e2fa90",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 10,
+    "stateBefore": {
+      "planet": 0,
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "skull",
+      "stateAfter": {
+        "planet": 0,
+        "moon": 0,
+        "sun": 0
+      },
+      "spinMultiplier": 0,
+      "potentialMultiplier": 0,
+      "sessionStatus": "completed",
+      "walletAfterInUnits": 4775570
+    }
+  },
+  {
+    "id": "spin-11",
+    "source": "Spin 11 of the session of 2026-11-24. The bet record of the spin is 02-rng/01c-bet-11-record.png.",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "serverSeedHash": "be7c8f21be6d60c8ba1f43fbe8d68eb605ca2ce50eb0e0fe03bb2038a0e2fa90",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 11,
+    "stateBefore": {
+      "planet": 0,
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "skull",
+      "stateAfter": {
+        "planet": 0,
+        "moon": 0,
+        "sun": 0
+      },
+      "spinMultiplier": 0,
+      "potentialMultiplier": 0,
+      "sessionStatus": "completed",
+      "walletAfterInUnits": 4765570
+    }
+  },
+  {
+    "id": "spin-12",
+    "source": "Spin 12 of the session of 2026-11-24. The bet record of the spin is 02-rng/01c-bet-12-record.png.",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "serverSeedHash": "be7c8f21be6d60c8ba1f43fbe8d68eb605ca2ce50eb0e0fe03bb2038a0e2fa90",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 12,
+    "stateBefore": {
+      "planet": 0,
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "star",
+      "stateAfter": {
+        "planet": 0,
+        "moon": 0,
+        "sun": 0
+      },
+      "spinMultiplier": 0,
+      "potentialMultiplier": 0,
+      "sessionStatus": "completed",
+      "walletAfterInUnits": 4755570
+    }
+  },
+  {
+    "id": "spin-13",
+    "source": "Spin 13 of the session of 2026-11-24. The bet record of the spin is 02-rng/01c-bet-13-record.png.",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "serverSeedHash": "be7c8f21be6d60c8ba1f43fbe8d68eb605ca2ce50eb0e0fe03bb2038a0e2fa90",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 13,
+    "stateBefore": {
+      "planet": 0,
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "moon",
+      "stateAfter": {
+        "planet": 0,
+        "moon": 1,
+        "sun": 0
+      },
+      "spinMultiplier": 2.5,
+      "potentialMultiplier": 2.5,
+      "sessionStatus": "active",
+      "walletAfterInUnits": 4745570
+    }
+  },
+  {
+    "id": "spin-14",
+    "source": "Spin 14 of the session of 2026-11-24. The bet record of the spin is 02-rng/01c-bet-14-record.png.",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "serverSeedHash": "be7c8f21be6d60c8ba1f43fbe8d68eb605ca2ce50eb0e0fe03bb2038a0e2fa90",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 14,
+    "stateBefore": {
+      "planet": 0,
+      "moon": 1,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "star",
+      "stateAfter": {
+        "planet": 0,
+        "moon": 1,
+        "sun": 0
+      },
+      "spinMultiplier": 0,
+      "potentialMultiplier": 2.5,
+      "sessionStatus": "active",
+      "walletAfterInUnits": 4735570,
+      "cashout": {
+        "type": "latest",
+        "amountInCoin": 38,
+        "amount": 25333
+      }
+    }
+  },
+  {
+    "id": "spin-15",
+    "source": "Spin 15 of the session of 2026-11-24. The bet record of the spin is 02-rng/01c-bet-15-record.png.",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "serverSeedHash": "be7c8f21be6d60c8ba1f43fbe8d68eb605ca2ce50eb0e0fe03bb2038a0e2fa90",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 15,
+    "stateBefore": {
+      "planet": 0,
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "planet",
+      "stateAfter": {
+        "planet": 1,
+        "moon": 0,
+        "sun": 0
+      },
+      "spinMultiplier": 1.6,
+      "potentialMultiplier": 1.6,
+      "sessionStatus": "active",
+      "walletAfterInUnits": 4750903,
+      "cashout": {
+        "type": "all",
+        "amountInCoin": 24,
+        "amount": 16000
+      }
+    }
+  },
+  {
+    "id": "spin-16",
+    "source": "Spin 16 of the session of 2026-11-24. The bet record of the spin is 02-rng/01c-bet-16-record.png.",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "serverSeedHash": "be7c8f21be6d60c8ba1f43fbe8d68eb605ca2ce50eb0e0fe03bb2038a0e2fa90",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 16,
+    "stateBefore": {
+      "planet": 0,
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "star",
+      "stateAfter": {
+        "planet": 0,
+        "moon": 0,
+        "sun": 0
+      },
+      "spinMultiplier": 0,
+      "potentialMultiplier": 0,
+      "sessionStatus": "completed",
+      "walletAfterInUnits": 4756903
+    }
+  },
+  {
+    "id": "verifier-first",
+    "source": "Gamdom's verifier (the sandbox the Verify bet link opens), 02-rng/02-verifier-first.png: spin 1 from the empty state",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 1,
+    "stateBefore": {
+      "planet": 0,
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "star",
+      "stateAfter": {
+        "planet": 0,
+        "moon": 0,
+        "sun": 0
+      },
+      "spinMultiplier": 0,
+      "digest": "726d461d2ab20e1d0704d2cadd313c5d4f4d403f9b3b525fad8b6862dd743a5a50678396660b2f5d66749fdf30bce297d67c150c18d02fb6d87e58d938a783bc"
+    }
+  },
+  {
+    "id": "verifier-last",
+    "source": "Gamdom's verifier, 02-rng/04-verifier-last.png: spin 14 from the state moon 1",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "clientSeed": "fgtwist20261124rdym",
+    "nonce": 14,
+    "stateBefore": {
+      "planet": 0,
+      "moon": 1,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "star",
+      "stateAfter": {
+        "planet": 0,
+        "moon": 1,
+        "sun": 0
+      },
+      "spinMultiplier": 0,
+      "digest": "33031357159c481c2fe501d69aebdc1044ff9f032e92e0923648f703a21b30473ed76df15cffc0803c6a3c962deadb52781da1001eea0a4d7f5e63779ecf1626"
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Gamdom's verifier, 02-rng/06-precision-test.png: client seed fairgambling, nonce 1, empty state",
+    "serverSeed": "bc4e387b60170ae70bcbeca70f320fa52887e293b765b7fbe4fe5f318449601d",
+    "clientSeed": "fairgambling",
+    "nonce": 1,
+    "stateBefore": {
+      "planet": 0,
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": {
+      "symbol": "star",
+      "stateAfter": {
+        "planet": 0,
+        "moon": 0,
+        "sun": 0
+      },
+      "spinMultiplier": 0,
+      "digest": "f9f74e9b5508ecb3864926496b7a9d6e8a4a10ff271d465d2dad471571b0b1095e6e24c4821557b56668eb135433353000cc3d9ab0f5061a0158bbc5db65d5a4"
+    }
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "statedRtp": 0.9948,
+  "rulesOfTheClientCode": [
+    {
+      "peek": true,
+      "rtp": 0.9962695948852006
+    },
+    {
+      "peek": "ace",
+      "rtp": 0.9953216583647411
+    },
+    {
+      "peek": false,
+      "rtp": 0.9952290047172011
+    }
+  ],
+  "allVariants": [
+    {
+      "peek": true,
+      "splitAcesOneCard": false,
+      "doubleAfterSplit": true,
+      "rtp": 0.9962695948852006
+    },
+    {
+      "peek": true,
+      "splitAcesOneCard": false,
+      "doubleAfterSplit": false,
+      "rtp": 0.995007456405339
+    },
+    {
+      "peek": true,
+      "splitAcesOneCard": true,
+      "doubleAfterSplit": true,
+      "rtp": 0.9942961198772642
+    },
+    {
+      "peek": true,
+      "splitAcesOneCard": true,
+      "doubleAfterSplit": false,
+      "rtp": 0.9930976336088597
+    },
+    {
+      "peek": "ace",
+      "splitAcesOneCard": false,
+      "doubleAfterSplit": true,
+      "rtp": 0.9953216583647411
+    },
+    {
+      "peek": "ace",
+      "splitAcesOneCard": false,
+      "doubleAfterSplit": false,
+      "rtp": 0.9940750866304906
+    },
+    {
+      "peek": "ace",
+      "splitAcesOneCard": true,
+      "doubleAfterSplit": true,
+      "rtp": 0.9933481833568047
+    },
+    {
+      "peek": "ace",
+      "splitAcesOneCard": true,
+      "doubleAfterSplit": false,
+      "rtp": 0.9921652638340113
+    },
+    {
+      "peek": false,
+      "splitAcesOneCard": false,
+      "doubleAfterSplit": true,
+      "rtp": 0.9952290047172011
+    },
+    {
+      "peek": false,
+      "splitAcesOneCard": false,
+      "doubleAfterSplit": false,
+      "rtp": 0.9939824329829505
+    },
+    {
+      "peek": false,
+      "splitAcesOneCard": true,
+      "doubleAfterSplit": true,
+      "rtp": 0.9932685759478805
+    },
+    {
+      "peek": false,
+      "splitAcesOneCard": true,
+      "doubleAfterSplit": false,
+      "rtp": 0.9920856564250871
+    }
+  ],
+  "sideBets": {
+    "perfectPairs": 0.9807692307692307,
+    "twentyOnePlusThree": 0.9521506599908967
+  }
+}

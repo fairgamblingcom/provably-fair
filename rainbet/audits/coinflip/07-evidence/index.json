@@ -1,0 +1,617 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:02:35.216Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:10:42.028Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:10:47.128Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:16:25.235Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:10:53.258Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round: the coins, the settings, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:03:05.742Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the round: the coins, the settings, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:04:24.483Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round: the coins, the settings, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:04:44.482Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the round: the coins, the settings, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:05:04.463Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round: the coins, the settings, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:06:13.042Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round: the coins, the settings, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:06:36.687Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round: the coins, the settings, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:06:59.582Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round: the coins, the settings, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:07:23.584Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round: the coins, the settings, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:07:47.447Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round: the coins, the settings, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:08:11.603Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round: the coins, the settings, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:08:43.588Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round: the coins, the settings, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:09:09.031Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round: the coins, the settings, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:09:35.568Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round: the coins, the settings, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:10:02.875Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: the coins, the settings, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:10:30.211Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of bet 6: the coins, the settings, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:12:58.226Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of bet 7: the coins, the settings, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:12:46.059Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of bet 8: the coins, the settings, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:12:33.906Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of bet 9: the coins, the settings, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:12:21.759Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of bet 10: the coins, the settings, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:12:09.612Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of bet 11: the coins, the settings, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:11:57.469Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of bet 12: the coins, the settings, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:11:45.346Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of bet 13: the coins, the settings, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:11:33.185Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of bet 14: the coins, the settings, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:11:21.030Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of bet 15: the coins, the settings, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:11:08.886Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:13:02.164Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:12:50.026Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:12:37.863Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:12:25.724Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:12:13.583Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:12:01.423Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:11:49.295Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:11:37.142Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:11:24.969Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:11:12.842Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:16:50.642Z",
+      "pageTitle": "Rainbet Crypto Casino (Bitcoin Casino)"
+    },
+    {
+      "file": "02-rng/02a-verifier-123.png",
+      "shows": "Rainbet's verifier for server seed 123, client seed 123 and nonce 1",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:17:11.481Z",
+      "pageTitle": "Rainbet Crypto Casino (Bitcoin Casino)"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Rainbet's verifier for the first bet, scrolled to the code it runs. The verifier shows the 20 coins and the code, not the single steps. The address bar holds the full revealed server seed",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:16:51.787Z",
+      "pageTitle": "Rainbet Crypto Casino (Bitcoin Casino)"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:17:01.046Z",
+      "pageTitle": "Rainbet Crypto Casino (Bitcoin Casino)"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Rainbet's verifier for the last bet, scrolled to the code it runs. The verifier shows the 20 coins and the code, not the single steps. The address bar holds the full revealed server seed",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:17:02.204Z",
+      "pageTitle": "Rainbet Crypto Casino (Bitcoin Casino)"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:17:20.762Z",
+      "pageTitle": "Rainbet Crypto Casino (Bitcoin Casino)"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:17:42.772Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "03-game-logic/01a-rules.png",
+      "shows": "The rules of Coinflip in the game: bets from 0.10 to 10,000, RTP 98.00 %, maximum payout 1,000,000",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:02:08.824Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:15:19.953Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "file": "03-game-logic/02a-lowest-20-coins.png",
+      "shows": "Target mode with 20 coins: the lowest allowed minimum is 9, which gives a chance of 74.8277 % and a multiplier of 1.3096. The decrement button is locked",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:14:42.765Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:14:55.422Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:15:00.978Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:16:33.313Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:16:41.394Z",
+      "pageTitle": "Coin Flip Gambling Game – Rainbet Casino"
+    }
+  ]
+}

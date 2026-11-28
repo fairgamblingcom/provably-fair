@@ -1,0 +1,24 @@
+{
+  "statedRtp": {
+    "value": 98.0,
+    "range": null,
+    "byBet": null,
+    "source": "The Description tab under the game on stake.com: \"RTP: 98.00%\", read on 2026-11-28 (03-game-logic/04d-stated-rtp.png)"
+  },
+  "rule": {
+    "round": "the player picks heads or tails before every flip and can cash out after any correct pick; a wrong pick ends the round and pays nothing",
+    "multiplier": "0.98 \u00d7 2^n after n correct picks",
+    "payout": "bet amount times the multiplier"
+  },
+  "limits": {
+    "maxFlips": 20,
+    "minMultiplier": 1.96,
+    "maxMultiplier": 1027604.48,
+    "evidence": [
+      "02-rng/01e-bet-22-flip-1.png",
+      "02-rng/01e-bet-22-flip-2.png",
+      "02-rng/01e-bet-22-flip-3.png"
+    ]
+  },
+  "source": "Stake's documentation does not give the multipliers. The game shows the multiplier during a round. The session showed 1.96\u00d7, 3.92\u00d7, 7.84\u00d7 and 15.68\u00d7 after 1, 2, 3 and 4 correct picks, and paid 1.96\u00d7 and 7.84\u00d7. The steps after 5 and more correct picks follow from the same rule and were not reached."
+}

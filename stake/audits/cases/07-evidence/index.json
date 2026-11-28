@@ -1,0 +1,908 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:34:56.552Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:38:26.717Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:38:31.299Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:42:25.228Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:38:18.984Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 5 down to 1 of the session, the newest at the top. The rows below bet 1 are bets of an earlier session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:38:20.778Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the spin: the winning case with its multiplier, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:35:51.784Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the spin: the winning case with its multiplier, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:36:01.448Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the spin: the winning case with its multiplier, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:36:10.691Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the spin: the winning case with its multiplier, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:36:20.022Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the spin: the winning case with its multiplier, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:36:30.585Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the spin: the winning case with its multiplier, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:36:39.886Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the spin: the winning case with its multiplier, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:36:49.175Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the spin: the winning case with its multiplier, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:36:58.429Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the spin: the winning case with its multiplier, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:37:08.798Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the spin: the winning case with its multiplier, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:37:18.066Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the spin: the winning case with its multiplier, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:37:27.308Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the spin: the winning case with its multiplier, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:37:36.574Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the spin: the winning case with its multiplier, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:37:47.028Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the spin: the winning case with its multiplier, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:37:56.354Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the spin: the winning case with its multiplier, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:38:05.625Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the winning case with its multiplier and the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:42:10.002Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the winning case with its multiplier and the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:41:58.941Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the winning case with its multiplier and the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:41:47.943Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the winning case with its multiplier and the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:41:36.816Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the winning case with its multiplier and the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:41:25.844Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the winning case with its multiplier and the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:41:13.034Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the winning case with its multiplier and the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:41:02.039Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the winning case with its multiplier and the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:40:51.030Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the winning case with its multiplier and the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:40:39.983Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the winning case with its multiplier and the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:40:28.942Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the winning case with its multiplier and the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:40:17.789Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the winning case with its multiplier and the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:40:06.621Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the winning case with its multiplier and the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:39:55.584Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the winning case with its multiplier and the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:39:44.511Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the winning case with its multiplier and the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:39:33.487Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 1. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:42:14.989Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 2. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:42:03.946Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 3. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:41:52.930Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 4. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:41:41.886Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 5. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:41:30.816Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 6. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:41:18.032Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 7. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:41:07.020Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 8. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:40:55.993Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 9. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:40:44.994Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 10. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:40:33.941Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 11. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:40:22.790Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 12. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:40:11.647Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 13. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:40:00.564Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 14. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:39:49.543Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 15. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:39:38.475Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:42:46.921Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 1 at Easy: the case 0.4× and the start of the cumulative probability table",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:43:49.596Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02b-cumulative-probability-easy.png",
+      "shows": "Stake's calculation page at easy: the cumulative probability table, the ranges of all cases of this difficulty",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:44:13.662Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02b-cumulative-probability-expert-1.png",
+      "shows": "Stake's calculation page at expert: the cumulative probability table, first part",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:44:34.458Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02b-cumulative-probability-expert-2.png",
+      "shows": "Stake's calculation page at expert: the cumulative probability table, second part down to the last range",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:44:35.979Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02b-cumulative-probability-hard.png",
+      "shows": "Stake's calculation page at hard: the cumulative probability table, the ranges of all cases of this difficulty",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:44:27.553Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02b-cumulative-probability-medium.png",
+      "shows": "Stake's calculation page at medium: the cumulative probability table, the ranges of all cases of this difficulty",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:44:20.519Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:45:02.988Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:42:55.545Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:45:09.951Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:45:16.908Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06a-precision-test-result.png",
+      "shows": "The precision test input on Stake's calculation page, top of the page: the case is 10×",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:43:58.234Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06b-precision-test-high-result.png",
+      "shows": "A second precision test input in the highest ranges at Expert, top of the page: the case is 3500×",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:44:05.231Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06c-precision-test-high-breakdown.png",
+      "shows": "The second precision test input scrolled down: the last ranges of the table, the bytes and the sum of all four bytes",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:45:23.746Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:46:14.716Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:35:04.687Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "03-game-logic/02a-easy-pay-table-2.png",
+      "shows": "The pay table at Easy scrolled down, part 2: multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:35:05.792Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:35:08.761Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "03-game-logic/03a-expert-pay-table-2.png",
+      "shows": "The pay table at Expert scrolled down, part 2: multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:35:09.808Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "03-game-logic/03a-expert-pay-table-3.png",
+      "shows": "The pay table at Expert scrolled down, part 3: multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:35:10.746Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "03-game-logic/03a-expert-pay-table-4.png",
+      "shows": "The pay table at Expert scrolled down, part 4: multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:35:11.705Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:35:14.615Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "03-game-logic/04a-hard-pay-table-2.png",
+      "shows": "The pay table at Hard scrolled down, part 2: multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:35:15.647Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "03-game-logic/04a-hard-pay-table-3.png",
+      "shows": "The pay table at Hard scrolled down, part 3: multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:35:16.602Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "03-game-logic/04b-medium-pay-table-1.png",
+      "shows": "The pay table at Medium with a bet amount of 0.1, part 1: multipliers with the chance of each, from the highest down",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:35:19.570Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "03-game-logic/04b-medium-pay-table-2.png",
+      "shows": "The pay table at Medium scrolled down, part 2: multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:35:20.615Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "03-game-logic/04b-medium-pay-table-3.png",
+      "shows": "The pay table at Medium scrolled down, part 3: multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:35:21.573Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "file": "03-game-logic/04d-stated-rtp.png",
+      "shows": "The Description tab under the game: Stake states an RTP of 98.00 %",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-28T00:09:56.440Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:42:31.682Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:42:38.100Z",
+      "pageTitle": "Cases Casino Game - Play Stake Original Games Online Today"
+    }
+  ]
+}

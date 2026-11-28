@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-STK-SNAKES-001",
+  "casino": "stake",
+  "game": "snakes",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 125,
+  "notApplicable": [],
+  "files": 141,
+  "bundleHash": "7174d3b851ccf6ff00adf3052ac7cdc627e1ac8a435113a8b5314d4c77cbcb5e"
+}

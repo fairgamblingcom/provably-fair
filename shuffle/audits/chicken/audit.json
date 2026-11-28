@@ -1,0 +1,28 @@
+{
+  "auditId": "FG-PF-2026-11-SHF-CHICKEN-001",
+  "casino": "shuffle",
+  "game": "chicken",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-23",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 120,
+  "notApplicable": [
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    }
+  ],
+  "files": 136,
+  "bundleHash": "1f6fea5c57530feda3d5a60ad8ab1dbf7a2b09296420f7774a9e65da7bba379b"
+}

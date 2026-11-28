@@ -1,0 +1,12 @@
+{
+  "statedRtp": {
+    "value": 96.56,
+    "range": null,
+    "byBet": {
+      "main": 96.56,
+      "tie": 95.32,
+      "colouredTie": 95.33
+    },
+    "source": "The rules state an RTP of 96.56 % for the main bet, 95.32 % for Tie and 95.33 % for Coloured Tie (rainbet/audits/war/03-game-logic/01a-rules.png)"
+  }
+}

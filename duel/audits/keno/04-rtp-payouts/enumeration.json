@@ -1,0 +1,215 @@
+{
+  "rows": 40,
+  "minRtp": {
+    "risk": "CLASSIC",
+    "picks": 4,
+    "rtp": 0.9989999999999999
+  },
+  "maxRtp": {
+    "risk": "CLASSIC",
+    "picks": 2,
+    "rtp": 0.9990000000000001
+  },
+  "perRow": [
+    {
+      "risk": "CLASSIC",
+      "picks": 1,
+      "rtp": 0.999
+    },
+    {
+      "risk": "CLASSIC",
+      "picks": 2,
+      "rtp": 0.9990000000000001
+    },
+    {
+      "risk": "CLASSIC",
+      "picks": 3,
+      "rtp": 0.999
+    },
+    {
+      "risk": "CLASSIC",
+      "picks": 4,
+      "rtp": 0.9989999999999999
+    },
+    {
+      "risk": "CLASSIC",
+      "picks": 5,
+      "rtp": 0.999
+    },
+    {
+      "risk": "CLASSIC",
+      "picks": 6,
+      "rtp": 0.9990000000000001
+    },
+    {
+      "risk": "CLASSIC",
+      "picks": 7,
+      "rtp": 0.999
+    },
+    {
+      "risk": "CLASSIC",
+      "picks": 8,
+      "rtp": 0.999
+    },
+    {
+      "risk": "CLASSIC",
+      "picks": 9,
+      "rtp": 0.9989999999999999
+    },
+    {
+      "risk": "CLASSIC",
+      "picks": 10,
+      "rtp": 0.999
+    },
+    {
+      "risk": "LOW",
+      "picks": 1,
+      "rtp": 0.999
+    },
+    {
+      "risk": "LOW",
+      "picks": 2,
+      "rtp": 0.9990000000000001
+    },
+    {
+      "risk": "LOW",
+      "picks": 3,
+      "rtp": 0.9990000000000001
+    },
+    {
+      "risk": "LOW",
+      "picks": 4,
+      "rtp": 0.999
+    },
+    {
+      "risk": "LOW",
+      "picks": 5,
+      "rtp": 0.999
+    },
+    {
+      "risk": "LOW",
+      "picks": 6,
+      "rtp": 0.999
+    },
+    {
+      "risk": "LOW",
+      "picks": 7,
+      "rtp": 0.999
+    },
+    {
+      "risk": "LOW",
+      "picks": 8,
+      "rtp": 0.9990000000000001
+    },
+    {
+      "risk": "LOW",
+      "picks": 9,
+      "rtp": 0.9989999999999999
+    },
+    {
+      "risk": "LOW",
+      "picks": 10,
+      "rtp": 0.999
+    },
+    {
+      "risk": "MEDIUM",
+      "picks": 1,
+      "rtp": 0.999
+    },
+    {
+      "risk": "MEDIUM",
+      "picks": 2,
+      "rtp": 0.9990000000000001
+    },
+    {
+      "risk": "MEDIUM",
+      "picks": 3,
+      "rtp": 0.9990000000000001
+    },
+    {
+      "risk": "MEDIUM",
+      "picks": 4,
+      "rtp": 0.999
+    },
+    {
+      "risk": "MEDIUM",
+      "picks": 5,
+      "rtp": 0.999
+    },
+    {
+      "risk": "MEDIUM",
+      "picks": 6,
+      "rtp": 0.9989999999999999
+    },
+    {
+      "risk": "MEDIUM",
+      "picks": 7,
+      "rtp": 0.999
+    },
+    {
+      "risk": "MEDIUM",
+      "picks": 8,
+      "rtp": 0.999
+    },
+    {
+      "risk": "MEDIUM",
+      "picks": 9,
+      "rtp": 0.9990000000000001
+    },
+    {
+      "risk": "MEDIUM",
+      "picks": 10,
+      "rtp": 0.999
+    },
+    {
+      "risk": "HIGH",
+      "picks": 1,
+      "rtp": 0.999
+    },
+    {
+      "risk": "HIGH",
+      "picks": 2,
+      "rtp": 0.999
+    },
+    {
+      "risk": "HIGH",
+      "picks": 3,
+      "rtp": 0.9990000000000001
+    },
+    {
+      "risk": "HIGH",
+      "picks": 4,
+      "rtp": 0.9990000000000001
+    },
+    {
+      "risk": "HIGH",
+      "picks": 5,
+      "rtp": 0.999
+    },
+    {
+      "risk": "HIGH",
+      "picks": 6,
+      "rtp": 0.9989999999999999
+    },
+    {
+      "risk": "HIGH",
+      "picks": 7,
+      "rtp": 0.999
+    },
+    {
+      "risk": "HIGH",
+      "picks": 8,
+      "rtp": 0.9990000000000001
+    },
+    {
+      "risk": "HIGH",
+      "picks": 9,
+      "rtp": 0.9989999999999999
+    },
+    {
+      "risk": "HIGH",
+      "picks": 10,
+      "rtp": 0.9989999999999999
+    }
+  ]
+}

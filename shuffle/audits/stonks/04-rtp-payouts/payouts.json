@@ -1,0 +1,8 @@
+{
+  "statedRtp": {
+    "value": 98,
+    "range": null,
+    "byBet": null,
+    "source": "Shuffle's documentation: \"Stonks then takes a 2% fee from every payout, so the house edge is 2%\" (shuffle/docs/provably-fair-2026-11-22.md, section Stonks)"
+  }
+}

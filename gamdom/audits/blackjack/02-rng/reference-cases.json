@@ -1,0 +1,595 @@
+[
+  {
+    "id": "hand-1",
+    "source": "Hand 1 of the session of 2026-11-24, bet #24524397620: bet record 02-rng/01c-bet-01-record.png, the table at the end 02-rng/01b-bet-01.png.",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "serverSeedHash": "d7e6a0903121b7ce47fd241d668977c477d525a8a14ad10716ea61f5fb0a56a0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonce": 1,
+    "betCoins": 15,
+    "moves": [
+      "hit",
+      "stand"
+    ],
+    "expected": {
+      "hands": [
+        [
+          "5 spades",
+          "2 diamonds",
+          "Q spades"
+        ]
+      ],
+      "dealer": [
+        "7 hearts",
+        "8 spades",
+        "5 diamonds"
+      ],
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterTheStakeInUnits": 4774237
+    }
+  },
+  {
+    "id": "hand-2",
+    "source": "Hand 2 of the session of 2026-11-24, bet #24524419929: bet record 02-rng/01c-bet-02-record.png.",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "serverSeedHash": "d7e6a0903121b7ce47fd241d668977c477d525a8a14ad10716ea61f5fb0a56a0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonce": 2,
+    "betCoins": 15,
+    "moves": [
+      "hit",
+      "stand"
+    ],
+    "expected": {
+      "hands": [
+        [
+          "5 spades",
+          "A diamonds",
+          "A diamonds"
+        ]
+      ],
+      "dealer": [
+        "7 diamonds",
+        "10 clubs"
+      ],
+      "winCoins": 15,
+      "winInUnit": 10000,
+      "walletAfterTheStakeInUnits": 4764237
+    }
+  },
+  {
+    "id": "hand-3",
+    "source": "Hand 3 of the session of 2026-11-24, bet #24524431771: bet record 02-rng/01c-bet-03-record.png.",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "serverSeedHash": "d7e6a0903121b7ce47fd241d668977c477d525a8a14ad10716ea61f5fb0a56a0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonce": 3,
+    "betCoins": 15,
+    "moves": [
+      "hit",
+      "hit",
+      "stand"
+    ],
+    "expected": {
+      "hands": [
+        [
+          "2 clubs",
+          "A clubs",
+          "10 clubs",
+          "4 clubs"
+        ]
+      ],
+      "dealer": [
+        "10 spades",
+        "J clubs"
+      ],
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterTheStakeInUnits": 4764237
+    }
+  },
+  {
+    "id": "hand-4",
+    "source": "Hand 4 of the session of 2026-11-24, bet #24524447338: bet record 02-rng/01c-bet-04-record.png.",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "serverSeedHash": "d7e6a0903121b7ce47fd241d668977c477d525a8a14ad10716ea61f5fb0a56a0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonce": 4,
+    "betCoins": 15,
+    "moves": [
+      "split",
+      "hit",
+      "double"
+    ],
+    "expected": {
+      "hands": [
+        [
+          "4 clubs",
+          "8 diamonds",
+          "J diamonds"
+        ],
+        [
+          "4 clubs",
+          "6 hearts",
+          "10 spades"
+        ]
+      ],
+      "dealer": [
+        "5 diamonds",
+        "8 spades",
+        "K hearts"
+      ],
+      "winCoins": 60,
+      "winInUnit": 40000,
+      "walletAfterTheStakeInUnits": 4754237
+    }
+  },
+  {
+    "id": "hand-5",
+    "source": "Hand 5 of the session of 2026-11-24, bet #24524461626: bet record 02-rng/01c-bet-05-record.png.",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "serverSeedHash": "d7e6a0903121b7ce47fd241d668977c477d525a8a14ad10716ea61f5fb0a56a0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonce": 5,
+    "betCoins": 15,
+    "moves": [
+      "insurance-no",
+      "stand"
+    ],
+    "expected": {
+      "hands": [
+        [
+          "K clubs",
+          "Q spades"
+        ]
+      ],
+      "dealer": [
+        "A clubs",
+        "9 diamonds"
+      ],
+      "winCoins": 15,
+      "winInUnit": 10000,
+      "walletAfterTheStakeInUnits": 4764237
+    }
+  },
+  {
+    "id": "hand-6",
+    "source": "Hand 6 of the session of 2026-11-24, bet #24524472706: bet record 02-rng/01c-bet-06-record.png.",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "serverSeedHash": "d7e6a0903121b7ce47fd241d668977c477d525a8a14ad10716ea61f5fb0a56a0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonce": 6,
+    "betCoins": 15,
+    "moves": [
+      "stand"
+    ],
+    "expected": {
+      "hands": [
+        [
+          "9 spades",
+          "Q spades"
+        ]
+      ],
+      "dealer": [
+        "7 spades",
+        "4 hearts",
+        "5 hearts",
+        "10 hearts"
+      ],
+      "winCoins": 30,
+      "winInUnit": 20000,
+      "walletAfterTheStakeInUnits": 4764237
+    }
+  },
+  {
+    "id": "hand-7",
+    "source": "Hand 7 of the session of 2026-11-24, bet #24524480482: bet record 02-rng/01c-bet-07-record.png.",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "serverSeedHash": "d7e6a0903121b7ce47fd241d668977c477d525a8a14ad10716ea61f5fb0a56a0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonce": 7,
+    "betCoins": 15,
+    "moves": [
+      "hit",
+      "hit"
+    ],
+    "expected": {
+      "hands": [
+        [
+          "K spades",
+          "2 spades",
+          "A spades",
+          "K hearts"
+        ]
+      ],
+      "dealer": [
+        "5 hearts",
+        "4 spades",
+        "2 hearts",
+        "6 hearts"
+      ],
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterTheStakeInUnits": 4774237
+    }
+  },
+  {
+    "id": "hand-8",
+    "source": "Hand 8 of the session of 2026-11-24, bet #24524491435: bet record 02-rng/01c-bet-08-record.png.",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "serverSeedHash": "d7e6a0903121b7ce47fd241d668977c477d525a8a14ad10716ea61f5fb0a56a0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonce": 8,
+    "betCoins": 15,
+    "moves": [
+      "hit"
+    ],
+    "expected": {
+      "hands": [
+        [
+          "J hearts",
+          "3 spades",
+          "Q clubs"
+        ]
+      ],
+      "dealer": [
+        "J spades",
+        "8 diamonds"
+      ],
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterTheStakeInUnits": 4764237
+    }
+  },
+  {
+    "id": "hand-9",
+    "source": "Hand 9 of the session of 2026-11-24, bet #24524498902: bet record 02-rng/01c-bet-09-record.png.",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "serverSeedHash": "d7e6a0903121b7ce47fd241d668977c477d525a8a14ad10716ea61f5fb0a56a0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonce": 9,
+    "betCoins": 15,
+    "moves": [
+      "stand"
+    ],
+    "expected": {
+      "hands": [
+        [
+          "J clubs",
+          "8 hearts"
+        ]
+      ],
+      "dealer": [
+        "8 spades",
+        "6 hearts",
+        "8 spades"
+      ],
+      "winCoins": 30,
+      "winInUnit": 20000,
+      "walletAfterTheStakeInUnits": 4754237
+    }
+  },
+  {
+    "id": "hand-10",
+    "source": "Hand 10 of the session of 2026-11-24, bet #24524506639: bet record 02-rng/01c-bet-10-record.png.",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "serverSeedHash": "d7e6a0903121b7ce47fd241d668977c477d525a8a14ad10716ea61f5fb0a56a0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonce": 10,
+    "betCoins": 15,
+    "moves": [
+      "insurance-no",
+      "split",
+      "hit",
+      "stand",
+      "hit"
+    ],
+    "expected": {
+      "hands": [
+        [
+          "K spades",
+          "2 diamonds",
+          "5 diamonds"
+        ],
+        [
+          "K spades",
+          "4 clubs",
+          "8 diamonds"
+        ]
+      ],
+      "dealer": [
+        "A clubs",
+        "5 hearts",
+        "A clubs"
+      ],
+      "winCoins": 15,
+      "winInUnit": 10000,
+      "walletAfterTheStakeInUnits": 4764237
+    }
+  },
+  {
+    "id": "hand-11",
+    "source": "Hand 11 of the session of 2026-11-24, bet #24524526745: bet record 02-rng/01c-bet-11-record.png.",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "serverSeedHash": "d7e6a0903121b7ce47fd241d668977c477d525a8a14ad10716ea61f5fb0a56a0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonce": 11,
+    "betCoins": 15,
+    "moves": [
+      "hit"
+    ],
+    "expected": {
+      "hands": [
+        [
+          "10 diamonds",
+          "2 clubs",
+          "J clubs"
+        ]
+      ],
+      "dealer": [
+        "5 clubs",
+        "4 spades",
+        "9 hearts"
+      ],
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterTheStakeInUnits": 4754237
+    }
+  },
+  {
+    "id": "hand-12",
+    "source": "Hand 12 of the session of 2026-11-24, bet #24524533397: bet record 02-rng/01c-bet-12-record.png.",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "serverSeedHash": "d7e6a0903121b7ce47fd241d668977c477d525a8a14ad10716ea61f5fb0a56a0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonce": 12,
+    "betCoins": 15,
+    "moves": [
+      "split",
+      "stand",
+      "hit",
+      "stand"
+    ],
+    "expected": {
+      "hands": [
+        [
+          "8 hearts",
+          "K diamonds"
+        ],
+        [
+          "8 diamonds",
+          "7 diamonds",
+          "4 diamonds"
+        ]
+      ],
+      "dealer": [
+        "8 diamonds",
+        "10 hearts"
+      ],
+      "winCoins": 45,
+      "winInUnit": 30000,
+      "walletAfterTheStakeInUnits": 4744237
+    }
+  },
+  {
+    "id": "hand-13",
+    "source": "Hand 13 of the session of 2026-11-24, bet #24524551159: bet record 02-rng/01c-bet-13-record.png.",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "serverSeedHash": "d7e6a0903121b7ce47fd241d668977c477d525a8a14ad10716ea61f5fb0a56a0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonce": 13,
+    "betCoins": 15,
+    "moves": [
+      "hit",
+      "hit"
+    ],
+    "expected": {
+      "hands": [
+        [
+          "A diamonds",
+          "3 hearts",
+          "9 spades",
+          "9 hearts"
+        ]
+      ],
+      "dealer": [
+        "5 hearts",
+        "A clubs",
+        "J diamonds",
+        "3 hearts"
+      ],
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterTheStakeInUnits": 4754237
+    }
+  },
+  {
+    "id": "hand-14",
+    "source": "Hand 14 of the session of 2026-11-24, bet #24524561257: bet record 02-rng/01c-bet-14-record.png.",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "serverSeedHash": "d7e6a0903121b7ce47fd241d668977c477d525a8a14ad10716ea61f5fb0a56a0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonce": 14,
+    "betCoins": 15,
+    "moves": [
+      "split"
+    ],
+    "expected": {
+      "hands": [
+        [
+          "A hearts",
+          "6 spades"
+        ],
+        [
+          "A spades",
+          "A diamonds"
+        ]
+      ],
+      "dealer": [
+        "J spades",
+        "2 diamonds",
+        "5 diamonds"
+      ],
+      "winCoins": 15,
+      "winInUnit": 10000,
+      "walletAfterTheStakeInUnits": 4744237
+    }
+  },
+  {
+    "id": "hand-15",
+    "source": "Hand 15 of the session of 2026-11-24, bet #24524567966: bet record 02-rng/01c-bet-15-record.png, the table at the end 02-rng/01b-bet-15.png.",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "serverSeedHash": "d7e6a0903121b7ce47fd241d668977c477d525a8a14ad10716ea61f5fb0a56a0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonce": 15,
+    "betCoins": 15,
+    "moves": [
+      "stand"
+    ],
+    "expected": {
+      "hands": [
+        [
+          "10 clubs",
+          "J spades"
+        ]
+      ],
+      "dealer": [
+        "8 diamonds",
+        "K clubs"
+      ],
+      "winCoins": 30,
+      "winInUnit": 20000,
+      "walletAfterTheStakeInUnits": 4734237
+    }
+  },
+  {
+    "id": "verifier-first",
+    "source": "Gamdom's verifier (the sandbox the Verify bet link of a Blackjack record opens), 02-rng/02-verifier-first.png: the 32 cards of the round",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonce": 1,
+    "expected": {
+      "cards": [
+        "5 spades",
+        "7 hearts",
+        "2 diamonds",
+        "8 spades",
+        "Q spades",
+        "5 diamonds",
+        "J diamonds",
+        "Q diamonds",
+        "7 clubs",
+        "10 spades",
+        "2 clubs",
+        "K spades",
+        "8 diamonds",
+        "4 diamonds",
+        "2 clubs",
+        "10 diamonds",
+        "Q spades",
+        "7 spades",
+        "7 clubs",
+        "3 hearts",
+        "2 diamonds",
+        "6 clubs",
+        "8 diamonds",
+        "A hearts",
+        "Q hearts",
+        "8 spades",
+        "5 diamonds",
+        "2 spades",
+        "3 hearts",
+        "4 clubs",
+        "7 clubs",
+        "2 spades"
+      ]
+    }
+  },
+  {
+    "id": "verifier-last",
+    "source": "Gamdom's verifier (the sandbox the Verify bet link of a Blackjack record opens), 02-rng/04-verifier-last.png: the 32 cards of the round",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonce": 15,
+    "expected": {
+      "cards": [
+        "10 clubs",
+        "8 diamonds",
+        "J spades",
+        "K clubs",
+        "10 diamonds",
+        "9 spades",
+        "Q clubs",
+        "K clubs",
+        "8 diamonds",
+        "2 clubs",
+        "10 hearts",
+        "Q hearts",
+        "Q spades",
+        "A hearts",
+        "A spades",
+        "8 spades",
+        "4 spades",
+        "2 spades",
+        "3 hearts",
+        "K spades",
+        "8 diamonds",
+        "8 diamonds",
+        "4 hearts",
+        "K spades",
+        "7 hearts",
+        "A clubs",
+        "6 diamonds",
+        "5 hearts",
+        "2 diamonds",
+        "Q hearts",
+        "6 hearts",
+        "Q clubs"
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Gamdom's verifier (the sandbox the Verify bet link of a Blackjack record opens), 02-rng/06-precision-test.png: the 32 cards of the round",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "clientSeed": "fairgambling",
+    "nonce": 1,
+    "expected": {
+      "cards": [
+        "7 clubs",
+        "A diamonds",
+        "5 clubs",
+        "J spades",
+        "4 hearts",
+        "7 hearts",
+        "7 clubs",
+        "4 clubs",
+        "5 hearts",
+        "7 hearts",
+        "K clubs",
+        "A spades",
+        "6 diamonds",
+        "A clubs",
+        "10 clubs",
+        "4 clubs",
+        "Q clubs",
+        "K hearts",
+        "7 clubs",
+        "8 clubs",
+        "K spades",
+        "7 spades",
+        "3 clubs",
+        "Q clubs",
+        "K spades",
+        "4 spades",
+        "K diamonds",
+        "7 diamonds",
+        "K spades",
+        "J diamonds",
+        "3 diamonds",
+        "A clubs"
+      ]
+    }
+  }
+]

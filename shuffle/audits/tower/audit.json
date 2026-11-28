@@ -1,0 +1,28 @@
+{
+  "auditId": "FG-PF-2026-11-SHF-TOWER-001",
+  "casino": "shuffle",
+  "game": "tower",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-22",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 86,
+  "notApplicable": [
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    }
+  ],
+  "files": 102,
+  "bundleHash": "030352938c910e7c143f93d7b66a95bd95d67e7db73c6605d834d33588b99f3f"
+}

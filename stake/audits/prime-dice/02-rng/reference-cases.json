@@ -1,0 +1,388 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123, nonce 1: 02-rng/02a-calculation-page-123.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "roll": 46.62
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Stake's calculation page: 02-rng/06-precision-test.png. All four bytes give 84.25, the first three alone would give 84.24.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "primedicetest",
+    "nonce": 4214,
+    "expected": {
+      "roll": 84.25
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-21. The roll, the targets and the balance: 02-rng/01b-bet-01.png. Bet record: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png. Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+    "serverSeedHash": "836f40f98d33f541840d759a11468e0c3fbedab4c441ff7c52134d9dc7270a8a",
+    "serverSeed": "3bcfa21173e868922ce725348096bd788aa38a2b97c2a94b66a1f54a0af8a075",
+    "clientSeed": "fgprimedice20261121njav",
+    "nonce": 1,
+    "bet": {
+      "mode": "between",
+      "targets": [
+        25,
+        75
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 15.41,
+      "win": false,
+      "statedChancePercent": 49.99,
+      "multiplierShown": 1.9804,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-21. The roll, the targets and the balance: 02-rng/01b-bet-02.png. Bet record: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "836f40f98d33f541840d759a11468e0c3fbedab4c441ff7c52134d9dc7270a8a",
+    "serverSeed": "3bcfa21173e868922ce725348096bd788aa38a2b97c2a94b66a1f54a0af8a075",
+    "clientSeed": "fgprimedice20261121njav",
+    "nonce": 2,
+    "bet": {
+      "mode": "between",
+      "targets": [
+        25,
+        75
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 58.23,
+      "win": true,
+      "statedChancePercent": 49.99,
+      "multiplierShown": 1.9804,
+      "payout": 0.01980396
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-21. The roll, the targets and the balance: 02-rng/01b-bet-03.png. Bet record: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "836f40f98d33f541840d759a11468e0c3fbedab4c441ff7c52134d9dc7270a8a",
+    "serverSeed": "3bcfa21173e868922ce725348096bd788aa38a2b97c2a94b66a1f54a0af8a075",
+    "clientSeed": "fgprimedice20261121njav",
+    "nonce": 3,
+    "bet": {
+      "mode": "between",
+      "targets": [
+        25,
+        75
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 89.69,
+      "win": false,
+      "statedChancePercent": 49.99,
+      "multiplierShown": 1.9804,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-21. The roll, the targets and the balance: 02-rng/01b-bet-04.png. Bet record: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "836f40f98d33f541840d759a11468e0c3fbedab4c441ff7c52134d9dc7270a8a",
+    "serverSeed": "3bcfa21173e868922ce725348096bd788aa38a2b97c2a94b66a1f54a0af8a075",
+    "clientSeed": "fgprimedice20261121njav",
+    "nonce": 4,
+    "bet": {
+      "mode": "outside",
+      "targets": [
+        25,
+        75.01
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 82.33,
+      "win": true,
+      "statedChancePercent": 49.99,
+      "multiplierShown": 1.9804,
+      "payout": 0.01980396
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-21. The roll, the targets and the balance: 02-rng/01b-bet-05.png. Bet record: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "836f40f98d33f541840d759a11468e0c3fbedab4c441ff7c52134d9dc7270a8a",
+    "serverSeed": "3bcfa21173e868922ce725348096bd788aa38a2b97c2a94b66a1f54a0af8a075",
+    "clientSeed": "fgprimedice20261121njav",
+    "nonce": 5,
+    "bet": {
+      "mode": "outside",
+      "targets": [
+        25,
+        75.01
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 3.35,
+      "win": true,
+      "statedChancePercent": 49.99,
+      "multiplierShown": 1.9804,
+      "payout": 0.01980396
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-21. The roll, the targets and the balance: 02-rng/01b-bet-06.png. Bet record: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "836f40f98d33f541840d759a11468e0c3fbedab4c441ff7c52134d9dc7270a8a",
+    "serverSeed": "3bcfa21173e868922ce725348096bd788aa38a2b97c2a94b66a1f54a0af8a075",
+    "clientSeed": "fgprimedice20261121njav",
+    "nonce": 6,
+    "bet": {
+      "mode": "outside",
+      "targets": [
+        25,
+        75.01
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 50.18,
+      "win": false,
+      "statedChancePercent": 49.99,
+      "multiplierShown": 1.9804,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-21. The roll, the targets and the balance: 02-rng/01b-bet-07.png. Bet record: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "836f40f98d33f541840d759a11468e0c3fbedab4c441ff7c52134d9dc7270a8a",
+    "serverSeed": "3bcfa21173e868922ce725348096bd788aa38a2b97c2a94b66a1f54a0af8a075",
+    "clientSeed": "fgprimedice20261121njav",
+    "nonce": 7,
+    "bet": {
+      "mode": "betweenTwo",
+      "targets": [
+        12.5,
+        37.5,
+        62.51,
+        87.51
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 87.11,
+      "win": true,
+      "statedChancePercent": 49.98,
+      "multiplierShown": 1.9808,
+      "payout": 0.01980792
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-21. The roll, the targets and the balance: 02-rng/01b-bet-08.png. Bet record: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "836f40f98d33f541840d759a11468e0c3fbedab4c441ff7c52134d9dc7270a8a",
+    "serverSeed": "3bcfa21173e868922ce725348096bd788aa38a2b97c2a94b66a1f54a0af8a075",
+    "clientSeed": "fgprimedice20261121njav",
+    "nonce": 8,
+    "bet": {
+      "mode": "betweenTwo",
+      "targets": [
+        12.5,
+        37.5,
+        62.51,
+        87.51
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 18.61,
+      "win": true,
+      "statedChancePercent": 49.98,
+      "multiplierShown": 1.9808,
+      "payout": 0.01980792
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-21. The roll, the targets and the balance: 02-rng/01b-bet-09.png. Bet record: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "836f40f98d33f541840d759a11468e0c3fbedab4c441ff7c52134d9dc7270a8a",
+    "serverSeed": "3bcfa21173e868922ce725348096bd788aa38a2b97c2a94b66a1f54a0af8a075",
+    "clientSeed": "fgprimedice20261121njav",
+    "nonce": 9,
+    "bet": {
+      "mode": "betweenTwo",
+      "targets": [
+        12.5,
+        37.5,
+        62.51,
+        87.51
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 29.04,
+      "win": true,
+      "statedChancePercent": 49.98,
+      "multiplierShown": 1.9808,
+      "payout": 0.01980792
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-21. The roll, the targets and the balance: 02-rng/01b-bet-10.png. Bet record: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "836f40f98d33f541840d759a11468e0c3fbedab4c441ff7c52134d9dc7270a8a",
+    "serverSeed": "3bcfa21173e868922ce725348096bd788aa38a2b97c2a94b66a1f54a0af8a075",
+    "clientSeed": "fgprimedice20261121njav",
+    "nonce": 10,
+    "bet": {
+      "mode": "between",
+      "targets": [
+        10,
+        62.23
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 71.29,
+      "win": false,
+      "statedChancePercent": 52.22,
+      "multiplierShown": 1.8958,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-21. The roll, the targets and the balance: 02-rng/01b-bet-11.png. Bet record: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "836f40f98d33f541840d759a11468e0c3fbedab4c441ff7c52134d9dc7270a8a",
+    "serverSeed": "3bcfa21173e868922ce725348096bd788aa38a2b97c2a94b66a1f54a0af8a075",
+    "clientSeed": "fgprimedice20261121njav",
+    "nonce": 11,
+    "bet": {
+      "mode": "between",
+      "targets": [
+        10,
+        62.23
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 64.13,
+      "win": false,
+      "statedChancePercent": 52.22,
+      "multiplierShown": 1.8958,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-21. The roll, the targets and the balance: 02-rng/01b-bet-12.png. Bet record: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "836f40f98d33f541840d759a11468e0c3fbedab4c441ff7c52134d9dc7270a8a",
+    "serverSeed": "3bcfa21173e868922ce725348096bd788aa38a2b97c2a94b66a1f54a0af8a075",
+    "clientSeed": "fgprimedice20261121njav",
+    "nonce": 12,
+    "bet": {
+      "mode": "between",
+      "targets": [
+        10,
+        62.23
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 61,
+      "win": true,
+      "statedChancePercent": 52.22,
+      "multiplierShown": 1.8958,
+      "payout": 0.01895825
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-21. The roll, the targets and the balance: 02-rng/01b-bet-13.png. Bet record: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "836f40f98d33f541840d759a11468e0c3fbedab4c441ff7c52134d9dc7270a8a",
+    "serverSeed": "3bcfa21173e868922ce725348096bd788aa38a2b97c2a94b66a1f54a0af8a075",
+    "clientSeed": "fgprimedice20261121njav",
+    "nonce": 13,
+    "bet": {
+      "mode": "outside",
+      "targets": [
+        45,
+        55
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 34.87,
+      "win": true,
+      "statedChancePercent": 90,
+      "multiplierShown": 1.1,
+      "payout": 0.011
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-21. The roll, the targets and the balance: 02-rng/01b-bet-14.png. Bet record: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "836f40f98d33f541840d759a11468e0c3fbedab4c441ff7c52134d9dc7270a8a",
+    "serverSeed": "3bcfa21173e868922ce725348096bd788aa38a2b97c2a94b66a1f54a0af8a075",
+    "clientSeed": "fgprimedice20261121njav",
+    "nonce": 14,
+    "bet": {
+      "mode": "outside",
+      "targets": [
+        45,
+        55
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 69.53,
+      "win": true,
+      "statedChancePercent": 90,
+      "multiplierShown": 1.1,
+      "payout": 0.011
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-21. The roll, the targets and the balance: 02-rng/01b-bet-15.png. Bet record: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png. Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "836f40f98d33f541840d759a11468e0c3fbedab4c441ff7c52134d9dc7270a8a",
+    "serverSeed": "3bcfa21173e868922ce725348096bd788aa38a2b97c2a94b66a1f54a0af8a075",
+    "clientSeed": "fgprimedice20261121njav",
+    "nonce": 15,
+    "bet": {
+      "mode": "outside",
+      "targets": [
+        45,
+        55
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "roll": 51.61,
+      "win": false,
+      "statedChancePercent": 90,
+      "multiplierShown": 1.1,
+      "payout": 0
+    }
+  }
+]

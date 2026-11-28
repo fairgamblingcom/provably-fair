@@ -1,0 +1,42 @@
+{
+  "source": "The rules and the payout tab of the game, read on 2026-11-27 (03-game-logic/01a-rules.png and 01b-payouts.png)",
+  "rules": {
+    "decks": 8,
+    "dealer": "stands on all 17s",
+    "blackjack": "3:2",
+    "insurance": "2:1",
+    "splitAces": "one card each, then the turn ends",
+    "splitTenValues": "different 10-value cards may be split",
+    "notStated": [
+      "double after split",
+      "resplit limit",
+      "whether the dealer checks for blackjack with a 10 up",
+      "surrender (no button offered)"
+    ]
+  },
+  "limits": {
+    "minBet": 0.1,
+    "maxBet": 100000,
+    "maxSideBet": 5000,
+    "maxPayout": 800000
+  },
+  "statedRtp": {
+    "standard": 0.996,
+    "perfectPairs": 0.959,
+    "twentyOnePlusThree": 0.963
+  },
+  "perfectPairs": {
+    "perfectPair": 25,
+    "colouredPair": 12,
+    "mixedPair": 6,
+    "note": "the player's first two cards"
+  },
+  "twentyOnePlusThree": {
+    "suitedTrips": 100,
+    "straightFlush": 40,
+    "threeOfAKind": 30,
+    "straight": 10,
+    "flush": 5,
+    "note": "the player's first two cards and the dealer's up card"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "points": 39,
+  "minRtp": 0.98,
+  "maxRtp": 0.98,
+  "topMultiplierByDifficulty": {
+    "easy": 336.14,
+    "medium": 922.36816,
+    "hard": 4270.222962962963,
+    "toxic": 115296.02
+  },
+  "maxRelativeDeviation": 0.000002532734920457358
+}

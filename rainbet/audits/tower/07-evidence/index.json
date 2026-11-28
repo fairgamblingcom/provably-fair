@@ -1,0 +1,673 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:14:53.927Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:35:34.614Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:35:39.695Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:38:49.888Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:35:45.822Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round: Easy, the picked tiles, the revealed rows, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:16:02.686Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round: Medium, the picked tiles, the revealed rows, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:22:02.966Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round: Hard, the picked tiles, the revealed rows, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:24:19.936Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round: Hard, the picked tiles, the revealed rows, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:25:31.646Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round: Expert, the picked tiles, the revealed rows, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:27:06.887Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round: Expert, the picked tiles, the revealed rows, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:27:43.786Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round: Master, the picked tiles, the revealed rows, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:28:23.197Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round: Easy, the picked tiles, the revealed rows, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:30:29.321Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round: Medium, the picked tiles, the revealed rows, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:31:19.069Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round: Hard, the picked tiles, the revealed rows, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:32:15.993Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round: Easy, the picked tiles, the revealed rows, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:33:30.034Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round: Master, the picked tiles, the revealed rows, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:34:09.415Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: Medium, the picked tiles, the revealed rows, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:35:23.442Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of bet 2: the rows climbed, the picked tiles, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:26:00.770Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of bet 4: the rows climbed, the picked tiles, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:26:12.974Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of bet 6: the rows climbed, the picked tiles, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:37:52.743Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of bet 7: the rows climbed, the picked tiles, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:37:40.567Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of bet 8: the rows climbed, the picked tiles, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:37:28.381Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of bet 9: the rows climbed, the picked tiles, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:37:16.245Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of bet 10: the rows climbed, the picked tiles, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:37:04.139Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of bet 11: the rows climbed, the picked tiles, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:36:52.013Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of bet 12: the rows climbed, the picked tiles, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:36:39.906Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of bet 13: the rows climbed, the picked tiles, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:36:27.795Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of bet 14: the rows climbed, the picked tiles, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:36:15.691Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of bet 15: the rows climbed, the picked tiles, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:36:03.589Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:26:04.756Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:26:16.971Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:37:56.709Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:37:44.555Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:37:32.356Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:37:20.201Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:37:08.078Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:36:55.960Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:36:43.836Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:36:31.734Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:36:19.626Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:36:07.514Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-03-open.png",
+      "shows": "Bet 3 running on Medium before the first tile was picked: Next 1.44x, Cash Out not yet possible",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:20:51.676Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Rainbet's verifier for the first bet (nonce 0, Easy): the eight rows with the safe tiles and the trap",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:39:15.392Z",
+      "pageTitle": "Provably Fair Tower - Rainbet"
+    },
+    {
+      "file": "02-rng/02a-verifier-123.png",
+      "shows": "Rainbet's verifier for server seed 123, client seed 123, nonce 1 and Master",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:39:36.225Z",
+      "pageTitle": "Provably Fair Tower - Rainbet"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Rainbet's verifier for the first bet, scrolled to the code it runs. The verifier shows the rows and the code, not the single steps. The address bar holds the full revealed server seed",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:39:16.547Z",
+      "pageTitle": "Provably Fair Tower - Rainbet"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Rainbet's verifier for the last bet (nonce 14, Medium): the eight rows with the safe tiles and the trap",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:39:25.810Z",
+      "pageTitle": "Provably Fair Tower - Rainbet"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Rainbet's verifier for the last bet, scrolled to the code it runs. The verifier shows the rows and the code, not the single steps. The address bar holds the full revealed server seed",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:39:26.966Z",
+      "pageTitle": "Provably Fair Tower - Rainbet"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Rainbet's verifier for server seed fairgambling, client seed towertest, nonce 1 on Expert. Tower draws whole tile numbers with no rounding, so this is a second input checked against our code",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:39:45.496Z",
+      "pageTitle": "Provably Fair Tower - Rainbet"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:40:34.898Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "03-game-logic/01a-rules.png",
+      "shows": "The game rules of Rainbet Tower, opened with the info button next to Fair Play",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:12:29.420Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "The lowest risk: Easy, four tiles per row with one trap. The first row pays 1.28x",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:40:09.222Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "The highest risk: Master, four tiles per row with one safe tile. The first row pays 3.84x, the eighth 62,914.56x",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:40:12.564Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "Expert, three tiles per row with one safe tile. The first row pays 2.88x",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:40:15.929Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "03-game-logic/04b-board.png",
+      "shows": "The tower before a bet on Easy: eight rows of four tiles. The game shows only the multiplier of the next row (1.28x)",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:12:15.263Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "03-game-logic/04c-board-hard.png",
+      "shows": "The tower before a bet on Hard: eight rows of two tiles, next row 1.92x",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:14:15.079Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "file": "03-game-logic/04c-board-medium.png",
+      "shows": "The tower before a bet on Medium: eight rows of three tiles, next row 1.44x",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:14:12.261Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:38:58.021Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T14:39:06.126Z",
+      "pageTitle": "Tower Gambling Game Online - Rainbet Casino"
+    }
+  ]
+}

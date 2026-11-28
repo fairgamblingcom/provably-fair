@@ -1,0 +1,12 @@
+[
+  {
+    "serverSeedHash": "7bf571aa59e791850d7451fab789376539847c34ac1bd479ad590b92e0a4024e",
+    "serverSeed": "b201b631330a3386d2481c0952064c950a3738cc4ea6e8dc976306ee28cb4e39",
+    "clientSeed": "fgmines202611248qom",
+    "nonces": "1 to 15",
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "12801d355d97a0e9d76e3f5cf280fff15ab37cfe4879ee594b319e186d66a77f",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonces": "1 to 25",
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "22e796a592088e3d15bcf9fd6cbb03a2eea628615ddff34c9a378283dece67de",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png"
+  }
+]

@@ -1,0 +1,605 @@
+[
+ {
+  "id": "verifier-123",
+  "source": "Rainbet's verifier with server seed 123, client seed 123, nonce 1, Classic: 02-rng/02a-verifier-123.png",
+  "serverSeed": "123",
+  "clientSeed": "123",
+  "nonce": 1,
+  "difficulty": "classic",
+  "expected": {
+   "drawnSorted": [
+    5,
+    7,
+    12,
+    14,
+    19,
+    20,
+    23,
+    26,
+    29,
+    37
+   ]
+  }
+ },
+ {
+  "id": "precision-test",
+  "source": "Rainbet's verifier with server seed fairgambling, client seed kenotest, nonce 1, Extreme: 02-rng/06-precision-test.png. The stream is HMAC-SHA512; with HMAC-SHA256 the draw would be different",
+  "serverSeed": "fairgambling",
+  "clientSeed": "kenotest",
+  "nonce": 1,
+  "difficulty": "extreme",
+  "expected": {
+   "drawnSorted": [
+    1,
+    11,
+    13,
+    15,
+    22,
+    28,
+    29,
+    31,
+    35,
+    48
+   ]
+  }
+ },
+ {
+  "id": "verifier-nonce-0",
+  "source": "Rainbet's verifier for nonce 0: 02-rng/02-verifier-first.png",
+  "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+  "clientSeed": "fgkeno20261127e19f",
+  "nonce": 0,
+  "difficulty": "classic",
+  "expected": {
+   "drawnSorted": [
+    15,
+    16,
+    19,
+    21,
+    22,
+    27,
+    29,
+    34,
+    37,
+    39
+   ]
+  }
+ },
+ {
+  "id": "verifier-nonce-14",
+  "source": "Rainbet's verifier for nonce 14: 02-rng/04-verifier-last.png",
+  "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+  "clientSeed": "fgkeno20261127e19f",
+  "nonce": 14,
+  "difficulty": "extreme",
+  "expected": {
+   "drawnSorted": [
+    10,
+    11,
+    13,
+    17,
+    22,
+    27,
+    32,
+    33,
+    49,
+    56
+   ]
+  }
+ },
+ {
+  "id": "session-1-nonce-0",
+  "source": "Session of 2026-11-27, bet 1: 02-rng/01b-bet-01.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "52e58938b6ef1a0ca1b1f57146807923574712d8609e09b9197ca91bf31f46d0",
+  "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+  "clientSeed": "fgkeno20261127e19f",
+  "nonce": 0,
+  "difficulty": "classic",
+  "bet": {
+   "amount": 0.1,
+   "picked": [
+    7
+   ]
+  },
+  "expected": {
+   "drawn": [
+    21,
+    16,
+    37,
+    15,
+    29,
+    27,
+    39,
+    34,
+    19,
+    22
+   ],
+   "payout": 0,
+   "betId": "931e1a81-5170-4981-998b-b7956ce4c3a5"
+  }
+ },
+ {
+  "id": "session-1-nonce-1",
+  "source": "Session of 2026-11-27, bet 2: 02-rng/01b-bet-02.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "52e58938b6ef1a0ca1b1f57146807923574712d8609e09b9197ca91bf31f46d0",
+  "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+  "clientSeed": "fgkeno20261127e19f",
+  "nonce": 1,
+  "difficulty": "low",
+  "bet": {
+   "amount": 0.1,
+   "picked": [
+    1,
+    2
+   ]
+  },
+  "expected": {
+   "drawn": [
+    22,
+    21,
+    3,
+    39,
+    9,
+    35,
+    19,
+    17,
+    24,
+    33
+   ],
+   "payout": 0,
+   "betId": "3ec52e7b-cc9c-44ba-9b53-c08315d49a74"
+  }
+ },
+ {
+  "id": "session-1-nonce-2",
+  "source": "Session of 2026-11-27, bet 3: 02-rng/01b-bet-03.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "52e58938b6ef1a0ca1b1f57146807923574712d8609e09b9197ca91bf31f46d0",
+  "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+  "clientSeed": "fgkeno20261127e19f",
+  "nonce": 2,
+  "difficulty": "medium",
+  "bet": {
+   "amount": 0.1,
+   "picked": [
+    3,
+    14,
+    25
+   ]
+  },
+  "expected": {
+   "drawn": [
+    20,
+    24,
+    16,
+    30,
+    3,
+    31,
+    1,
+    25,
+    4,
+    26
+   ],
+   "payout": 0.28,
+   "betId": "9c59d6f2-c458-4b1b-92aa-a443805e4111"
+  }
+ },
+ {
+  "id": "session-1-nonce-3",
+  "source": "Session of 2026-11-27, bet 4: 02-rng/01b-bet-04.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "52e58938b6ef1a0ca1b1f57146807923574712d8609e09b9197ca91bf31f46d0",
+  "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+  "clientSeed": "fgkeno20261127e19f",
+  "nonce": 3,
+  "difficulty": "high",
+  "bet": {
+   "amount": 0.1,
+   "picked": [
+    4,
+    15,
+    26,
+    37
+   ]
+  },
+  "expected": {
+   "drawn": [
+    18,
+    17,
+    34,
+    38,
+    40,
+    2,
+    37,
+    13,
+    16,
+    4
+   ],
+   "payout": 0,
+   "betId": "bac2b9c3-0cb6-499c-9631-e7d2cf3d47a0"
+  }
+ },
+ {
+  "id": "session-1-nonce-4",
+  "source": "Session of 2026-11-27, bet 5: 02-rng/01b-bet-05.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "52e58938b6ef1a0ca1b1f57146807923574712d8609e09b9197ca91bf31f46d0",
+  "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+  "clientSeed": "fgkeno20261127e19f",
+  "nonce": 4,
+  "difficulty": "extreme",
+  "bet": {
+   "amount": 0.1,
+   "picked": [
+    5,
+    16,
+    27,
+    38,
+    49
+   ]
+  },
+  "expected": {
+   "drawn": [
+    25,
+    37,
+    27,
+    22,
+    54,
+    17,
+    48,
+    8,
+    36,
+    2
+   ],
+   "payout": 0,
+   "betId": "c8847898-fd2b-40cd-a338-8b3e50ff1f0e"
+  }
+ },
+ {
+  "id": "session-1-nonce-5",
+  "source": "Session of 2026-11-27, bet 6: 02-rng/01b-bet-06.png. Bet record: 02-rng/01c-bet-06-record.png and 01d-bet-06-nonce.png.",
+  "serverSeedHash": "52e58938b6ef1a0ca1b1f57146807923574712d8609e09b9197ca91bf31f46d0",
+  "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+  "clientSeed": "fgkeno20261127e19f",
+  "nonce": 5,
+  "difficulty": "classic",
+  "bet": {
+   "amount": 0.1,
+   "picked": [
+    2,
+    9,
+    13,
+    22,
+    31,
+    40
+   ]
+  },
+  "expected": {
+   "drawn": [
+    12,
+    40,
+    21,
+    35,
+    34,
+    28,
+    33,
+    26,
+    39,
+    2
+   ],
+   "payout": 0.1,
+   "betId": "aaff7fce-e3ea-4199-a419-b87eaf4f48ad"
+  }
+ },
+ {
+  "id": "session-1-nonce-6",
+  "source": "Session of 2026-11-27, bet 7: 02-rng/01b-bet-07.png. Bet record: 02-rng/01c-bet-07-record.png and 01d-bet-07-nonce.png. The answer logged for this bet was an error message of another request; the result follows from the bet record and the balance.",
+  "serverSeedHash": "52e58938b6ef1a0ca1b1f57146807923574712d8609e09b9197ca91bf31f46d0",
+  "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+  "clientSeed": "fgkeno20261127e19f",
+  "nonce": 6,
+  "difficulty": "low",
+  "bet": {
+   "amount": 0.1,
+   "picked": [
+    3,
+    8,
+    12,
+    19,
+    24,
+    33,
+    38
+   ]
+  },
+  "expected": {
+   "drawn": null,
+   "payout": 0,
+   "betId": "68491e5f-4a7a-4d6c-b7a4-413c792c7cf1"
+  }
+ },
+ {
+  "id": "session-1-nonce-7",
+  "source": "Session of 2026-11-27, bet 8: 02-rng/01b-bet-08.png. Bet record: 02-rng/01c-bet-08-record.png and 01d-bet-08-nonce.png.",
+  "serverSeedHash": "52e58938b6ef1a0ca1b1f57146807923574712d8609e09b9197ca91bf31f46d0",
+  "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+  "clientSeed": "fgkeno20261127e19f",
+  "nonce": 7,
+  "difficulty": "medium",
+  "bet": {
+   "amount": 0.1,
+   "picked": [
+    1,
+    6,
+    11,
+    16,
+    21,
+    26,
+    31,
+    36
+   ]
+  },
+  "expected": {
+   "drawn": [
+    19,
+    37,
+    6,
+    2,
+    36,
+    15,
+    38,
+    17,
+    31,
+    25
+   ],
+   "payout": 0.2,
+   "betId": "e1bba56b-855f-4a1d-b208-605920747d0e"
+  }
+ },
+ {
+  "id": "session-1-nonce-8",
+  "source": "Session of 2026-11-27, bet 9: 02-rng/01b-bet-09.png. Bet record: 02-rng/01c-bet-09-record.png and 01d-bet-09-nonce.png.",
+  "serverSeedHash": "52e58938b6ef1a0ca1b1f57146807923574712d8609e09b9197ca91bf31f46d0",
+  "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+  "clientSeed": "fgkeno20261127e19f",
+  "nonce": 8,
+  "difficulty": "high",
+  "bet": {
+   "amount": 0.1,
+   "picked": [
+    2,
+    7,
+    12,
+    17,
+    22,
+    27,
+    32,
+    37,
+    39
+   ]
+  },
+  "expected": {
+   "drawn": [
+    33,
+    28,
+    14,
+    12,
+    36,
+    9,
+    29,
+    13,
+    23,
+    16
+   ],
+   "payout": 0,
+   "betId": "4823664d-d850-4904-98e9-369dd62b61c5"
+  }
+ },
+ {
+  "id": "session-1-nonce-9",
+  "source": "Session of 2026-11-27, bet 10: 02-rng/01b-bet-10.png. Bet record: 02-rng/01c-bet-10-record.png and 01d-bet-10-nonce.png.",
+  "serverSeedHash": "52e58938b6ef1a0ca1b1f57146807923574712d8609e09b9197ca91bf31f46d0",
+  "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+  "clientSeed": "fgkeno20261127e19f",
+  "nonce": 9,
+  "difficulty": "extreme",
+  "bet": {
+   "amount": 0.1,
+   "picked": [
+    1,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54
+   ]
+  },
+  "expected": {
+   "drawn": [
+    43,
+    21,
+    15,
+    44,
+    27,
+    55,
+    19,
+    56,
+    5,
+    53
+   ],
+   "payout": 0,
+   "betId": "a63ce84a-bc16-45b5-97a2-babe3f80c727"
+  }
+ },
+ {
+  "id": "session-1-nonce-10",
+  "source": "Session of 2026-11-27, bet 11: 02-rng/01b-bet-11.png. Bet record: 02-rng/01c-bet-11-record.png and 01d-bet-11-nonce.png.",
+  "serverSeedHash": "52e58938b6ef1a0ca1b1f57146807923574712d8609e09b9197ca91bf31f46d0",
+  "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+  "clientSeed": "fgkeno20261127e19f",
+  "nonce": 10,
+  "difficulty": "classic",
+  "bet": {
+   "amount": 0.1,
+   "picked": [
+    3,
+    7,
+    11,
+    15,
+    19,
+    23,
+    27,
+    31,
+    35,
+    39
+   ]
+  },
+  "expected": {
+   "drawn": [
+    5,
+    34,
+    19,
+    14,
+    37,
+    16,
+    39,
+    9,
+    31,
+    13
+   ],
+   "payout": 0.14,
+   "betId": "68b3fb1c-ee30-4876-b787-00a6ab5c6126"
+  }
+ },
+ {
+  "id": "session-1-nonce-11",
+  "source": "Session of 2026-11-27, bet 12: 02-rng/01b-bet-12.png. Bet record: 02-rng/01c-bet-12-record.png and 01d-bet-12-nonce.png.",
+  "serverSeedHash": "52e58938b6ef1a0ca1b1f57146807923574712d8609e09b9197ca91bf31f46d0",
+  "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+  "clientSeed": "fgkeno20261127e19f",
+  "nonce": 11,
+  "difficulty": "low",
+  "bet": {
+   "amount": 0.1,
+   "picked": [
+    5,
+    10,
+    20,
+    30,
+    40
+   ]
+  },
+  "expected": {
+   "drawn": [
+    25,
+    9,
+    38,
+    15,
+    34,
+    21,
+    11,
+    5,
+    14,
+    8
+   ],
+   "payout": 0,
+   "betId": "770d8000-6b9a-4419-858a-8adb3d381b9d"
+  }
+ },
+ {
+  "id": "session-1-nonce-12",
+  "source": "Session of 2026-11-27, bet 13: 02-rng/01b-bet-13.png. Bet record: 02-rng/01c-bet-13-record.png and 01d-bet-13-nonce.png.",
+  "serverSeedHash": "52e58938b6ef1a0ca1b1f57146807923574712d8609e09b9197ca91bf31f46d0",
+  "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+  "clientSeed": "fgkeno20261127e19f",
+  "nonce": 12,
+  "difficulty": "medium",
+  "bet": {
+   "amount": 0.1,
+   "picked": [
+    33,
+    34
+   ]
+  },
+  "expected": {
+   "drawn": [
+    29,
+    37,
+    12,
+    40,
+    4,
+    24,
+    13,
+    11,
+    15,
+    32
+   ],
+   "payout": 0,
+   "betId": "c90fe5d8-a2b9-48b5-a858-2795fe399afe"
+  }
+ },
+ {
+  "id": "session-1-nonce-13",
+  "source": "Session of 2026-11-27, bet 14: 02-rng/01b-bet-14.png. Bet record: 02-rng/01c-bet-14-record.png and 01d-bet-14-nonce.png.",
+  "serverSeedHash": "52e58938b6ef1a0ca1b1f57146807923574712d8609e09b9197ca91bf31f46d0",
+  "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+  "clientSeed": "fgkeno20261127e19f",
+  "nonce": 13,
+  "difficulty": "high",
+  "bet": {
+   "amount": 0.1,
+   "picked": [
+    18,
+    28,
+    38
+   ]
+  },
+  "expected": {
+   "drawn": [
+    5,
+    10,
+    3,
+    7,
+    9,
+    19,
+    38,
+    21,
+    31,
+    26
+   ],
+   "payout": 0,
+   "betId": "da2e4384-6ceb-4ff1-82fb-c1b391eaaa8b"
+  }
+ },
+ {
+  "id": "session-1-nonce-14",
+  "source": "Session of 2026-11-27, bet 15: 02-rng/01b-bet-15.png. Bet record: 02-rng/01c-bet-15-record.png and 01d-bet-15-nonce.png.",
+  "serverSeedHash": "52e58938b6ef1a0ca1b1f57146807923574712d8609e09b9197ca91bf31f46d0",
+  "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+  "clientSeed": "fgkeno20261127e19f",
+  "nonce": 14,
+  "difficulty": "extreme",
+  "bet": {
+   "amount": 0.1,
+   "picked": [
+    56
+   ]
+  },
+  "expected": {
+   "drawn": [
+    10,
+    56,
+    13,
+    32,
+    11,
+    33,
+    49,
+    27,
+    22,
+    17
+   ],
+   "payout": 0.549,
+   "betId": "eaa10d60-47ea-4d15-a790-3cf526fa045d"
+  }
+ }
+]

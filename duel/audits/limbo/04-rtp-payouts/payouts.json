@@ -1,0 +1,23 @@
+{
+  "statedRtp": {
+    "value": 100,
+    "range": null,
+    "byBet": null,
+    "source": "Duel's Zero Edge statement presents its originals as zero house edge (duel/docs/provably-fair-2026-11-24.md, section \"Zero Edge\"). The game itself takes 0.1 % and pays 99.9 %. Duel returns the 0.1 % as rakeback."
+  },
+  "rule": {
+    "result": "roll = 2^32 / (value + 1) cut to six decimals, times 0.999 cut to six decimals; shown cut to two decimals",
+    "win": "the result reaches the target",
+    "payout": "the target times the stake, exactly"
+  },
+  "limits": {
+    "minTarget": 1.01,
+    "maxTarget": 100000,
+    "evidence": [
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/03-highest.png",
+      "03-game-logic/03a-limit-test-1.png"
+    ]
+  },
+  "zeroEdge": "Duel's data lists Limbo with house_edge_percentage 0.1; the rakeback pool grew by 0.00015 over the 15 bets of 0.01"
+}

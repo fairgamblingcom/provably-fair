@@ -1,0 +1,28 @@
+{
+  "auditId": "FG-PF-2026-11-GAM-DICE-001",
+  "casino": "gamdom",
+  "game": "dice",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-24",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 35,
+  "notApplicable": [
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Gamdom's verifier, the CodeSandbox the Verify button of the game opens, shows only the roll. It shows no calculation steps."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Gamdom's verifier, the CodeSandbox the Verify button of the game opens, shows only the roll. It shows no calculation steps."
+    }
+  ],
+  "files": 51,
+  "bundleHash": "199d201b685fefe30a5d0bea2338e2ca0c7fa85097477ff2e88f4fa1d2184061"
+}

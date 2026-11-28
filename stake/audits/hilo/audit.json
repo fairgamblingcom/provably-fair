@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-STK-HILO-001",
+  "casino": "stake",
+  "game": "hilo",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 97,
+  "notApplicable": [],
+  "files": 113,
+  "bundleHash": "5b146863ab80bfd37f7417f56d10b2419c93da3cbb683d40b32cdc69c6e9f8e7"
+}

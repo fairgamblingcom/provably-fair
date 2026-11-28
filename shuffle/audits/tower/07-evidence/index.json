@@ -1,0 +1,985 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:33:05.942Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:49:54.413Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:50:01.561Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:55:16.784Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:50:11.702Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 7 down to 1 of the session, the newest at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:50:13.575Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round: the tower with all tiles shown, the difficulty and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:34:41.763Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the round: the tower with all tiles shown, the difficulty and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:36:26.984Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round: the tower with all tiles shown, the difficulty and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:37:07.524Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the round: the tower with all tiles shown, the difficulty and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:37:48.620Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round: the tower with all tiles shown, the difficulty and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:38:47.781Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round: the tower with all tiles shown, the difficulty and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:40:46.990Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round: the tower with all tiles shown, the difficulty and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:41:48.475Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round: the tower with all tiles shown, the difficulty and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:42:47.064Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round: the tower with all tiles shown, the difficulty and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:43:36.774Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round: the tower with all tiles shown, the difficulty and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:44:16.448Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round: the tower with all tiles shown, the difficulty and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:46:30.526Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round: the tower with all tiles shown, the difficulty and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:47:10.574Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round: the tower with all tiles shown, the difficulty and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:47:50.853Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round: the tower with all tiles shown, the difficulty and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:48:32.193Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: the tower with all tiles shown, the difficulty and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:49:33.580Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the tower with the tiles picked and all poison apples shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:53:29.670Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the tower with the tiles picked and all poison apples shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:53:17.720Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the tower with the tiles picked and all poison apples shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:53:05.838Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the tower with the tiles picked and all poison apples shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:52:53.923Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the tower with the tiles picked and all poison apples shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:52:41.892Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the tower with the tiles picked and all poison apples shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:52:30.007Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the tower with the tiles picked and all poison apples shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:52:18.147Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the tower with the tiles picked and all poison apples shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:52:05.886Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the tower with the tiles picked and all poison apples shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:51:53.116Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the tower with the tiles picked and all poison apples shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:51:40.801Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the tower with the tiles picked and all poison apples shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:51:27.907Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the tower with the tiles picked and all poison apples shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:51:12.612Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the tower with the tiles picked and all poison apples shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:50:57.892Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the tower with the tiles picked and all poison apples shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:50:44.166Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the tower with the tiles picked and all poison apples shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:50:30.156Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 1 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:53:34.238Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 2 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:53:22.309Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 3 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:53:10.439Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 4 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:52:58.514Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 5 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:52:46.589Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 6 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:52:34.579Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 7 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:52:22.740Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 8 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:52:10.751Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 9 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:51:58.345Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 10 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:51:45.425Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 11 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:51:33.347Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 12 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:51:18.366Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 13 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:51:03.486Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 14 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:50:49.548Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 15 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:50:35.623Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-01-row-01.png",
+      "shows": "Bet 1 at Easy after row 1 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:34:03.143Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-01-row-02.png",
+      "shows": "Bet 1 at Easy after row 2 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:34:21.774Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-02-row-01.png",
+      "shows": "Bet 2 at Medium after row 1 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:35:28.439Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-02-row-02.png",
+      "shows": "Bet 2 at Medium after row 2 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:35:47.490Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-02-row-03.png",
+      "shows": "Bet 2 at Medium after row 3 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:36:06.657Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-05-row-01.png",
+      "shows": "Bet 5 at Master after row 1 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:38:28.288Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-06-row-01.png",
+      "shows": "Bet 6 at Easy after row 1 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:39:28.538Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-06-row-02.png",
+      "shows": "Bet 6 at Easy after row 2 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:39:48.032Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-06-row-03.png",
+      "shows": "Bet 6 at Easy after row 3 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:40:07.296Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-06-row-04.png",
+      "shows": "Bet 6 at Easy after row 4 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:40:26.957Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-07-row-01.png",
+      "shows": "Bet 7 at Medium after row 1 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:41:28.761Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-08-row-01.png",
+      "shows": "Bet 8 at Hard after row 1 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:42:27.690Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-11-row-01.png",
+      "shows": "Bet 11 at Easy after row 1 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:44:55.160Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-11-row-02.png",
+      "shows": "Bet 11 at Easy after row 2 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:45:13.756Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-11-row-03.png",
+      "shows": "Bet 11 at Easy after row 3 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:45:32.456Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-11-row-04.png",
+      "shows": "Bet 11 at Easy after row 4 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:45:51.535Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-11-row-05.png",
+      "shows": "Bet 11 at Easy after row 5 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:46:11.093Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01e-bet-15-row-01.png",
+      "shows": "Bet 15 at Easy after row 1 was passed: the amount to cash out, the current multiplier and the multiplier of the next row",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:49:13.782Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:55:39.174Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02a-verifier-123.png",
+      "shows": "Shuffle's verifier for server seed 123, client seed 123 and nonce 1: the result",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:55:53.239Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02b-verifier-first-fields.png",
+      "shows": "Shuffle's verifier for the first bet, scrolled down: the client seed, the revealed server seed and nonce 1",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:55:42.034Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02c-verifier-123-fields.png",
+      "shows": "Shuffle's verifier for server seed 123, client seed 123 and nonce 1, scrolled down to the fields",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:55:56.578Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:55:26.861Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/04a-verifier-last-fields.png",
+      "shows": "Shuffle's verifier for the last bet, scrolled down: the client seed, the revealed server seed and the nonce",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:55:30.041Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:56:08.412Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/06a-precision-test-fields.png",
+      "shows": "Shuffle's verifier for the precision test input, scrolled down: client seed towertest, server seed fairgambling and nonce 1733024",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:56:11.902Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:38:59.567Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:56:34.173Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:56:38.399Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:56:42.866Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-hard.png",
+      "shows": "The tower at Hard with a bet amount of 0.1: the number of tiles in a row",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:56:52.092Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium.png",
+      "shows": "The tower at Medium with a bet amount of 0.1: the number of tiles in a row",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:56:47.488Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04c-description.png",
+      "shows": "The description under the game: released Oct 2024, edge 2.00 %, and the start of Shuffle's text about the game",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:57:03.165Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:54:59.369Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:55:06.574Z",
+      "pageTitle": "Play Tower Casino Game Online | Shuffle - VIP Crypto Casino"
+    }
+  ]
+}

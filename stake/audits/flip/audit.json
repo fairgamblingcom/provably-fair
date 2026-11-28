@@ -1,0 +1,32 @@
+{
+  "auditId": "FG-PF-2026-11-STK-FLIP-001",
+  "casino": "stake",
+  "game": "flip",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 89,
+  "notApplicable": [
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Flip has no settings before the bet. The multiplier after 1, 2 and 3 correct picks is on 02-rng/01e-bet-22-flip-1.png to 01e-bet-22-flip-3.png."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Flip has no settings before the bet. The multiplier after 1, 2 and 3 correct picks is on 02-rng/01e-bet-22-flip-1.png to 01e-bet-22-flip-3.png."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Flip has no settings before the bet. The multiplier after 1, 2 and 3 correct picks is on 02-rng/01e-bet-22-flip-1.png to 01e-bet-22-flip-3.png."
+    }
+  ],
+  "files": 105,
+  "bundleHash": "168d5b6f34f02e22518f776d8a388f12860d4622b660cd1e8976054b6fad7c8c"
+}

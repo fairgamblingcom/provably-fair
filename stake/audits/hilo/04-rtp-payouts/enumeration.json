@@ -1,0 +1,8 @@
+{
+  "guesses": 26,
+  "inputsPerFloat": 4294967296,
+  "minRtp": 0.9899999979254789,
+  "maxRtp": 0.9900000009220092,
+  "minFactorOfLaterGuess": 0.9999999979045242,
+  "maxFactorOfLaterGuess": 1.0000000009313226
+}

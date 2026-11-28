@@ -1,0 +1,8 @@
+{
+  "statedRtp": {
+    "value": 99.0,
+    "range": null,
+    "byBet": null,
+    "source": "The Description tab under the game on stake.com: \"RTP: 99.00%\", read on 2026-11-28 (03-game-logic/04d-stated-rtp.png)"
+  }
+}

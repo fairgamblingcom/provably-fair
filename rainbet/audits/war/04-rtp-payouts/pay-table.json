@@ -1,0 +1,65 @@
+{
+ "source": "The rules and the payout tab of the game, read on 2026-11-27 (03-game-logic/01a-rules.png and 01b-payouts.png)",
+ "decks": 8,
+ "rankOrder": "2 3 4 5 6 7 8 9 T J Q K A (A high), suits matter only for Coloured Tie",
+ "main": {
+  "win": "1:1",
+  "tie": "Surrender: lose half the bet, round ends. Go To War: raise equal to the main bet; a win after war pays 1:1 on the main bet and returns the raise, a loss loses main bet and raise",
+  "fourTies": "Four consecutive ties pay 10:1 on the main bet and end the game"
+ },
+ "tieSideBet": [
+  {
+   "ties": 1,
+   "chance": 0.06911888,
+   "pays": 10
+  },
+  {
+   "ties": 2,
+   "chance": 0.00516309,
+   "pays": 30
+  },
+  {
+   "ties": 3,
+   "chance": 0.00038567,
+   "pays": 60
+  },
+  {
+   "ties": 4,
+   "chance": 0.00003113,
+   "pays": 300
+  }
+ ],
+ "colouredTieSideBet": [
+  {
+   "colouredTies": 1,
+   "chance": 0.0361809,
+   "pays": 20
+  },
+  {
+   "colouredTies": 2,
+   "chance": 0.00136031,
+   "pays": 125
+  },
+  {
+   "colouredTies": 3,
+   "chance": 0.00005097,
+   "pays": 400
+  },
+  {
+   "colouredTies": 4,
+   "chance": 0.0000017,
+   "pays": 1000
+  }
+ ],
+ "statedRtp": {
+  "main": 0.9656,
+  "tie": 0.9532,
+  "colouredTie": 0.9533
+ },
+ "betLimits": {
+  "min": 0.1,
+  "max": 100000,
+  "sideMax": 10000
+ },
+ "maxPayout": 1100000
+}

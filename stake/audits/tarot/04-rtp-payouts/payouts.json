@@ -1,0 +1,929 @@
+{
+  "statedRtp": {
+    "value": 98.0,
+    "range": null,
+    "byBet": null,
+    "source": "The Description tab under the game on stake.com: \"RTP: 98.00%\", read on 2026-11-28 (03-game-logic/04d-stated-rtp.png)"
+  },
+  "rule": {
+    "deal": "three cards from left to right: grey Minor Arcana, gold Major Arcana, grey Minor Arcana",
+    "card": "one float per card picks a card by its range: the ranges run from the lowest multiplier to the highest, each as wide as the chance of its card",
+    "multiplier": "the product of the three card multipliers",
+    "payout": "bet amount times the product, not rounded to the two decimals the game displays"
+  },
+  "limits": {
+    "difficulties": [
+      "easy",
+      "medium",
+      "hard",
+      "expert"
+    ],
+    "minMultiplier": 0,
+    "maxMultiplier": 5000,
+    "evidence": [
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/03-highest.png",
+      "03-game-logic/04-odd.png",
+      "03-game-logic/04b-medium-cards.png"
+    ]
+  },
+  "source": "Read from the pay table of the game on 2026-11-21: the ten cards of every difficulty with their multipliers and chances, and the list of final multipliers with the chance of each, on screenshots. The order of the ranges is read from the probability mapping on Stake's calculation page, one screenshot per difficulty.",
+  "tables": {
+    "easy": {
+      "minor": [
+        {
+          "multiplier": 0,
+          "statedChancePercent": 10
+        },
+        {
+          "multiplier": 0.4,
+          "statedChancePercent": 60
+        },
+        {
+          "multiplier": 1.1,
+          "statedChancePercent": 10
+        },
+        {
+          "multiplier": 1.5,
+          "statedChancePercent": 10
+        },
+        {
+          "multiplier": 2,
+          "statedChancePercent": 10
+        }
+      ],
+      "major": [
+        {
+          "multiplier": 1,
+          "statedChancePercent": 51
+        },
+        {
+          "multiplier": 2,
+          "statedChancePercent": 22
+        },
+        {
+          "multiplier": 3,
+          "statedChancePercent": 10
+        },
+        {
+          "multiplier": 4,
+          "statedChancePercent": 10
+        },
+        {
+          "multiplier": 5,
+          "statedChancePercent": 7
+        }
+      ],
+      "cardsEvidence": "03-game-logic/02-lowest.png",
+      "mappingEvidence": "02-rng/02a-calculation-page-123.png",
+      "finalMultipliers": [
+        {
+          "shown": 20,
+          "statedChancePercent": 0.07
+        },
+        {
+          "shown": 16,
+          "statedChancePercent": 0.1
+        },
+        {
+          "shown": 15,
+          "statedChancePercent": 0.14
+        },
+        {
+          "shown": 12,
+          "statedChancePercent": 0.3
+        },
+        {
+          "shown": 11.25,
+          "statedChancePercent": 0.07
+        },
+        {
+          "shown": 11,
+          "statedChancePercent": 0.14
+        },
+        {
+          "shown": 9,
+          "statedChancePercent": 0.3
+        },
+        {
+          "shown": 8.8,
+          "statedChancePercent": 0.2
+        },
+        {
+          "shown": 8.25,
+          "statedChancePercent": 0.14
+        },
+        {
+          "shown": 8,
+          "statedChancePercent": 0.22
+        },
+        {
+          "shown": 6.75,
+          "statedChancePercent": 0.1
+        },
+        {
+          "shown": 6.6,
+          "statedChancePercent": 0.4
+        },
+        {
+          "shown": 6.05,
+          "statedChancePercent": 0.07
+        },
+        {
+          "shown": 6,
+          "statedChancePercent": 0.44
+        },
+        {
+          "shown": 4.95,
+          "statedChancePercent": 0.2
+        },
+        {
+          "shown": 4.84,
+          "statedChancePercent": 0.1
+        },
+        {
+          "shown": 4.5,
+          "statedChancePercent": 0.22
+        },
+        {
+          "shown": 4.4,
+          "statedChancePercent": 0.44
+        },
+        {
+          "shown": 4,
+          "statedChancePercent": 1.35
+        },
+        {
+          "shown": 3.63,
+          "statedChancePercent": 0.1
+        },
+        {
+          "shown": 3.3,
+          "statedChancePercent": 0.44
+        },
+        {
+          "shown": 3.2,
+          "statedChancePercent": 1.2
+        },
+        {
+          "shown": 3,
+          "statedChancePercent": 1.86
+        },
+        {
+          "shown": 2.42,
+          "statedChancePercent": 0.22
+        },
+        {
+          "shown": 2.4,
+          "statedChancePercent": 2.4
+        },
+        {
+          "shown": 2.25,
+          "statedChancePercent": 0.51
+        },
+        {
+          "shown": 2.2,
+          "statedChancePercent": 1.86
+        },
+        {
+          "shown": 1.8,
+          "statedChancePercent": 1.2
+        },
+        {
+          "shown": 1.76,
+          "statedChancePercent": 1.2
+        },
+        {
+          "shown": 1.65,
+          "statedChancePercent": 1.02
+        },
+        {
+          "shown": 1.6,
+          "statedChancePercent": 2.64
+        },
+        {
+          "shown": 1.32,
+          "statedChancePercent": 1.2
+        },
+        {
+          "shown": 1.21,
+          "statedChancePercent": 0.51
+        },
+        {
+          "shown": 1.2,
+          "statedChancePercent": 2.64
+        },
+        {
+          "shown": 0.88,
+          "statedChancePercent": 2.64
+        },
+        {
+          "shown": 0.8,
+          "statedChancePercent": 8.64
+        },
+        {
+          "shown": 0.64,
+          "statedChancePercent": 3.6
+        },
+        {
+          "shown": 0.6,
+          "statedChancePercent": 6.12
+        },
+        {
+          "shown": 0.48,
+          "statedChancePercent": 3.6
+        },
+        {
+          "shown": 0.44,
+          "statedChancePercent": 6.12
+        },
+        {
+          "shown": 0.32,
+          "statedChancePercent": 7.92
+        },
+        {
+          "shown": 0.16,
+          "statedChancePercent": 18.36
+        },
+        {
+          "shown": 0,
+          "statedChancePercent": 19
+        }
+      ],
+      "finalMultipliersEvidence": "03-game-logic/02a-easy-final-multipliers-1.png and the following"
+    },
+    "medium": {
+      "minor": [
+        {
+          "multiplier": 0,
+          "statedChancePercent": 19
+        },
+        {
+          "multiplier": 0.3,
+          "statedChancePercent": 50
+        },
+        {
+          "multiplier": 0.6,
+          "statedChancePercent": 15
+        },
+        {
+          "multiplier": 2,
+          "statedChancePercent": 9
+        },
+        {
+          "multiplier": 4,
+          "statedChancePercent": 7
+        }
+      ],
+      "major": [
+        {
+          "multiplier": 1,
+          "statedChancePercent": 55
+        },
+        {
+          "multiplier": 2,
+          "statedChancePercent": 23
+        },
+        {
+          "multiplier": 3,
+          "statedChancePercent": 13
+        },
+        {
+          "multiplier": 5,
+          "statedChancePercent": 6
+        },
+        {
+          "multiplier": 10,
+          "statedChancePercent": 3
+        }
+      ],
+      "cardsEvidence": "03-game-logic/04b-medium-cards.png",
+      "mappingEvidence": "02-rng/02b-probability-mapping-medium.png",
+      "finalMultipliers": [
+        {
+          "shown": 160,
+          "statedChancePercent": 0.0147
+        },
+        {
+          "shown": 80,
+          "statedChancePercent": 0.0672
+        },
+        {
+          "shown": 48,
+          "statedChancePercent": 0.0637
+        },
+        {
+          "shown": 40,
+          "statedChancePercent": 0.0999
+        },
+        {
+          "shown": 32,
+          "statedChancePercent": 0.1127
+        },
+        {
+          "shown": 24,
+          "statedChancePercent": 0.2268
+        },
+        {
+          "shown": 20,
+          "statedChancePercent": 0.0486
+        },
+        {
+          "shown": 16,
+          "statedChancePercent": 0.5593
+        },
+        {
+          "shown": 12,
+          "statedChancePercent": 0.5223
+        },
+        {
+          "shown": 8,
+          "statedChancePercent": 0.8793
+        },
+        {
+          "shown": 7.2,
+          "statedChancePercent": 0.273
+        },
+        {
+          "shown": 6,
+          "statedChancePercent": 0.852
+        },
+        {
+          "shown": 4.8,
+          "statedChancePercent": 0.483
+        },
+        {
+          "shown": 4,
+          "statedChancePercent": 0.4455
+        },
+        {
+          "shown": 3.6,
+          "statedChancePercent": 1.3285
+        },
+        {
+          "shown": 3,
+          "statedChancePercent": 0.54
+        },
+        {
+          "shown": 2.4,
+          "statedChancePercent": 3.386
+        },
+        {
+          "shown": 1.8,
+          "statedChancePercent": 1.755
+        },
+        {
+          "shown": 1.2,
+          "statedChancePercent": 7.405
+        },
+        {
+          "shown": 1.08,
+          "statedChancePercent": 0.2925
+        },
+        {
+          "shown": 0.9,
+          "statedChancePercent": 1.65
+        },
+        {
+          "shown": 0.72,
+          "statedChancePercent": 0.5175
+        },
+        {
+          "shown": 0.6,
+          "statedChancePercent": 4.95
+        },
+        {
+          "shown": 0.54,
+          "statedChancePercent": 1.95
+        },
+        {
+          "shown": 0.45,
+          "statedChancePercent": 1.5
+        },
+        {
+          "shown": 0.36,
+          "statedChancePercent": 4.6875
+        },
+        {
+          "shown": 0.27,
+          "statedChancePercent": 3.25
+        },
+        {
+          "shown": 0.18,
+          "statedChancePercent": 14
+        },
+        {
+          "shown": 0.09,
+          "statedChancePercent": 13.75
+        },
+        {
+          "shown": 0,
+          "statedChancePercent": 34.39
+        }
+      ],
+      "finalMultipliersEvidence": "03-game-logic/04b-medium-final-multipliers-1.png and the following"
+    },
+    "hard": {
+      "minor": [
+        {
+          "multiplier": 0,
+          "statedChancePercent": 26
+        },
+        {
+          "multiplier": 0.15,
+          "statedChancePercent": 40
+        },
+        {
+          "multiplier": 0.55,
+          "statedChancePercent": 20
+        },
+        {
+          "multiplier": 2,
+          "statedChancePercent": 9
+        },
+        {
+          "multiplier": 7,
+          "statedChancePercent": 5
+        }
+      ],
+      "major": [
+        {
+          "multiplier": 1,
+          "statedChancePercent": 60
+        },
+        {
+          "multiplier": 2,
+          "statedChancePercent": 26
+        },
+        {
+          "multiplier": 4,
+          "statedChancePercent": 10
+        },
+        {
+          "multiplier": 8,
+          "statedChancePercent": 3
+        },
+        {
+          "multiplier": 24,
+          "statedChancePercent": 1
+        }
+      ],
+      "cardsEvidence": "03-game-logic/04-odd.png",
+      "mappingEvidence": "02-rng/02b-probability-mapping-hard.png",
+      "finalMultipliers": [
+        {
+          "shown": 1176,
+          "statedChancePercent": 0.0025
+        },
+        {
+          "shown": 392,
+          "statedChancePercent": 0.0075
+        },
+        {
+          "shown": 336,
+          "statedChancePercent": 0.009
+        },
+        {
+          "shown": 196,
+          "statedChancePercent": 0.025
+        },
+        {
+          "shown": 112,
+          "statedChancePercent": 0.027
+        },
+        {
+          "shown": 98,
+          "statedChancePercent": 0.065
+        },
+        {
+          "shown": 96,
+          "statedChancePercent": 0.0081
+        },
+        {
+          "shown": 92.4,
+          "statedChancePercent": 0.02
+        },
+        {
+          "shown": 56,
+          "statedChancePercent": 0.09
+        },
+        {
+          "shown": 49,
+          "statedChancePercent": 0.15
+        },
+        {
+          "shown": 32,
+          "statedChancePercent": 0.0243
+        },
+        {
+          "shown": 30.8,
+          "statedChancePercent": 0.06
+        },
+        {
+          "shown": 28,
+          "statedChancePercent": 0.234
+        },
+        {
+          "shown": 26.4,
+          "statedChancePercent": 0.036
+        },
+        {
+          "shown": 25.2,
+          "statedChancePercent": 0.04
+        },
+        {
+          "shown": 16,
+          "statedChancePercent": 0.081
+        },
+        {
+          "shown": 15.4,
+          "statedChancePercent": 0.2
+        },
+        {
+          "shown": 14,
+          "statedChancePercent": 0.54
+        },
+        {
+          "shown": 8.8,
+          "statedChancePercent": 0.108
+        },
+        {
+          "shown": 8.4,
+          "statedChancePercent": 0.12
+        },
+        {
+          "shown": 8,
+          "statedChancePercent": 0.2106
+        },
+        {
+          "shown": 7.7,
+          "statedChancePercent": 0.52
+        },
+        {
+          "shown": 7.26,
+          "statedChancePercent": 0.04
+        },
+        {
+          "shown": 7.2,
+          "statedChancePercent": 0.072
+        },
+        {
+          "shown": 4.4,
+          "statedChancePercent": 0.36
+        },
+        {
+          "shown": 4.2,
+          "statedChancePercent": 0.4
+        },
+        {
+          "shown": 4,
+          "statedChancePercent": 0.486
+        },
+        {
+          "shown": 3.85,
+          "statedChancePercent": 1.2
+        },
+        {
+          "shown": 2.42,
+          "statedChancePercent": 0.12
+        },
+        {
+          "shown": 2.4,
+          "statedChancePercent": 0.216
+        },
+        {
+          "shown": 2.2,
+          "statedChancePercent": 0.936
+        },
+        {
+          "shown": 2.1,
+          "statedChancePercent": 1.04
+        },
+        {
+          "shown": 1.98,
+          "statedChancePercent": 0.16
+        },
+        {
+          "shown": 1.21,
+          "statedChancePercent": 0.4
+        },
+        {
+          "shown": 1.2,
+          "statedChancePercent": 0.72
+        },
+        {
+          "shown": 1.1,
+          "statedChancePercent": 2.16
+        },
+        {
+          "shown": 1.05,
+          "statedChancePercent": 2.4
+        },
+        {
+          "shown": 0.66,
+          "statedChancePercent": 0.48
+        },
+        {
+          "shown": 0.61,
+          "statedChancePercent": 1.04
+        },
+        {
+          "shown": 0.6,
+          "statedChancePercent": 1.872
+        },
+        {
+          "shown": 0.54,
+          "statedChancePercent": 0.16
+        },
+        {
+          "shown": 0.33,
+          "statedChancePercent": 1.6
+        },
+        {
+          "shown": 0.3,
+          "statedChancePercent": 6.72
+        },
+        {
+          "shown": 0.18,
+          "statedChancePercent": 0.48
+        },
+        {
+          "shown": 0.17,
+          "statedChancePercent": 4.16
+        },
+        {
+          "shown": 0.09,
+          "statedChancePercent": 1.6
+        },
+        {
+          "shown": 0.08,
+          "statedChancePercent": 9.6
+        },
+        {
+          "shown": 0.05,
+          "statedChancePercent": 4.16
+        },
+        {
+          "shown": 0.02,
+          "statedChancePercent": 9.6
+        },
+        {
+          "shown": 0,
+          "statedChancePercent": 45.24
+        }
+      ],
+      "finalMultipliersEvidence": "03-game-logic/04a-hard-final-multipliers-1.png and the following"
+    },
+    "expert": {
+      "minor": [
+        {
+          "multiplier": 0,
+          "statedChancePercent": 47
+        },
+        {
+          "multiplier": 0.15,
+          "statedChancePercent": 20
+        },
+        {
+          "multiplier": 0.35,
+          "statedChancePercent": 20
+        },
+        {
+          "multiplier": 3,
+          "statedChancePercent": 10
+        },
+        {
+          "multiplier": 10,
+          "statedChancePercent": 3
+        }
+      ],
+      "major": [
+        {
+          "multiplier": 1,
+          "statedChancePercent": 60
+        },
+        {
+          "multiplier": 2,
+          "statedChancePercent": 30
+        },
+        {
+          "multiplier": 5,
+          "statedChancePercent": 8
+        },
+        {
+          "multiplier": 10,
+          "statedChancePercent": 1.5
+        },
+        {
+          "multiplier": 50,
+          "statedChancePercent": 0.5
+        }
+      ],
+      "cardsEvidence": "03-game-logic/03-highest.png",
+      "mappingEvidence": "02-rng/02b-probability-mapping-expert.png",
+      "finalMultipliers": [
+        {
+          "shown": 5000,
+          "statedChancePercent": 0.0004
+        },
+        {
+          "shown": 1500,
+          "statedChancePercent": 0.003
+        },
+        {
+          "shown": 1000,
+          "statedChancePercent": 0.0014
+        },
+        {
+          "shown": 500,
+          "statedChancePercent": 0.0072
+        },
+        {
+          "shown": 450,
+          "statedChancePercent": 0.005
+        },
+        {
+          "shown": 300,
+          "statedChancePercent": 0.009
+        },
+        {
+          "shown": 200,
+          "statedChancePercent": 0.027
+        },
+        {
+          "shown": 175,
+          "statedChancePercent": 0.006
+        },
+        {
+          "shown": 150,
+          "statedChancePercent": 0.048
+        },
+        {
+          "shown": 100,
+          "statedChancePercent": 0.054
+        },
+        {
+          "shown": 90,
+          "statedChancePercent": 0.015
+        },
+        {
+          "shown": 75,
+          "statedChancePercent": 0.006
+        },
+        {
+          "shown": 60,
+          "statedChancePercent": 0.18
+        },
+        {
+          "shown": 52.5,
+          "statedChancePercent": 0.02
+        },
+        {
+          "shown": 45,
+          "statedChancePercent": 0.08
+        },
+        {
+          "shown": 35,
+          "statedChancePercent": 0.018
+        },
+        {
+          "shown": 30,
+          "statedChancePercent": 0.36
+        },
+        {
+          "shown": 22.5,
+          "statedChancePercent": 0.02
+        },
+        {
+          "shown": 18,
+          "statedChancePercent": 0.3
+        },
+        {
+          "shown": 17.5,
+          "statedChancePercent": 0.096
+        },
+        {
+          "shown": 15,
+          "statedChancePercent": 0.018
+        },
+        {
+          "shown": 10.5,
+          "statedChancePercent": 0.06
+        },
+        {
+          "shown": 9,
+          "statedChancePercent": 0.6
+        },
+        {
+          "shown": 7.5,
+          "statedChancePercent": 0.096
+        },
+        {
+          "shown": 7,
+          "statedChancePercent": 0.36
+        },
+        {
+          "shown": 6.13,
+          "statedChancePercent": 0.02
+        },
+        {
+          "shown": 5.25,
+          "statedChancePercent": 0.32
+        },
+        {
+          "shown": 4.5,
+          "statedChancePercent": 0.06
+        },
+        {
+          "shown": 3.5,
+          "statedChancePercent": 0.72
+        },
+        {
+          "shown": 3,
+          "statedChancePercent": 0.36
+        },
+        {
+          "shown": 2.63,
+          "statedChancePercent": 0.04
+        },
+        {
+          "shown": 2.25,
+          "statedChancePercent": 0.32
+        },
+        {
+          "shown": 2.1,
+          "statedChancePercent": 1.2
+        },
+        {
+          "shown": 1.5,
+          "statedChancePercent": 0.72
+        },
+        {
+          "shown": 1.22,
+          "statedChancePercent": 0.06
+        },
+        {
+          "shown": 1.13,
+          "statedChancePercent": 0.02
+        },
+        {
+          "shown": 1.05,
+          "statedChancePercent": 2.4
+        },
+        {
+          "shown": 0.9,
+          "statedChancePercent": 1.2
+        },
+        {
+          "shown": 0.61,
+          "statedChancePercent": 0.32
+        },
+        {
+          "shown": 0.53,
+          "statedChancePercent": 0.06
+        },
+        {
+          "shown": 0.52,
+          "statedChancePercent": 0.06
+        },
+        {
+          "shown": 0.45,
+          "statedChancePercent": 2.4
+        },
+        {
+          "shown": 0.26,
+          "statedChancePercent": 0.64
+        },
+        {
+          "shown": 0.24,
+          "statedChancePercent": 1.2
+        },
+        {
+          "shown": 0.22,
+          "statedChancePercent": 0.06
+        },
+        {
+          "shown": 0.12,
+          "statedChancePercent": 2.4
+        },
+        {
+          "shown": 0.11,
+          "statedChancePercent": 2.72
+        },
+        {
+          "shown": 0.05,
+          "statedChancePercent": 6
+        },
+        {
+          "shown": 0.02,
+          "statedChancePercent": 2.4
+        },
+        {
+          "shown": 0,
+          "statedChancePercent": 71.91
+        }
+      ],
+      "finalMultipliersEvidence": "03-game-logic/03a-expert-final-multipliers-1.png and the following"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "auditId": "FG-PF-2026-11-SHF-LIMBO-001",
+  "casino": "shuffle",
+  "game": "limbo",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-22",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 77,
+  "notApplicable": [
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    }
+  ],
+  "files": 94,
+  "bundleHash": "6b95526826ad17baed02f24bca6fb08a53db91e71bab06cead76b2a7e2c87244"
+}

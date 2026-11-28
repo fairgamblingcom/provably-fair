@@ -1,0 +1,7 @@
+[
+  {
+    "date": "2026-11-21",
+    "event": "First session",
+    "detail": "21 bets on client seed fgdragontower20261121q7dp, nonces 1 to 21, on all five difficulties. Seed commitment, rotation and the whole tower of all 21 rounds reproduce. Algorithm written and checked against Stake's calculation page, exact RTP computed, 10,000,000 rounds simulated. 16 standard screenshots and 77 extras taken, including the multiplier after every level passed, the bet record of every bet, Stake's calculation for the first and the last bet and the precision test. Finding: the payout uses the multiplier rounded to two decimals."
+  }
+]

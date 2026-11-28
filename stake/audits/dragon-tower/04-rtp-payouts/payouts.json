@@ -1,0 +1,31 @@
+{
+  "statedRtp": {
+    "value": 98.0,
+    "range": null,
+    "byBet": null,
+    "source": "The Description tab under the game on stake.com: \"RTP: 98.00%\", read on 2026-11-28 (03-game-logic/04d-stated-rtp.png)"
+  },
+  "rule": {
+    "round": "the player opens one tile per level, from the bottom, and can cash out after any level passed; a tile without an egg ends the round and pays nothing",
+    "multiplier": "0.98 \u00d7 (tiles / eggs)^levels, rounded to two decimals",
+    "payout": "bet amount times the rounded multiplier"
+  },
+  "limits": {
+    "difficulties": {
+      "easy": "3 eggs on 4 tiles",
+      "medium": "2 eggs on 3 tiles",
+      "hard": "1 egg on 2 tiles",
+      "expert": "1 egg on 3 tiles",
+      "master": "1 egg on 4 tiles"
+    },
+    "levels": 9,
+    "minMultiplier": 1.31,
+    "maxMultiplier": 256901.12,
+    "evidence": [
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/03-highest.png",
+      "03-game-logic/04-odd.png"
+    ]
+  },
+  "source": "Stake's documentation does not give the multipliers. The game shows the multiplier during a round. The session showed 1.31\u00d7, 1.74\u00d7 and 2.32\u00d7 on easy, 1.47\u00d7 and 2.21\u00d7 on medium, 1.96\u00d7 and 3.92\u00d7 on hard, 2.94\u00d7 on expert and 3.92\u00d7 on master, each on a screenshot with the profit, and paid 2.32\u00d7, 3.92\u00d7 and 3.92\u00d7. The other steps follow from the same rule and were not reached."
+}

@@ -1,0 +1,23 @@
+{
+  "statedRtp": {
+    "value": 100,
+    "range": null,
+    "byBet": null,
+    "source": "Duel's Zero Edge statement presents its originals as zero house edge (duel/docs/provably-fair-2026-11-24.md, section \"Zero Edge\"). Hilo takes no edge: every guess returns 100 % in the game itself."
+  },
+  "rule": {
+    "cards": "every card after the start card is an independent draw from a full deck of 52, keyed by clientSeed:nonce:cursor, with rejection sampling; a skip also draws a card",
+    "ranks": "the ace is the lowest card, the king the highest",
+    "guesses": "on 2 to Q: Higher or Same and Lower or Same; on A: Higher and Same; on K: Same and Lower",
+    "payout": "each winning guess multiplies the round by 13 divided by the number of winning ranks; the stake times the product is paid at the cashout, not rounded; the cards and the record show the multiplier cut to two decimals"
+  },
+  "measured": {
+    "stakeInUsdt": "0.0100122149 for a stake of 0.01 USD",
+    "payouts": "rounds 1, 4, 8 and 9 paid exactly 13/9, 13/9, 169/48 and 13/6 times the stake to ten decimals",
+    "zeroEdge": "Duel's data lists Hilo with house_edge_percentage 0.1; the game paid the fair odds without that 0.1 %, and the rakeback pool stayed at 0.00075 after the 15 rounds"
+  },
+  "limits": {
+    "startCard": "chosen by the player with Skip Card before the bet, no nonce is used",
+    "minBet": 0.01
+  }
+}

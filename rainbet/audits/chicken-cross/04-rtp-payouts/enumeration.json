@@ -1,0 +1,126 @@
+{
+  "plans": 81,
+  "min": {
+    "risk": "expert",
+    "lanes": 15,
+    "rtp": 0.9593103557825089
+  },
+  "max": 0.9599999999860303,
+  "maxPayout": 1000000,
+  "plansCappedAtSomeBet": [
+    {
+      "risk": "medium",
+      "lanes": 19,
+      "capAppliesAboveBet": 9057.971014492754,
+      "rtpAtMaxBet": 0.8695652009919286
+    },
+    {
+      "risk": "medium",
+      "lanes": 20,
+      "capAppliesAboveBet": 4528.985507246377,
+      "rtpAtMaxBet": 0.4347825888544321
+    },
+    {
+      "risk": "medium",
+      "lanes": 21,
+      "capAppliesAboveBet": 1811.5942028985507,
+      "rtpAtMaxBet": 0.17391303554177284
+    },
+    {
+      "risk": "medium",
+      "lanes": 22,
+      "capAppliesAboveBet": 452.8985507246377,
+      "rtpAtMaxBet": 0.04347825888544321
+    },
+    {
+      "risk": "hard",
+      "lanes": 14,
+      "capAppliesAboveBet": 9057.971014492754,
+      "rtpAtMaxBet": 0.8695652009919286
+    },
+    {
+      "risk": "hard",
+      "lanes": 15,
+      "capAppliesAboveBet": 4940.711462450593,
+      "rtpAtMaxBet": 0.47430829145014286
+    },
+    {
+      "risk": "hard",
+      "lanes": 16,
+      "capAppliesAboveBet": 2470.3557312252965,
+      "rtpAtMaxBet": 0.23715414572507143
+    },
+    {
+      "risk": "hard",
+      "lanes": 17,
+      "capAppliesAboveBet": 1097.9358805445763,
+      "rtpAtMaxBet": 0.10540182702243328
+    },
+    {
+      "risk": "hard",
+      "lanes": 18,
+      "capAppliesAboveBet": 411.72595520421606,
+      "rtpAtMaxBet": 0.03952567931264639
+    },
+    {
+      "risk": "hard",
+      "lanes": 19,
+      "capAppliesAboveBet": 117.6359872012046,
+      "rtpAtMaxBet": 0.011293054558336735
+    },
+    {
+      "risk": "hard",
+      "lanes": 20,
+      "capAppliesAboveBet": 19.60599786686743,
+      "rtpAtMaxBet": 0.0018821563571691513
+    },
+    {
+      "risk": "expert",
+      "lanes": 8,
+      "capAppliesAboveBet": 6197.706848466068,
+      "rtpAtMaxBet": 0.5949798505753279
+    },
+    {
+      "risk": "expert",
+      "lanes": 9,
+      "capAppliesAboveBet": 2551.931812381973,
+      "rtpAtMaxBet": 0.24498545099049807
+    },
+    {
+      "risk": "expert",
+      "lanes": 10,
+      "capAppliesAboveBet": 956.9744296432399,
+      "rtpAtMaxBet": 0.09186952374875546
+    },
+    {
+      "risk": "expert",
+      "lanes": 11,
+      "capAppliesAboveBet": 318.99249410661366,
+      "rtpAtMaxBet": 0.03062325995415449
+    },
+    {
+      "risk": "expert",
+      "lanes": 12,
+      "capAppliesAboveBet": 91.14058800261756,
+      "rtpAtMaxBet": 0.008749496191740036
+    },
+    {
+      "risk": "expert",
+      "lanes": 13,
+      "capAppliesAboveBet": 21.032440436128685,
+      "rtpAtMaxBet": 0.0020191073417663574
+    },
+    {
+      "risk": "expert",
+      "lanes": 14,
+      "capAppliesAboveBet": 3.505406739354781,
+      "rtpAtMaxBet": 0.0003365101292729378
+    },
+    {
+      "risk": "expert",
+      "lanes": 15,
+      "capAppliesAboveBet": 0.3186733399413437,
+      "rtpAtMaxBet": 0.00003057066351175308
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "statedRtp": {
+    "value": 99.6,
+    "range": null,
+    "byBet": {
+      "main": 99.6,
+      "perfectPairs": 95.9,
+      "twentyOnePlusThree": 96.3
+    },
+    "source": "The rules state an RTP of 99.60 % for the main bet, 95.90 % for Perfect Pairs and 96.30 % for 21+3 (rainbet/audits/blackjack/03-game-logic/01a-rules.png)"
+  }
+}

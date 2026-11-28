@@ -1,0 +1,356 @@
+[
+ {
+  "id": "verifier-123",
+  "source": "Rainbet's verifier, server seed 123, client seed 123, nonce 1: pocket 26, black (02-rng/02a-verifier-123.png)",
+  "serverSeed": "123",
+  "clientSeed": "123",
+  "nonce": 1,
+  "expected": {
+   "winningNumber": 26
+  }
+ },
+ {
+  "id": "precision-test",
+  "source": "Rainbet's verifier, server seed fairgambling, client seed roulettetest, nonce 1: pocket 2, black (02-rng/06-precision-test.png)",
+  "serverSeed": "fairgambling",
+  "clientSeed": "roulettetest",
+  "nonce": 1,
+  "expected": {
+   "winningNumber": 2
+  }
+ },
+ {
+  "id": "session-1-nonce-0",
+  "source": "Session of 2026-11-27, bet 1: 02-rng/01b-bet-01.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot. Verifier: 02-rng/02-verifier-first.png.",
+  "serverSeedHash": "b5b960ff8928f9826be77e9d68e24211f6c62c316d6ea3002a407d2d57ee70f5",
+  "serverSeed": "ca9597e242828516d97d73a4c8e17dd4f8e6762779a7b49944654283180ebc11",
+  "clientSeed": "fgroulette20261127ld6q",
+  "nonce": 0,
+  "bet": [
+   {
+    "type": "red",
+    "amount": 0.1
+   }
+  ],
+  "expected": {
+   "winningNumber": 9,
+   "winningTypes": [
+    "red"
+   ],
+   "multiplier": 2,
+   "payout": 0.2,
+   "betId": "ef71b26d-e095-4ed0-a677-c3f20431af82"
+  }
+ },
+ {
+  "id": "session-1-nonce-1",
+  "source": "Session of 2026-11-27, bet 2: 02-rng/01b-bet-02.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "b5b960ff8928f9826be77e9d68e24211f6c62c316d6ea3002a407d2d57ee70f5",
+  "serverSeed": "ca9597e242828516d97d73a4c8e17dd4f8e6762779a7b49944654283180ebc11",
+  "clientSeed": "fgroulette20261127ld6q",
+  "nonce": 1,
+  "bet": [
+   {
+    "type": "black",
+    "amount": 0.1
+   }
+  ],
+  "expected": {
+   "winningNumber": 36,
+   "winningTypes": [],
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "5514e66b-0929-428d-9660-f2ea38344a52"
+  }
+ },
+ {
+  "id": "session-1-nonce-2",
+  "source": "Session of 2026-11-27, bet 3: 02-rng/01b-bet-03.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "b5b960ff8928f9826be77e9d68e24211f6c62c316d6ea3002a407d2d57ee70f5",
+  "serverSeed": "ca9597e242828516d97d73a4c8e17dd4f8e6762779a7b49944654283180ebc11",
+  "clientSeed": "fgroulette20261127ld6q",
+  "nonce": 2,
+  "bet": [
+   {
+    "type": "even",
+    "amount": 0.1
+   }
+  ],
+  "expected": {
+   "winningNumber": 21,
+   "winningTypes": [],
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "42608e94-8c4d-44ec-9d48-d71c6a36f1c0"
+  }
+ },
+ {
+  "id": "session-1-nonce-3",
+  "source": "Session of 2026-11-27, bet 4: 02-rng/01b-bet-04.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "b5b960ff8928f9826be77e9d68e24211f6c62c316d6ea3002a407d2d57ee70f5",
+  "serverSeed": "ca9597e242828516d97d73a4c8e17dd4f8e6762779a7b49944654283180ebc11",
+  "clientSeed": "fgroulette20261127ld6q",
+  "nonce": 3,
+  "bet": [
+   {
+    "type": "odd",
+    "amount": 0.1
+   }
+  ],
+  "expected": {
+   "winningNumber": 3,
+   "winningTypes": [
+    "odd"
+   ],
+   "multiplier": 2,
+   "payout": 0.2,
+   "betId": "091614e7-8122-430a-bdcc-6ae4897a2e85"
+  }
+ },
+ {
+  "id": "session-1-nonce-4",
+  "source": "Session of 2026-11-27, bet 5: 02-rng/01b-bet-05.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "b5b960ff8928f9826be77e9d68e24211f6c62c316d6ea3002a407d2d57ee70f5",
+  "serverSeed": "ca9597e242828516d97d73a4c8e17dd4f8e6762779a7b49944654283180ebc11",
+  "clientSeed": "fgroulette20261127ld6q",
+  "nonce": 4,
+  "bet": [
+   {
+    "type": "low",
+    "amount": 0.1
+   }
+  ],
+  "expected": {
+   "winningNumber": 22,
+   "winningTypes": [],
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "078da5ea-d3ac-45e1-acde-3c6b92143e8b"
+  }
+ },
+ {
+  "id": "session-1-nonce-5",
+  "source": "Session of 2026-11-27, bet 6: 02-rng/01b-bet-06.png. Bet record: 02-rng/01c-bet-06-record.png and 01d-bet-06-nonce.png.",
+  "serverSeedHash": "b5b960ff8928f9826be77e9d68e24211f6c62c316d6ea3002a407d2d57ee70f5",
+  "serverSeed": "ca9597e242828516d97d73a4c8e17dd4f8e6762779a7b49944654283180ebc11",
+  "clientSeed": "fgroulette20261127ld6q",
+  "nonce": 5,
+  "bet": [
+   {
+    "type": "high",
+    "amount": 0.1
+   }
+  ],
+  "expected": {
+   "winningNumber": 4,
+   "winningTypes": [],
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "3f0e8c70-0331-4117-92ba-1fa419c060b2"
+  }
+ },
+ {
+  "id": "session-1-nonce-6",
+  "source": "Session of 2026-11-27, bet 7: 02-rng/01b-bet-07.png. Bet record: 02-rng/01c-bet-07-record.png and 01d-bet-07-nonce.png.",
+  "serverSeedHash": "b5b960ff8928f9826be77e9d68e24211f6c62c316d6ea3002a407d2d57ee70f5",
+  "serverSeed": "ca9597e242828516d97d73a4c8e17dd4f8e6762779a7b49944654283180ebc11",
+  "clientSeed": "fgroulette20261127ld6q",
+  "nonce": 6,
+  "bet": [
+   {
+    "type": "first-dozen",
+    "amount": 0.1
+   }
+  ],
+  "expected": {
+   "winningNumber": 35,
+   "winningTypes": [],
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "7c18f41a-dd29-4e5c-8a8a-3e0d530ce12c"
+  }
+ },
+ {
+  "id": "session-1-nonce-7",
+  "source": "Session of 2026-11-27, bet 8: 02-rng/01b-bet-08.png. Bet record: 02-rng/01c-bet-08-record.png and 01d-bet-08-nonce.png.",
+  "serverSeedHash": "b5b960ff8928f9826be77e9d68e24211f6c62c316d6ea3002a407d2d57ee70f5",
+  "serverSeed": "ca9597e242828516d97d73a4c8e17dd4f8e6762779a7b49944654283180ebc11",
+  "clientSeed": "fgroulette20261127ld6q",
+  "nonce": 7,
+  "bet": [
+   {
+    "type": "second-dozen",
+    "amount": 0.1
+   }
+  ],
+  "expected": {
+   "winningNumber": 4,
+   "winningTypes": [],
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "fb8ab3ca-d8ab-4d50-8ef3-8d0695942e2e"
+  }
+ },
+ {
+  "id": "session-1-nonce-8",
+  "source": "Session of 2026-11-27, bet 9: 02-rng/01b-bet-09.png. Bet record: 02-rng/01c-bet-09-record.png and 01d-bet-09-nonce.png.",
+  "serverSeedHash": "b5b960ff8928f9826be77e9d68e24211f6c62c316d6ea3002a407d2d57ee70f5",
+  "serverSeed": "ca9597e242828516d97d73a4c8e17dd4f8e6762779a7b49944654283180ebc11",
+  "clientSeed": "fgroulette20261127ld6q",
+  "nonce": 8,
+  "bet": [
+   {
+    "type": "third-dozen",
+    "amount": 0.1
+   }
+  ],
+  "expected": {
+   "winningNumber": 19,
+   "winningTypes": [],
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "f185234f-d16c-4841-bd2a-33a32ab8d747"
+  }
+ },
+ {
+  "id": "session-1-nonce-9",
+  "source": "Session of 2026-11-27, bet 10: 02-rng/01b-bet-10.png. Bet record: 02-rng/01c-bet-10-record.png and 01d-bet-10-nonce.png.",
+  "serverSeedHash": "b5b960ff8928f9826be77e9d68e24211f6c62c316d6ea3002a407d2d57ee70f5",
+  "serverSeed": "ca9597e242828516d97d73a4c8e17dd4f8e6762779a7b49944654283180ebc11",
+  "clientSeed": "fgroulette20261127ld6q",
+  "nonce": 9,
+  "bet": [
+   {
+    "type": "first-column",
+    "amount": 0.1
+   }
+  ],
+  "expected": {
+   "winningNumber": 25,
+   "winningTypes": [
+    "first-column"
+   ],
+   "multiplier": 3,
+   "payout": 0.3,
+   "betId": "4aef73b4-80a1-4b7f-93bf-28a32dba713b"
+  }
+ },
+ {
+  "id": "session-1-nonce-10",
+  "source": "Session of 2026-11-27, bet 11: 02-rng/01b-bet-11.png. Bet record: 02-rng/01c-bet-11-record.png and 01d-bet-11-nonce.png.",
+  "serverSeedHash": "b5b960ff8928f9826be77e9d68e24211f6c62c316d6ea3002a407d2d57ee70f5",
+  "serverSeed": "ca9597e242828516d97d73a4c8e17dd4f8e6762779a7b49944654283180ebc11",
+  "clientSeed": "fgroulette20261127ld6q",
+  "nonce": 10,
+  "bet": [
+   {
+    "type": "third-column",
+    "amount": 0.1
+   }
+  ],
+  "expected": {
+   "winningNumber": 27,
+   "winningTypes": [
+    "third-column"
+   ],
+   "multiplier": 3,
+   "payout": 0.3,
+   "betId": "65de6f2a-a505-4770-9a4e-3214f3190470"
+  }
+ },
+ {
+  "id": "session-1-nonce-11",
+  "source": "Session of 2026-11-27, bet 12: 02-rng/01b-bet-12.png. Bet record: 02-rng/01c-bet-12-record.png and 01d-bet-12-nonce.png.",
+  "serverSeedHash": "b5b960ff8928f9826be77e9d68e24211f6c62c316d6ea3002a407d2d57ee70f5",
+  "serverSeed": "ca9597e242828516d97d73a4c8e17dd4f8e6762779a7b49944654283180ebc11",
+  "clientSeed": "fgroulette20261127ld6q",
+  "nonce": 11,
+  "bet": [
+   {
+    "type": "straight-up",
+    "numbers": [
+     17
+    ],
+    "amount": 0.1
+   }
+  ],
+  "expected": {
+   "winningNumber": 13,
+   "winningTypes": [],
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "426824a8-0c25-4bab-88e1-f9fef0fae6ed"
+  }
+ },
+ {
+  "id": "session-1-nonce-12",
+  "source": "Session of 2026-11-27, bet 13: 02-rng/01b-bet-13.png. Bet record: 02-rng/01c-bet-13-record.png and 01d-bet-13-nonce.png.",
+  "serverSeedHash": "b5b960ff8928f9826be77e9d68e24211f6c62c316d6ea3002a407d2d57ee70f5",
+  "serverSeed": "ca9597e242828516d97d73a4c8e17dd4f8e6762779a7b49944654283180ebc11",
+  "clientSeed": "fgroulette20261127ld6q",
+  "nonce": 12,
+  "bet": [
+   {
+    "type": "straight-up",
+    "numbers": [
+     0
+    ],
+    "amount": 0.1
+   }
+  ],
+  "expected": {
+   "winningNumber": 25,
+   "winningTypes": [],
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "77a92859-34d5-4872-a3a4-307acf40954f"
+  }
+ },
+ {
+  "id": "session-1-nonce-13",
+  "source": "Session of 2026-11-27, bet 14: 02-rng/01b-bet-14.png. Bet record: 02-rng/01c-bet-14-record.png and 01d-bet-14-nonce.png.",
+  "serverSeedHash": "b5b960ff8928f9826be77e9d68e24211f6c62c316d6ea3002a407d2d57ee70f5",
+  "serverSeed": "ca9597e242828516d97d73a4c8e17dd4f8e6762779a7b49944654283180ebc11",
+  "clientSeed": "fgroulette20261127ld6q",
+  "nonce": 13,
+  "bet": [
+   {
+    "type": "straight-up",
+    "numbers": [
+     32
+    ],
+    "amount": 0.1
+   }
+  ],
+  "expected": {
+   "winningNumber": 6,
+   "winningTypes": [],
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "f27e1a3a-3257-43dd-a174-56103a442386"
+  }
+ },
+ {
+  "id": "session-1-nonce-14",
+  "source": "Session of 2026-11-27, bet 15: 02-rng/01b-bet-15.png. Bet record: 02-rng/01c-bet-15-record.png and 01d-bet-15-nonce.png. Verifier: 02-rng/04-verifier-last.png.",
+  "serverSeedHash": "b5b960ff8928f9826be77e9d68e24211f6c62c316d6ea3002a407d2d57ee70f5",
+  "serverSeed": "ca9597e242828516d97d73a4c8e17dd4f8e6762779a7b49944654283180ebc11",
+  "clientSeed": "fgroulette20261127ld6q",
+  "nonce": 14,
+  "bet": [
+   {
+    "type": "second-column",
+    "amount": 0.1
+   }
+  ],
+  "expected": {
+   "winningNumber": 26,
+   "winningTypes": [
+    "second-column"
+   ],
+   "multiplier": 3,
+   "payout": 0.3,
+   "betId": "c9ca7bb7-dcb5-46ce-9c47-f70aa01f8d31"
+  }
+ }
+]

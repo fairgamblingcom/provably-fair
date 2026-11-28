@@ -1,0 +1,26 @@
+[
+  {
+    "session": 1,
+    "serverSeedHash": "86d1f540bc4198e35d2853f9a874c84c1a15b294e05cc118e399582392d9f36d",
+    "serverSeed": "6827ce1f9a311b1cb11c37e60fdc55e03b1b2b30a6b9a71f8c1d5679fdbe4d0f",
+    "clientSeed": "fgblackjack20261125orqn",
+    "nonces": "0 to 14",
+    "seenBeforeReveal": "Blackjack audit, 01-commitment/03a-seeds-after-rotation.png (the rotation that started this session)",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "afterPlay": "01-commitment/02-seeds-after-play.png",
+    "afterRotation": "01-commitment/03-seeds-after-rotation.png"
+  },
+  {
+    "session": 2,
+    "serverSeedHash": "f9fc9e3476a3a6d6e9acc938606dcfe76f2f51afbc6ed511c5c9448bea27672b",
+    "serverSeed": "61d4f2f2499fc778b8e1d46abf580dc3a73443304ebfcb6bc389d9db830642fe",
+    "clientSeed": "fggroomersvan202611276vu7",
+    "nonces": "0 to 1",
+    "nonceAfterPlay": 2,
+    "seenBeforeReveal": "01-commitment/01a-seeds-before.png",
+    "afterPlay": "01-commitment/02a-seeds-after-play.png",
+    "nextServerSeedHash": "90d940c2a5c8303ded72602d6b635b1f98cd60cc354095c9891222456f4369d3",
+    "nextHashBecameActive": "01-commitment/03a-seeds-after-rotation.png",
+    "revealed": "02-rng/01d-bet-16-nonce.png and 01d-bet-17-nonce.png (the Verify tab of each record)"
+  }
+]

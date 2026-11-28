@@ -1,0 +1,54 @@
+{
+  "method": "The RTP of the main bet depends on rules the game does not state. It was computed for basic strategy (fixed table, the one in bjca.c and bjsim.c) on 8 decks with a fresh shoe every round, dealer stands on soft 17, blackjack 3:2, the dealer checks for blackjack with an ace or a 10 up, double on any two cards, split aces one card each and no resplit of aces, insurance never taken. bjca.c computes the exact value without resplits (full card removal for every hand, split hands valued from the shoe minus the pair and the up card). bjsim.c simulates 32 billion rounds with the same lazy draw as Rainbet's code, for all four rule sets on the same cards; the gain from resplitting to four hands is taken from it. Build: cc -O3 -o bjca bjca.c; ./bjca <das 0|1>. cc -O3 -pthread -o bjsim bjsim.c -lm; ./bjsim <rounds> <threads> [seed]",
+  "basicStrategy": [
+    {
+      "rules": "double after split, resplit to 4 hands",
+      "rtp": 0.995673,
+      "how": "exact without resplit 99.5123 % plus the simulated resplit gain 0.0550 %; simulation alone 99.5668 % ± 0.0013 %"
+    },
+    {
+      "rules": "double after split, no resplit",
+      "rtp": 0.995123,
+      "how": "exact (bjca.c); simulation 99.5118 % ± 0.0013 %"
+    },
+    {
+      "rules": "no double after split, resplit to 4 hands",
+      "rtp": 0.994259,
+      "how": "exact without resplit 99.3909 % plus the simulated resplit gain 0.0350 %; simulation alone 99.4255 % ± 0.0012 %"
+    },
+    {
+      "rules": "no double after split, no resplit",
+      "rtp": 0.993909,
+      "how": "exact (bjca.c); simulation 99.3905 % ± 0.0012 %"
+    }
+  ],
+  "perfectPlayGain": "Playing each hand perfectly for its exact cards instead of the fixed table adds 0.0019 points",
+  "stated": 0.996,
+  "moreThan16Cards": [
+    {
+      "rules": "double after split, resplit to 4 hands",
+      "share": 0.0000344,
+      "oneIn": 29072,
+      "mostCardsSeen": 28
+    },
+    {
+      "rules": "no double after split, resplit to 4 hands",
+      "share": 0.00002653,
+      "oneIn": 37698,
+      "mostCardsSeen": 28
+    },
+    {
+      "rules": "no resplit",
+      "oneIn": 55000000,
+      "mostCardsSeen": 19
+    }
+  ],
+  "maxPayout": {
+    "limit": 800000,
+    "cases": [
+      "If the limit is on the profit of the main bet, it never binds: four doubled split hands win at most 8 times the bet, 800,000 at the highest bet of 100,000",
+      "If it is on the total paid back including the stake, it binds for main bets above 50,000 (four doubled hands return 16 times the bet) and lowers the RTP by 0.0515 points at 100,000",
+      "If it covers the whole round with both side bets at 5,000, it binds from a main bet of 10,312.50"
+    ]
+  }
+}

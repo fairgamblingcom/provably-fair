@@ -1,0 +1,932 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:00:44.563Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:05:15.138Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:05:19.212Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:08:58.742Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:04:55.180Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: the older bets of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:04:56.902Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the game",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:01:24.095Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the game",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:01:48.668Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the game",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:01:55.833Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the game",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:02:07.458Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the game",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:02:23.622Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the game",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:02:39.746Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the game",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:02:58.653Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the game",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:03:10.304Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the game",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:03:17.484Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the game",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:03:29.174Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the game",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:03:40.884Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the game",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:04:09.503Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the game",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:04:16.633Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the game",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:04:23.786Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the game",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:04:34.326Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:05:32.955Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:05:43.715Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:05:54.500Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:06:05.340Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:06:16.125Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:06:26.935Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:06:37.688Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:06:48.442Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:06:59.238Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:07:10.039Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:07:20.791Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:07:31.569Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:07:42.371Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:07:53.183Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:08:03.988Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 1, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:05:38.013Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 2, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:05:48.816Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 3, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:05:59.613Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 4, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:06:10.421Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 5, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:06:21.252Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 6, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:06:32.019Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 7, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:06:42.772Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 8, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:06:53.532Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 9, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:07:04.332Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 10, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:07:15.160Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 11, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:07:25.895Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 12, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:07:36.698Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 13, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:07:47.495Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 14, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:07:58.279Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 15, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:08:09.117Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-01-round-1.png",
+      "shows": "Bet 1 during the game, after round 1: 1 win, the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:01:20.493Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-02-round-1.png",
+      "shows": "Bet 2 during the game, after round 1, a draw: the multiplier is unchanged",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:01:31.441Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-02-round-2.png",
+      "shows": "Bet 2 during the game, after round 2, a draw: the multiplier is unchanged",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:01:36.036Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-02-round-3.png",
+      "shows": "Bet 2 during the game, after round 3, a draw: the multiplier is unchanged",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:01:40.609Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-02-round-4.png",
+      "shows": "Bet 2 during the game, after round 4: 1 win, the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:01:45.139Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-04-round-1.png",
+      "shows": "Bet 4 during the game, after round 1, a draw: the multiplier is unchanged",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:02:02.913Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-05-round-1.png",
+      "shows": "Bet 5 during the game, after round 1: 1 win, the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:02:14.510Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-05-round-2.png",
+      "shows": "Bet 5 during the game, after round 2, a draw: the multiplier is unchanged",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:02:19.039Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-06-round-1.png",
+      "shows": "Bet 6 during the game, after round 1: 1 win, the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:02:30.683Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-06-round-2.png",
+      "shows": "Bet 6 during the game, after round 2, a draw: the multiplier is unchanged",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:02:35.153Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-08-round-1.png",
+      "shows": "Bet 8 during the game, after round 1, a draw: the multiplier is unchanged",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:03:05.700Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-10-round-1.png",
+      "shows": "Bet 10 during the game, after round 1: 1 win, the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:03:24.570Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-11-round-1.png",
+      "shows": "Bet 11 during the game, after round 1, a draw: the multiplier is unchanged",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:03:36.274Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-12-round-1.png",
+      "shows": "Bet 12 during the game, after round 1, a draw: the multiplier is unchanged",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:03:47.972Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-12-round-2.png",
+      "shows": "Bet 12 during the game, after round 2, a draw: the multiplier is unchanged",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:03:52.501Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-12-round-3.png",
+      "shows": "Bet 12 during the game, after round 3: 1 win, the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:03:57.018Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-12-round-4.png",
+      "shows": "Bet 12 during the game, after round 4: 2 wins, the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:04:01.504Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-12-round-5.png",
+      "shows": "Bet 12 during the game, after round 5: 3 wins, the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:04:06.027Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "file": "02-rng/01e-bet-15-round-1.png",
+      "shows": "Bet 15 during the game, after round 1: 1 win, the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:04:30.816Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:09:06.848Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page with server seed 123, client seed 123 and nonce 1: final result and breakdown",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:09:26.937Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:09:08.622Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:09:16.781Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:09:18.543Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:09:35.142Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:09:44.868Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "Rock Paper Scissors has no settings before the bet. The ladder of multipliers is on 03-game-logic/01-default.png, and the multiplier after one, two and three wins is on 02-rng/01e-bet-12-round-3.png to 01e-bet-12-round-5.png."
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "Rock Paper Scissors has no settings before the bet. The ladder of multipliers is on 03-game-logic/01-default.png, and the multiplier after one, two and three wins is on 02-rng/01e-bet-12-round-3.png to 01e-bet-12-round-5.png."
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "",
+      "na": "Rock Paper Scissors has no settings before the bet. The ladder of multipliers is on 03-game-logic/01-default.png, and the multiplier after one, two and three wins is on 02-rng/01e-bet-12-round-3.png to 01e-bet-12-round-5.png."
+    },
+    {
+      "file": "03-game-logic/04d-stated-rtp.png",
+      "shows": "The Description tab under the game: Stake states an RTP of 98.00 %",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-28T00:13:30.613Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:05:00.891Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T17:05:06.799Z",
+      "pageTitle": "Play Rock Paper Scissors Casino Game by Stake Originals"
+    }
+  ]
+}

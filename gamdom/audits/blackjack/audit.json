@@ -1,0 +1,40 @@
+{
+  "auditId": "FG-PF-2026-11-GAM-BLACKJACK-001",
+  "casino": "gamdom",
+  "game": "blackjack",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-24",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": null,
+  "screenshots": 28,
+  "notApplicable": [
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Gamdom's verifier, the CodeSandbox the Verify bet link of the bet record opens, shows the 32 cards. It shows no calculation steps."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Gamdom's verifier, the CodeSandbox the Verify bet link of the bet record opens, shows the 32 cards. It shows no calculation steps."
+    },
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Blackjack has no setting that changes its payouts. The rules are listed in 04-rtp-payouts and shown by the hands of the session."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Blackjack has no setting that changes its payouts. The rules are listed in 04-rtp-payouts and shown by the hands of the session."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Blackjack has no setting that changes its payouts. The rules are listed in 04-rtp-payouts and shown by the hands of the session."
+    }
+  ],
+  "files": 41,
+  "bundleHash": "23073707234422061ecee0ce33253dc2b0da185020742abf6cbe39650989f22a"
+}

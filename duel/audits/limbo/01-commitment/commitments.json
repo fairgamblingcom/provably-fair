@@ -1,0 +1,13 @@
+[
+  {
+    "serverSeedHash": "9205595ed7d02cf2295937e32ea3b04986d3584f49b165375324c9a5078e3916",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "hashOf": "the 32 bytes of the server seed",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonces": "0 to 14",
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "93ecd857dfc9f4fc5fbfb1626374775e1d52f6e3a21dfbd0243961909af85ad7",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "serverSeedHash": "52e58938b6ef1a0ca1b1f57146807923574712d8609e09b9197ca91bf31f46d0",
+    "serverSeed": "83ed414f26a76ca2010cb91dfbb0c25661d57dc0f1b30f5e30caa3b80eba27e1",
+    "clientSeed": "fgkeno20261127e19f",
+    "nonces": "0 to 14",
+    "nonceAfterPlay": 15,
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "259e9f188d5c53e5326c3cac8e3bb3bfc2bfa546481bf3efc2001ac493fd2082",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png",
+    "note": "The client seed of this session was set by the rotation at the end of the Coinflip session"
+  }
+]

@@ -1,0 +1,1166 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:02:40.211Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:07:24.689Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:07:28.762Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:12:18.977Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:06:45.401Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: the older bets of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:06:47.107Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the draw: the picked numbers and the 10 drawn numbers on the board",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:03:43.838Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the draw: the picked numbers and the 10 drawn numbers on the board",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:03:50.957Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the draw: the picked numbers and the 10 drawn numbers on the board",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:03:57.687Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the draw: the picked numbers and the 10 drawn numbers on the board",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:04:20.862Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the draw: the picked numbers and the 10 drawn numbers on the board",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:04:30.024Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the draw: the picked numbers and the 10 drawn numbers on the board",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:04:36.908Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the draw: the picked numbers and the 10 drawn numbers on the board",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:04:48.168Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the draw: the picked numbers and the 10 drawn numbers on the board",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:04:58.002Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the draw: the picked numbers and the 10 drawn numbers on the board",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:05:07.844Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the draw: the picked numbers and the 10 drawn numbers on the board",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:05:20.909Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the draw: the picked numbers and the 10 drawn numbers on the board",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:05:32.613Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the draw: the picked numbers and the 10 drawn numbers on the board",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:05:44.262Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the draw: the picked numbers and the 10 drawn numbers on the board",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:05:57.317Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the draw: the picked numbers and the 10 drawn numbers on the board",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:06:08.938Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the draw: the picked numbers and the 10 drawn numbers on the board",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:06:20.557Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:09:18.151Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:09:28.932Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:09:39.699Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:09:50.473Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:10:01.241Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:10:12.062Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:10:22.836Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:10:33.628Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:10:44.421Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:10:55.192Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:11:05.946Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:11:16.700Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:11:27.482Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:11:38.225Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:11:49.005Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 1, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:09:23.250Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 2, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:09:34.032Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 3, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:09:44.770Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 4, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:09:55.578Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 5, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:10:06.368Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 6, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:10:17.125Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 7, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:10:27.951Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 8, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:10:38.734Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 9, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:10:49.523Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 10, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:11:00.274Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 11, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:11:11.010Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 12, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:11:21.827Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 13, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:11:32.554Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 14, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:11:43.330Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 15, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:11:54.080Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:12:38.929Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page with server seed 123, client seed 123 and nonce 1: final result and breakdown",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:12:58.715Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:12:40.624Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:12:48.887Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:12:50.608Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:13:06.784Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:13:46.905Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:02:47.445Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:03:06.462Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:03:13.122Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-01.png",
+      "shows": "Payout table at risk classic with 1 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:31.601Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-02.png",
+      "shows": "Payout table at risk classic with 2 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:33.015Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-03.png",
+      "shows": "Payout table at risk classic with 3 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:34.452Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-04.png",
+      "shows": "Payout table at risk classic with 4 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:35.913Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-05.png",
+      "shows": "Payout table at risk classic with 5 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:37.332Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-06.png",
+      "shows": "Payout table at risk classic with 6 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:38.761Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-07.png",
+      "shows": "Payout table at risk classic with 7 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:40.214Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-08.png",
+      "shows": "Payout table at risk classic with 8 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:41.640Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-09.png",
+      "shows": "Payout table at risk classic with 9 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:43.069Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-classic-10.png",
+      "shows": "Payout table at risk classic with 10 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:44.495Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-01.png",
+      "shows": "Payout table at risk high with 1 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:22.150Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-02.png",
+      "shows": "Payout table at risk high with 2 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:23.620Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-03.png",
+      "shows": "Payout table at risk high with 3 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:25.078Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-04.png",
+      "shows": "Payout table at risk high with 4 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:26.529Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-05.png",
+      "shows": "Payout table at risk high with 5 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:27.981Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-06.png",
+      "shows": "Payout table at risk high with 6 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:29.426Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-07.png",
+      "shows": "Payout table at risk high with 7 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:30.862Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-08.png",
+      "shows": "Payout table at risk high with 8 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:32.317Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-09.png",
+      "shows": "Payout table at risk high with 9 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:33.756Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-high-10.png",
+      "shows": "Payout table at risk high with 10 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:35.176Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-01.png",
+      "shows": "Payout table at risk low with 1 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:48.359Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-02.png",
+      "shows": "Payout table at risk low with 2 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:49.792Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-03.png",
+      "shows": "Payout table at risk low with 3 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:51.195Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-04.png",
+      "shows": "Payout table at risk low with 4 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:52.653Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-05.png",
+      "shows": "Payout table at risk low with 5 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:54.110Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-06.png",
+      "shows": "Payout table at risk low with 6 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:55.533Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-07.png",
+      "shows": "Payout table at risk low with 7 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:56.993Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-08.png",
+      "shows": "Payout table at risk low with 8 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:58.434Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-09.png",
+      "shows": "Payout table at risk low with 9 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:59:59.866Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-low-10.png",
+      "shows": "Payout table at risk low with 10 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:01.295Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-01.png",
+      "shows": "Payout table at risk medium with 1 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:05.170Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-02.png",
+      "shows": "Payout table at risk medium with 2 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:06.676Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-03.png",
+      "shows": "Payout table at risk medium with 3 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:08.149Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-04.png",
+      "shows": "Payout table at risk medium with 4 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:09.590Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-05.png",
+      "shows": "Payout table at risk medium with 5 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:11.030Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-06.png",
+      "shows": "Payout table at risk medium with 6 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:12.498Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-07.png",
+      "shows": "Payout table at risk medium with 7 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:13.956Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-08.png",
+      "shows": "Payout table at risk medium with 8 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:15.392Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-09.png",
+      "shows": "Payout table at risk medium with 9 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:16.810Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-10.png",
+      "shows": "Payout table at risk medium with 10 numbers picked",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:00:18.255Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "file": "03-game-logic/04d-stated-rtp.png",
+      "shows": "The Description tab under the game: Stake states an RTP of 99.00 %",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-28T00:11:56.819Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:06:50.836Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:06:56.526Z",
+      "pageTitle": "Keno - Play Keno Game Online - Stake Original Casino Game"
+    }
+  ]
+}

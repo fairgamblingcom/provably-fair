@@ -1,0 +1,14 @@
+[
+  {
+    "serverSeedHash": "10e3a810bd4177cad6c73d2123c42fb9387d5ebb1c624e8a0d50b06a0638aff5",
+    "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+    "clientSeed": "fgblackjack20261127meve",
+    "nonces": "0 to 14",
+    "nonceAfterPlay": 15,
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "289eb7433a8429c91b822dbd443869a700faf418140dbed99b3acc191605a489",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png",
+    "note": "The client seed of this session was set by the rotation at the end of the War session"
+  }
+]

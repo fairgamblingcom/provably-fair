@@ -1,0 +1,13 @@
+[
+  {
+    "serverSeedHash": "095dae3feb69b93843ed9a35d343c7a7a8032d16cd2a3b9d3921581e8dbbfb01",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "hashOf": "the 32 bytes of the server seed",
+    "clientSeed": "fgbeef202611256yef",
+    "nonces": "0 to 14, one per bet",
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "1e0d65d5c3791d6e9a206b4e2910cc1f1af98af7c609ff8dc519acd573126a06",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png"
+  }
+]

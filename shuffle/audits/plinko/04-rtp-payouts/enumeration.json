@@ -1,0 +1,2364 @@
+{
+  "settings": 27,
+  "minRtp": 0.9890625,
+  "maxRtp": 0.9916015625,
+  "lowest": [
+    "medium 8",
+    "medium 10"
+  ],
+  "highest": [
+    "high 11"
+  ],
+  "meanRtp": 0.9901584201388892,
+  "buckets": [
+    {
+      "risk": "low",
+      "rows": 8,
+      "paths": 256,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 5.6,
+          "paths": 1,
+          "chance": 0.00390625
+        },
+        {
+          "bucket": 1,
+          "multiplier": 2.1,
+          "paths": 8,
+          "chance": 0.03125
+        },
+        {
+          "bucket": 2,
+          "multiplier": 1.1,
+          "paths": 28,
+          "chance": 0.109375
+        },
+        {
+          "bucket": 3,
+          "multiplier": 1,
+          "paths": 56,
+          "chance": 0.21875
+        },
+        {
+          "bucket": 4,
+          "multiplier": 0.5,
+          "paths": 70,
+          "chance": 0.2734375
+        },
+        {
+          "bucket": 5,
+          "multiplier": 1,
+          "paths": 56,
+          "chance": 0.21875
+        },
+        {
+          "bucket": 6,
+          "multiplier": 1.1,
+          "paths": 28,
+          "chance": 0.109375
+        },
+        {
+          "bucket": 7,
+          "multiplier": 2.1,
+          "paths": 8,
+          "chance": 0.03125
+        },
+        {
+          "bucket": 8,
+          "multiplier": 5.6,
+          "paths": 1,
+          "chance": 0.00390625
+        }
+      ],
+      "maxMultiplier": 5.6,
+      "rtp": 0.98984375
+    },
+    {
+      "risk": "low",
+      "rows": 9,
+      "paths": 512,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 5.6,
+          "paths": 1,
+          "chance": 0.001953125
+        },
+        {
+          "bucket": 1,
+          "multiplier": 2,
+          "paths": 9,
+          "chance": 0.017578125
+        },
+        {
+          "bucket": 2,
+          "multiplier": 1.6,
+          "paths": 36,
+          "chance": 0.0703125
+        },
+        {
+          "bucket": 3,
+          "multiplier": 1,
+          "paths": 84,
+          "chance": 0.1640625
+        },
+        {
+          "bucket": 4,
+          "multiplier": 0.7,
+          "paths": 126,
+          "chance": 0.24609375
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.7,
+          "paths": 126,
+          "chance": 0.24609375
+        },
+        {
+          "bucket": 6,
+          "multiplier": 1,
+          "paths": 84,
+          "chance": 0.1640625
+        },
+        {
+          "bucket": 7,
+          "multiplier": 1.6,
+          "paths": 36,
+          "chance": 0.0703125
+        },
+        {
+          "bucket": 8,
+          "multiplier": 2,
+          "paths": 9,
+          "chance": 0.017578125
+        },
+        {
+          "bucket": 9,
+          "multiplier": 5.6,
+          "paths": 1,
+          "chance": 0.001953125
+        }
+      ],
+      "maxMultiplier": 5.6,
+      "rtp": 0.98984375
+    },
+    {
+      "risk": "low",
+      "rows": 10,
+      "paths": 1024,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 8.9,
+          "paths": 1,
+          "chance": 0.0009765625
+        },
+        {
+          "bucket": 1,
+          "multiplier": 3,
+          "paths": 10,
+          "chance": 0.009765625
+        },
+        {
+          "bucket": 2,
+          "multiplier": 1.4,
+          "paths": 45,
+          "chance": 0.0439453125
+        },
+        {
+          "bucket": 3,
+          "multiplier": 1.1,
+          "paths": 120,
+          "chance": 0.1171875
+        },
+        {
+          "bucket": 4,
+          "multiplier": 1,
+          "paths": 210,
+          "chance": 0.205078125
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.5,
+          "paths": 252,
+          "chance": 0.24609375
+        },
+        {
+          "bucket": 6,
+          "multiplier": 1,
+          "paths": 210,
+          "chance": 0.205078125
+        },
+        {
+          "bucket": 7,
+          "multiplier": 1.1,
+          "paths": 120,
+          "chance": 0.1171875
+        },
+        {
+          "bucket": 8,
+          "multiplier": 1.4,
+          "paths": 45,
+          "chance": 0.0439453125
+        },
+        {
+          "bucket": 9,
+          "multiplier": 3,
+          "paths": 10,
+          "chance": 0.009765625
+        },
+        {
+          "bucket": 10,
+          "multiplier": 8.9,
+          "paths": 1,
+          "chance": 0.0009765625
+        }
+      ],
+      "maxMultiplier": 8.9,
+      "rtp": 0.9900390625
+    },
+    {
+      "risk": "low",
+      "rows": 11,
+      "paths": 2048,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 8.4,
+          "paths": 1,
+          "chance": 0.00048828125
+        },
+        {
+          "bucket": 1,
+          "multiplier": 3,
+          "paths": 11,
+          "chance": 0.00537109375
+        },
+        {
+          "bucket": 2,
+          "multiplier": 1.9,
+          "paths": 55,
+          "chance": 0.02685546875
+        },
+        {
+          "bucket": 3,
+          "multiplier": 1.3,
+          "paths": 165,
+          "chance": 0.08056640625
+        },
+        {
+          "bucket": 4,
+          "multiplier": 1,
+          "paths": 330,
+          "chance": 0.1611328125
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.7,
+          "paths": 462,
+          "chance": 0.2255859375
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.7,
+          "paths": 462,
+          "chance": 0.2255859375
+        },
+        {
+          "bucket": 7,
+          "multiplier": 1,
+          "paths": 330,
+          "chance": 0.1611328125
+        },
+        {
+          "bucket": 8,
+          "multiplier": 1.3,
+          "paths": 165,
+          "chance": 0.08056640625
+        },
+        {
+          "bucket": 9,
+          "multiplier": 1.9,
+          "paths": 55,
+          "chance": 0.02685546875
+        },
+        {
+          "bucket": 10,
+          "multiplier": 3,
+          "paths": 11,
+          "chance": 0.00537109375
+        },
+        {
+          "bucket": 11,
+          "multiplier": 8.4,
+          "paths": 1,
+          "chance": 0.00048828125
+        }
+      ],
+      "maxMultiplier": 8.4,
+      "rtp": 0.9900390625
+    },
+    {
+      "risk": "low",
+      "rows": 12,
+      "paths": 4096,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 10,
+          "paths": 1,
+          "chance": 0.000244140625
+        },
+        {
+          "bucket": 1,
+          "multiplier": 3,
+          "paths": 12,
+          "chance": 0.0029296875
+        },
+        {
+          "bucket": 2,
+          "multiplier": 1.6,
+          "paths": 66,
+          "chance": 0.01611328125
+        },
+        {
+          "bucket": 3,
+          "multiplier": 1.4,
+          "paths": 220,
+          "chance": 0.0537109375
+        },
+        {
+          "bucket": 4,
+          "multiplier": 1.1,
+          "paths": 495,
+          "chance": 0.120849609375
+        },
+        {
+          "bucket": 5,
+          "multiplier": 1,
+          "paths": 792,
+          "chance": 0.193359375
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.5,
+          "paths": 924,
+          "chance": 0.2255859375
+        },
+        {
+          "bucket": 7,
+          "multiplier": 1,
+          "paths": 792,
+          "chance": 0.193359375
+        },
+        {
+          "bucket": 8,
+          "multiplier": 1.1,
+          "paths": 495,
+          "chance": 0.120849609375
+        },
+        {
+          "bucket": 9,
+          "multiplier": 1.4,
+          "paths": 220,
+          "chance": 0.0537109375
+        },
+        {
+          "bucket": 10,
+          "multiplier": 1.6,
+          "paths": 66,
+          "chance": 0.01611328125
+        },
+        {
+          "bucket": 11,
+          "multiplier": 3,
+          "paths": 12,
+          "chance": 0.0029296875
+        },
+        {
+          "bucket": 12,
+          "multiplier": 10,
+          "paths": 1,
+          "chance": 0.000244140625
+        }
+      ],
+      "maxMultiplier": 10,
+      "rtp": 0.989794921875
+    },
+    {
+      "risk": "low",
+      "rows": 13,
+      "paths": 8192,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 8.1,
+          "paths": 1,
+          "chance": 0.0001220703125
+        },
+        {
+          "bucket": 1,
+          "multiplier": 4,
+          "paths": 13,
+          "chance": 0.0015869140625
+        },
+        {
+          "bucket": 2,
+          "multiplier": 3,
+          "paths": 78,
+          "chance": 0.009521484375
+        },
+        {
+          "bucket": 3,
+          "multiplier": 1.9,
+          "paths": 286,
+          "chance": 0.034912109375
+        },
+        {
+          "bucket": 4,
+          "multiplier": 1.2,
+          "paths": 715,
+          "chance": 0.0872802734375
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.9,
+          "paths": 1287,
+          "chance": 0.1571044921875
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.7,
+          "paths": 1716,
+          "chance": 0.20947265625
+        },
+        {
+          "bucket": 7,
+          "multiplier": 0.7,
+          "paths": 1716,
+          "chance": 0.20947265625
+        },
+        {
+          "bucket": 8,
+          "multiplier": 0.9,
+          "paths": 1287,
+          "chance": 0.1571044921875
+        },
+        {
+          "bucket": 9,
+          "multiplier": 1.2,
+          "paths": 715,
+          "chance": 0.0872802734375
+        },
+        {
+          "bucket": 10,
+          "multiplier": 1.9,
+          "paths": 286,
+          "chance": 0.034912109375
+        },
+        {
+          "bucket": 11,
+          "multiplier": 3,
+          "paths": 78,
+          "chance": 0.009521484375
+        },
+        {
+          "bucket": 12,
+          "multiplier": 4,
+          "paths": 13,
+          "chance": 0.0015869140625
+        },
+        {
+          "bucket": 13,
+          "multiplier": 8.1,
+          "paths": 1,
+          "chance": 0.0001220703125
+        }
+      ],
+      "maxMultiplier": 8.1,
+      "rtp": 0.989990234375
+    },
+    {
+      "risk": "low",
+      "rows": 14,
+      "paths": 16384,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 7.1,
+          "paths": 1,
+          "chance": 0.00006103515625
+        },
+        {
+          "bucket": 1,
+          "multiplier": 4,
+          "paths": 14,
+          "chance": 0.0008544921875
+        },
+        {
+          "bucket": 2,
+          "multiplier": 1.9,
+          "paths": 91,
+          "chance": 0.00555419921875
+        },
+        {
+          "bucket": 3,
+          "multiplier": 1.4,
+          "paths": 364,
+          "chance": 0.022216796875
+        },
+        {
+          "bucket": 4,
+          "multiplier": 1.3,
+          "paths": 1001,
+          "chance": 0.06109619140625
+        },
+        {
+          "bucket": 5,
+          "multiplier": 1.1,
+          "paths": 2002,
+          "chance": 0.1221923828125
+        },
+        {
+          "bucket": 6,
+          "multiplier": 1,
+          "paths": 3003,
+          "chance": 0.18328857421875
+        },
+        {
+          "bucket": 7,
+          "multiplier": 0.5,
+          "paths": 3432,
+          "chance": 0.20947265625
+        },
+        {
+          "bucket": 8,
+          "multiplier": 1,
+          "paths": 3003,
+          "chance": 0.18328857421875
+        },
+        {
+          "bucket": 9,
+          "multiplier": 1.1,
+          "paths": 2002,
+          "chance": 0.1221923828125
+        },
+        {
+          "bucket": 10,
+          "multiplier": 1.3,
+          "paths": 1001,
+          "chance": 0.06109619140625
+        },
+        {
+          "bucket": 11,
+          "multiplier": 1.4,
+          "paths": 364,
+          "chance": 0.022216796875
+        },
+        {
+          "bucket": 12,
+          "multiplier": 1.9,
+          "paths": 91,
+          "chance": 0.00555419921875
+        },
+        {
+          "bucket": 13,
+          "multiplier": 4,
+          "paths": 14,
+          "chance": 0.0008544921875
+        },
+        {
+          "bucket": 14,
+          "multiplier": 7.1,
+          "paths": 1,
+          "chance": 0.00006103515625
+        }
+      ],
+      "maxMultiplier": 7.1,
+      "rtp": 0.99000244140625
+    },
+    {
+      "risk": "low",
+      "rows": 15,
+      "paths": 32768,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 15,
+          "paths": 1,
+          "chance": 0.000030517578125
+        },
+        {
+          "bucket": 1,
+          "multiplier": 8,
+          "paths": 15,
+          "chance": 0.000457763671875
+        },
+        {
+          "bucket": 2,
+          "multiplier": 3,
+          "paths": 105,
+          "chance": 0.003204345703125
+        },
+        {
+          "bucket": 3,
+          "multiplier": 2,
+          "paths": 455,
+          "chance": 0.013885498046875
+        },
+        {
+          "bucket": 4,
+          "multiplier": 1.5,
+          "paths": 1365,
+          "chance": 0.041656494140625
+        },
+        {
+          "bucket": 5,
+          "multiplier": 1.1,
+          "paths": 3003,
+          "chance": 0.091644287109375
+        },
+        {
+          "bucket": 6,
+          "multiplier": 1,
+          "paths": 5005,
+          "chance": 0.152740478515625
+        },
+        {
+          "bucket": 7,
+          "multiplier": 0.7,
+          "paths": 6435,
+          "chance": 0.196380615234375
+        },
+        {
+          "bucket": 8,
+          "multiplier": 0.7,
+          "paths": 6435,
+          "chance": 0.196380615234375
+        },
+        {
+          "bucket": 9,
+          "multiplier": 1,
+          "paths": 5005,
+          "chance": 0.152740478515625
+        },
+        {
+          "bucket": 10,
+          "multiplier": 1.1,
+          "paths": 3003,
+          "chance": 0.091644287109375
+        },
+        {
+          "bucket": 11,
+          "multiplier": 1.5,
+          "paths": 1365,
+          "chance": 0.041656494140625
+        },
+        {
+          "bucket": 12,
+          "multiplier": 2,
+          "paths": 455,
+          "chance": 0.013885498046875
+        },
+        {
+          "bucket": 13,
+          "multiplier": 3,
+          "paths": 105,
+          "chance": 0.003204345703125
+        },
+        {
+          "bucket": 14,
+          "multiplier": 8,
+          "paths": 15,
+          "chance": 0.000457763671875
+        },
+        {
+          "bucket": 15,
+          "multiplier": 15,
+          "paths": 1,
+          "chance": 0.000030517578125
+        }
+      ],
+      "maxMultiplier": 15,
+      "rtp": 0.990008544921875
+    },
+    {
+      "risk": "low",
+      "rows": 16,
+      "paths": 65536,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 16,
+          "paths": 1,
+          "chance": 0.0000152587890625
+        },
+        {
+          "bucket": 1,
+          "multiplier": 9,
+          "paths": 16,
+          "chance": 0.000244140625
+        },
+        {
+          "bucket": 2,
+          "multiplier": 2,
+          "paths": 120,
+          "chance": 0.0018310546875
+        },
+        {
+          "bucket": 3,
+          "multiplier": 1.4,
+          "paths": 560,
+          "chance": 0.008544921875
+        },
+        {
+          "bucket": 4,
+          "multiplier": 1.4,
+          "paths": 1820,
+          "chance": 0.02777099609375
+        },
+        {
+          "bucket": 5,
+          "multiplier": 1.2,
+          "paths": 4368,
+          "chance": 0.066650390625
+        },
+        {
+          "bucket": 6,
+          "multiplier": 1.1,
+          "paths": 8008,
+          "chance": 0.1221923828125
+        },
+        {
+          "bucket": 7,
+          "multiplier": 1,
+          "paths": 11440,
+          "chance": 0.174560546875
+        },
+        {
+          "bucket": 8,
+          "multiplier": 0.5,
+          "paths": 12870,
+          "chance": 0.196380615234375
+        },
+        {
+          "bucket": 9,
+          "multiplier": 1,
+          "paths": 11440,
+          "chance": 0.174560546875
+        },
+        {
+          "bucket": 10,
+          "multiplier": 1.1,
+          "paths": 8008,
+          "chance": 0.1221923828125
+        },
+        {
+          "bucket": 11,
+          "multiplier": 1.2,
+          "paths": 4368,
+          "chance": 0.066650390625
+        },
+        {
+          "bucket": 12,
+          "multiplier": 1.4,
+          "paths": 1820,
+          "chance": 0.02777099609375
+        },
+        {
+          "bucket": 13,
+          "multiplier": 1.4,
+          "paths": 560,
+          "chance": 0.008544921875
+        },
+        {
+          "bucket": 14,
+          "multiplier": 2,
+          "paths": 120,
+          "chance": 0.0018310546875
+        },
+        {
+          "bucket": 15,
+          "multiplier": 9,
+          "paths": 16,
+          "chance": 0.000244140625
+        },
+        {
+          "bucket": 16,
+          "multiplier": 16,
+          "paths": 1,
+          "chance": 0.0000152587890625
+        }
+      ],
+      "maxMultiplier": 16,
+      "rtp": 0.9899871826171875
+    },
+    {
+      "risk": "medium",
+      "rows": 8,
+      "paths": 256,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 13,
+          "paths": 1,
+          "chance": 0.00390625
+        },
+        {
+          "bucket": 1,
+          "multiplier": 3,
+          "paths": 8,
+          "chance": 0.03125
+        },
+        {
+          "bucket": 2,
+          "multiplier": 1.3,
+          "paths": 28,
+          "chance": 0.109375
+        },
+        {
+          "bucket": 3,
+          "multiplier": 0.7,
+          "paths": 56,
+          "chance": 0.21875
+        },
+        {
+          "bucket": 4,
+          "multiplier": 0.4,
+          "paths": 70,
+          "chance": 0.2734375
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.7,
+          "paths": 56,
+          "chance": 0.21875
+        },
+        {
+          "bucket": 6,
+          "multiplier": 1.3,
+          "paths": 28,
+          "chance": 0.109375
+        },
+        {
+          "bucket": 7,
+          "multiplier": 3,
+          "paths": 8,
+          "chance": 0.03125
+        },
+        {
+          "bucket": 8,
+          "multiplier": 13,
+          "paths": 1,
+          "chance": 0.00390625
+        }
+      ],
+      "maxMultiplier": 13,
+      "rtp": 0.9890625
+    },
+    {
+      "risk": "medium",
+      "rows": 9,
+      "paths": 512,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 18,
+          "paths": 1,
+          "chance": 0.001953125
+        },
+        {
+          "bucket": 1,
+          "multiplier": 4,
+          "paths": 9,
+          "chance": 0.017578125
+        },
+        {
+          "bucket": 2,
+          "multiplier": 1.7,
+          "paths": 36,
+          "chance": 0.0703125
+        },
+        {
+          "bucket": 3,
+          "multiplier": 0.9,
+          "paths": 84,
+          "chance": 0.1640625
+        },
+        {
+          "bucket": 4,
+          "multiplier": 0.5,
+          "paths": 126,
+          "chance": 0.24609375
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.5,
+          "paths": 126,
+          "chance": 0.24609375
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.9,
+          "paths": 84,
+          "chance": 0.1640625
+        },
+        {
+          "bucket": 7,
+          "multiplier": 1.7,
+          "paths": 36,
+          "chance": 0.0703125
+        },
+        {
+          "bucket": 8,
+          "multiplier": 4,
+          "paths": 9,
+          "chance": 0.017578125
+        },
+        {
+          "bucket": 9,
+          "multiplier": 18,
+          "paths": 1,
+          "chance": 0.001953125
+        }
+      ],
+      "maxMultiplier": 18,
+      "rtp": 0.99140625
+    },
+    {
+      "risk": "medium",
+      "rows": 10,
+      "paths": 1024,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 22,
+          "paths": 1,
+          "chance": 0.0009765625
+        },
+        {
+          "bucket": 1,
+          "multiplier": 5,
+          "paths": 10,
+          "chance": 0.009765625
+        },
+        {
+          "bucket": 2,
+          "multiplier": 2,
+          "paths": 45,
+          "chance": 0.0439453125
+        },
+        {
+          "bucket": 3,
+          "multiplier": 1.4,
+          "paths": 120,
+          "chance": 0.1171875
+        },
+        {
+          "bucket": 4,
+          "multiplier": 0.6,
+          "paths": 210,
+          "chance": 0.205078125
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.4,
+          "paths": 252,
+          "chance": 0.24609375
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.6,
+          "paths": 210,
+          "chance": 0.205078125
+        },
+        {
+          "bucket": 7,
+          "multiplier": 1.4,
+          "paths": 120,
+          "chance": 0.1171875
+        },
+        {
+          "bucket": 8,
+          "multiplier": 2,
+          "paths": 45,
+          "chance": 0.0439453125
+        },
+        {
+          "bucket": 9,
+          "multiplier": 5,
+          "paths": 10,
+          "chance": 0.009765625
+        },
+        {
+          "bucket": 10,
+          "multiplier": 22,
+          "paths": 1,
+          "chance": 0.0009765625
+        }
+      ],
+      "maxMultiplier": 22,
+      "rtp": 0.9890625
+    },
+    {
+      "risk": "medium",
+      "rows": 11,
+      "paths": 2048,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 24,
+          "paths": 1,
+          "chance": 0.00048828125
+        },
+        {
+          "bucket": 1,
+          "multiplier": 6,
+          "paths": 11,
+          "chance": 0.00537109375
+        },
+        {
+          "bucket": 2,
+          "multiplier": 3,
+          "paths": 55,
+          "chance": 0.02685546875
+        },
+        {
+          "bucket": 3,
+          "multiplier": 1.8,
+          "paths": 165,
+          "chance": 0.08056640625
+        },
+        {
+          "bucket": 4,
+          "multiplier": 0.7,
+          "paths": 330,
+          "chance": 0.1611328125
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.5,
+          "paths": 462,
+          "chance": 0.2255859375
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.5,
+          "paths": 462,
+          "chance": 0.2255859375
+        },
+        {
+          "bucket": 7,
+          "multiplier": 0.7,
+          "paths": 330,
+          "chance": 0.1611328125
+        },
+        {
+          "bucket": 8,
+          "multiplier": 1.8,
+          "paths": 165,
+          "chance": 0.08056640625
+        },
+        {
+          "bucket": 9,
+          "multiplier": 3,
+          "paths": 55,
+          "chance": 0.02685546875
+        },
+        {
+          "bucket": 10,
+          "multiplier": 6,
+          "paths": 11,
+          "chance": 0.00537109375
+        },
+        {
+          "bucket": 11,
+          "multiplier": 24,
+          "paths": 1,
+          "chance": 0.00048828125
+        }
+      ],
+      "maxMultiplier": 24,
+      "rtp": 0.990234375
+    },
+    {
+      "risk": "medium",
+      "rows": 12,
+      "paths": 4096,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 33,
+          "paths": 1,
+          "chance": 0.000244140625
+        },
+        {
+          "bucket": 1,
+          "multiplier": 11,
+          "paths": 12,
+          "chance": 0.0029296875
+        },
+        {
+          "bucket": 2,
+          "multiplier": 4,
+          "paths": 66,
+          "chance": 0.01611328125
+        },
+        {
+          "bucket": 3,
+          "multiplier": 2,
+          "paths": 220,
+          "chance": 0.0537109375
+        },
+        {
+          "bucket": 4,
+          "multiplier": 1.1,
+          "paths": 495,
+          "chance": 0.120849609375
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.6,
+          "paths": 792,
+          "chance": 0.193359375
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.3,
+          "paths": 924,
+          "chance": 0.2255859375
+        },
+        {
+          "bucket": 7,
+          "multiplier": 0.6,
+          "paths": 792,
+          "chance": 0.193359375
+        },
+        {
+          "bucket": 8,
+          "multiplier": 1.1,
+          "paths": 495,
+          "chance": 0.120849609375
+        },
+        {
+          "bucket": 9,
+          "multiplier": 2,
+          "paths": 220,
+          "chance": 0.0537109375
+        },
+        {
+          "bucket": 10,
+          "multiplier": 4,
+          "paths": 66,
+          "chance": 0.01611328125
+        },
+        {
+          "bucket": 11,
+          "multiplier": 11,
+          "paths": 12,
+          "chance": 0.0029296875
+        },
+        {
+          "bucket": 12,
+          "multiplier": 33,
+          "paths": 1,
+          "chance": 0.000244140625
+        }
+      ],
+      "maxMultiplier": 33,
+      "rtp": 0.989892578125
+    },
+    {
+      "risk": "medium",
+      "rows": 13,
+      "paths": 8192,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 43,
+          "paths": 1,
+          "chance": 0.0001220703125
+        },
+        {
+          "bucket": 1,
+          "multiplier": 13,
+          "paths": 13,
+          "chance": 0.0015869140625
+        },
+        {
+          "bucket": 2,
+          "multiplier": 6,
+          "paths": 78,
+          "chance": 0.009521484375
+        },
+        {
+          "bucket": 3,
+          "multiplier": 3,
+          "paths": 286,
+          "chance": 0.034912109375
+        },
+        {
+          "bucket": 4,
+          "multiplier": 1.3,
+          "paths": 715,
+          "chance": 0.0872802734375
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.7,
+          "paths": 1287,
+          "chance": 0.1571044921875
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.4,
+          "paths": 1716,
+          "chance": 0.20947265625
+        },
+        {
+          "bucket": 7,
+          "multiplier": 0.4,
+          "paths": 1716,
+          "chance": 0.20947265625
+        },
+        {
+          "bucket": 8,
+          "multiplier": 0.7,
+          "paths": 1287,
+          "chance": 0.1571044921875
+        },
+        {
+          "bucket": 9,
+          "multiplier": 1.3,
+          "paths": 715,
+          "chance": 0.0872802734375
+        },
+        {
+          "bucket": 10,
+          "multiplier": 3,
+          "paths": 286,
+          "chance": 0.034912109375
+        },
+        {
+          "bucket": 11,
+          "multiplier": 6,
+          "paths": 78,
+          "chance": 0.009521484375
+        },
+        {
+          "bucket": 12,
+          "multiplier": 13,
+          "paths": 13,
+          "chance": 0.0015869140625
+        },
+        {
+          "bucket": 13,
+          "multiplier": 43,
+          "paths": 1,
+          "chance": 0.0001220703125
+        }
+      ],
+      "maxMultiplier": 43,
+      "rtp": 0.98994140625
+    },
+    {
+      "risk": "medium",
+      "rows": 14,
+      "paths": 16384,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 58,
+          "paths": 1,
+          "chance": 0.00006103515625
+        },
+        {
+          "bucket": 1,
+          "multiplier": 15,
+          "paths": 14,
+          "chance": 0.0008544921875
+        },
+        {
+          "bucket": 2,
+          "multiplier": 7,
+          "paths": 91,
+          "chance": 0.00555419921875
+        },
+        {
+          "bucket": 3,
+          "multiplier": 4,
+          "paths": 364,
+          "chance": 0.022216796875
+        },
+        {
+          "bucket": 4,
+          "multiplier": 1.9,
+          "paths": 1001,
+          "chance": 0.06109619140625
+        },
+        {
+          "bucket": 5,
+          "multiplier": 1,
+          "paths": 2002,
+          "chance": 0.1221923828125
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.5,
+          "paths": 3003,
+          "chance": 0.18328857421875
+        },
+        {
+          "bucket": 7,
+          "multiplier": 0.2,
+          "paths": 3432,
+          "chance": 0.20947265625
+        },
+        {
+          "bucket": 8,
+          "multiplier": 0.5,
+          "paths": 3003,
+          "chance": 0.18328857421875
+        },
+        {
+          "bucket": 9,
+          "multiplier": 1,
+          "paths": 2002,
+          "chance": 0.1221923828125
+        },
+        {
+          "bucket": 10,
+          "multiplier": 1.9,
+          "paths": 1001,
+          "chance": 0.06109619140625
+        },
+        {
+          "bucket": 11,
+          "multiplier": 4,
+          "paths": 364,
+          "chance": 0.022216796875
+        },
+        {
+          "bucket": 12,
+          "multiplier": 7,
+          "paths": 91,
+          "chance": 0.00555419921875
+        },
+        {
+          "bucket": 13,
+          "multiplier": 15,
+          "paths": 14,
+          "chance": 0.0008544921875
+        },
+        {
+          "bucket": 14,
+          "multiplier": 58,
+          "paths": 1,
+          "chance": 0.00006103515625
+        }
+      ],
+      "maxMultiplier": 58,
+      "rtp": 0.98994140625
+    },
+    {
+      "risk": "medium",
+      "rows": 15,
+      "paths": 32768,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 88,
+          "paths": 1,
+          "chance": 0.000030517578125
+        },
+        {
+          "bucket": 1,
+          "multiplier": 18,
+          "paths": 15,
+          "chance": 0.000457763671875
+        },
+        {
+          "bucket": 2,
+          "multiplier": 11,
+          "paths": 105,
+          "chance": 0.003204345703125
+        },
+        {
+          "bucket": 3,
+          "multiplier": 5,
+          "paths": 455,
+          "chance": 0.013885498046875
+        },
+        {
+          "bucket": 4,
+          "multiplier": 3,
+          "paths": 1365,
+          "chance": 0.041656494140625
+        },
+        {
+          "bucket": 5,
+          "multiplier": 1.3,
+          "paths": 3003,
+          "chance": 0.091644287109375
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.5,
+          "paths": 5005,
+          "chance": 0.152740478515625
+        },
+        {
+          "bucket": 7,
+          "multiplier": 0.3,
+          "paths": 6435,
+          "chance": 0.196380615234375
+        },
+        {
+          "bucket": 8,
+          "multiplier": 0.3,
+          "paths": 6435,
+          "chance": 0.196380615234375
+        },
+        {
+          "bucket": 9,
+          "multiplier": 0.5,
+          "paths": 5005,
+          "chance": 0.152740478515625
+        },
+        {
+          "bucket": 10,
+          "multiplier": 1.3,
+          "paths": 3003,
+          "chance": 0.091644287109375
+        },
+        {
+          "bucket": 11,
+          "multiplier": 3,
+          "paths": 1365,
+          "chance": 0.041656494140625
+        },
+        {
+          "bucket": 12,
+          "multiplier": 5,
+          "paths": 455,
+          "chance": 0.013885498046875
+        },
+        {
+          "bucket": 13,
+          "multiplier": 11,
+          "paths": 105,
+          "chance": 0.003204345703125
+        },
+        {
+          "bucket": 14,
+          "multiplier": 18,
+          "paths": 15,
+          "chance": 0.000457763671875
+        },
+        {
+          "bucket": 15,
+          "multiplier": 88,
+          "paths": 1,
+          "chance": 0.000030517578125
+        }
+      ],
+      "maxMultiplier": 88,
+      "rtp": 0.989984130859375
+    },
+    {
+      "risk": "medium",
+      "rows": 16,
+      "paths": 65536,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 110,
+          "paths": 1,
+          "chance": 0.0000152587890625
+        },
+        {
+          "bucket": 1,
+          "multiplier": 41,
+          "paths": 16,
+          "chance": 0.000244140625
+        },
+        {
+          "bucket": 2,
+          "multiplier": 10,
+          "paths": 120,
+          "chance": 0.0018310546875
+        },
+        {
+          "bucket": 3,
+          "multiplier": 5,
+          "paths": 560,
+          "chance": 0.008544921875
+        },
+        {
+          "bucket": 4,
+          "multiplier": 3,
+          "paths": 1820,
+          "chance": 0.02777099609375
+        },
+        {
+          "bucket": 5,
+          "multiplier": 1.5,
+          "paths": 4368,
+          "chance": 0.066650390625
+        },
+        {
+          "bucket": 6,
+          "multiplier": 1,
+          "paths": 8008,
+          "chance": 0.1221923828125
+        },
+        {
+          "bucket": 7,
+          "multiplier": 0.5,
+          "paths": 11440,
+          "chance": 0.174560546875
+        },
+        {
+          "bucket": 8,
+          "multiplier": 0.3,
+          "paths": 12870,
+          "chance": 0.196380615234375
+        },
+        {
+          "bucket": 9,
+          "multiplier": 0.5,
+          "paths": 11440,
+          "chance": 0.174560546875
+        },
+        {
+          "bucket": 10,
+          "multiplier": 1,
+          "paths": 8008,
+          "chance": 0.1221923828125
+        },
+        {
+          "bucket": 11,
+          "multiplier": 1.5,
+          "paths": 4368,
+          "chance": 0.066650390625
+        },
+        {
+          "bucket": 12,
+          "multiplier": 3,
+          "paths": 1820,
+          "chance": 0.02777099609375
+        },
+        {
+          "bucket": 13,
+          "multiplier": 5,
+          "paths": 560,
+          "chance": 0.008544921875
+        },
+        {
+          "bucket": 14,
+          "multiplier": 10,
+          "paths": 120,
+          "chance": 0.0018310546875
+        },
+        {
+          "bucket": 15,
+          "multiplier": 41,
+          "paths": 16,
+          "chance": 0.000244140625
+        },
+        {
+          "bucket": 16,
+          "multiplier": 110,
+          "paths": 1,
+          "chance": 0.0000152587890625
+        }
+      ],
+      "maxMultiplier": 110,
+      "rtp": 0.9898834228515625
+    },
+    {
+      "risk": "high",
+      "rows": 8,
+      "paths": 256,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 29,
+          "paths": 1,
+          "chance": 0.00390625
+        },
+        {
+          "bucket": 1,
+          "multiplier": 4,
+          "paths": 8,
+          "chance": 0.03125
+        },
+        {
+          "bucket": 2,
+          "multiplier": 1.5,
+          "paths": 28,
+          "chance": 0.109375
+        },
+        {
+          "bucket": 3,
+          "multiplier": 0.3,
+          "paths": 56,
+          "chance": 0.21875
+        },
+        {
+          "bucket": 4,
+          "multiplier": 0.2,
+          "paths": 70,
+          "chance": 0.2734375
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.3,
+          "paths": 56,
+          "chance": 0.21875
+        },
+        {
+          "bucket": 6,
+          "multiplier": 1.5,
+          "paths": 28,
+          "chance": 0.109375
+        },
+        {
+          "bucket": 7,
+          "multiplier": 4,
+          "paths": 8,
+          "chance": 0.03125
+        },
+        {
+          "bucket": 8,
+          "multiplier": 29,
+          "paths": 1,
+          "chance": 0.00390625
+        }
+      ],
+      "maxMultiplier": 29,
+      "rtp": 0.990625
+    },
+    {
+      "risk": "high",
+      "rows": 9,
+      "paths": 512,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 43,
+          "paths": 1,
+          "chance": 0.001953125
+        },
+        {
+          "bucket": 1,
+          "multiplier": 7,
+          "paths": 9,
+          "chance": 0.017578125
+        },
+        {
+          "bucket": 2,
+          "multiplier": 2,
+          "paths": 36,
+          "chance": 0.0703125
+        },
+        {
+          "bucket": 3,
+          "multiplier": 0.6,
+          "paths": 84,
+          "chance": 0.1640625
+        },
+        {
+          "bucket": 4,
+          "multiplier": 0.2,
+          "paths": 126,
+          "chance": 0.24609375
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.2,
+          "paths": 126,
+          "chance": 0.24609375
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.6,
+          "paths": 84,
+          "chance": 0.1640625
+        },
+        {
+          "bucket": 7,
+          "multiplier": 2,
+          "paths": 36,
+          "chance": 0.0703125
+        },
+        {
+          "bucket": 8,
+          "multiplier": 7,
+          "paths": 9,
+          "chance": 0.017578125
+        },
+        {
+          "bucket": 9,
+          "multiplier": 43,
+          "paths": 1,
+          "chance": 0.001953125
+        }
+      ],
+      "maxMultiplier": 43,
+      "rtp": 0.990625
+    },
+    {
+      "risk": "high",
+      "rows": 10,
+      "paths": 1024,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 76,
+          "paths": 1,
+          "chance": 0.0009765625
+        },
+        {
+          "bucket": 1,
+          "multiplier": 10,
+          "paths": 10,
+          "chance": 0.009765625
+        },
+        {
+          "bucket": 2,
+          "multiplier": 3,
+          "paths": 45,
+          "chance": 0.0439453125
+        },
+        {
+          "bucket": 3,
+          "multiplier": 0.9,
+          "paths": 120,
+          "chance": 0.1171875
+        },
+        {
+          "bucket": 4,
+          "multiplier": 0.3,
+          "paths": 210,
+          "chance": 0.205078125
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.2,
+          "paths": 252,
+          "chance": 0.24609375
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.3,
+          "paths": 210,
+          "chance": 0.205078125
+        },
+        {
+          "bucket": 7,
+          "multiplier": 0.9,
+          "paths": 120,
+          "chance": 0.1171875
+        },
+        {
+          "bucket": 8,
+          "multiplier": 3,
+          "paths": 45,
+          "chance": 0.0439453125
+        },
+        {
+          "bucket": 9,
+          "multiplier": 10,
+          "paths": 10,
+          "chance": 0.009765625
+        },
+        {
+          "bucket": 10,
+          "multiplier": 76,
+          "paths": 1,
+          "chance": 0.0009765625
+        }
+      ],
+      "maxMultiplier": 76,
+      "rtp": 0.990625
+    },
+    {
+      "risk": "high",
+      "rows": 11,
+      "paths": 2048,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 120,
+          "paths": 1,
+          "chance": 0.00048828125
+        },
+        {
+          "bucket": 1,
+          "multiplier": 14,
+          "paths": 11,
+          "chance": 0.00537109375
+        },
+        {
+          "bucket": 2,
+          "multiplier": 5.2,
+          "paths": 55,
+          "chance": 0.02685546875
+        },
+        {
+          "bucket": 3,
+          "multiplier": 1.4,
+          "paths": 165,
+          "chance": 0.08056640625
+        },
+        {
+          "bucket": 4,
+          "multiplier": 0.4,
+          "paths": 330,
+          "chance": 0.1611328125
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.2,
+          "paths": 462,
+          "chance": 0.2255859375
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.2,
+          "paths": 462,
+          "chance": 0.2255859375
+        },
+        {
+          "bucket": 7,
+          "multiplier": 0.4,
+          "paths": 330,
+          "chance": 0.1611328125
+        },
+        {
+          "bucket": 8,
+          "multiplier": 1.4,
+          "paths": 165,
+          "chance": 0.08056640625
+        },
+        {
+          "bucket": 9,
+          "multiplier": 5.2,
+          "paths": 55,
+          "chance": 0.02685546875
+        },
+        {
+          "bucket": 10,
+          "multiplier": 14,
+          "paths": 11,
+          "chance": 0.00537109375
+        },
+        {
+          "bucket": 11,
+          "multiplier": 120,
+          "paths": 1,
+          "chance": 0.00048828125
+        }
+      ],
+      "maxMultiplier": 120,
+      "rtp": 0.9916015625
+    },
+    {
+      "risk": "high",
+      "rows": 12,
+      "paths": 4096,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 170,
+          "paths": 1,
+          "chance": 0.000244140625
+        },
+        {
+          "bucket": 1,
+          "multiplier": 24,
+          "paths": 12,
+          "chance": 0.0029296875
+        },
+        {
+          "bucket": 2,
+          "multiplier": 8.1,
+          "paths": 66,
+          "chance": 0.01611328125
+        },
+        {
+          "bucket": 3,
+          "multiplier": 2,
+          "paths": 220,
+          "chance": 0.0537109375
+        },
+        {
+          "bucket": 4,
+          "multiplier": 0.7,
+          "paths": 495,
+          "chance": 0.120849609375
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.2,
+          "paths": 792,
+          "chance": 0.193359375
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.2,
+          "paths": 924,
+          "chance": 0.2255859375
+        },
+        {
+          "bucket": 7,
+          "multiplier": 0.2,
+          "paths": 792,
+          "chance": 0.193359375
+        },
+        {
+          "bucket": 8,
+          "multiplier": 0.7,
+          "paths": 495,
+          "chance": 0.120849609375
+        },
+        {
+          "bucket": 9,
+          "multiplier": 2,
+          "paths": 220,
+          "chance": 0.0537109375
+        },
+        {
+          "bucket": 10,
+          "multiplier": 8.1,
+          "paths": 66,
+          "chance": 0.01611328125
+        },
+        {
+          "bucket": 11,
+          "multiplier": 24,
+          "paths": 12,
+          "chance": 0.0029296875
+        },
+        {
+          "bucket": 12,
+          "multiplier": 170,
+          "paths": 1,
+          "chance": 0.000244140625
+        }
+      ],
+      "maxMultiplier": 170,
+      "rtp": 0.991162109375
+    },
+    {
+      "risk": "high",
+      "rows": 13,
+      "paths": 8192,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 260,
+          "paths": 1,
+          "chance": 0.0001220703125
+        },
+        {
+          "bucket": 1,
+          "multiplier": 37,
+          "paths": 13,
+          "chance": 0.0015869140625
+        },
+        {
+          "bucket": 2,
+          "multiplier": 11,
+          "paths": 78,
+          "chance": 0.009521484375
+        },
+        {
+          "bucket": 3,
+          "multiplier": 4,
+          "paths": 286,
+          "chance": 0.034912109375
+        },
+        {
+          "bucket": 4,
+          "multiplier": 1,
+          "paths": 715,
+          "chance": 0.0872802734375
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.2,
+          "paths": 1287,
+          "chance": 0.1571044921875
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.2,
+          "paths": 1716,
+          "chance": 0.20947265625
+        },
+        {
+          "bucket": 7,
+          "multiplier": 0.2,
+          "paths": 1716,
+          "chance": 0.20947265625
+        },
+        {
+          "bucket": 8,
+          "multiplier": 0.2,
+          "paths": 1287,
+          "chance": 0.1571044921875
+        },
+        {
+          "bucket": 9,
+          "multiplier": 1,
+          "paths": 715,
+          "chance": 0.0872802734375
+        },
+        {
+          "bucket": 10,
+          "multiplier": 4,
+          "paths": 286,
+          "chance": 0.034912109375
+        },
+        {
+          "bucket": 11,
+          "multiplier": 11,
+          "paths": 78,
+          "chance": 0.009521484375
+        },
+        {
+          "bucket": 12,
+          "multiplier": 37,
+          "paths": 13,
+          "chance": 0.0015869140625
+        },
+        {
+          "bucket": 13,
+          "multiplier": 260,
+          "paths": 1,
+          "chance": 0.0001220703125
+        }
+      ],
+      "maxMultiplier": 260,
+      "rtp": 0.990869140625
+    },
+    {
+      "risk": "high",
+      "rows": 14,
+      "paths": 16384,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 420,
+          "paths": 1,
+          "chance": 0.00006103515625
+        },
+        {
+          "bucket": 1,
+          "multiplier": 56,
+          "paths": 14,
+          "chance": 0.0008544921875
+        },
+        {
+          "bucket": 2,
+          "multiplier": 18,
+          "paths": 91,
+          "chance": 0.00555419921875
+        },
+        {
+          "bucket": 3,
+          "multiplier": 5,
+          "paths": 364,
+          "chance": 0.022216796875
+        },
+        {
+          "bucket": 4,
+          "multiplier": 1.9,
+          "paths": 1001,
+          "chance": 0.06109619140625
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.3,
+          "paths": 2002,
+          "chance": 0.1221923828125
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.2,
+          "paths": 3003,
+          "chance": 0.18328857421875
+        },
+        {
+          "bucket": 7,
+          "multiplier": 0.2,
+          "paths": 3432,
+          "chance": 0.20947265625
+        },
+        {
+          "bucket": 8,
+          "multiplier": 0.2,
+          "paths": 3003,
+          "chance": 0.18328857421875
+        },
+        {
+          "bucket": 9,
+          "multiplier": 0.3,
+          "paths": 2002,
+          "chance": 0.1221923828125
+        },
+        {
+          "bucket": 10,
+          "multiplier": 1.9,
+          "paths": 1001,
+          "chance": 0.06109619140625
+        },
+        {
+          "bucket": 11,
+          "multiplier": 5,
+          "paths": 364,
+          "chance": 0.022216796875
+        },
+        {
+          "bucket": 12,
+          "multiplier": 18,
+          "paths": 91,
+          "chance": 0.00555419921875
+        },
+        {
+          "bucket": 13,
+          "multiplier": 56,
+          "paths": 14,
+          "chance": 0.0008544921875
+        },
+        {
+          "bucket": 14,
+          "multiplier": 420,
+          "paths": 1,
+          "chance": 0.00006103515625
+        }
+      ],
+      "maxMultiplier": 420,
+      "rtp": 0.98978271484375
+    },
+    {
+      "risk": "high",
+      "rows": 15,
+      "paths": 32768,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 620,
+          "paths": 1,
+          "chance": 0.000030517578125
+        },
+        {
+          "bucket": 1,
+          "multiplier": 83,
+          "paths": 15,
+          "chance": 0.000457763671875
+        },
+        {
+          "bucket": 2,
+          "multiplier": 27,
+          "paths": 105,
+          "chance": 0.003204345703125
+        },
+        {
+          "bucket": 3,
+          "multiplier": 8,
+          "paths": 455,
+          "chance": 0.013885498046875
+        },
+        {
+          "bucket": 4,
+          "multiplier": 3,
+          "paths": 1365,
+          "chance": 0.041656494140625
+        },
+        {
+          "bucket": 5,
+          "multiplier": 0.5,
+          "paths": 3003,
+          "chance": 0.091644287109375
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.2,
+          "paths": 5005,
+          "chance": 0.152740478515625
+        },
+        {
+          "bucket": 7,
+          "multiplier": 0.2,
+          "paths": 6435,
+          "chance": 0.196380615234375
+        },
+        {
+          "bucket": 8,
+          "multiplier": 0.2,
+          "paths": 6435,
+          "chance": 0.196380615234375
+        },
+        {
+          "bucket": 9,
+          "multiplier": 0.2,
+          "paths": 5005,
+          "chance": 0.152740478515625
+        },
+        {
+          "bucket": 10,
+          "multiplier": 0.5,
+          "paths": 3003,
+          "chance": 0.091644287109375
+        },
+        {
+          "bucket": 11,
+          "multiplier": 3,
+          "paths": 1365,
+          "chance": 0.041656494140625
+        },
+        {
+          "bucket": 12,
+          "multiplier": 8,
+          "paths": 455,
+          "chance": 0.013885498046875
+        },
+        {
+          "bucket": 13,
+          "multiplier": 27,
+          "paths": 105,
+          "chance": 0.003204345703125
+        },
+        {
+          "bucket": 14,
+          "multiplier": 83,
+          "paths": 15,
+          "chance": 0.000457763671875
+        },
+        {
+          "bucket": 15,
+          "multiplier": 620,
+          "paths": 1,
+          "chance": 0.000030517578125
+        }
+      ],
+      "maxMultiplier": 620,
+      "rtp": 0.990264892578125
+    },
+    {
+      "risk": "high",
+      "rows": 16,
+      "paths": 65536,
+      "buckets": [
+        {
+          "bucket": 0,
+          "multiplier": 1000,
+          "paths": 1,
+          "chance": 0.0000152587890625
+        },
+        {
+          "bucket": 1,
+          "multiplier": 130,
+          "paths": 16,
+          "chance": 0.000244140625
+        },
+        {
+          "bucket": 2,
+          "multiplier": 26,
+          "paths": 120,
+          "chance": 0.0018310546875
+        },
+        {
+          "bucket": 3,
+          "multiplier": 9,
+          "paths": 560,
+          "chance": 0.008544921875
+        },
+        {
+          "bucket": 4,
+          "multiplier": 4,
+          "paths": 1820,
+          "chance": 0.02777099609375
+        },
+        {
+          "bucket": 5,
+          "multiplier": 2,
+          "paths": 4368,
+          "chance": 0.066650390625
+        },
+        {
+          "bucket": 6,
+          "multiplier": 0.2,
+          "paths": 8008,
+          "chance": 0.1221923828125
+        },
+        {
+          "bucket": 7,
+          "multiplier": 0.2,
+          "paths": 11440,
+          "chance": 0.174560546875
+        },
+        {
+          "bucket": 8,
+          "multiplier": 0.2,
+          "paths": 12870,
+          "chance": 0.196380615234375
+        },
+        {
+          "bucket": 9,
+          "multiplier": 0.2,
+          "paths": 11440,
+          "chance": 0.174560546875
+        },
+        {
+          "bucket": 10,
+          "multiplier": 0.2,
+          "paths": 8008,
+          "chance": 0.1221923828125
+        },
+        {
+          "bucket": 11,
+          "multiplier": 2,
+          "paths": 4368,
+          "chance": 0.066650390625
+        },
+        {
+          "bucket": 12,
+          "multiplier": 4,
+          "paths": 1820,
+          "chance": 0.02777099609375
+        },
+        {
+          "bucket": 13,
+          "multiplier": 9,
+          "paths": 560,
+          "chance": 0.008544921875
+        },
+        {
+          "bucket": 14,
+          "multiplier": 26,
+          "paths": 120,
+          "chance": 0.0018310546875
+        },
+        {
+          "bucket": 15,
+          "multiplier": 130,
+          "paths": 16,
+          "chance": 0.000244140625
+        },
+        {
+          "bucket": 16,
+          "multiplier": 1000,
+          "paths": 1,
+          "chance": 0.0000152587890625
+        }
+      ],
+      "maxMultiplier": 1000,
+      "rtp": 0.989764404296875
+    }
+  ]
+}

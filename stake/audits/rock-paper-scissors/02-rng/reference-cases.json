@@ -1,0 +1,551 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123 and nonce 1: 02-rng/02a-calculation-page-123.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "house": [
+        "paper",
+        "scissors",
+        "scissors",
+        "scissors",
+        "scissors",
+        "paper",
+        "rock",
+        "scissors",
+        "scissors",
+        "rock",
+        "paper",
+        "scissors",
+        "paper",
+        "scissors",
+        "rock",
+        "rock",
+        "scissors",
+        "paper",
+        "paper",
+        "scissors"
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Stake's calculation page: 02-rng/06-precision-test.png. All four bytes make the house play paper in the first round. The first three alone would make it rock.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "rpstest",
+    "nonce": 1487290,
+    "expected": {
+      "house": [
+        "paper",
+        "scissors",
+        "scissors",
+        "paper",
+        "scissors",
+        "rock",
+        "scissors",
+        "paper",
+        "scissors",
+        "rock",
+        "rock",
+        "paper",
+        "scissors",
+        "rock",
+        "paper",
+        "paper",
+        "scissors",
+        "rock",
+        "paper",
+        "scissors"
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-21. Bet record with every round: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png. The game after the last round: 02-rng/01b-bet-01.png. The multiplier after every round that was not lost: 02-rng/01e-bet-01-round-1.png. Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+    "serverSeedHash": "49807a9e895822e2b08b11c57c6bdc31feb9f6f640245e56d0619d4b1ac8eaf2",
+    "serverSeed": "6aeb9904608abecce8698c505b4620802590d18baf98a989cbbdb3b66d36a4c4",
+    "clientSeed": "fgrockpaperscissors202611214yzk",
+    "nonce": 1,
+    "bet": {
+      "picks": [
+        "rock"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "house": [
+        "scissors",
+        "paper",
+        "scissors",
+        "paper",
+        "paper",
+        "scissors",
+        "scissors",
+        "rock",
+        "rock",
+        "scissors",
+        "scissors",
+        "paper",
+        "rock",
+        "paper",
+        "rock",
+        "scissors",
+        "paper",
+        "paper",
+        "scissors",
+        "rock"
+      ],
+      "rounds": [
+        "win"
+      ],
+      "multipliersShown": [
+        1.96
+      ],
+      "payout": 0.0196
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-21. Bet record with every round: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png. The game after the last round: 02-rng/01b-bet-02.png. The multiplier after every round that was not lost: 02-rng/01e-bet-02-round-1.png to 01e-bet-02-round-4.png.",
+    "serverSeedHash": "49807a9e895822e2b08b11c57c6bdc31feb9f6f640245e56d0619d4b1ac8eaf2",
+    "serverSeed": "6aeb9904608abecce8698c505b4620802590d18baf98a989cbbdb3b66d36a4c4",
+    "clientSeed": "fgrockpaperscissors202611214yzk",
+    "nonce": 2,
+    "bet": {
+      "picks": [
+        "paper",
+        "paper",
+        "paper",
+        "paper"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "house": [
+        "paper",
+        "paper",
+        "paper",
+        "rock"
+      ],
+      "rounds": [
+        "draw",
+        "draw",
+        "draw",
+        "win"
+      ],
+      "multipliersShown": [
+        1.0,
+        1.0,
+        1.0,
+        1.96
+      ],
+      "payout": 0.0196
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-21. Bet record with every round: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png. The game after the last round: 02-rng/01b-bet-03.png.",
+    "serverSeedHash": "49807a9e895822e2b08b11c57c6bdc31feb9f6f640245e56d0619d4b1ac8eaf2",
+    "serverSeed": "6aeb9904608abecce8698c505b4620802590d18baf98a989cbbdb3b66d36a4c4",
+    "clientSeed": "fgrockpaperscissors202611214yzk",
+    "nonce": 3,
+    "bet": {
+      "picks": [
+        "scissors"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "house": [
+        "rock"
+      ],
+      "rounds": [
+        "lose"
+      ],
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-21. Bet record with every round: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png. The game after the last round: 02-rng/01b-bet-04.png. The multiplier after every round that was not lost: 02-rng/01e-bet-04-round-1.png.",
+    "serverSeedHash": "49807a9e895822e2b08b11c57c6bdc31feb9f6f640245e56d0619d4b1ac8eaf2",
+    "serverSeed": "6aeb9904608abecce8698c505b4620802590d18baf98a989cbbdb3b66d36a4c4",
+    "clientSeed": "fgrockpaperscissors202611214yzk",
+    "nonce": 4,
+    "bet": {
+      "picks": [
+        "rock",
+        "paper"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "house": [
+        "rock",
+        "scissors"
+      ],
+      "rounds": [
+        "draw",
+        "lose"
+      ],
+      "multipliersShown": [
+        1.0
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-21. Bet record with every round: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png. The game after the last round: 02-rng/01b-bet-05.png. The multiplier after every round that was not lost: 02-rng/01e-bet-05-round-1.png to 01e-bet-05-round-2.png.",
+    "serverSeedHash": "49807a9e895822e2b08b11c57c6bdc31feb9f6f640245e56d0619d4b1ac8eaf2",
+    "serverSeed": "6aeb9904608abecce8698c505b4620802590d18baf98a989cbbdb3b66d36a4c4",
+    "clientSeed": "fgrockpaperscissors202611214yzk",
+    "nonce": 5,
+    "bet": {
+      "picks": [
+        "paper",
+        "scissors",
+        "scissors"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "house": [
+        "rock",
+        "scissors",
+        "rock"
+      ],
+      "rounds": [
+        "win",
+        "draw",
+        "lose"
+      ],
+      "multipliersShown": [
+        1.96,
+        1.96
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-21. Bet record with every round: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png. The game after the last round: 02-rng/01b-bet-06.png. The multiplier after every round that was not lost: 02-rng/01e-bet-06-round-1.png to 01e-bet-06-round-2.png.",
+    "serverSeedHash": "49807a9e895822e2b08b11c57c6bdc31feb9f6f640245e56d0619d4b1ac8eaf2",
+    "serverSeed": "6aeb9904608abecce8698c505b4620802590d18baf98a989cbbdb3b66d36a4c4",
+    "clientSeed": "fgrockpaperscissors202611214yzk",
+    "nonce": 6,
+    "bet": {
+      "picks": [
+        "scissors",
+        "rock",
+        "rock"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "house": [
+        "paper",
+        "rock",
+        "paper"
+      ],
+      "rounds": [
+        "win",
+        "draw",
+        "lose"
+      ],
+      "multipliersShown": [
+        1.96,
+        1.96
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-21. Bet record with every round: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png. The game after the last round: 02-rng/01b-bet-07.png.",
+    "serverSeedHash": "49807a9e895822e2b08b11c57c6bdc31feb9f6f640245e56d0619d4b1ac8eaf2",
+    "serverSeed": "6aeb9904608abecce8698c505b4620802590d18baf98a989cbbdb3b66d36a4c4",
+    "clientSeed": "fgrockpaperscissors202611214yzk",
+    "nonce": 7,
+    "bet": {
+      "picks": [
+        "rock"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "house": [
+        "paper"
+      ],
+      "rounds": [
+        "lose"
+      ],
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-21. Bet record with every round: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png. The game after the last round: 02-rng/01b-bet-08.png. The multiplier after every round that was not lost: 02-rng/01e-bet-08-round-1.png.",
+    "serverSeedHash": "49807a9e895822e2b08b11c57c6bdc31feb9f6f640245e56d0619d4b1ac8eaf2",
+    "serverSeed": "6aeb9904608abecce8698c505b4620802590d18baf98a989cbbdb3b66d36a4c4",
+    "clientSeed": "fgrockpaperscissors202611214yzk",
+    "nonce": 8,
+    "bet": {
+      "picks": [
+        "paper",
+        "rock"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "house": [
+        "paper",
+        "paper"
+      ],
+      "rounds": [
+        "draw",
+        "lose"
+      ],
+      "multipliersShown": [
+        1.0
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-21. Bet record with every round: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png. The game after the last round: 02-rng/01b-bet-09.png.",
+    "serverSeedHash": "49807a9e895822e2b08b11c57c6bdc31feb9f6f640245e56d0619d4b1ac8eaf2",
+    "serverSeed": "6aeb9904608abecce8698c505b4620802590d18baf98a989cbbdb3b66d36a4c4",
+    "clientSeed": "fgrockpaperscissors202611214yzk",
+    "nonce": 9,
+    "bet": {
+      "picks": [
+        "scissors"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "house": [
+        "rock"
+      ],
+      "rounds": [
+        "lose"
+      ],
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-21. Bet record with every round: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png. The game after the last round: 02-rng/01b-bet-10.png. The multiplier after every round that was not lost: 02-rng/01e-bet-10-round-1.png.",
+    "serverSeedHash": "49807a9e895822e2b08b11c57c6bdc31feb9f6f640245e56d0619d4b1ac8eaf2",
+    "serverSeed": "6aeb9904608abecce8698c505b4620802590d18baf98a989cbbdb3b66d36a4c4",
+    "clientSeed": "fgrockpaperscissors202611214yzk",
+    "nonce": 10,
+    "bet": {
+      "picks": [
+        "rock",
+        "paper"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "house": [
+        "scissors",
+        "scissors"
+      ],
+      "rounds": [
+        "win",
+        "lose"
+      ],
+      "multipliersShown": [
+        1.96
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-21. Bet record with every round: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png. The game after the last round: 02-rng/01b-bet-11.png. The multiplier after every round that was not lost: 02-rng/01e-bet-11-round-1.png.",
+    "serverSeedHash": "49807a9e895822e2b08b11c57c6bdc31feb9f6f640245e56d0619d4b1ac8eaf2",
+    "serverSeed": "6aeb9904608abecce8698c505b4620802590d18baf98a989cbbdb3b66d36a4c4",
+    "clientSeed": "fgrockpaperscissors202611214yzk",
+    "nonce": 11,
+    "bet": {
+      "picks": [
+        "scissors",
+        "rock"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "house": [
+        "scissors",
+        "paper"
+      ],
+      "rounds": [
+        "draw",
+        "lose"
+      ],
+      "multipliersShown": [
+        1.0
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-21. Bet record with every round: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png. The game after the last round: 02-rng/01b-bet-12.png. The multiplier after every round that was not lost: 02-rng/01e-bet-12-round-1.png to 01e-bet-12-round-5.png.",
+    "serverSeedHash": "49807a9e895822e2b08b11c57c6bdc31feb9f6f640245e56d0619d4b1ac8eaf2",
+    "serverSeed": "6aeb9904608abecce8698c505b4620802590d18baf98a989cbbdb3b66d36a4c4",
+    "clientSeed": "fgrockpaperscissors202611214yzk",
+    "nonce": 12,
+    "bet": {
+      "picks": [
+        "paper",
+        "scissors",
+        "rock",
+        "rock",
+        "rock"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "house": [
+        "paper",
+        "scissors",
+        "scissors",
+        "scissors",
+        "scissors"
+      ],
+      "rounds": [
+        "draw",
+        "draw",
+        "win",
+        "win",
+        "win"
+      ],
+      "multipliersShown": [
+        1.0,
+        1.0,
+        1.96,
+        3.92,
+        7.84
+      ],
+      "payout": 0.0784
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-21. Bet record with every round: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png. The game after the last round: 02-rng/01b-bet-13.png.",
+    "serverSeedHash": "49807a9e895822e2b08b11c57c6bdc31feb9f6f640245e56d0619d4b1ac8eaf2",
+    "serverSeed": "6aeb9904608abecce8698c505b4620802590d18baf98a989cbbdb3b66d36a4c4",
+    "clientSeed": "fgrockpaperscissors202611214yzk",
+    "nonce": 13,
+    "bet": {
+      "picks": [
+        "rock"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "house": [
+        "paper"
+      ],
+      "rounds": [
+        "lose"
+      ],
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-21. Bet record with every round: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png. The game after the last round: 02-rng/01b-bet-14.png.",
+    "serverSeedHash": "49807a9e895822e2b08b11c57c6bdc31feb9f6f640245e56d0619d4b1ac8eaf2",
+    "serverSeed": "6aeb9904608abecce8698c505b4620802590d18baf98a989cbbdb3b66d36a4c4",
+    "clientSeed": "fgrockpaperscissors202611214yzk",
+    "nonce": 14,
+    "bet": {
+      "picks": [
+        "paper"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "house": [
+        "scissors"
+      ],
+      "rounds": [
+        "lose"
+      ],
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-21. Bet record with every round: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png. The game after the last round: 02-rng/01b-bet-15.png. The multiplier after every round that was not lost: 02-rng/01e-bet-15-round-1.png. Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "49807a9e895822e2b08b11c57c6bdc31feb9f6f640245e56d0619d4b1ac8eaf2",
+    "serverSeed": "6aeb9904608abecce8698c505b4620802590d18baf98a989cbbdb3b66d36a4c4",
+    "clientSeed": "fgrockpaperscissors202611214yzk",
+    "nonce": 15,
+    "bet": {
+      "picks": [
+        "scissors"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "house": [
+        "paper",
+        "scissors",
+        "scissors",
+        "paper",
+        "scissors",
+        "scissors",
+        "paper",
+        "scissors",
+        "rock",
+        "scissors",
+        "rock",
+        "paper",
+        "rock",
+        "paper",
+        "rock",
+        "scissors",
+        "paper",
+        "paper",
+        "rock",
+        "rock"
+      ],
+      "rounds": [
+        "win"
+      ],
+      "multipliersShown": [
+        1.96
+      ],
+      "payout": 0.0196
+    }
+  }
+]

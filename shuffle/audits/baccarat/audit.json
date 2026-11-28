@@ -1,0 +1,28 @@
+{
+  "auditId": "FG-PF-2026-11-SHF-BACCARAT-001",
+  "casino": "shuffle",
+  "game": "baccarat",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-23",
+  "statedRtp": 98.94,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 67,
+  "notApplicable": [
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    }
+  ],
+  "files": 83,
+  "bundleHash": "555ee3fc2a878deacd2e7591dea7b656eef04dc83a567dd26c5fcd2a8a64f6ea"
+}

@@ -1,0 +1,864 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123 and nonce 1: 02-rng/02a-calculation-page-123.png. The page shows the first ten cards of the shuffled deck: five as the initial hand and five as the coming cards.",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "cards": [
+        "♦8",
+        "♥A",
+        "♥Q",
+        "♥J",
+        "♠K",
+        "♥7",
+        "♥2",
+        "♠Q",
+        "♣J",
+        "♠3"
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Stake's calculation page: 02-rng/06-precision-test.png, 06a-precision-test-result.png and 06b-precision-test-bytes.png. All four bytes make the first card the ♦3. The first three alone would make it the ♣2.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "videopokertest",
+    "nonce": 3484672,
+    "expected": {
+      "cards": [
+        "♦3",
+        "♦4",
+        "♥3",
+        "♠A",
+        "♥4",
+        "♥J",
+        "♣K",
+        "♥8",
+        "♦Q",
+        "♦8"
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-01-dealt.png. The final hand and the balance: 02-rng/01b-bet-01.png. Bet record: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png. Stake's own calculation of this bet: 02-rng/02-verifier-first.png, 03-verifier-first-breakdown.png, 03a-verifier-first-numbers.png and 03b-verifier-first-shuffle.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 1,
+    "bet": {
+      "holds": [
+        2,
+        5
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♥5",
+        "♥8",
+        "♥3",
+        "♥Q",
+        "♠8"
+      ],
+      "heldShown": [
+        2,
+        5
+      ],
+      "final": [
+        "♣5",
+        "♥8",
+        "♣10",
+        "♠Q",
+        "♠8"
+      ],
+      "multiplier": 0,
+      "lineShown": null,
+      "payout": 0,
+      "balanceChange": -0.01,
+      "cards": [
+        "♥5",
+        "♥8",
+        "♥3",
+        "♥Q",
+        "♠8",
+        "♣5",
+        "♣10",
+        "♠Q",
+        "♣8",
+        "♣A"
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-02-dealt.png. The final hand and the balance: 02-rng/01b-bet-02.png. Bet record: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 2,
+    "bet": {
+      "holds": [
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♥7",
+        "♠5",
+        "♣K",
+        "♠10",
+        "♠4"
+      ],
+      "heldShown": [
+        3
+      ],
+      "final": [
+        "♣Q",
+        "♦8",
+        "♣K",
+        "♠2",
+        "♦Q"
+      ],
+      "multiplier": 1,
+      "lineShown": "PAIR OF JACKS OR BETTER",
+      "payout": 0.01,
+      "balanceChange": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-03-dealt.png. The final hand and the balance: 02-rng/01b-bet-03.png. Bet record: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 3,
+    "bet": {
+      "holds": [
+        3
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♦3",
+        "♦8",
+        "♥A",
+        "♣4",
+        "♥7"
+      ],
+      "heldShown": [
+        3
+      ],
+      "final": [
+        "♠J",
+        "♦Q",
+        "♥A",
+        "♦2",
+        "♣J"
+      ],
+      "multiplier": 1,
+      "lineShown": "PAIR OF JACKS OR BETTER",
+      "payout": 0.01,
+      "balanceChange": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-04-dealt.png. The final hand and the balance: 02-rng/01b-bet-04.png. Bet record: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 4,
+    "bet": {
+      "holds": [
+        2,
+        5
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♣3",
+        "♠6",
+        "♥K",
+        "♦10",
+        "♥6"
+      ],
+      "heldShown": [
+        2,
+        5
+      ],
+      "final": [
+        "♠7",
+        "♠6",
+        "♦5",
+        "♥2",
+        "♥6"
+      ],
+      "multiplier": 0,
+      "lineShown": null,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-05-dealt.png. The final hand and the balance: 02-rng/01b-bet-05.png. Bet record: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 5,
+    "bet": {
+      "holds": [
+        1,
+        2
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♥9",
+        "♦9",
+        "♠K",
+        "♦10",
+        "♠5"
+      ],
+      "heldShown": [
+        1,
+        2
+      ],
+      "final": [
+        "♥9",
+        "♦9",
+        "♣8",
+        "♣9",
+        "♦Q"
+      ],
+      "multiplier": 3,
+      "lineShown": "3 OF A KIND",
+      "payout": 0.03,
+      "balanceChange": 0.02
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-06-dealt.png. The final hand and the balance: 02-rng/01b-bet-06.png. Bet record: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 6,
+    "bet": {
+      "holds": [
+        1,
+        4
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♥5",
+        "♣8",
+        "♣J",
+        "♠5",
+        "♥2"
+      ],
+      "heldShown": [
+        1,
+        4
+      ],
+      "final": [
+        "♥5",
+        "♦4",
+        "♠3",
+        "♠5",
+        "♦7"
+      ],
+      "multiplier": 0,
+      "lineShown": null,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-07-dealt.png. The final hand and the balance: 02-rng/01b-bet-07.png. Bet record: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 7,
+    "bet": {
+      "holds": [],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♠6",
+        "♠A",
+        "♣3",
+        "♦5",
+        "♦6"
+      ],
+      "heldShown": [],
+      "final": [
+        "♠10",
+        "♥9",
+        "♦8",
+        "♠Q",
+        "♥A"
+      ],
+      "multiplier": 0,
+      "lineShown": null,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-08-dealt.png. The final hand and the balance: 02-rng/01b-bet-08.png. Bet record: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 8,
+    "bet": {
+      "holds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♠3",
+        "♣7",
+        "♦4",
+        "♦10",
+        "♣K"
+      ],
+      "heldShown": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "final": [
+        "♠3",
+        "♣7",
+        "♦4",
+        "♦10",
+        "♣K"
+      ],
+      "multiplier": 0,
+      "lineShown": null,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-09-dealt.png. The final hand and the balance: 02-rng/01b-bet-09.png. Bet record: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 9,
+    "bet": {
+      "holds": [
+        5
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♣2",
+        "♣3",
+        "♥7",
+        "♣J",
+        "♦J"
+      ],
+      "heldShown": [
+        5
+      ],
+      "final": [
+        "♠10",
+        "♠7",
+        "♦Q",
+        "♦4",
+        "♦J"
+      ],
+      "multiplier": 0,
+      "lineShown": null,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-10-dealt.png. The final hand and the balance: 02-rng/01b-bet-10.png. Bet record: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 10,
+    "bet": {
+      "holds": [
+        1
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♥4",
+        "♥K",
+        "♠9",
+        "♣2",
+        "♠2"
+      ],
+      "heldShown": [
+        1
+      ],
+      "final": [
+        "♥4",
+        "♦K",
+        "♣Q",
+        "♦8",
+        "♥6"
+      ],
+      "multiplier": 0,
+      "lineShown": null,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-11-dealt.png. The final hand and the balance: 02-rng/01b-bet-11.png. Bet record: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 11,
+    "bet": {
+      "holds": [
+        4,
+        5
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♦3",
+        "♠6",
+        "♠8",
+        "♣5",
+        "♠5"
+      ],
+      "heldShown": [
+        4,
+        5
+      ],
+      "final": [
+        "♥7",
+        "♦4",
+        "♦10",
+        "♣5",
+        "♠5"
+      ],
+      "multiplier": 0,
+      "lineShown": null,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-12-dealt.png. The final hand and the balance: 02-rng/01b-bet-12.png. Bet record: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 12,
+    "bet": {
+      "holds": [
+        2,
+        5
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♠7",
+        "♠J",
+        "♣3",
+        "♦9",
+        "♥Q"
+      ],
+      "heldShown": [
+        2,
+        5
+      ],
+      "final": [
+        "♦3",
+        "♠J",
+        "♠Q",
+        "♥9",
+        "♥Q"
+      ],
+      "multiplier": 1,
+      "lineShown": "PAIR OF JACKS OR BETTER",
+      "payout": 0.01,
+      "balanceChange": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-13-dealt.png. The final hand and the balance: 02-rng/01b-bet-13.png. Bet record: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 13,
+    "bet": {
+      "holds": [
+        5
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♥2",
+        "♦9",
+        "♠3",
+        "♣10",
+        "♠K"
+      ],
+      "heldShown": [
+        5
+      ],
+      "final": [
+        "♥6",
+        "♥9",
+        "♠5",
+        "♥8",
+        "♠K"
+      ],
+      "multiplier": 0,
+      "lineShown": null,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-14-dealt.png. The final hand and the balance: 02-rng/01b-bet-14.png. Bet record: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 14,
+    "bet": {
+      "holds": [
+        4
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♥5",
+        "♥10",
+        "♦8",
+        "♦A",
+        "♦6"
+      ],
+      "heldShown": [
+        4
+      ],
+      "final": [
+        "♠Q",
+        "♥7",
+        "♥2",
+        "♦A",
+        "♠10"
+      ],
+      "multiplier": 0,
+      "lineShown": null,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-15-dealt.png. The final hand and the balance: 02-rng/01b-bet-15.png. Bet record: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 15,
+    "bet": {
+      "holds": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♠8",
+        "♥8",
+        "♦5",
+        "♥3",
+        "♣5"
+      ],
+      "heldShown": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "final": [
+        "♠8",
+        "♥8",
+        "♦5",
+        "♥7",
+        "♣5"
+      ],
+      "multiplier": 2,
+      "lineShown": "2 PAIR",
+      "payout": 0.02,
+      "balanceChange": 0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-16",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-16-dealt.png. The final hand and the balance: 02-rng/01b-bet-16.png. Bet record: 02-rng/01c-bet-16-record.png, with the nonce and the seeds on 01d-bet-16-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 16,
+    "bet": {
+      "holds": [
+        1,
+        2,
+        5
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♦A",
+        "♠Q",
+        "♠10",
+        "♦4",
+        "♣J"
+      ],
+      "heldShown": [
+        1,
+        2,
+        5
+      ],
+      "final": [
+        "♦A",
+        "♠Q",
+        "♠6",
+        "♠5",
+        "♣J"
+      ],
+      "multiplier": 0,
+      "lineShown": null,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-17",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-17-dealt.png. The final hand and the balance: 02-rng/01b-bet-17.png. Bet record: 02-rng/01c-bet-17-record.png, with the nonce and the seeds on 01d-bet-17-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 17,
+    "bet": {
+      "holds": [
+        2,
+        3,
+        5
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♠10",
+        "♦7",
+        "♥7",
+        "♠6",
+        "♣7"
+      ],
+      "heldShown": [
+        2,
+        3,
+        5
+      ],
+      "final": [
+        "♣A",
+        "♦7",
+        "♥7",
+        "♦4",
+        "♣7"
+      ],
+      "multiplier": 3,
+      "lineShown": "3 OF A KIND",
+      "payout": 0.03,
+      "balanceChange": 0.02
+    }
+  },
+  {
+    "id": "session-1-nonce-18",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-18-dealt.png. The final hand and the balance: 02-rng/01b-bet-18.png. Bet record: 02-rng/01c-bet-18-record.png, with the nonce and the seeds on 01d-bet-18-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 18,
+    "bet": {
+      "holds": [
+        4
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♦7",
+        "♦9",
+        "♣2",
+        "♥Q",
+        "♦10"
+      ],
+      "heldShown": [
+        4
+      ],
+      "final": [
+        "♠8",
+        "♦A",
+        "♠A",
+        "♥Q",
+        "♥9"
+      ],
+      "multiplier": 1,
+      "lineShown": "PAIR OF JACKS OR BETTER",
+      "payout": 0.01,
+      "balanceChange": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-19",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-19-dealt.png. The final hand and the balance: 02-rng/01b-bet-19.png. Bet record: 02-rng/01c-bet-19-record.png, with the nonce and the seeds on 01d-bet-19-nonce.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 19,
+    "bet": {
+      "holds": [
+        1,
+        4
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♥J",
+        "♣6",
+        "♦10",
+        "♦K",
+        "♣8"
+      ],
+      "heldShown": [
+        1,
+        4
+      ],
+      "final": [
+        "♥J",
+        "♣5",
+        "♦2",
+        "♦K",
+        "♥7"
+      ],
+      "multiplier": 0,
+      "lineShown": null,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-20",
+    "source": "Session of 2026-11-22. The first five cards with the cards to keep marked Hold: 02-rng/01e-bet-20-dealt.png. The final hand and the balance: 02-rng/01b-bet-20.png. Bet record: 02-rng/01c-bet-20-record.png, with the nonce and the seeds on 01d-bet-20-nonce.png. Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "4e0fec0762f011f584d4ac3206b6a0ee4337ca063d93e8d2227157507525f06d",
+    "serverSeed": "77e0de2c1a4e094833e7816ba1fd18cc5d146001f6fe63717802781e0ef7703e",
+    "clientSeed": "fgvideopoker20261122g1fc",
+    "nonce": 20,
+    "bet": {
+      "holds": [
+        3,
+        4,
+        5
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealt": [
+        "♠8",
+        "♣10",
+        "♦5",
+        "♣5",
+        "♠5"
+      ],
+      "heldShown": [
+        3,
+        4,
+        5
+      ],
+      "final": [
+        "♦A",
+        "♣3",
+        "♦5",
+        "♣5",
+        "♠5"
+      ],
+      "multiplier": 3,
+      "lineShown": "3 OF A KIND",
+      "payout": 0.03,
+      "balanceChange": 0.02,
+      "cards": [
+        "♠8",
+        "♣10",
+        "♦5",
+        "♣5",
+        "♠5",
+        "♦A",
+        "♣3",
+        "♥Q",
+        "♠2",
+        "♦9"
+      ]
+    }
+  }
+]

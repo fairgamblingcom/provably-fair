@@ -1,0 +1,32 @@
+{
+  "auditId": "FG-PF-2026-11-STK-DIAMONDS-001",
+  "casino": "stake",
+  "game": "diamonds",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 98.29,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 68,
+  "notApplicable": [
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Diamonds has no settings. The seven payout rows with their chances are on 03-game-logic/01b-row-1.png to 01b-row-7.png."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Diamonds has no settings. The seven payout rows with their chances are on 03-game-logic/01b-row-1.png to 01b-row-7.png."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Diamonds has no settings. The seven payout rows with their chances are on 03-game-logic/01b-row-1.png to 01b-row-7.png."
+    }
+  ],
+  "files": 84,
+  "bundleHash": "7715a1bde7fdddd298f2d5570c85f9f7e0dc74e39662767819270e3044ddb169"
+}

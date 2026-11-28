@@ -1,0 +1,512 @@
+[
+ {
+  "id": "verifier-first",
+  "source": "Rainbet's verifier for the first bet, nonce 0: the first ten cards of the shoe (02-rng/02-verifier-first.png)",
+  "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+  "clientSeed": "fgblackjack20261127meve",
+  "nonce": 0,
+  "expected": {
+   "firstRanks": [
+    "6",
+    "K",
+    "9",
+    "7",
+    "9",
+    "T",
+    "T",
+    "8",
+    "2",
+    "9"
+   ]
+  }
+ },
+ {
+  "id": "verifier-last",
+  "source": "Rainbet's verifier for the last bet, nonce 14 (02-rng/04-verifier-last.png)",
+  "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+  "clientSeed": "fgblackjack20261127meve",
+  "nonce": 14,
+  "expected": {
+   "firstRanks": [
+    "8",
+    "7",
+    "Q",
+    "J",
+    "5",
+    "K",
+    "8",
+    "J",
+    "T",
+    "K"
+   ]
+  }
+ },
+ {
+  "id": "verifier-123",
+  "source": "Rainbet's verifier, server seed 123, client seed 123, nonce 1 (02-rng/02a-verifier-123.png)",
+  "serverSeed": "123",
+  "clientSeed": "123",
+  "nonce": 1,
+  "expected": {
+   "firstRanks": [
+    "7",
+    "6",
+    "J",
+    "7",
+    "7",
+    "8",
+    "7",
+    "J",
+    "7",
+    "Q"
+   ]
+  }
+ },
+ {
+  "id": "second-test",
+  "source": "Rainbet's verifier, server seed fairgambling, client seed blackjacktest, nonce 1 (02-rng/06-precision-test.png)",
+  "serverSeed": "fairgambling",
+  "clientSeed": "blackjacktest",
+  "nonce": 1,
+  "expected": {
+   "firstRanks": [
+    "9",
+    "A",
+    "4",
+    "5",
+    "T",
+    "8",
+    "T",
+    "5",
+    "9",
+    "5"
+   ]
+  }
+ },
+ {
+  "id": "session-1-nonce-0",
+  "serverSeedHash": "10e3a810bd4177cad6c73d2123c42fb9387d5ebb1c624e8a0d50b06a0638aff5",
+  "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+  "clientSeed": "fgblackjack20261127meve",
+  "nonce": 0,
+  "actions": [
+   "Hit"
+  ],
+  "source": "Session of 2026-11-27, bet 1: 02-rng/01b-bet-01.png, bet record 02-rng/01c-bet-01-record.png and 01d-bet-01-nonce.png. The server's answer to the hit was not kept; the cards are those of the game screen and the bet record (player 6 9 9 = 24, dealer K 7 = 17)",
+  "expected": {
+   "playerRanks": [
+    "6",
+    "9",
+    "9"
+   ],
+   "dealerRanks": [
+    "K",
+    "7"
+   ],
+   "startCards": {
+    "player": [
+     "6s",
+     "9s"
+    ],
+    "dealerUp": "Kh"
+   },
+   "result": "lose",
+   "stake": 0.1,
+   "payout": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-1",
+  "serverSeedHash": "10e3a810bd4177cad6c73d2123c42fb9387d5ebb1c624e8a0d50b06a0638aff5",
+  "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+  "clientSeed": "fgblackjack20261127meve",
+  "nonce": 1,
+  "actions": [
+   "Hit"
+  ],
+  "source": "Session of 2026-11-27, bet 2: 02-rng/01b-bet-02.png.",
+  "expected": {
+   "playerCards": [
+    "5h",
+    "Th",
+    "Qs"
+   ],
+   "dealerCards": [
+    "9d",
+    "9c"
+   ],
+   "result": "lose",
+   "doubled": false,
+   "stake": 0.1,
+   "payout": 0,
+   "betId": "c7d0c4a0-aafa-4235-aa41-905f1743cef0"
+  }
+ },
+ {
+  "id": "session-1-nonce-2",
+  "serverSeedHash": "10e3a810bd4177cad6c73d2123c42fb9387d5ebb1c624e8a0d50b06a0638aff5",
+  "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+  "clientSeed": "fgblackjack20261127meve",
+  "nonce": 2,
+  "actions": [
+   "Stand"
+  ],
+  "source": "Session of 2026-11-27, bet 3: 02-rng/01b-bet-03.png. The dealer showed an ace; insurance was offered and declined, the dealer had no blackjack and the hand stood.",
+  "expected": {
+   "playerCards": [
+    "Qh",
+    "Jh"
+   ],
+   "dealerCards": [
+    "As",
+    "3c",
+    "Qh",
+    "Th"
+   ],
+   "result": "win",
+   "doubled": false,
+   "stake": 0.1,
+   "payout": 0.2,
+   "betId": "b323b780-350b-4c55-a569-fbccb59eec08"
+  }
+ },
+ {
+  "id": "session-1-nonce-3",
+  "serverSeedHash": "10e3a810bd4177cad6c73d2123c42fb9387d5ebb1c624e8a0d50b06a0638aff5",
+  "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+  "clientSeed": "fgblackjack20261127meve",
+  "nonce": 3,
+  "actions": [
+   "Stand"
+  ],
+  "source": "Session of 2026-11-27, bet 4: 02-rng/01b-bet-04.png.",
+  "expected": {
+   "playerCards": [
+    "2s",
+    "Js"
+   ],
+   "dealerCards": [
+    "5s",
+    "4h",
+    "As"
+   ],
+   "result": "lose",
+   "doubled": false,
+   "stake": 0.1,
+   "payout": 0,
+   "betId": "25524c29-ef4f-4ca1-8870-63a4a312f568"
+  }
+ },
+ {
+  "id": "session-1-nonce-4",
+  "serverSeedHash": "10e3a810bd4177cad6c73d2123c42fb9387d5ebb1c624e8a0d50b06a0638aff5",
+  "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+  "clientSeed": "fgblackjack20261127meve",
+  "nonce": 4,
+  "actions": [
+   "Hit",
+   "Hit"
+  ],
+  "source": "Session of 2026-11-27, bet 5: 02-rng/01b-bet-05.png.",
+  "expected": {
+   "playerCards": [
+    "2d",
+    "4h",
+    "Ac",
+    "4h"
+   ],
+   "dealerCards": [
+    "5c",
+    "4c",
+    "9d"
+   ],
+   "result": "win",
+   "doubled": false,
+   "stake": 0.1,
+   "payout": 0.2,
+   "betId": "88f379ea-40f9-4afc-8b30-42d2c2d11bfc"
+  }
+ },
+ {
+  "id": "session-1-nonce-5",
+  "serverSeedHash": "10e3a810bd4177cad6c73d2123c42fb9387d5ebb1c624e8a0d50b06a0638aff5",
+  "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+  "clientSeed": "fgblackjack20261127meve",
+  "nonce": 5,
+  "actions": [
+   "Hit",
+   "Hit"
+  ],
+  "source": "Session of 2026-11-27, bet 6: 02-rng/01b-bet-06.png, bet record 02-rng/01c-bet-06-record.png and 01d-bet-06-nonce.png.",
+  "expected": {
+   "playerCards": [
+    "7h",
+    "Ac",
+    "8h",
+    "6s"
+   ],
+   "dealerCards": [
+    "Js",
+    "6d"
+   ],
+   "result": "lose",
+   "doubled": false,
+   "stake": 0.1,
+   "payout": 0,
+   "betId": "b92b7685-f3f7-4002-b879-97eddb6ad79c"
+  }
+ },
+ {
+  "id": "session-1-nonce-6",
+  "serverSeedHash": "10e3a810bd4177cad6c73d2123c42fb9387d5ebb1c624e8a0d50b06a0638aff5",
+  "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+  "clientSeed": "fgblackjack20261127meve",
+  "nonce": 6,
+  "actions": [
+   "Double"
+  ],
+  "source": "Session of 2026-11-27, bet 7: 02-rng/01b-bet-07.png, bet record 02-rng/01c-bet-07-record.png and 01d-bet-07-nonce.png.",
+  "expected": {
+   "playerCards": [
+    "5h",
+    "5d",
+    "Th"
+   ],
+   "dealerCards": [
+    "8s",
+    "8s",
+    "9c"
+   ],
+   "result": "win",
+   "doubled": true,
+   "stake": 0.2,
+   "payout": 0.4,
+   "betId": "f3d14d13-bfc3-4750-af5e-a67743488ee1"
+  }
+ },
+ {
+  "id": "session-1-nonce-7",
+  "serverSeedHash": "10e3a810bd4177cad6c73d2123c42fb9387d5ebb1c624e8a0d50b06a0638aff5",
+  "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+  "clientSeed": "fgblackjack20261127meve",
+  "nonce": 7,
+  "actions": [
+   "Hit",
+   "Hit"
+  ],
+  "source": "Session of 2026-11-27, bet 8: 02-rng/01b-bet-08.png, bet record 02-rng/01c-bet-08-record.png and 01d-bet-08-nonce.png.",
+  "expected": {
+   "playerCards": [
+    "3s",
+    "Ac",
+    "8h",
+    "Qs"
+   ],
+   "dealerCards": [
+    "8d",
+    "Qh"
+   ],
+   "result": "lose",
+   "doubled": false,
+   "stake": 0.1,
+   "payout": 0,
+   "betId": "be9bd74e-2b89-44ce-87c3-94094599b9b6"
+  }
+ },
+ {
+  "id": "session-1-nonce-8",
+  "serverSeedHash": "10e3a810bd4177cad6c73d2123c42fb9387d5ebb1c624e8a0d50b06a0638aff5",
+  "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+  "clientSeed": "fgblackjack20261127meve",
+  "nonce": 8,
+  "actions": [
+   "Hit"
+  ],
+  "source": "Session of 2026-11-27, bet 9: 02-rng/01b-bet-09.png, bet record 02-rng/01c-bet-09-record.png and 01d-bet-09-nonce.png.",
+  "expected": {
+   "playerCards": [
+    "3h",
+    "Qh",
+    "8d"
+   ],
+   "dealerCards": [
+    "9h",
+    "Qc"
+   ],
+   "result": "win",
+   "doubled": false,
+   "stake": 0.1,
+   "payout": 0.2,
+   "betId": "782463ac-f040-48b7-9d66-dfb01fe452f9"
+  }
+ },
+ {
+  "id": "session-1-nonce-9",
+  "serverSeedHash": "10e3a810bd4177cad6c73d2123c42fb9387d5ebb1c624e8a0d50b06a0638aff5",
+  "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+  "clientSeed": "fgblackjack20261127meve",
+  "nonce": 9,
+  "actions": [
+   "Hit",
+   "Hit"
+  ],
+  "source": "Session of 2026-11-27, bet 10: 02-rng/01b-bet-10.png, bet record 02-rng/01c-bet-10-record.png and 01d-bet-10-nonce.png.",
+  "expected": {
+   "playerCards": [
+    "Th",
+    "3c",
+    "3s",
+    "Td"
+   ],
+   "dealerCards": [
+    "Kd",
+    "Jd"
+   ],
+   "result": "lose",
+   "doubled": false,
+   "stake": 0.1,
+   "payout": 0,
+   "betId": "a5f2fc22-bd6f-4e43-9557-501d92fe0261"
+  }
+ },
+ {
+  "id": "session-1-nonce-10",
+  "serverSeedHash": "10e3a810bd4177cad6c73d2123c42fb9387d5ebb1c624e8a0d50b06a0638aff5",
+  "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+  "clientSeed": "fgblackjack20261127meve",
+  "nonce": 10,
+  "actions": [
+   "Stand"
+  ],
+  "source": "Session of 2026-11-27, bet 11: 02-rng/01b-bet-11.png, bet record 02-rng/01c-bet-11-record.png and 01d-bet-11-nonce.png.",
+  "expected": {
+   "playerCards": [
+    "3s",
+    "9d"
+   ],
+   "dealerCards": [
+    "4c",
+    "3h",
+    "7c",
+    "4d"
+   ],
+   "result": "lose",
+   "doubled": false,
+   "stake": 0.1,
+   "payout": 0,
+   "betId": "bd603282-177c-4021-aaa7-96ff3f2c3b9a"
+  }
+ },
+ {
+  "id": "session-1-nonce-11",
+  "serverSeedHash": "10e3a810bd4177cad6c73d2123c42fb9387d5ebb1c624e8a0d50b06a0638aff5",
+  "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+  "clientSeed": "fgblackjack20261127meve",
+  "nonce": 11,
+  "actions": [
+   "Hit",
+   "Hit"
+  ],
+  "source": "Session of 2026-11-27, bet 12: 02-rng/01b-bet-12.png, bet record 02-rng/01c-bet-12-record.png and 01d-bet-12-nonce.png.",
+  "expected": {
+   "playerCards": [
+    "8s",
+    "4s",
+    "As",
+    "9c"
+   ],
+   "dealerCards": [
+    "Js",
+    "9c"
+   ],
+   "result": "lose",
+   "doubled": false,
+   "stake": 0.1,
+   "payout": 0,
+   "betId": "81ac4d8a-c032-4356-b511-52e63d12f589"
+  }
+ },
+ {
+  "id": "session-1-nonce-12",
+  "serverSeedHash": "10e3a810bd4177cad6c73d2123c42fb9387d5ebb1c624e8a0d50b06a0638aff5",
+  "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+  "clientSeed": "fgblackjack20261127meve",
+  "nonce": 12,
+  "actions": [
+   "Stand"
+  ],
+  "source": "Session of 2026-11-27, bet 13: 02-rng/01b-bet-13.png, bet record 02-rng/01c-bet-13-record.png and 01d-bet-13-nonce.png.",
+  "expected": {
+   "playerCards": [
+    "Jh",
+    "Qh"
+   ],
+   "dealerCards": [
+    "Jc",
+    "3d",
+    "Ts"
+   ],
+   "result": "win",
+   "doubled": false,
+   "stake": 0.1,
+   "payout": 0.2,
+   "betId": "42239e9c-0b69-4d17-a9ea-037f3f3e4819"
+  }
+ },
+ {
+  "id": "session-1-nonce-13",
+  "serverSeedHash": "10e3a810bd4177cad6c73d2123c42fb9387d5ebb1c624e8a0d50b06a0638aff5",
+  "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+  "clientSeed": "fgblackjack20261127meve",
+  "nonce": 13,
+  "actions": [
+   "Hit",
+   "Stand"
+  ],
+  "source": "Session of 2026-11-27, bet 14: 02-rng/01b-bet-14.png, bet record 02-rng/01c-bet-14-record.png and 01d-bet-14-nonce.png.",
+  "expected": {
+   "playerCards": [
+    "Ac",
+    "4c",
+    "9c"
+   ],
+   "dealerCards": [
+    "5h",
+    "Js",
+    "Ad",
+    "Qd"
+   ],
+   "result": "win",
+   "doubled": false,
+   "stake": 0.1,
+   "payout": 0.2,
+   "betId": "e6e1ab9a-cd96-4cd0-a631-93caef239a1f"
+  }
+ },
+ {
+  "id": "session-1-nonce-14",
+  "serverSeedHash": "10e3a810bd4177cad6c73d2123c42fb9387d5ebb1c624e8a0d50b06a0638aff5",
+  "serverSeed": "419ca2a8e0d7028ce3de77b5cfdb8c127cdf1973dcfabd93e362d5b0109d95f3",
+  "clientSeed": "fgblackjack20261127meve",
+  "nonce": 14,
+  "actions": [
+   "Stand"
+  ],
+  "source": "Session of 2026-11-27, bet 15: 02-rng/01b-bet-15.png, bet record 02-rng/01c-bet-15-record.png and 01d-bet-15-nonce.png.",
+  "expected": {
+   "playerCards": [
+    "8h",
+    "Qc"
+   ],
+   "dealerCards": [
+    "7d",
+    "Jd"
+   ],
+   "result": "win",
+   "doubled": false,
+   "stake": 0.1,
+   "payout": 0.2,
+   "betId": "ed42a49b-b640-4b13-83a7-091b8c3bb204"
+  }
+ }
+]

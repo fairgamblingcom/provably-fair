@@ -1,0 +1,15 @@
+{
+  "cards": "unlimited decks: two to nine and the ace 1/13 each, ten-value cards 4/13",
+  "statedByStake": 0.9943,
+  "dealerStandsOnSoft17": {
+    "dealerHitsSoft17": false,
+    "rtp": 0.9942961198772642,
+    "houseEdge": 0.0057038801227357995
+  },
+  "dealerHitsSoft17": {
+    "dealerHitsSoft17": true,
+    "rtp": 0.992107894949831,
+    "houseEdge": 0.007892105050169013
+  },
+  "matchesStated": true
+}

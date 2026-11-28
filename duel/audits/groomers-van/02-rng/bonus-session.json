@@ -1,0 +1,4434 @@
+{
+ "source": "Session 2 of 2026-11-27: the bought bonus and one further spin. The answers of the server, and the Verify tab of the bonus record, which shows every round index of the free spins with the grid after each tumble (rows listed top to bottom; stored here reel by reel, top to bottom, with the value of each multiplier symbol).",
+ "serverSeedHash": "f9fc9e3476a3a6d6e9acc938606dcfe76f2f51afbc6ed511c5c9448bea27672b",
+ "serverSeed": "61d4f2f2499fc778b8e1d46abf580dc3a73443304ebfcb6bc389d9db830642fe",
+ "clientSeed": "fggroomersvan202611276vu7",
+ "nonceAfterPlay": 2,
+ "nextServerSeedHash": "90d940c2a5c8303ded72602d6b635b1f98cd60cc354095c9891222456f4369d3",
+ "buy": {
+  "bet": 16,
+  "nonce": 0,
+  "spinId": 12758820,
+  "stake": "0.2",
+  "stakeUsdt": "0.2002062123987707",
+  "price": "25.00",
+  "priceInStakes": 125,
+  "triggerView": [
+   [
+    "symbol_1",
+    "symbol_5",
+    "symbol_6",
+    "symbol_8",
+    "bonus"
+   ],
+   [
+    "symbol_4",
+    "symbol_5",
+    "symbol_8",
+    "symbol_8",
+    "bonus"
+   ],
+   [
+    "bonus",
+    "symbol_8",
+    "symbol_9",
+    "symbol_2",
+    "symbol_9"
+   ],
+   [
+    "symbol_2",
+    "symbol_3",
+    "symbol_2",
+    "symbol_4",
+    "symbol_9"
+   ],
+   [
+    "symbol_5",
+    "symbol_6",
+    "bonus",
+    "symbol_6",
+    "symbol_6"
+   ],
+   [
+    "symbol_5",
+    "symbol_3",
+    "symbol_6",
+    "symbol_2",
+    "symbol_8"
+   ]
+  ],
+  "scatterCount": 4,
+  "scatterPositions": [
+   4,
+   9,
+   10,
+   22
+  ],
+  "scatterPayout": "0.6",
+  "freeSpinsAwarded": 10,
+  "recordMultiplier": "0.88",
+  "recordPayout": "22.02",
+  "record": "02-rng/01c-bet-16-record.png",
+  "verifyTab": "02-rng/01d-bet-16-nonce.png",
+  "start": "02-rng/01f-bonus-01-start.png",
+  "buyDialog": "03-game-logic/01e-bonus-buy-confirm.png"
+ },
+ "freeSpins": [
+  {
+   "roundIndex": 0,
+   "calculatedMultiplier": "0.60",
+   "tumbles": [
+    [
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      }
+     ]
+    ]
+   ],
+   "screenshot": "02-rng/01g-bonus-round-00.png"
+  },
+  {
+   "roundIndex": 1,
+   "calculatedMultiplier": "0.40",
+   "tumbles": [
+    [
+     [
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "wild",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      }
+     ]
+    ]
+   ],
+   "screenshot": "02-rng/01g-bonus-round-01.png"
+  },
+  {
+   "roundIndex": 2,
+   "calculatedMultiplier": "15.60",
+   "tumbles": [
+    [
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "multiplier",
+       "multiplier": 6
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 5
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 5
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 8
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "multiplier",
+       "multiplier": 6
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 5
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 5
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 2
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 8
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      }
+     ]
+    ]
+   ],
+   "screenshot": "02-rng/01g-bonus-round-02.png"
+  },
+  {
+   "roundIndex": 3,
+   "calculatedMultiplier": "22.80",
+   "tumbles": [
+    [
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "multiplier",
+       "multiplier": 12
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "multiplier",
+       "multiplier": 12
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      }
+     ]
+    ]
+   ],
+   "screenshot": "02-rng/01g-bonus-round-03.png"
+  },
+  {
+   "roundIndex": 4,
+   "calculatedMultiplier": "12.60",
+   "tumbles": [
+    [
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 2
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 12
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "multiplier",
+       "multiplier": 7
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 2
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 12
+      }
+     ]
+    ]
+   ],
+   "screenshot": "02-rng/01g-bonus-round-04.png"
+  },
+  {
+   "roundIndex": 5,
+   "calculatedMultiplier": "0.00",
+   "tumbles": [
+    [
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 12
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 25
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "bonus",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ]
+    ]
+   ],
+   "screenshot": "02-rng/01g-bonus-round-05.png"
+  },
+  {
+   "roundIndex": 6,
+   "calculatedMultiplier": "11.00",
+   "tumbles": [
+    [
+     [
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 2
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 8
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 2
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "bonus",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 8
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ]
+    ]
+   ],
+   "screenshot": "02-rng/01g-bonus-round-06.png"
+  },
+  {
+   "roundIndex": 7,
+   "calculatedMultiplier": "26.40",
+   "tumbles": [
+    [
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "multiplier",
+       "multiplier": 6
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "wild",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 6
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "symbol": "wild",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "bonus",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 6
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "wild",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "bonus",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 6
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      }
+     ]
+    ]
+   ],
+   "screenshot": "02-rng/01g-bonus-round-07.png"
+  },
+  {
+   "roundIndex": 8,
+   "calculatedMultiplier": "4.50",
+   "tumbles": [
+    [
+     [
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 4
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 5
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 4
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 5
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ]
+    ]
+   ],
+   "screenshot": "02-rng/01g-bonus-round-08.png"
+  },
+  {
+   "roundIndex": 9,
+   "calculatedMultiplier": "13.20",
+   "tumbles": [
+    [
+     [
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 6
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "bonus",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      },
+      {
+       "symbol": "multiplier",
+       "multiplier": 6
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null
+      },
+      {
+       "symbol": "bonus",
+       "multiplier": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_7",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_6",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null
+      }
+     ]
+    ]
+   ],
+   "screenshot": "02-rng/01g-bonus-round-09.png"
+  }
+ ],
+ "serverAnswers": [
+  {
+   "freeSpin": 1,
+   "roundIndex": 0,
+   "totalWin": "0.12",
+   "totalMultiplier": "0.6",
+   "featureWinCoins": "0.72",
+   "rounds": [
+    {
+     "type": "bonus_game",
+     "spinMultiplier": "0.6",
+     "view": [
+      [
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": 1
+       },
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_9",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_8",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": 1
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_8",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": 1
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": 1
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": 1
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_8",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": 1
+       },
+       {
+        "symbol": "symbol_3",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_3",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_3",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": 1
+       },
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": 1
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": 1
+       },
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_6",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": 1
+       }
+      ]
+     ],
+     "paylines": [
+      {
+       "symbol": "symbol_1",
+       "count": 10,
+       "multiplier": 0.6,
+       "bombMultiplier": 0,
+       "payoutCoins": "0.12"
+      }
+     ]
+    },
+    {
+     "type": "tumble",
+     "spinMultiplier": "0",
+     "view": [
+      [
+       {
+        "symbol": "symbol_8",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_9",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_8",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_5",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_5",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_8",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_8",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_3",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_3",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_3",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_3",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_5",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_6",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ]
+     ],
+     "paylines": []
+    }
+   ]
+  },
+  {
+   "freeSpin": 9,
+   "roundIndex": 8,
+   "totalWin": "0.9",
+   "totalMultiplier": "4.5",
+   "featureWinCoins": "19.38",
+   "rounds": [
+    {
+     "type": "bonus_game",
+     "spinMultiplier": "0.5",
+     "view": [
+      [
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": 1
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": 1
+       },
+       {
+        "symbol": "symbol_6",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": 1
+       },
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_3",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_5",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": 1
+       },
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": 1
+       },
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": 1
+       },
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": 1
+       },
+       {
+        "symbol": "symbol_9",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_3",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "multiplier",
+        "multiplier": "4",
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": 1
+       },
+       {
+        "symbol": "symbol_3",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "multiplier",
+        "multiplier": "5",
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ]
+     ],
+     "paylines": [
+      {
+       "symbol": "symbol_2",
+       "count": 8,
+       "multiplier": 0.5,
+       "bombMultiplier": 9,
+       "payoutCoins": "0.1"
+      }
+     ]
+    },
+    {
+     "type": "tumble",
+     "spinMultiplier": "9",
+     "view": [
+      [
+       {
+        "symbol": "symbol_3",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_6",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_6",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_3",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_3",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_9",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_5",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_9",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_3",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_4",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "multiplier",
+        "multiplier": "4",
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_3",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "multiplier",
+        "multiplier": "5",
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_7",
+        "multiplier": null,
+        "removedOnRound": null
+       },
+       {
+        "symbol": "symbol_1",
+        "multiplier": null,
+        "removedOnRound": null
+       }
+      ]
+     ],
+     "paylines": []
+    }
+   ]
+  }
+ ],
+ "furtherSpin": {
+  "bet": 17,
+  "nonce": 1,
+  "spinId": 12758900,
+  "stake": "0.199988",
+  "totalWin": "0.1",
+  "totalMultiplier": "0.5",
+  "rounds": [
+   {
+    "type": "regular",
+    "spinMultiplier": "0.5",
+    "view": [
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null,
+       "removedOnRound": 1
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null,
+       "removedOnRound": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_8",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null,
+       "removedOnRound": 1
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null,
+       "removedOnRound": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null,
+       "removedOnRound": 1
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null,
+       "removedOnRound": 1
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null,
+       "removedOnRound": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null,
+       "removedOnRound": 1
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null,
+       "removedOnRound": 1
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null,
+       "removedOnRound": 1
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_8",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null,
+       "removedOnRound": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_4",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null,
+       "removedOnRound": 1
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null,
+       "removedOnRound": null
+      }
+     ]
+    ],
+    "paylines": [
+     {
+      "symbol": "symbol_2",
+      "count": 8,
+      "multiplier": 0.5,
+      "bombMultiplier": 0,
+      "payoutCoins": "0.1"
+     }
+    ]
+   },
+   {
+    "type": "tumble",
+    "spinMultiplier": "0",
+    "view": [
+     [
+      {
+       "symbol": "symbol_7",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null,
+       "removedOnRound": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_1",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null,
+       "removedOnRound": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_2",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_8",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_7",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null,
+       "removedOnRound": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_5",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_2",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null,
+       "removedOnRound": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_8",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_1",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_9",
+       "multiplier": null,
+       "removedOnRound": null
+      }
+     ],
+     [
+      {
+       "symbol": "symbol_8",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_4",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_5",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null,
+       "removedOnRound": null
+      },
+      {
+       "symbol": "symbol_3",
+       "multiplier": null,
+       "removedOnRound": null
+      }
+     ]
+    ],
+    "paylines": []
+   }
+  ],
+  "record": "02-rng/01c-bet-17-record.png",
+  "verifyTab": "02-rng/01d-bet-17-nonce.png"
+ }
+}

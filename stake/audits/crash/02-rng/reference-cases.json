@@ -1,0 +1,74 @@
+[
+  {
+    "id": "bet-1",
+    "source": "Bet 1 of 2026-11-22, placed at 18:03 CET, bet ID 536,106,360,032. Screenshots: 02-rng/01b-bet-01-list.png, 02-rng/01c-bet-01-record.png, 02-rng/01d-bet-01-hash.png.",
+    "hash": "f3c8df6cc7db66ab209ea61b607b5703592f5d1702455830cd07cbef079e0557",
+    "seed": "0000000000000000001b34dc6a1e86083f95500b096231436e9b25cbdd0075c4",
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT",
+      "cashOutAt": 2
+    },
+    "expected": {
+      "multiplier": 2.46,
+      "paidMultiplier": 2,
+      "payout": 0.02,
+      "balanceBefore": "5.30292853",
+      "balanceAfter": "5.31292853"
+    }
+  },
+  {
+    "id": "bet-2",
+    "source": "Bet 2 of 2026-11-23, placed at 15:49 CET, bet ID 536,324,786,796. Screenshots: 02-rng/01b-bet-02-list.png, 02-rng/01c-bet-02-record.png, 02-rng/01d-bet-02-hash.png.",
+    "hash": "eca6c5841c075815c4298e69b6ceec62e3bfc0753e3db11b4e6061a43600d8d1",
+    "seed": "0000000000000000001b34dc6a1e86083f95500b096231436e9b25cbdd0075c4",
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT",
+      "cashOutAt": 2
+    },
+    "expected": {
+      "multiplier": 1.16,
+      "paidMultiplier": 0,
+      "payout": 0,
+      "balanceBefore": "5.30292853",
+      "balanceAfter": "5.29292853"
+    }
+  },
+  {
+    "id": "bet-3",
+    "source": "Bet 3 of 2026-11-24, placed at 11:52 CET, bet ID 536,549,432,189. Screenshots: 02-rng/01b-bet-03-list.png, 02-rng/01c-bet-03-record.png, 02-rng/01d-bet-03-hash.png.",
+    "hash": "417c6bbdd7fe0b11094d58ef9711fd6ca3086c02092caae3f03a3990eccdc93a",
+    "seed": "0000000000000000001b34dc6a1e86083f95500b096231436e9b25cbdd0075c4",
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT",
+      "cashOutAt": 2
+    },
+    "expected": {
+      "multiplier": 1.99,
+      "paidMultiplier": 0,
+      "payout": 0,
+      "balanceBefore": "5.30292853",
+      "balanceAfter": "5.29292853"
+    }
+  },
+  {
+    "id": "bet-4",
+    "source": "Bet 4 of 2026-11-25, placed at 11:39 CET, bet ID 536,815,750,075. Screenshots: 02-rng/01b-bet-04-list.png, 02-rng/01c-bet-04-record.png, 02-rng/01d-bet-04-hash.png.",
+    "hash": "41b55c35d28650448a25260da130f46550296208b3b827b9943cc9dc9c26c772",
+    "seed": "0000000000000000001b34dc6a1e86083f95500b096231436e9b25cbdd0075c4",
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT",
+      "cashOutAt": 2
+    },
+    "expected": {
+      "multiplier": 5.61,
+      "paidMultiplier": 2,
+      "payout": 0.02,
+      "balanceBefore": "5.30292853",
+      "balanceAfter": "5.31292853"
+    }
+  }
+]

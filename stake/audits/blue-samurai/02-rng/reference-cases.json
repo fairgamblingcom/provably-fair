@@ -1,0 +1,9511 @@
+[
+ {
+  "id": "calculation-page-nonce-1-round-0",
+  "source": "Stake's calculation page with the revealed server seed and the client seed of the session, nonce 1, round 0: 02-rng/02-verifier-first.png, 02c-verifier-first-values.png and 03-verifier-first-breakdown.png. The page shows the floats of the round in the shape of the board.",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 1,
+  "round": 0,
+  "specialRoundsBefore": 0,
+  "special": false,
+  "expected": {
+   "floats": [
+    0.12658047070726752,
+    0.9274848827626556,
+    0.8588799680583179,
+    0.22103897319175303,
+    0.13628043374046683,
+    0.496319672325626,
+    0.8784217261709273,
+    0.2298660685773939,
+    0.7288034409284592,
+    0.8660743786022067,
+    0.5981355656404048,
+    0.8025360112078488,
+    0.6833487376570702,
+    0.41478921100497246,
+    0.5857327722478658,
+    0.2135222996585071,
+    0.9439279320649803,
+    0.2891085708979517
+   ]
+  }
+ },
+ {
+  "id": "calculation-page-nonce-134-round-0",
+  "source": "Stake's calculation page with the revealed server seed and the client seed of the session, nonce 134, round 0: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png. The page shows the floats of the round in the shape of the board.",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 134,
+  "round": 0,
+  "specialRoundsBefore": 0,
+  "special": false,
+  "expected": {
+   "floats": [
+    0.10937242745421827,
+    0.03581120749004185,
+    0.5085900996346027,
+    0.2834136765450239,
+    0.18775076512247324,
+    0.014636092586442828,
+    0.12654836289584637,
+    0.12322881841100752,
+    0.144029252929613,
+    0.10058581409975886,
+    0.3224985364358872,
+    0.9748073706869036,
+    0.10804577497765422,
+    0.6056296336464584,
+    0.3071377135347575,
+    0.9359011945780367,
+    0.89701127843,
+    0.8757037119939923
+   ]
+  }
+ },
+ {
+  "id": "calculation-page-nonce-55-round-1",
+  "source": "Stake's calculation page with the revealed server seed and the client seed of the session, nonce 55, round 1: 02-rng/05a-verifier-nonce-55-round-01.png and 05b-verifier-nonce-55-round-01-values.png. The page shows the floats of the round in the shape of the board.",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 55,
+  "round": 1,
+  "specialRoundsBefore": 0,
+  "special": false,
+  "expected": {
+   "floats": [
+    0.27287967363372445,
+    0.8432166650891304,
+    0.593056726269424,
+    0.7851536856032908,
+    0.3186664483509958,
+    0.5518239072989672,
+    0.34967500483617187,
+    0.7774424776434898,
+    0.3960993711370975,
+    0.4471858306787908,
+    0.1626085948664695,
+    0.7091327856760472,
+    0.701367184985429,
+    0.8794617259409279,
+    0.017386777559295297,
+    0.3897480834275484,
+    0.982229386921972,
+    0.8039442931767553
+   ]
+  }
+ },
+ {
+  "id": "calculation-page-nonce-134-round-1",
+  "source": "Stake's calculation page with the revealed server seed and the client seed of the session, nonce 134, round 1, a special round after 0 special rounds: 02-rng/05c-verifier-nonce-134-round-01.png and 05d-verifier-nonce-134-round-01-values.png. The page shows the floats of the round in the shape of the board.",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 134,
+  "round": 1,
+  "specialRoundsBefore": 0,
+  "special": true,
+  "expected": {
+   "floats": [
+    0.12978811818175018,
+    0.001023855758830905,
+    0.7552024135366082,
+    0.5904218286741525,
+    0.26333599956706166,
+    0.9454244694206864,
+    0.8381040573585778,
+    0.755005702842027,
+    0.14417728362604976,
+    0.35688857175409794,
+    0.7346947102341801,
+    0.9213368741329759
+   ]
+  }
+ },
+ {
+  "id": "calculation-page-nonce-134-round-5",
+  "source": "Stake's calculation page with the revealed server seed and the client seed of the session, nonce 134, round 5, a special round after 4 special rounds: 02-rng/05c-verifier-nonce-134-round-05.png and 05d-verifier-nonce-134-round-05-values.png. The page shows the floats of the round in the shape of the board.",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 134,
+  "round": 5,
+  "specialRoundsBefore": 4,
+  "special": true,
+  "expected": {
+   "floats": [
+    0.9305470550898463,
+    0.8961333553306758,
+    0.8435758843552321,
+    0.9027957087382674,
+    0.30210965080186725,
+    0.49847510387189686,
+    0.12101409281603992,
+    0.7891070081386715,
+    0.3974900154862553,
+    0.004429349442943931,
+    0.29375547589734197,
+    0.9301027210894972
+   ]
+  }
+ },
+ {
+  "id": "calculation-page-123",
+  "source": "Stake's calculation page, nonce 1, round 0: 02-rng/02a-calculation-page-123.png and 02b-calculation-page-123-values.png. The page shows the floats of the round in the shape of the board.",
+  "serverSeed": "123",
+  "clientSeed": "123",
+  "nonce": 1,
+  "round": 0,
+  "specialRoundsBefore": 0,
+  "special": false,
+  "expected": {
+   "floats": [
+    0.4662484561558813,
+    0.958703984040767,
+    0.8138012085109949,
+    0.7472454602830112,
+    0.90261943009682,
+    0.4555286003742367,
+    0.03185502206906676,
+    0.8282850491814315,
+    0.8089212710037827,
+    0.13500449853017926,
+    0.5750119148287922,
+    0.7668596659786999,
+    0.45111257093958557,
+    0.9952938097994775,
+    0.31710709095932543,
+    0.2998831835575402,
+    0.7468895309139043,
+    0.4367381816264242
+   ]
+  }
+ },
+ {
+  "id": "precision-test",
+  "source": "Stake's calculation page, nonce 2468340, round 0: 02-rng/06-precision-test.png, 06a-precision-test-result.png and 06b-precision-test-bytes.png. The page shows the floats of the round in the shape of the board. All four bytes make the first float 0.95000003, a wild on the first reel. The first three bytes alone would make it 0.94999999, a samurai. Stake's symbol lookup for both values: 02-rng/06c-precision-test-lookup.png and 06d-precision-test-lookup-three-bytes.png.",
+  "serverSeed": "fairgambling",
+  "clientSeed": "bluesamuraitest",
+  "nonce": 2468340,
+  "round": 0,
+  "specialRoundsBefore": 0,
+  "special": false,
+  "expected": {
+   "floats": [
+    0.9500000313855708,
+    0.3209118826780468,
+    0.530207154341042,
+    0.1486381613649428,
+    0.3243760436307639,
+    0.9333830466493964,
+    0.8268847062718123,
+    0.3355515128932893,
+    0.4239558253902942,
+    0.710472795413807,
+    0.621084870537743,
+    0.6729862601496279,
+    0.8572152382694185,
+    0.5308703964110464,
+    0.6311176733579487,
+    0.47007629880681634,
+    0.31249953666701913,
+    0.058177854400128126
+   ],
+   "firstSymbol": "wild"
+  }
+ },
+ {
+  "id": "session-1-nonce-1",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-01.png. Bet record: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-14.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 1,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s2",
+       "samurai",
+       "samurai"
+      ],
+      [
+       "s3",
+       "s2",
+       "s7",
+       "samurai"
+      ],
+      [
+       "s3",
+       "s9",
+       "samurai",
+       "s8"
+      ],
+      [
+       "samurai",
+       "s9",
+       "s6",
+       "s8"
+      ],
+      [
+       "s3",
+       "samurai",
+       "s4"
+      ]
+     ],
+     "spinMultiplier": 1.5,
+     "paylines": [
+      {
+       "line": 12,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 24,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 34,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 1.5,
+   "multiplierListed": 1.5,
+   "payout": 0.015,
+   "balanceChange": 0.005,
+   "betId": "536086468492",
+   "multiplierOnRecord": 1.5
+  }
+ },
+ {
+  "id": "session-1-nonce-2",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-02.png. Bet record: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-14.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 2,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s2",
+       "s5",
+       "s5"
+      ],
+      [
+       "wild",
+       "s4",
+       "s9",
+       "s4"
+      ],
+      [
+       "samurai",
+       "s7",
+       "s8",
+       "samurai"
+      ],
+      [
+       "s9",
+       "samurai",
+       "wild",
+       "samurai"
+      ],
+      [
+       "wild",
+       "s6",
+       "s3"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536086561126",
+   "multiplierOnRecord": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-3",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-03.png. Bet record: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-14.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 3,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s3",
+       "samurai",
+       "s3"
+      ],
+      [
+       "s9",
+       "s9",
+       "s3",
+       "s9"
+      ],
+      [
+       "s1",
+       "s7",
+       "s2",
+       "s1"
+      ],
+      [
+       "wild",
+       "s2",
+       "scatter",
+       "wild"
+      ],
+      [
+       "samurai",
+       "s1",
+       "s7"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536086629172",
+   "multiplierOnRecord": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-4",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-04.png. Bet record: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-14.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 4,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "s3",
+       "s5"
+      ],
+      [
+       "s9",
+       "s7",
+       "scatter",
+       "s9"
+      ],
+      [
+       "s3",
+       "s9",
+       "wild",
+       "s7"
+      ],
+      [
+       "s7",
+       "s9",
+       "s9",
+       "s9"
+      ],
+      [
+       "s8",
+       "s4",
+       "s6"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536086697564",
+   "multiplierOnRecord": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-5",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-05.png. Bet record: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-13.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 5,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s1",
+       "s6",
+       "s2"
+      ],
+      [
+       "s1",
+       "s9",
+       "s9",
+       "s9"
+      ],
+      [
+       "s9",
+       "wild",
+       "s9",
+       "s9"
+      ],
+      [
+       "s7",
+       "samurai",
+       "samurai",
+       "s2"
+      ],
+      [
+       "samurai",
+       "s4",
+       "s2"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536086767436",
+   "multiplierOnRecord": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-6",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-06.png. Bet record: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-13.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 6,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s6",
+       "s5",
+       "s9"
+      ],
+      [
+       "s9",
+       "s2",
+       "s4",
+       "s4"
+      ],
+      [
+       "samurai",
+       "samurai",
+       "s9",
+       "s5"
+      ],
+      [
+       "s6",
+       "s9",
+       "s3",
+       "s1"
+      ],
+      [
+       "s4",
+       "s3",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536086835828",
+   "multiplierOnRecord": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-7",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-07.png. Bet record: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-13.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 7,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s2",
+       "s4",
+       "s2"
+      ],
+      [
+       "s9",
+       "s5",
+       "s9",
+       "wild"
+      ],
+      [
+       "s4",
+       "s8",
+       "s2",
+       "s9"
+      ],
+      [
+       "samurai",
+       "s5",
+       "s4",
+       "s6"
+      ],
+      [
+       "s6",
+       "s1",
+       "s1"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536086903972",
+   "multiplierOnRecord": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-8",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-08.png. Bet record: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-13.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 8,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s8",
+       "s4"
+      ],
+      [
+       "s9",
+       "s6",
+       "s5",
+       "s9"
+      ],
+      [
+       "s6",
+       "s3",
+       "s6",
+       "s1"
+      ],
+      [
+       "s9",
+       "samurai",
+       "s6",
+       "samurai"
+      ],
+      [
+       "s8",
+       "s9",
+       "s4"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536086971544",
+   "multiplierOnRecord": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-9",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-09.png. Bet record: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-13.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 9,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s8",
+       "s7",
+       "wild"
+      ],
+      [
+       "s9",
+       "samurai",
+       "s2",
+       "s3"
+      ],
+      [
+       "s1",
+       "scatter",
+       "wild",
+       "scatter"
+      ],
+      [
+       "s9",
+       "s6",
+       "s7",
+       "s3"
+      ],
+      [
+       "samurai",
+       "s8",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 2,
+     "paylines": [
+      {
+       "line": 12,
+       "symbol": "s3",
+       "multiplier": 1.5
+      },
+      {
+       "line": 36,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 2,
+   "multiplierListed": 2,
+   "payout": 0.02,
+   "balanceChange": 0.01,
+   "betId": "536087038773",
+   "multiplierOnRecord": 2
+  }
+ },
+ {
+  "id": "session-1-nonce-10",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-10.png. Bet record: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-13.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 10,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s4",
+       "s9",
+       "s3"
+      ],
+      [
+       "s7",
+       "s5",
+       "s7",
+       "s9"
+      ],
+      [
+       "s1",
+       "samurai",
+       "s5",
+       "s1"
+      ],
+      [
+       "s1",
+       "s7",
+       "s9",
+       "s5"
+      ],
+      [
+       "s2",
+       "s6",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536087105517",
+   "multiplierOnRecord": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-11",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-11.png. Bet record: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-13.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 11,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s1",
+       "s5",
+       "samurai"
+      ],
+      [
+       "s8",
+       "s1",
+       "s8",
+       "s1"
+      ],
+      [
+       "s7",
+       "samurai",
+       "samurai",
+       "s6"
+      ],
+      [
+       "s6",
+       "s4",
+       "s5",
+       "s6"
+      ],
+      [
+       "s1",
+       "s5",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536087173811",
+   "multiplierOnRecord": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-12",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-12.png. Bet record: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-13.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 12,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s3",
+       "samurai"
+      ],
+      [
+       "scatter",
+       "s6",
+       "s5",
+       "s9"
+      ],
+      [
+       "s1",
+       "s2",
+       "s6",
+       "s1"
+      ],
+      [
+       "s1",
+       "s4",
+       "s5",
+       "s3"
+      ],
+      [
+       "s2",
+       "s3",
+       "s4"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536087241448",
+   "multiplierOnRecord": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-13",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-13.png. Bet record: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-13.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 13,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s7",
+       "s6",
+       "s2"
+      ],
+      [
+       "s2",
+       "s9",
+       "samurai",
+       "s9"
+      ],
+      [
+       "s5",
+       "scatter",
+       "s3",
+       "s4"
+      ],
+      [
+       "wild",
+       "s8",
+       "s7",
+       "s7"
+      ],
+      [
+       "s9",
+       "samurai",
+       "s4"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536087309572",
+   "multiplierOnRecord": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-14",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-14.png. Bet record: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-13.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 14,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s6",
+       "s3",
+       "s2"
+      ],
+      [
+       "s2",
+       "s1",
+       "s2",
+       "s7"
+      ],
+      [
+       "wild",
+       "s3",
+       "s7",
+       "s4"
+      ],
+      [
+       "s5",
+       "wild",
+       "s5",
+       "s5"
+      ],
+      [
+       "samurai",
+       "wild",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536087376167",
+   "multiplierOnRecord": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-15",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-15.png. Bet record: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-12.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 15,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s8",
+       "s6",
+       "s8"
+      ],
+      [
+       "s3",
+       "s7",
+       "s1",
+       "scatter"
+      ],
+      [
+       "s5",
+       "s5",
+       "samurai",
+       "s6"
+      ],
+      [
+       "s4",
+       "s7",
+       "s9",
+       "s9"
+      ],
+      [
+       "samurai",
+       "s6",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536087444883",
+   "multiplierOnRecord": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-16",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-16.png. Bet record: 02-rng/01c-bet-16-record.png, with the nonce and the seeds on 01d-bet-16-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-12.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 16,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s6",
+       "s4"
+      ],
+      [
+       "wild",
+       "s7",
+       "samurai",
+       "s5"
+      ],
+      [
+       "s9",
+       "s5",
+       "s6",
+       "s4"
+      ],
+      [
+       "s7",
+       "wild",
+       "s9",
+       "s7"
+      ],
+      [
+       "samurai",
+       "s6",
+       "s4"
+      ]
+     ],
+     "spinMultiplier": 1.5,
+     "paylines": [
+      {
+       "line": 13,
+       "symbol": "s9",
+       "multiplier": 1.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 1.5,
+   "multiplierListed": 1.5,
+   "payout": 0.015,
+   "balanceChange": 0.005,
+   "betId": "536087513704",
+   "multiplierOnRecord": 1.5
+  }
+ },
+ {
+  "id": "session-1-nonce-17",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-17.png. Bet record: 02-rng/01c-bet-17-record.png, with the nonce and the seeds on 01d-bet-17-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-12.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 17,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s8",
+       "s9"
+      ],
+      [
+       "s2",
+       "scatter",
+       "s3",
+       "s6"
+      ],
+      [
+       "s2",
+       "s9",
+       "s4",
+       "s7"
+      ],
+      [
+       "s2",
+       "samurai",
+       "samurai",
+       "s9"
+      ],
+      [
+       "s2",
+       "wild",
+       "s8"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536087582804",
+   "multiplierOnRecord": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-18",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-18.png. Bet record: 02-rng/01c-bet-18-record.png, with the nonce and the seeds on 01d-bet-18-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-12.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 18,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s2",
+       "s6",
+       "s7"
+      ],
+      [
+       "s5",
+       "scatter",
+       "s1",
+       "s6"
+      ],
+      [
+       "s1",
+       "s5",
+       "samurai",
+       "s6"
+      ],
+      [
+       "s4",
+       "s9",
+       "s9",
+       "s5"
+      ],
+      [
+       "samurai",
+       "s7",
+       "s7"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536087651765",
+   "multiplierOnRecord": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-19",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-19.png. Bet record: 02-rng/01c-bet-19-record.png, with the nonce and the seeds on 01d-bet-19-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-12.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 19,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "samurai",
+       "s2"
+      ],
+      [
+       "s1",
+       "s5",
+       "s8",
+       "s3"
+      ],
+      [
+       "samurai",
+       "s7",
+       "s8",
+       "s5"
+      ],
+      [
+       "s1",
+       "s4",
+       "s5",
+       "s4"
+      ],
+      [
+       "s1",
+       "s9",
+       "s2"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536087720941",
+   "multiplierOnRecord": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-20",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-20.png. Bet record: 02-rng/01c-bet-20-record.png, with the nonce and the seeds on 01d-bet-20-nonce.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-12.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 20,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s5",
+       "s9",
+       "s9"
+      ],
+      [
+       "samurai",
+       "s2",
+       "s7",
+       "s9"
+      ],
+      [
+       "samurai",
+       "samurai",
+       "s2",
+       "wild"
+      ],
+      [
+       "scatter",
+       "scatter",
+       "samurai",
+       "s7"
+      ],
+      [
+       "s7",
+       "s6",
+       "s5"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536087789316",
+   "multiplierOnRecord": 0
+  }
+ },
+ {
+  "id": "session-1-nonce-21",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-12.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 21,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s8",
+       "s7",
+       "s8"
+      ],
+      [
+       "scatter",
+       "s1",
+       "s9",
+       "s9"
+      ],
+      [
+       "s9",
+       "s9",
+       "s8",
+       "s7"
+      ],
+      [
+       "s9",
+       "s8",
+       "s1",
+       "s5"
+      ],
+      [
+       "s8",
+       "s4",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536087956000"
+  }
+ },
+ {
+  "id": "session-1-nonce-22",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-12.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 22,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s6",
+       "s9",
+       "s1"
+      ],
+      [
+       "s9",
+       "s5",
+       "s5",
+       "s5"
+      ],
+      [
+       "s9",
+       "s2",
+       "s7",
+       "s9"
+      ],
+      [
+       "s3",
+       "s1",
+       "s4",
+       "s7"
+      ],
+      [
+       "s8",
+       "s3",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536088020802"
+  }
+ },
+ {
+  "id": "session-1-nonce-23",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-12.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 23,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s6",
+       "s3",
+       "s2"
+      ],
+      [
+       "s7",
+       "s9",
+       "s5",
+       "s6"
+      ],
+      [
+       "s5",
+       "samurai",
+       "s8",
+       "s4"
+      ],
+      [
+       "s2",
+       "s9",
+       "s9",
+       "samurai"
+      ],
+      [
+       "s1",
+       "s6",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536088084568"
+  }
+ },
+ {
+  "id": "session-1-nonce-24",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-12.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 24,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s5",
+       "s7"
+      ],
+      [
+       "samurai",
+       "s9",
+       "s8",
+       "s2"
+      ],
+      [
+       "s5",
+       "wild",
+       "s4",
+       "scatter"
+      ],
+      [
+       "s3",
+       "s9",
+       "s4",
+       "s3"
+      ],
+      [
+       "s1",
+       "s8",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 1.5,
+     "paylines": [
+      {
+       "line": 2,
+       "symbol": "s9",
+       "multiplier": 1.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 1.5,
+   "multiplierListed": 1.5,
+   "payout": 0.015,
+   "balanceChange": 0.005,
+   "betId": "536088149567"
+  }
+ },
+ {
+  "id": "session-1-nonce-25",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-11.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 25,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s1",
+       "s7",
+       "s4"
+      ],
+      [
+       "s6",
+       "s7",
+       "s5",
+       "s1"
+      ],
+      [
+       "samurai",
+       "samurai",
+       "s3",
+       "s1"
+      ],
+      [
+       "s6",
+       "s5",
+       "s1",
+       "s4"
+      ],
+      [
+       "s4",
+       "s1",
+       "s4"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536088215067"
+  }
+ },
+ {
+  "id": "session-1-nonce-26",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-11.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 26,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s2",
+       "s5",
+       "samurai"
+      ],
+      [
+       "s9",
+       "samurai",
+       "s9",
+       "s7"
+      ],
+      [
+       "s9",
+       "scatter",
+       "s8",
+       "s1"
+      ],
+      [
+       "s2",
+       "s9",
+       "s1",
+       "s9"
+      ],
+      [
+       "s2",
+       "s5",
+       "s8"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536088279830"
+  }
+ },
+ {
+  "id": "session-1-nonce-27",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-11.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 27,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s6",
+       "samurai"
+      ],
+      [
+       "s8",
+       "s2",
+       "s5",
+       "s1"
+      ],
+      [
+       "s9",
+       "s1",
+       "samurai",
+       "s7"
+      ],
+      [
+       "s2",
+       "s9",
+       "s6",
+       "wild"
+      ],
+      [
+       "s3",
+       "s2",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536088345621"
+  }
+ },
+ {
+  "id": "session-1-nonce-28",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-11.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 28,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s7",
+       "s9",
+       "s9"
+      ],
+      [
+       "s1",
+       "s9",
+       "s6",
+       "s1"
+      ],
+      [
+       "s7",
+       "s5",
+       "s8",
+       "scatter"
+      ],
+      [
+       "s3",
+       "scatter",
+       "s9",
+       "s2"
+      ],
+      [
+       "s4",
+       "s6",
+       "s5"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536088412699"
+  }
+ },
+ {
+  "id": "session-1-nonce-29",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-11.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 29,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "s2",
+       "samurai"
+      ],
+      [
+       "s8",
+       "s7",
+       "s5",
+       "s7"
+      ],
+      [
+       "s5",
+       "s2",
+       "s3",
+       "s3"
+      ],
+      [
+       "s6",
+       "samurai",
+       "s8",
+       "s4"
+      ],
+      [
+       "s9",
+       "s7",
+       "s2"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536088477446"
+  }
+ },
+ {
+  "id": "session-1-nonce-30",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-11.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 30,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s8",
+       "s8",
+       "s2"
+      ],
+      [
+       "s8",
+       "wild",
+       "s4",
+       "s9"
+      ],
+      [
+       "s9",
+       "s5",
+       "s9",
+       "s2"
+      ],
+      [
+       "s6",
+       "s8",
+       "s1",
+       "s6"
+      ],
+      [
+       "samurai",
+       "s9",
+       "s5"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536088543506"
+  }
+ },
+ {
+  "id": "session-1-nonce-31",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-11.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 31,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s7",
+       "s1",
+       "s5"
+      ],
+      [
+       "s7",
+       "s1",
+       "s7",
+       "s5"
+      ],
+      [
+       "s9",
+       "s9",
+       "s4",
+       "s6"
+      ],
+      [
+       "s7",
+       "s8",
+       "s4",
+       "scatter"
+      ],
+      [
+       "s9",
+       "s5",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536088610158"
+  }
+ },
+ {
+  "id": "session-1-nonce-32",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-11.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 32,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s5",
+       "s6",
+       "s7"
+      ],
+      [
+       "samurai",
+       "s5",
+       "s4",
+       "s5"
+      ],
+      [
+       "s1",
+       "scatter",
+       "s9",
+       "s3"
+      ],
+      [
+       "wild",
+       "s6",
+       "s2",
+       "samurai"
+      ],
+      [
+       "samurai",
+       "s5",
+       "s1"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536088677012"
+  }
+ },
+ {
+  "id": "session-1-nonce-33",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-11.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 33,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s5",
+       "s7",
+       "s6"
+      ],
+      [
+       "s3",
+       "s2",
+       "samurai",
+       "s9"
+      ],
+      [
+       "s9",
+       "s4",
+       "s2",
+       "s3"
+      ],
+      [
+       "s9",
+       "s4",
+       "s9",
+       "s7"
+      ],
+      [
+       "s9",
+       "s2",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536088743108"
+  }
+ },
+ {
+  "id": "session-1-nonce-34",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-11.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 34,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s2",
+       "samurai",
+       "s1"
+      ],
+      [
+       "s1",
+       "s9",
+       "s5",
+       "s9"
+      ],
+      [
+       "scatter",
+       "s2",
+       "samurai",
+       "samurai"
+      ],
+      [
+       "s1",
+       "samurai",
+       "s2",
+       "samurai"
+      ],
+      [
+       "s3",
+       "s8",
+       "s8"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536088809106"
+  }
+ },
+ {
+  "id": "session-1-nonce-35",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-10.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 35,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s2",
+       "s4",
+       "s4"
+      ],
+      [
+       "s2",
+       "s4",
+       "s9",
+       "s7"
+      ],
+      [
+       "s7",
+       "s6",
+       "s9",
+       "s5"
+      ],
+      [
+       "s1",
+       "s2",
+       "s2",
+       "samurai"
+      ],
+      [
+       "s3",
+       "s8",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536088874158"
+  }
+ },
+ {
+  "id": "session-1-nonce-36",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-10.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 36,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s8",
+       "s9",
+       "s5"
+      ],
+      [
+       "wild",
+       "s9",
+       "s2",
+       "s3"
+      ],
+      [
+       "samurai",
+       "s4",
+       "samurai",
+       "s5"
+      ],
+      [
+       "s6",
+       "s5",
+       "s2",
+       "s8"
+      ],
+      [
+       "samurai",
+       "s2",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536088939056"
+  }
+ },
+ {
+  "id": "session-1-nonce-37",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-10.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 37,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "s4",
+       "s5"
+      ],
+      [
+       "s5",
+       "s5",
+       "s5",
+       "s9"
+      ],
+      [
+       "s7",
+       "s2",
+       "s9",
+       "scatter"
+      ],
+      [
+       "s5",
+       "scatter",
+       "s6",
+       "samurai"
+      ],
+      [
+       "samurai",
+       "s6",
+       "s2"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536089005431"
+  }
+ },
+ {
+  "id": "session-1-nonce-38",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-10.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 38,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "s6",
+       "s2"
+      ],
+      [
+       "s8",
+       "s6",
+       "samurai",
+       "s4"
+      ],
+      [
+       "s5",
+       "s7",
+       "s1",
+       "samurai"
+      ],
+      [
+       "s3",
+       "samurai",
+       "s9",
+       "s1"
+      ],
+      [
+       "s3",
+       "wild",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0.5,
+     "paylines": [
+      {
+       "line": 38,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 0.5,
+   "multiplierListed": 0.5,
+   "payout": 0.005,
+   "balanceChange": -0.005,
+   "betId": "536089072004"
+  }
+ },
+ {
+  "id": "session-1-nonce-39",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-10.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 39,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s8",
+       "s4",
+       "s6"
+      ],
+      [
+       "s8",
+       "s3",
+       "s6",
+       "scatter"
+      ],
+      [
+       "s9",
+       "wild",
+       "wild",
+       "s5"
+      ],
+      [
+       "s7",
+       "wild",
+       "s2",
+       "s1"
+      ],
+      [
+       "s3",
+       "s7",
+       "s1"
+      ]
+     ],
+     "spinMultiplier": 3.5,
+     "paylines": [
+      {
+       "line": 19,
+       "symbol": "s8",
+       "multiplier": 1.5
+      },
+      {
+       "line": 32,
+       "symbol": "s6",
+       "multiplier": 2
+      }
+     ]
+    }
+   ],
+   "multiplier": 3.5,
+   "multiplierListed": 3.5,
+   "payout": 0.035,
+   "balanceChange": 0.025,
+   "betId": "536089137791"
+  }
+ },
+ {
+  "id": "session-1-nonce-40",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-10.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 40,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s3",
+       "s9"
+      ],
+      [
+       "s9",
+       "s6",
+       "s2",
+       "samurai"
+      ],
+      [
+       "s9",
+       "samurai",
+       "s9",
+       "s3"
+      ],
+      [
+       "s1",
+       "samurai",
+       "s1",
+       "s3"
+      ],
+      [
+       "s8",
+       "s6",
+       "s7"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536089205046"
+  }
+ },
+ {
+  "id": "session-1-nonce-41",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-10.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 41,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "wild",
+       "wild",
+       "s7"
+      ],
+      [
+       "samurai",
+       "s4",
+       "s2",
+       "samurai"
+      ],
+      [
+       "s7",
+       "s2",
+       "s6",
+       "scatter"
+      ],
+      [
+       "s6",
+       "s8",
+       "s6",
+       "s2"
+      ],
+      [
+       "samurai",
+       "s6",
+       "s1"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536089272461"
+  }
+ },
+ {
+  "id": "session-1-nonce-42",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-10.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 42,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s4",
+       "samurai",
+       "s8"
+      ],
+      [
+       "s2",
+       "s6",
+       "s5",
+       "s2"
+      ],
+      [
+       "wild",
+       "wild",
+       "wild",
+       "scatter"
+      ],
+      [
+       "s5",
+       "s6",
+       "s7",
+       "samurai"
+      ],
+      [
+       "s9",
+       "s1",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536089339698"
+  }
+ },
+ {
+  "id": "session-1-nonce-43",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-10.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 43,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s6",
+       "s5",
+       "s6"
+      ],
+      [
+       "s9",
+       "s3",
+       "s2",
+       "samurai"
+      ],
+      [
+       "s8",
+       "s7",
+       "s4",
+       "s9"
+      ],
+      [
+       "s3",
+       "samurai",
+       "samurai",
+       "s9"
+      ],
+      [
+       "s4",
+       "s2",
+       "s8"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536089407768"
+  }
+ },
+ {
+  "id": "session-1-nonce-44",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-10.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 44,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "s4",
+       "s3"
+      ],
+      [
+       "s1",
+       "s5",
+       "samurai",
+       "s3"
+      ],
+      [
+       "s5",
+       "s8",
+       "s4",
+       "scatter"
+      ],
+      [
+       "s9",
+       "s9",
+       "s1",
+       "s2"
+      ],
+      [
+       "s6",
+       "s4",
+       "wild"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536089475290"
+  }
+ },
+ {
+  "id": "session-1-nonce-45",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-09.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 45,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s6",
+       "s2",
+       "s4"
+      ],
+      [
+       "s7",
+       "s7",
+       "s9",
+       "s5"
+      ],
+      [
+       "s4",
+       "s1",
+       "s8",
+       "s2"
+      ],
+      [
+       "s8",
+       "s6",
+       "s9",
+       "s8"
+      ],
+      [
+       "s9",
+       "samurai",
+       "s7"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536089542376"
+  }
+ },
+ {
+  "id": "session-1-nonce-46",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-09.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 46,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s2",
+       "s2",
+       "s5"
+      ],
+      [
+       "s8",
+       "samurai",
+       "s7",
+       "s9"
+      ],
+      [
+       "s3",
+       "samurai",
+       "s4",
+       "samurai"
+      ],
+      [
+       "wild",
+       "s6",
+       "s5",
+       "s7"
+      ],
+      [
+       "s3",
+       "s1",
+       "s4"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536089610184"
+  }
+ },
+ {
+  "id": "session-1-nonce-47",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-09.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 47,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s4",
+       "wild",
+       "s3"
+      ],
+      [
+       "s7",
+       "s1",
+       "s7",
+       "s9"
+      ],
+      [
+       "s9",
+       "s8",
+       "s3",
+       "s8"
+      ],
+      [
+       "samurai",
+       "s9",
+       "s6",
+       "s7"
+      ],
+      [
+       "samurai",
+       "samurai",
+       "s5"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536089678796"
+  }
+ },
+ {
+  "id": "session-1-nonce-48",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-09.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 48,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s2",
+       "s6",
+       "samurai"
+      ],
+      [
+       "s1",
+       "s7",
+       "s7",
+       "s4"
+      ],
+      [
+       "s6",
+       "s5",
+       "s1",
+       "scatter"
+      ],
+      [
+       "s2",
+       "wild",
+       "wild",
+       "s3"
+      ],
+      [
+       "samurai",
+       "s9",
+       "s3"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536089745323"
+  }
+ },
+ {
+  "id": "session-1-nonce-49",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-09.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 49,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s1",
+       "s8",
+       "s9"
+      ],
+      [
+       "s1",
+       "s8",
+       "s1",
+       "samurai"
+      ],
+      [
+       "s4",
+       "s6",
+       "samurai",
+       "s7"
+      ],
+      [
+       "s9",
+       "s5",
+       "s9",
+       "s6"
+      ],
+      [
+       "samurai",
+       "s5",
+       "s1"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536089812512"
+  }
+ },
+ {
+  "id": "session-1-nonce-50",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-09.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 50,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "s3",
+       "s3"
+      ],
+      [
+       "s9",
+       "s9",
+       "s4",
+       "samurai"
+      ],
+      [
+       "s6",
+       "s9",
+       "s8",
+       "wild"
+      ],
+      [
+       "s1",
+       "s9",
+       "s2",
+       "samurai"
+      ],
+      [
+       "s9",
+       "s4",
+       "s3"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536089879348"
+  }
+ },
+ {
+  "id": "session-1-nonce-51",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-09.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 51,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s6",
+       "s4",
+       "s7"
+      ],
+      [
+       "wild",
+       "s6",
+       "s9",
+       "s6"
+      ],
+      [
+       "wild",
+       "samurai",
+       "s1",
+       "s3"
+      ],
+      [
+       "s6",
+       "s7",
+       "wild",
+       "s5"
+      ],
+      [
+       "s5",
+       "samurai",
+       "s5"
+      ]
+     ],
+     "spinMultiplier": 4,
+     "paylines": [
+      {
+       "line": 1,
+       "symbol": "s6",
+       "multiplier": 2
+      },
+      {
+       "line": 20,
+       "symbol": "s6",
+       "multiplier": 2
+      }
+     ]
+    }
+   ],
+   "multiplier": 4,
+   "multiplierListed": 4,
+   "payout": 0.04,
+   "balanceChange": 0.03,
+   "betId": "536089945741"
+  }
+ },
+ {
+  "id": "session-1-nonce-52",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-09.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 52,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s6",
+       "s9",
+       "s6"
+      ],
+      [
+       "s2",
+       "samurai",
+       "s7",
+       "scatter"
+      ],
+      [
+       "s7",
+       "s5",
+       "s9",
+       "s5"
+      ],
+      [
+       "s6",
+       "s7",
+       "s8",
+       "s4"
+      ],
+      [
+       "s8",
+       "s7",
+       "s1"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536090012018"
+  }
+ },
+ {
+  "id": "session-1-nonce-53",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-09.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 53,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s9",
+       "samurai"
+      ],
+      [
+       "s9",
+       "s7",
+       "s6",
+       "s9"
+      ],
+      [
+       "s1",
+       "s1",
+       "samurai",
+       "s6"
+      ],
+      [
+       "s9",
+       "s1",
+       "s1",
+       "samurai"
+      ],
+      [
+       "s5",
+       "s5",
+       "s6"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536090078045"
+  }
+ },
+ {
+  "id": "session-1-nonce-54",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-09.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 54,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s3",
+       "s9"
+      ],
+      [
+       "s9",
+       "s7",
+       "s2",
+       "s7"
+      ],
+      [
+       "s8",
+       "s2",
+       "s2",
+       "s8"
+      ],
+      [
+       "s2",
+       "s9",
+       "s8",
+       "s9"
+      ],
+      [
+       "s8",
+       "s3",
+       "s1"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "betId": "536090145239"
+  }
+ },
+ {
+  "id": "session-1-nonce-55",
+  "source": "Session of 2026-11-22. The reels after the last round and the balance: 02-rng/01b-bet-55.png. The reels that won the extra rounds: 02-rng/01e-bet-55-entry-1.png. Bet record: 02-rng/01c-bet-55-record.png, with the nonce and the seeds on 01d-bet-55-nonce.png. The bet record shows every round: round 0 on the record itself, the others on 02-rng/01f-bet-55-round-01.png to 01f-bet-55-round-10.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-08.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 55,
+  "bet": {
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s1",
+       "s9",
+       "s4"
+      ],
+      [
+       "wild",
+       "scatter",
+       "s3",
+       "scatter"
+      ],
+      [
+       "samurai",
+       "s5",
+       "scatter",
+       "s1"
+      ],
+      [
+       "s9",
+       "s4",
+       "wild",
+       "s8"
+      ],
+      [
+       "samurai",
+       "s6",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s4",
+       "samurai",
+       "s8"
+      ],
+      [
+       "samurai",
+       "s5",
+       "s7",
+       "s5"
+      ],
+      [
+       "samurai",
+       "s5",
+       "s6",
+       "s2"
+      ],
+      [
+       "s9",
+       "s9",
+       "samurai",
+       "s1"
+      ],
+      [
+       "s5",
+       "wild",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0.5,
+     "paylines": [
+      {
+       "line": 39,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      }
+     ]
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "samurai",
+       "s4",
+       "s7"
+      ],
+      [
+       "s4",
+       "wild",
+       "s1",
+       "wild"
+      ],
+      [
+       "s5",
+       "samurai",
+       "samurai",
+       "s9"
+      ],
+      [
+       "s9",
+       "samurai",
+       "s4",
+       "s6"
+      ],
+      [
+       "s7",
+       "s2",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 5,
+     "paylines": [
+      {
+       "line": 2,
+       "symbol": "samurai",
+       "multiplier": 2
+      },
+      {
+       "line": 14,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 25,
+       "symbol": "samurai",
+       "multiplier": 2
+      },
+      {
+       "line": 29,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      }
+     ]
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s2",
+       "s9",
+       "s4"
+      ],
+      [
+       "samurai",
+       "wild",
+       "s3",
+       "s1"
+      ],
+      [
+       "s7",
+       "s6",
+       "s3",
+       "samurai"
+      ],
+      [
+       "samurai",
+       "s7",
+       "s9",
+       "s9"
+      ],
+      [
+       "s4",
+       "s7",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s5",
+       "s8",
+       "samurai"
+      ],
+      [
+       "s4",
+       "s1",
+       "s9",
+       "s1"
+      ],
+      [
+       "s8",
+       "samurai",
+       "s2",
+       "samurai"
+      ],
+      [
+       "s9",
+       "s3",
+       "s3",
+       "wild"
+      ],
+      [
+       "wild",
+       "s2",
+       "s5"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "samurai",
+       "samurai",
+       "s1"
+      ],
+      [
+       "samurai",
+       "s8",
+       "s2",
+       "s9"
+      ],
+      [
+       "s9",
+       "samurai",
+       "s5",
+       "s3"
+      ],
+      [
+       "wild",
+       "samurai",
+       "s2",
+       "s5"
+      ],
+      [
+       "s8",
+       "s9",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 6,
+     "paylines": [
+      {
+       "line": 7,
+       "symbol": "samurai",
+       "multiplier": 2
+      },
+      {
+       "line": 19,
+       "symbol": "samurai",
+       "multiplier": 2
+      },
+      {
+       "line": 35,
+       "symbol": "samurai",
+       "multiplier": 2
+      }
+     ]
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "samurai",
+       "samurai",
+       "s9"
+      ],
+      [
+       "s1",
+       "s6",
+       "s7",
+       "s9"
+      ],
+      [
+       "scatter",
+       "s9",
+       "s1",
+       "s2"
+      ],
+      [
+       "s6",
+       "samurai",
+       "wild",
+       "scatter"
+      ],
+      [
+       "s9",
+       "s7",
+       "s2"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s3",
+       "s6",
+       "s5"
+      ],
+      [
+       "wild",
+       "wild",
+       "s7",
+       "s3"
+      ],
+      [
+       "s1",
+       "s9",
+       "samurai",
+       "s3"
+      ],
+      [
+       "s6",
+       "s3",
+       "s1",
+       "samurai"
+      ],
+      [
+       "s5",
+       "s3",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s6",
+       "s7",
+       "samurai"
+      ],
+      [
+       "samurai",
+       "s5",
+       "s1",
+       "s7"
+      ],
+      [
+       "s4",
+       "s5",
+       "s6",
+       "s3"
+      ],
+      [
+       "s9",
+       "s9",
+       "s8",
+       "s8"
+      ],
+      [
+       "wild",
+       "wild",
+       "s2"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s3",
+       "s3",
+       "s5"
+      ],
+      [
+       "s1",
+       "s7",
+       "s9",
+       "s9"
+      ],
+      [
+       "s6",
+       "s9",
+       "s9",
+       "s9"
+      ],
+      [
+       "samurai",
+       "s6",
+       "s9",
+       "samurai"
+      ],
+      [
+       "s8",
+       "s2",
+       "wild"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s7",
+       "s1",
+       "s7"
+      ],
+      [
+       "scatter",
+       "s5",
+       "s9",
+       "samurai"
+      ],
+      [
+       "s1",
+       "s2",
+       "scatter",
+       "s2"
+      ],
+      [
+       "s3",
+       "s8",
+       "s9",
+       "wild"
+      ],
+      [
+       "s2",
+       "samurai",
+       "s3"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 11.5,
+   "multiplierListed": 11.5,
+   "payout": 0.115,
+   "balanceChange": 0.105,
+   "betId": "536090212245",
+   "multiplierOnRecord": 11.5,
+   "roundMultipliersOnRecord": [
+    0,
+    0.5,
+    5,
+    0,
+    0,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "id": "session-1-nonce-56",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-08.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 56,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "wild",
+       "s8"
+      ],
+      [
+       "s7",
+       "s5",
+       "samurai",
+       "wild"
+      ],
+      [
+       "s3",
+       "s8",
+       "s3",
+       "s1"
+      ],
+      [
+       "samurai",
+       "s8",
+       "s2",
+       "samurai"
+      ],
+      [
+       "s2",
+       "s2",
+       "s5"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536091106181"
+  }
+ },
+ {
+  "id": "session-1-nonce-57",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-08.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 57,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s7",
+       "s1",
+       "s6"
+      ],
+      [
+       "s1",
+       "s8",
+       "wild",
+       "samurai"
+      ],
+      [
+       "samurai",
+       "s7",
+       "s2",
+       "s8"
+      ],
+      [
+       "s6",
+       "samurai",
+       "s7",
+       "s9"
+      ],
+      [
+       "s7",
+       "s5",
+       "s1"
+      ]
+     ],
+     "spinMultiplier": 2,
+     "paylines": [
+      {
+       "line": 33,
+       "symbol": "s7",
+       "multiplier": 2
+      }
+     ]
+    }
+   ],
+   "multiplier": 2,
+   "multiplierListed": 2,
+   "payout": 0.002,
+   "balanceChange": 0.001,
+   "betId": "536091174218"
+  }
+ },
+ {
+  "id": "session-1-nonce-58",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-08.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 58,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s1",
+       "s8",
+       "s5"
+      ],
+      [
+       "s6",
+       "s7",
+       "s8",
+       "s7"
+      ],
+      [
+       "s5",
+       "s7",
+       "s8",
+       "s1"
+      ],
+      [
+       "s5",
+       "s9",
+       "s9",
+       "s7"
+      ],
+      [
+       "s7",
+       "s8",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536091239680"
+  }
+ },
+ {
+  "id": "session-1-nonce-59",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-08.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 59,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s6",
+       "s2"
+      ],
+      [
+       "s6",
+       "s6",
+       "s6",
+       "s9"
+      ],
+      [
+       "s7",
+       "s3",
+       "s6",
+       "s2"
+      ],
+      [
+       "s9",
+       "s4",
+       "s2",
+       "s2"
+      ],
+      [
+       "s3",
+       "s8",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536091306687"
+  }
+ },
+ {
+  "id": "session-1-nonce-60",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-08.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 60,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s7",
+       "s6",
+       "s1"
+      ],
+      [
+       "s9",
+       "s9",
+       "s9",
+       "samurai"
+      ],
+      [
+       "s3",
+       "wild",
+       "s5",
+       "samurai"
+      ],
+      [
+       "scatter",
+       "scatter",
+       "s6",
+       "samurai"
+      ],
+      [
+       "s2",
+       "s7",
+       "s7"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536091373227"
+  }
+ },
+ {
+  "id": "session-1-nonce-61",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-08.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 61,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s7",
+       "s9",
+       "s9"
+      ],
+      [
+       "scatter",
+       "s5",
+       "wild",
+       "s1"
+      ],
+      [
+       "samurai",
+       "s8",
+       "s1",
+       "s2"
+      ],
+      [
+       "s9",
+       "s5",
+       "samurai",
+       "s9"
+      ],
+      [
+       "s1",
+       "s4",
+       "s7"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536091439725"
+  }
+ },
+ {
+  "id": "session-1-nonce-62",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-08.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 62,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "wild",
+       "samurai",
+       "s6"
+      ],
+      [
+       "samurai",
+       "samurai",
+       "s9",
+       "s9"
+      ],
+      [
+       "s1",
+       "scatter",
+       "s9",
+       "s2"
+      ],
+      [
+       "s4",
+       "wild",
+       "s9",
+       "s9"
+      ],
+      [
+       "s9",
+       "s2",
+       "s7"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536091506732"
+  }
+ },
+ {
+  "id": "session-1-nonce-63",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-08.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 63,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "samurai",
+       "wild"
+      ],
+      [
+       "s9",
+       "s5",
+       "s6",
+       "s9"
+      ],
+      [
+       "s4",
+       "samurai",
+       "s4",
+       "s2"
+      ],
+      [
+       "s6",
+       "wild",
+       "s2",
+       "s1"
+      ],
+      [
+       "s9",
+       "s9",
+       "wild"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536091573923"
+  }
+ },
+ {
+  "id": "session-1-nonce-64",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-08.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 64,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "wild",
+       "s1"
+      ],
+      [
+       "s4",
+       "s9",
+       "samurai",
+       "samurai"
+      ],
+      [
+       "wild",
+       "samurai",
+       "samurai",
+       "s5"
+      ],
+      [
+       "wild",
+       "s9",
+       "s9",
+       "s5"
+      ],
+      [
+       "samurai",
+       "s8",
+       "s4"
+      ]
+     ],
+     "spinMultiplier": 7.5,
+     "paylines": [
+      {
+       "line": 4,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 10,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 16,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 22,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 27,
+       "symbol": "s9",
+       "multiplier": 1.5
+      },
+      {
+       "line": 31,
+       "symbol": "s9",
+       "multiplier": 1.5
+      },
+      {
+       "line": 33,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 34,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 39,
+       "symbol": "s4",
+       "multiplier": 1.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 7.5,
+   "multiplierListed": 7.5,
+   "payout": 0.0075,
+   "balanceChange": 0.0065,
+   "betId": "536091640467"
+  }
+ },
+ {
+  "id": "session-1-nonce-65",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-07.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 65,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s8",
+       "s1",
+       "s3"
+      ],
+      [
+       "s9",
+       "s9",
+       "s5",
+       "samurai"
+      ],
+      [
+       "s6",
+       "s2",
+       "s6",
+       "s3"
+      ],
+      [
+       "s1",
+       "s4",
+       "s1",
+       "s7"
+      ],
+      [
+       "s6",
+       "samurai",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536091709116"
+  }
+ },
+ {
+  "id": "session-1-nonce-66",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-07.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 66,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s5",
+       "s7",
+       "s2"
+      ],
+      [
+       "samurai",
+       "s2",
+       "s1",
+       "samurai"
+      ],
+      [
+       "s3",
+       "s3",
+       "s2",
+       "s8"
+      ],
+      [
+       "s2",
+       "s6",
+       "wild",
+       "s9"
+      ],
+      [
+       "s3",
+       "s1",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536091776860"
+  }
+ },
+ {
+  "id": "session-1-nonce-67",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-07.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 67,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "s1",
+       "s9"
+      ],
+      [
+       "wild",
+       "samurai",
+       "s1",
+       "s9"
+      ],
+      [
+       "s2",
+       "s5",
+       "samurai",
+       "s9"
+      ],
+      [
+       "s9",
+       "s7",
+       "s5",
+       "s1"
+      ],
+      [
+       "s1",
+       "s1",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 1,
+     "paylines": [
+      {
+       "line": 25,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 29,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 1,
+   "multiplierListed": 1,
+   "payout": 0.001,
+   "balanceChange": 0,
+   "betId": "536091844778"
+  }
+ },
+ {
+  "id": "session-1-nonce-68",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-07.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 68,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s1",
+       "s7",
+       "s8"
+      ],
+      [
+       "s1",
+       "s9",
+       "s8",
+       "s5"
+      ],
+      [
+       "wild",
+       "s6",
+       "wild",
+       "s2"
+      ],
+      [
+       "scatter",
+       "scatter",
+       "samurai",
+       "s1"
+      ],
+      [
+       "s1",
+       "s8",
+       "s7"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536091912638"
+  }
+ },
+ {
+  "id": "session-1-nonce-69",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-07.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 69,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s3",
+       "s3",
+       "samurai"
+      ],
+      [
+       "s6",
+       "s7",
+       "s8",
+       "s3"
+      ],
+      [
+       "s6",
+       "s6",
+       "s2",
+       "s9"
+      ],
+      [
+       "wild",
+       "s5",
+       "samurai",
+       "s7"
+      ],
+      [
+       "s1",
+       "wild",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536091980874"
+  }
+ },
+ {
+  "id": "session-1-nonce-70",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-07.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 70,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "s7",
+       "s9"
+      ],
+      [
+       "samurai",
+       "s9",
+       "wild",
+       "s2"
+      ],
+      [
+       "s5",
+       "s2",
+       "s2",
+       "s1"
+      ],
+      [
+       "s2",
+       "s9",
+       "scatter",
+       "s9"
+      ],
+      [
+       "s5",
+       "s6",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536092048894"
+  }
+ },
+ {
+  "id": "session-1-nonce-71",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-07.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 71,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s2",
+       "s9",
+       "s4"
+      ],
+      [
+       "s5",
+       "s2",
+       "wild",
+       "s4"
+      ],
+      [
+       "s6",
+       "s3",
+       "s3",
+       "s5"
+      ],
+      [
+       "s3",
+       "s2",
+       "wild",
+       "wild"
+      ],
+      [
+       "s3",
+       "s2",
+       "s8"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536092117287"
+  }
+ },
+ {
+  "id": "session-1-nonce-72",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-07.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 72,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s5",
+       "s9",
+       "wild"
+      ],
+      [
+       "s3",
+       "s2",
+       "s9",
+       "s8"
+      ],
+      [
+       "s5",
+       "s2",
+       "s7",
+       "scatter"
+      ],
+      [
+       "s8",
+       "s2",
+       "s8",
+       "wild"
+      ],
+      [
+       "s7",
+       "s5",
+       "s7"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536092184651"
+  }
+ },
+ {
+  "id": "session-1-nonce-73",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-07.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 73,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "wild",
+       "s7",
+       "s1"
+      ],
+      [
+       "s9",
+       "s8",
+       "s5",
+       "s8"
+      ],
+      [
+       "s4",
+       "s7",
+       "s6",
+       "s7"
+      ],
+      [
+       "s5",
+       "samurai",
+       "s1",
+       "s4"
+      ],
+      [
+       "s9",
+       "s3",
+       "s6"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536092252896"
+  }
+ },
+ {
+  "id": "session-1-nonce-74",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-07.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 74,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s2",
+       "s4"
+      ],
+      [
+       "s5",
+       "s7",
+       "s3",
+       "s9"
+      ],
+      [
+       "s6",
+       "s1",
+       "samurai",
+       "s2"
+      ],
+      [
+       "s3",
+       "s6",
+       "s2",
+       "s8"
+      ],
+      [
+       "s4",
+       "s7",
+       "s7"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536092321671"
+  }
+ },
+ {
+  "id": "session-1-nonce-75",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-06.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 75,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "s3",
+       "samurai"
+      ],
+      [
+       "s9",
+       "s6",
+       "wild",
+       "s7"
+      ],
+      [
+       "s6",
+       "s4",
+       "s2",
+       "wild"
+      ],
+      [
+       "samurai",
+       "samurai",
+       "samurai",
+       "s4"
+      ],
+      [
+       "s6",
+       "s3",
+       "wild"
+      ]
+     ],
+     "spinMultiplier": 3,
+     "paylines": [
+      {
+       "line": 11,
+       "symbol": "samurai",
+       "multiplier": 1.5
+      },
+      {
+       "line": 23,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 38,
+       "symbol": "samurai",
+       "multiplier": 1
+      }
+     ]
+    }
+   ],
+   "multiplier": 3,
+   "multiplierListed": 3,
+   "payout": 0.003,
+   "balanceChange": 0.002,
+   "betId": "536092390521"
+  }
+ },
+ {
+  "id": "session-1-nonce-76",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-06.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 76,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s4",
+       "samurai",
+       "s2"
+      ],
+      [
+       "s2",
+       "s2",
+       "s5",
+       "s3"
+      ],
+      [
+       "s8",
+       "s3",
+       "s2",
+       "s8"
+      ],
+      [
+       "s9",
+       "wild",
+       "s4",
+       "samurai"
+      ],
+      [
+       "s9",
+       "s5",
+       "s2"
+      ]
+     ],
+     "spinMultiplier": 1.5,
+     "paylines": [
+      {
+       "line": 36,
+       "symbol": "s2",
+       "multiplier": 1.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 1.5,
+   "multiplierListed": 1.5,
+   "payout": 0.0015,
+   "balanceChange": 0.0005,
+   "betId": "536092458751"
+  }
+ },
+ {
+  "id": "session-1-nonce-77",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-06.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 77,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s2",
+       "s4",
+       "s2"
+      ],
+      [
+       "s4",
+       "s6",
+       "s2",
+       "s7"
+      ],
+      [
+       "s9",
+       "samurai",
+       "s2",
+       "wild"
+      ],
+      [
+       "s3",
+       "s9",
+       "s2",
+       "s6"
+      ],
+      [
+       "s2",
+       "samurai",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 6,
+     "paylines": [
+      {
+       "line": 5,
+       "symbol": "s2",
+       "multiplier": 1.5
+      },
+      {
+       "line": 11,
+       "symbol": "s2",
+       "multiplier": 1.5
+      },
+      {
+       "line": 38,
+       "symbol": "s2",
+       "multiplier": 3
+      }
+     ]
+    }
+   ],
+   "multiplier": 6,
+   "multiplierListed": 6,
+   "payout": 0.006,
+   "balanceChange": 0.005,
+   "betId": "536092526893"
+  }
+ },
+ {
+  "id": "session-1-nonce-78",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-06.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 78,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "s6",
+       "s1"
+      ],
+      [
+       "s9",
+       "s3",
+       "s5",
+       "s8"
+      ],
+      [
+       "s7",
+       "samurai",
+       "s5",
+       "wild"
+      ],
+      [
+       "s9",
+       "s1",
+       "s3",
+       "s9"
+      ],
+      [
+       "s3",
+       "s9",
+       "s5"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536092594734"
+  }
+ },
+ {
+  "id": "session-1-nonce-79",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-06.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 79,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s6",
+       "s8",
+       "s6"
+      ],
+      [
+       "s9",
+       "samurai",
+       "s9",
+       "s9"
+      ],
+      [
+       "s8",
+       "s7",
+       "s2",
+       "s8"
+      ],
+      [
+       "s9",
+       "s2",
+       "s8",
+       "s1"
+      ],
+      [
+       "s5",
+       "samurai",
+       "s7"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536092663197"
+  }
+ },
+ {
+  "id": "session-1-nonce-80",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-06.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 80,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s4",
+       "s7",
+       "samurai"
+      ],
+      [
+       "wild",
+       "samurai",
+       "s5",
+       "s6"
+      ],
+      [
+       "wild",
+       "samurai",
+       "s2",
+       "s9"
+      ],
+      [
+       "s5",
+       "samurai",
+       "s8",
+       "samurai"
+      ],
+      [
+       "s8",
+       "s4",
+       "s7"
+      ]
+     ],
+     "spinMultiplier": 1,
+     "paylines": [
+      {
+       "line": 37,
+       "symbol": "samurai",
+       "multiplier": 1
+      }
+     ]
+    }
+   ],
+   "multiplier": 1,
+   "multiplierListed": 1,
+   "payout": 0.001,
+   "balanceChange": 0,
+   "betId": "536092731032"
+  }
+ },
+ {
+  "id": "session-1-nonce-81",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-06.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 81,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s8",
+       "samurai"
+      ],
+      [
+       "s5",
+       "s6",
+       "s1",
+       "s7"
+      ],
+      [
+       "s6",
+       "s9",
+       "s7",
+       "s4"
+      ],
+      [
+       "s6",
+       "scatter",
+       "s3",
+       "wild"
+      ],
+      [
+       "s9",
+       "s9",
+       "s4"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536092797557"
+  }
+ },
+ {
+  "id": "session-1-nonce-82",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-06.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 82,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s5",
+       "s2"
+      ],
+      [
+       "s6",
+       "s3",
+       "s8",
+       "s8"
+      ],
+      [
+       "s9",
+       "s1",
+       "samurai",
+       "s5"
+      ],
+      [
+       "s9",
+       "wild",
+       "s2",
+       "s7"
+      ],
+      [
+       "wild",
+       "wild",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536092865716"
+  }
+ },
+ {
+  "id": "session-1-nonce-83",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-06.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 83,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s5",
+       "s6"
+      ],
+      [
+       "s8",
+       "samurai",
+       "wild",
+       "s6"
+      ],
+      [
+       "s9",
+       "s6",
+       "wild",
+       "samurai"
+      ],
+      [
+       "s6",
+       "samurai",
+       "s6",
+       "s3"
+      ],
+      [
+       "samurai",
+       "s5",
+       "s6"
+      ]
+     ],
+     "spinMultiplier": 12,
+     "paylines": [
+      {
+       "line": 5,
+       "symbol": "s6",
+       "multiplier": 4
+      },
+      {
+       "line": 24,
+       "symbol": "s6",
+       "multiplier": 4
+      },
+      {
+       "line": 28,
+       "symbol": "s6",
+       "multiplier": 4
+      }
+     ]
+    }
+   ],
+   "multiplier": 12,
+   "multiplierListed": 12,
+   "payout": 0.012,
+   "balanceChange": 0.011,
+   "betId": "536092932572"
+  }
+ },
+ {
+  "id": "session-1-nonce-84",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-06.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 84,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "wild",
+       "s9",
+       "s9"
+      ],
+      [
+       "samurai",
+       "s2",
+       "s9",
+       "s1"
+      ],
+      [
+       "s8",
+       "s2",
+       "samurai",
+       "samurai"
+      ],
+      [
+       "s7",
+       "s7",
+       "s1",
+       "samurai"
+      ],
+      [
+       "s5",
+       "s1",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536093000217"
+  }
+ },
+ {
+  "id": "session-1-nonce-85",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-05.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 85,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s8",
+       "s6",
+       "samurai"
+      ],
+      [
+       "s9",
+       "scatter",
+       "s9",
+       "s6"
+      ],
+      [
+       "wild",
+       "s3",
+       "s5",
+       "samurai"
+      ],
+      [
+       "s4",
+       "s5",
+       "s5",
+       "s2"
+      ],
+      [
+       "s1",
+       "s9",
+       "s3"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536093067705"
+  }
+ },
+ {
+  "id": "session-1-nonce-86",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-05.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 86,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "wild",
+       "s4",
+       "s4"
+      ],
+      [
+       "s7",
+       "wild",
+       "s9",
+       "samurai"
+      ],
+      [
+       "samurai",
+       "s5",
+       "samurai",
+       "samurai"
+      ],
+      [
+       "wild",
+       "s9",
+       "s3",
+       "s2"
+      ],
+      [
+       "s3",
+       "s9",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 4.5,
+     "paylines": [
+      {
+       "line": 8,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 14,
+       "symbol": "s5",
+       "multiplier": 2
+      },
+      {
+       "line": 20,
+       "symbol": "samurai",
+       "multiplier": 1
+      },
+      {
+       "line": 25,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 29,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 4.5,
+   "multiplierListed": 4.5,
+   "payout": 0.0045,
+   "balanceChange": 0.0035,
+   "betId": "536093134739"
+  }
+ },
+ {
+  "id": "session-1-nonce-87",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-05.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 87,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s8",
+       "s1",
+       "s2"
+      ],
+      [
+       "s4",
+       "s7",
+       "s8",
+       "samurai"
+      ],
+      [
+       "s6",
+       "s6",
+       "s9",
+       "s2"
+      ],
+      [
+       "samurai",
+       "s7",
+       "s8",
+       "s5"
+      ],
+      [
+       "samurai",
+       "s8",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536093201073"
+  }
+ },
+ {
+  "id": "session-1-nonce-88",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-05.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 88,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s6",
+       "s6"
+      ],
+      [
+       "wild",
+       "s4",
+       "s1",
+       "samurai"
+      ],
+      [
+       "s9",
+       "s8",
+       "s7",
+       "s7"
+      ],
+      [
+       "s2",
+       "wild",
+       "scatter",
+       "s4"
+      ],
+      [
+       "s2",
+       "s2",
+       "s2"
+      ]
+     ],
+     "spinMultiplier": 1.5,
+     "paylines": [
+      {
+       "line": 13,
+       "symbol": "s9",
+       "multiplier": 1.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 1.5,
+   "multiplierListed": 1.5,
+   "payout": 0.0015,
+   "balanceChange": 0.0005,
+   "betId": "536093267843"
+  }
+ },
+ {
+  "id": "session-1-nonce-89",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-05.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 89,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "s2",
+       "s4"
+      ],
+      [
+       "s1",
+       "s9",
+       "s8",
+       "s4"
+      ],
+      [
+       "samurai",
+       "wild",
+       "s5",
+       "s5"
+      ],
+      [
+       "s3",
+       "scatter",
+       "s8",
+       "s3"
+      ],
+      [
+       "s6",
+       "samurai",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536093334592"
+  }
+ },
+ {
+  "id": "session-1-nonce-90",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-05.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 90,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s6",
+       "wild",
+       "s1"
+      ],
+      [
+       "s5",
+       "samurai",
+       "s3",
+       "s1"
+      ],
+      [
+       "s2",
+       "s3",
+       "samurai",
+       "s7"
+      ],
+      [
+       "s4",
+       "s2",
+       "s7",
+       "wild"
+      ],
+      [
+       "wild",
+       "s9",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 1,
+     "paylines": [
+      {
+       "line": 9,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 21,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 1,
+   "multiplierListed": 1,
+   "payout": 0.001,
+   "balanceChange": 0,
+   "betId": "536093401303"
+  }
+ },
+ {
+  "id": "session-1-nonce-91",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-05.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 91,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "s6",
+       "s2"
+      ],
+      [
+       "wild",
+       "s9",
+       "samurai",
+       "scatter"
+      ],
+      [
+       "s6",
+       "s4",
+       "s7",
+       "s9"
+      ],
+      [
+       "s2",
+       "wild",
+       "s3",
+       "s1"
+      ],
+      [
+       "s2",
+       "samurai",
+       "s3"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536093468747"
+  }
+ },
+ {
+  "id": "session-1-nonce-92",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-05.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 92,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s7",
+       "s9",
+       "s5"
+      ],
+      [
+       "s2",
+       "s9",
+       "s3",
+       "s7"
+      ],
+      [
+       "s7",
+       "s9",
+       "s9",
+       "s1"
+      ],
+      [
+       "s1",
+       "s2",
+       "s2",
+       "s5"
+      ],
+      [
+       "wild",
+       "s9",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536093535109"
+  }
+ },
+ {
+  "id": "session-1-nonce-93",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-05.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 93,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s2",
+       "s9",
+       "s9"
+      ],
+      [
+       "s5",
+       "s1",
+       "s9",
+       "s9"
+      ],
+      [
+       "wild",
+       "s8",
+       "s2",
+       "s6"
+      ],
+      [
+       "s9",
+       "wild",
+       "wild",
+       "s6"
+      ],
+      [
+       "s3",
+       "s2",
+       "s1"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536093601777"
+  }
+ },
+ {
+  "id": "session-1-nonce-94",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-05.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 94,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s5",
+       "s4"
+      ],
+      [
+       "s3",
+       "samurai",
+       "s6",
+       "s2"
+      ],
+      [
+       "s1",
+       "s3",
+       "s3",
+       "samurai"
+      ],
+      [
+       "s8",
+       "samurai",
+       "s9",
+       "s2"
+      ],
+      [
+       "samurai",
+       "s5",
+       "s4"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536093669118"
+  }
+ },
+ {
+  "id": "session-1-nonce-95",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-04.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 95,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s4",
+       "s2",
+       "s9"
+      ],
+      [
+       "scatter",
+       "s9",
+       "s8",
+       "s5"
+      ],
+      [
+       "s4",
+       "s8",
+       "s4",
+       "s7"
+      ],
+      [
+       "s4",
+       "s1",
+       "s1",
+       "s9"
+      ],
+      [
+       "s7",
+       "s2",
+       "s8"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536093736344"
+  }
+ },
+ {
+  "id": "session-1-nonce-96",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-04.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 96,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s5",
+       "samurai",
+       "s8"
+      ],
+      [
+       "s4",
+       "scatter",
+       "scatter",
+       "wild"
+      ],
+      [
+       "s6",
+       "s7",
+       "s3",
+       "s2"
+      ],
+      [
+       "samurai",
+       "s9",
+       "s1",
+       "s8"
+      ],
+      [
+       "samurai",
+       "s6",
+       "s3"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536093908827"
+  }
+ },
+ {
+  "id": "session-1-nonce-97",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-04.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 97,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s2",
+       "s4",
+       "s7"
+      ],
+      [
+       "s2",
+       "s3",
+       "s4",
+       "scatter"
+      ],
+      [
+       "s6",
+       "s1",
+       "s2",
+       "s7"
+      ],
+      [
+       "s2",
+       "s9",
+       "samurai",
+       "s1"
+      ],
+      [
+       "samurai",
+       "s3",
+       "s5"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536093969970"
+  }
+ },
+ {
+  "id": "session-1-nonce-98",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-04.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 98,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "s7",
+       "s8"
+      ],
+      [
+       "s8",
+       "samurai",
+       "s6",
+       "s9"
+      ],
+      [
+       "samurai",
+       "s4",
+       "s7",
+       "samurai"
+      ],
+      [
+       "samurai",
+       "s7",
+       "s2",
+       "s1"
+      ],
+      [
+       "s3",
+       "s3",
+       "s4"
+      ]
+     ],
+     "spinMultiplier": 1.5,
+     "paylines": [
+      {
+       "line": 8,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 20,
+       "symbol": "samurai",
+       "multiplier": 1
+      }
+     ]
+    }
+   ],
+   "multiplier": 1.5,
+   "multiplierListed": 1.5,
+   "payout": 0.0015,
+   "balanceChange": 0.0005,
+   "betId": "536094032355"
+  }
+ },
+ {
+  "id": "session-1-nonce-99",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-04.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 99,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s2",
+       "samurai",
+       "s4"
+      ],
+      [
+       "s7",
+       "wild",
+       "s9",
+       "s2"
+      ],
+      [
+       "s9",
+       "scatter",
+       "s2",
+       "wild"
+      ],
+      [
+       "wild",
+       "s3",
+       "wild",
+       "s5"
+      ],
+      [
+       "s6",
+       "s8",
+       "s7"
+      ]
+     ],
+     "spinMultiplier": 1.5,
+     "paylines": [
+      {
+       "line": 29,
+       "symbol": "s2",
+       "multiplier": 1.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 1.5,
+   "multiplierListed": 1.5,
+   "payout": 0.0015,
+   "balanceChange": 0.0005,
+   "betId": "536094092870"
+  }
+ },
+ {
+  "id": "session-1-nonce-100",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-04.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 100,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s8",
+       "s2",
+       "s7"
+      ],
+      [
+       "s1",
+       "s1",
+       "s1",
+       "s2"
+      ],
+      [
+       "s6",
+       "samurai",
+       "s4",
+       "s8"
+      ],
+      [
+       "s3",
+       "s7",
+       "samurai",
+       "s2"
+      ],
+      [
+       "s7",
+       "s5",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536094152810"
+  }
+ },
+ {
+  "id": "session-1-nonce-101",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-04.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 101,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "s7",
+       "samurai"
+      ],
+      [
+       "s2",
+       "s6",
+       "s4",
+       "s3"
+      ],
+      [
+       "s9",
+       "s1",
+       "s1",
+       "s9"
+      ],
+      [
+       "scatter",
+       "wild",
+       "s2",
+       "s6"
+      ],
+      [
+       "s1",
+       "s2",
+       "s5"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536094214561"
+  }
+ },
+ {
+  "id": "session-1-nonce-102",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-04.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 102,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s7",
+       "s4"
+      ],
+      [
+       "s9",
+       "s6",
+       "s9",
+       "scatter"
+      ],
+      [
+       "s2",
+       "s9",
+       "s9",
+       "s2"
+      ],
+      [
+       "s2",
+       "s5",
+       "s6",
+       "s5"
+      ],
+      [
+       "s8",
+       "s7",
+       "s3"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536094275421"
+  }
+ },
+ {
+  "id": "session-1-nonce-103",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-04.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 103,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s3",
+       "s5",
+       "samurai"
+      ],
+      [
+       "s1",
+       "s9",
+       "s5",
+       "s3"
+      ],
+      [
+       "s1",
+       "scatter",
+       "s9",
+       "s2"
+      ],
+      [
+       "s9",
+       "s7",
+       "s4",
+       "s9"
+      ],
+      [
+       "samurai",
+       "s7",
+       "s2"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536094336828"
+  }
+ },
+ {
+  "id": "session-1-nonce-104",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-04.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 104,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s4",
+       "s2",
+       "s1"
+      ],
+      [
+       "s9",
+       "samurai",
+       "s1",
+       "s2"
+      ],
+      [
+       "scatter",
+       "s8",
+       "scatter",
+       "s4"
+      ],
+      [
+       "s5",
+       "s1",
+       "s7",
+       "s9"
+      ],
+      [
+       "s3",
+       "s6",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536094399010"
+  }
+ },
+ {
+  "id": "session-1-nonce-105",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-03.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 105,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "s4",
+       "s8"
+      ],
+      [
+       "s2",
+       "samurai",
+       "s5",
+       "scatter"
+      ],
+      [
+       "s9",
+       "s7",
+       "s5",
+       "s9"
+      ],
+      [
+       "samurai",
+       "s2",
+       "s4",
+       "s8"
+      ],
+      [
+       "s8",
+       "s8",
+       "s4"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536094461409"
+  }
+ },
+ {
+  "id": "session-1-nonce-106",
+  "source": "Session of 2026-11-22. The reels after the last round and the balance: 02-rng/01b-bet-106.png. The reels that won the extra rounds: 02-rng/01e-bet-106-entry-1.png. Bet record: 02-rng/01c-bet-106-record.png, with the nonce and the seeds on 01d-bet-106-nonce.png. The bet record shows every round: round 0 on the record itself, the others on 02-rng/01f-bet-106-round-01.png to 01f-bet-106-round-10.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-03.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 106,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s6",
+       "s1",
+       "samurai"
+      ],
+      [
+       "s7",
+       "scatter",
+       "s6",
+       "wild"
+      ],
+      [
+       "s1",
+       "wild",
+       "samurai",
+       "wild"
+      ],
+      [
+       "scatter",
+       "scatter",
+       "wild",
+       "s5"
+      ],
+      [
+       "s2",
+       "samurai",
+       "s6"
+      ]
+     ],
+     "spinMultiplier": 7,
+     "paylines": [
+      {
+       "line": 6,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 12,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 18,
+       "symbol": "samurai",
+       "multiplier": 1
+      },
+      {
+       "line": 24,
+       "symbol": "samurai",
+       "multiplier": 1
+      },
+      {
+       "line": 33,
+       "symbol": "s6",
+       "multiplier": 2
+      },
+      {
+       "line": 38,
+       "symbol": "s6",
+       "multiplier": 2
+      }
+     ]
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s1",
+       "s4",
+       "s8"
+      ],
+      [
+       "s5",
+       "s8",
+       "s9",
+       "s1"
+      ],
+      [
+       "s7",
+       "wild",
+       "s8",
+       "samurai"
+      ],
+      [
+       "s6",
+       "s6",
+       "s8",
+       "s6"
+      ],
+      [
+       "s2",
+       "s8",
+       "s8"
+      ]
+     ],
+     "spinMultiplier": 1.5,
+     "paylines": [
+      {
+       "line": 36,
+       "symbol": "s8",
+       "multiplier": 1.5
+      }
+     ]
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s4",
+       "s9",
+       "s1"
+      ],
+      [
+       "samurai",
+       "s9",
+       "s6",
+       "s3"
+      ],
+      [
+       "s5",
+       "s5",
+       "wild",
+       "s7"
+      ],
+      [
+       "s6",
+       "s2",
+       "s6",
+       "s5"
+      ],
+      [
+       "s5",
+       "s8",
+       "s6"
+      ]
+     ],
+     "spinMultiplier": 3,
+     "paylines": [
+      {
+       "line": 9,
+       "symbol": "s9",
+       "multiplier": 1.5
+      },
+      {
+       "line": 21,
+       "symbol": "s9",
+       "multiplier": 1.5
+      }
+     ]
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s9",
+       "s1",
+       "s6"
+      ],
+      [
+       "s1",
+       "wild",
+       "scatter",
+       "s4"
+      ],
+      [
+       "scatter",
+       "wild",
+       "s9",
+       "s4"
+      ],
+      [
+       "s2",
+       "s1",
+       "s7",
+       "wild"
+      ],
+      [
+       "s4",
+       "s2",
+       "s5"
+      ]
+     ],
+     "spinMultiplier": 10,
+     "paylines": [
+      {
+       "line": 2,
+       "symbol": "s9",
+       "multiplier": 1.5
+      },
+      {
+       "line": 3,
+       "symbol": "s1",
+       "multiplier": 2
+      },
+      {
+       "line": 14,
+       "symbol": "s9",
+       "multiplier": 1.5
+      },
+      {
+       "line": 15,
+       "symbol": "s1",
+       "multiplier": 1
+      },
+      {
+       "line": 25,
+       "symbol": "s9",
+       "multiplier": 1.5
+      },
+      {
+       "line": 29,
+       "symbol": "s9",
+       "multiplier": 1.5
+      },
+      {
+       "line": 35,
+       "symbol": "s1",
+       "multiplier": 1
+      }
+     ]
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s5",
+       "samurai",
+       "samurai"
+      ],
+      [
+       "s6",
+       "s8",
+       "s6",
+       "s7"
+      ],
+      [
+       "s4",
+       "scatter",
+       "s6",
+       "s8"
+      ],
+      [
+       "s5",
+       "samurai",
+       "wild",
+       "samurai"
+      ],
+      [
+       "s9",
+       "s1",
+       "s3"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s6",
+       "s4",
+       "samurai"
+      ],
+      [
+       "samurai",
+       "samurai",
+       "s9",
+       "s2"
+      ],
+      [
+       "s3",
+       "samurai",
+       "s3",
+       "s2"
+      ],
+      [
+       "s9",
+       "s9",
+       "s3",
+       "s7"
+      ],
+      [
+       "s5",
+       "s5",
+       "s2"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s9",
+       "s6",
+       "s7"
+      ],
+      [
+       "s2",
+       "s1",
+       "s6",
+       "s1"
+      ],
+      [
+       "s5",
+       "s3",
+       "s9",
+       "s5"
+      ],
+      [
+       "scatter",
+       "s2",
+       "s6",
+       "s6"
+      ],
+      [
+       "s9",
+       "s9",
+       "s8"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "samurai",
+       "s1",
+       "s7"
+      ],
+      [
+       "s9",
+       "s9",
+       "s6",
+       "s7"
+      ],
+      [
+       "s7",
+       "s6",
+       "s2",
+       "s3"
+      ],
+      [
+       "s1",
+       "samurai",
+       "s6",
+       "s5"
+      ],
+      [
+       "wild",
+       "s1",
+       "s5"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s3",
+       "s5",
+       "s9"
+      ],
+      [
+       "s8",
+       "wild",
+       "samurai",
+       "s9"
+      ],
+      [
+       "s8",
+       "s8",
+       "s1",
+       "samurai"
+      ],
+      [
+       "s9",
+       "s8",
+       "s4",
+       "s5"
+      ],
+      [
+       "s4",
+       "s1",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "samurai",
+       "s3",
+       "s6"
+      ],
+      [
+       "s4",
+       "s1",
+       "wild",
+       "s8"
+      ],
+      [
+       "s5",
+       "s5",
+       "s3",
+       "s2"
+      ],
+      [
+       "samurai",
+       "s2",
+       "s4",
+       "s5"
+      ],
+      [
+       "samurai",
+       "s5",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 3,
+     "paylines": [
+      {
+       "line": 4,
+       "symbol": "s3",
+       "multiplier": 1.5
+      },
+      {
+       "line": 16,
+       "symbol": "s3",
+       "multiplier": 1.5
+      }
+     ]
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s7",
+       "s4",
+       "s6"
+      ],
+      [
+       "s1",
+       "s7",
+       "s4",
+       "s9"
+      ],
+      [
+       "s8",
+       "s2",
+       "s2",
+       "s8"
+      ],
+      [
+       "s4",
+       "s5",
+       "s5",
+       "s8"
+      ],
+      [
+       "s7",
+       "s9",
+       "s1"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 24.5,
+   "multiplierListed": 24.5,
+   "payout": 0.0245,
+   "balanceChange": 0.0235,
+   "betId": "536094522339",
+   "multiplierOnRecord": 24.5,
+   "roundMultipliersOnRecord": [
+    7,
+    1.5,
+    3,
+    10,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0
+   ]
+  }
+ },
+ {
+  "id": "session-1-nonce-107",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-03.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 107,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "samurai",
+       "s9",
+       "s1"
+      ],
+      [
+       "wild",
+       "s9",
+       "s5",
+       "wild"
+      ],
+      [
+       "s8",
+       "samurai",
+       "s9",
+       "s7"
+      ],
+      [
+       "s3",
+       "samurai",
+       "samurai",
+       "s1"
+      ],
+      [
+       "samurai",
+       "s7",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 2,
+     "paylines": [
+      {
+       "line": 7,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 19,
+       "symbol": "samurai",
+       "multiplier": 1.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 2,
+   "multiplierListed": 2,
+   "payout": 0.002,
+   "balanceChange": 0.001,
+   "betId": "536094681240"
+  }
+ },
+ {
+  "id": "session-1-nonce-108",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-03.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 108,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s2",
+       "s1",
+       "s3"
+      ],
+      [
+       "samurai",
+       "s9",
+       "samurai",
+       "s5"
+      ],
+      [
+       "s6",
+       "s9",
+       "s4",
+       "s5"
+      ],
+      [
+       "samurai",
+       "samurai",
+       "scatter",
+       "s4"
+      ],
+      [
+       "s8",
+       "s5",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536094742013"
+  }
+ },
+ {
+  "id": "session-1-nonce-109",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-03.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 109,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s7",
+       "s7",
+       "samurai"
+      ],
+      [
+       "s8",
+       "samurai",
+       "s5",
+       "s2"
+      ],
+      [
+       "s7",
+       "samurai",
+       "s3",
+       "samurai"
+      ],
+      [
+       "s3",
+       "s9",
+       "samurai",
+       "samurai"
+      ],
+      [
+       "s2",
+       "s8",
+       "s5"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536094802610"
+  }
+ },
+ {
+  "id": "session-1-nonce-110",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-03.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 110,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s3",
+       "s9",
+       "s9"
+      ],
+      [
+       "samurai",
+       "s9",
+       "wild",
+       "s8"
+      ],
+      [
+       "s1",
+       "wild",
+       "s9",
+       "s3"
+      ],
+      [
+       "s2",
+       "s2",
+       "samurai",
+       "s6"
+      ],
+      [
+       "samurai",
+       "wild",
+       "s3"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536094863876"
+  }
+ },
+ {
+  "id": "session-1-nonce-111",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-03.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 111,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s8",
+       "samurai",
+       "s1"
+      ],
+      [
+       "s5",
+       "s1",
+       "s5",
+       "s1"
+      ],
+      [
+       "wild",
+       "s5",
+       "s5",
+       "s9"
+      ],
+      [
+       "s3",
+       "samurai",
+       "s1",
+       "s4"
+      ],
+      [
+       "s9",
+       "samurai",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536094925229"
+  }
+ },
+ {
+  "id": "session-1-nonce-112",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-03.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 112,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s3",
+       "wild",
+       "s3"
+      ],
+      [
+       "s1",
+       "wild",
+       "s6",
+       "s1"
+      ],
+      [
+       "s2",
+       "wild",
+       "s1",
+       "wild"
+      ],
+      [
+       "s8",
+       "s2",
+       "s3",
+       "s1"
+      ],
+      [
+       "s9",
+       "s7",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 7.5,
+     "paylines": [
+      {
+       "line": 3,
+       "symbol": "s2",
+       "multiplier": 1.5
+      },
+      {
+       "line": 15,
+       "symbol": "s3",
+       "multiplier": 1.5
+      },
+      {
+       "line": 27,
+       "symbol": "s2",
+       "multiplier": 1.5
+      },
+      {
+       "line": 34,
+       "symbol": "s1",
+       "multiplier": 1.5
+      },
+      {
+       "line": 40,
+       "symbol": "s1",
+       "multiplier": 1.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 7.5,
+   "multiplierListed": 7.5,
+   "payout": 0.0075,
+   "balanceChange": 0.0065,
+   "betId": "536094986129"
+  }
+ },
+ {
+  "id": "session-1-nonce-113",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-03.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 113,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s7",
+       "s7",
+       "s8"
+      ],
+      [
+       "s4",
+       "s8",
+       "s2",
+       "s9"
+      ],
+      [
+       "s1",
+       "s9",
+       "samurai",
+       "s9"
+      ],
+      [
+       "s8",
+       "samurai",
+       "s5",
+       "s6"
+      ],
+      [
+       "wild",
+       "s7",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536095047425"
+  }
+ },
+ {
+  "id": "session-1-nonce-114",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-03.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 114,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s5",
+       "s3",
+       "samurai"
+      ],
+      [
+       "s7",
+       "s6",
+       "s9",
+       "s6"
+      ],
+      [
+       "s7",
+       "s1",
+       "s5",
+       "wild"
+      ],
+      [
+       "s7",
+       "samurai",
+       "s8",
+       "s1"
+      ],
+      [
+       "s7",
+       "s3",
+       "s2"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536095108601"
+  }
+ },
+ {
+  "id": "session-1-nonce-115",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-02.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 115,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "wild",
+       "s3",
+       "wild"
+      ],
+      [
+       "s6",
+       "s8",
+       "s9",
+       "s9"
+      ],
+      [
+       "scatter",
+       "samurai",
+       "s6",
+       "s1"
+      ],
+      [
+       "s5",
+       "s9",
+       "wild",
+       "s4"
+      ],
+      [
+       "s2",
+       "s1",
+       "s3"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536095172316"
+  }
+ },
+ {
+  "id": "session-1-nonce-116",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-02.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 116,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s5",
+       "samurai",
+       "s9"
+      ],
+      [
+       "wild",
+       "s9",
+       "s4",
+       "s3"
+      ],
+      [
+       "s2",
+       "s2",
+       "wild",
+       "s5"
+      ],
+      [
+       "s8",
+       "s2",
+       "s7",
+       "wild"
+      ],
+      [
+       "s3",
+       "s6",
+       "s7"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536095233801"
+  }
+ },
+ {
+  "id": "session-1-nonce-117",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-02.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 117,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "wild",
+       "s7",
+       "s9"
+      ],
+      [
+       "wild",
+       "s7",
+       "s9",
+       "s5"
+      ],
+      [
+       "s1",
+       "s5",
+       "s6",
+       "samurai"
+      ],
+      [
+       "s6",
+       "wild",
+       "s2",
+       "s8"
+      ],
+      [
+       "wild",
+       "s9",
+       "s4"
+      ]
+     ],
+     "spinMultiplier": 7,
+     "paylines": [
+      {
+       "line": 13,
+       "symbol": "s1",
+       "multiplier": 3
+      },
+      {
+       "line": 19,
+       "symbol": "s5",
+       "multiplier": 4
+      }
+     ]
+    }
+   ],
+   "multiplier": 7,
+   "multiplierListed": 7,
+   "payout": 0.007,
+   "balanceChange": 0.006,
+   "betId": "536095296220"
+  }
+ },
+ {
+  "id": "session-1-nonce-118",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-02.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 118,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s8",
+       "s6",
+       "s2"
+      ],
+      [
+       "scatter",
+       "s9",
+       "s5",
+       "s6"
+      ],
+      [
+       "s2",
+       "s7",
+       "samurai",
+       "samurai"
+      ],
+      [
+       "samurai",
+       "s7",
+       "s4",
+       "s1"
+      ],
+      [
+       "s6",
+       "s5",
+       "s3"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536095359276"
+  }
+ },
+ {
+  "id": "session-1-nonce-119",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-02.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 119,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s4",
+       "s9",
+       "s7"
+      ],
+      [
+       "scatter",
+       "scatter",
+       "s9",
+       "s5"
+      ],
+      [
+       "s3",
+       "s8",
+       "wild",
+       "s5"
+      ],
+      [
+       "s6",
+       "wild",
+       "s2",
+       "s1"
+      ],
+      [
+       "s4",
+       "samurai",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 1.5,
+     "paylines": [
+      {
+       "line": 16,
+       "symbol": "s9",
+       "multiplier": 1.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 1.5,
+   "multiplierListed": 1.5,
+   "payout": 0.0015,
+   "balanceChange": 0.0005,
+   "betId": "536095421958"
+  }
+ },
+ {
+  "id": "session-1-nonce-120",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-02.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 120,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s3",
+       "s9"
+      ],
+      [
+       "wild",
+       "s2",
+       "s4",
+       "s9"
+      ],
+      [
+       "s9",
+       "s5",
+       "s7",
+       "s5"
+      ],
+      [
+       "s1",
+       "s9",
+       "s9",
+       "s5"
+      ],
+      [
+       "samurai",
+       "s4",
+       "s6"
+      ]
+     ],
+     "spinMultiplier": 1.5,
+     "paylines": [
+      {
+       "line": 13,
+       "symbol": "s9",
+       "multiplier": 1.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 1.5,
+   "multiplierListed": 1.5,
+   "payout": 0.0015,
+   "balanceChange": 0.0005,
+   "betId": "536095484542"
+  }
+ },
+ {
+  "id": "session-1-nonce-121",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-02.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 121,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s7",
+       "s2",
+       "s2"
+      ],
+      [
+       "s6",
+       "s8",
+       "s9",
+       "wild"
+      ],
+      [
+       "s2",
+       "s1",
+       "wild",
+       "s4"
+      ],
+      [
+       "s7",
+       "s8",
+       "samurai",
+       "samurai"
+      ],
+      [
+       "s2",
+       "s4",
+       "s3"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536095547496"
+  }
+ },
+ {
+  "id": "session-1-nonce-122",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-02.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 122,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s1",
+       "s9",
+       "s4"
+      ],
+      [
+       "s7",
+       "s8",
+       "s3",
+       "samurai"
+      ],
+      [
+       "samurai",
+       "s8",
+       "s9",
+       "s8"
+      ],
+      [
+       "s9",
+       "s6",
+       "s3",
+       "s3"
+      ],
+      [
+       "s3",
+       "samurai",
+       "s7"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536095609598"
+  }
+ },
+ {
+  "id": "session-1-nonce-123",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-02.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 123,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s4",
+       "s8",
+       "samurai"
+      ],
+      [
+       "s7",
+       "samurai",
+       "samurai",
+       "s9"
+      ],
+      [
+       "samurai",
+       "wild",
+       "s7",
+       "s5"
+      ],
+      [
+       "s5",
+       "samurai",
+       "s7",
+       "s9"
+      ],
+      [
+       "samurai",
+       "s9",
+       "s3"
+      ]
+     ],
+     "spinMultiplier": 2.5,
+     "paylines": [
+      {
+       "line": 28,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 32,
+       "symbol": "samurai",
+       "multiplier": 1
+      },
+      {
+       "line": 37,
+       "symbol": "samurai",
+       "multiplier": 1
+      }
+     ]
+    }
+   ],
+   "multiplier": 2.5,
+   "multiplierListed": 2.5,
+   "payout": 0.0025,
+   "balanceChange": 0.0015,
+   "betId": "536095672016"
+  }
+ },
+ {
+  "id": "session-1-nonce-124",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-02.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 124,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "wild",
+       "s2",
+       "samurai"
+      ],
+      [
+       "s9",
+       "s1",
+       "s1",
+       "wild"
+      ],
+      [
+       "s6",
+       "s4",
+       "s1",
+       "s4"
+      ],
+      [
+       "s8",
+       "s1",
+       "s9",
+       "s1"
+      ],
+      [
+       "s6",
+       "s6",
+       "s6"
+      ]
+     ],
+     "spinMultiplier": 1.5,
+     "paylines": [
+      {
+       "line": 25,
+       "symbol": "s1",
+       "multiplier": 1.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 1.5,
+   "multiplierListed": 1.5,
+   "payout": 0.0015,
+   "balanceChange": 0.0005,
+   "betId": "536095734351"
+  }
+ },
+ {
+  "id": "session-1-nonce-125",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-01.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 125,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "s5",
+       "s1"
+      ],
+      [
+       "s3",
+       "s9",
+       "s1",
+       "s9"
+      ],
+      [
+       "s9",
+       "samurai",
+       "wild",
+       "s8"
+      ],
+      [
+       "s3",
+       "samurai",
+       "s4",
+       "s2"
+      ],
+      [
+       "s7",
+       "samurai",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536095797262"
+  }
+ },
+ {
+  "id": "session-1-nonce-126",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-01.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 126,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s8",
+       "s9",
+       "s9"
+      ],
+      [
+       "scatter",
+       "s5",
+       "s8",
+       "s9"
+      ],
+      [
+       "s5",
+       "samurai",
+       "s4",
+       "s8"
+      ],
+      [
+       "s8",
+       "s1",
+       "s8",
+       "s1"
+      ],
+      [
+       "samurai",
+       "s6",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 1.5,
+     "paylines": [
+      {
+       "line": 38,
+       "symbol": "s8",
+       "multiplier": 1.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 1.5,
+   "multiplierListed": 1.5,
+   "payout": 0.0015,
+   "balanceChange": 0.0005,
+   "betId": "536095860458"
+  }
+ },
+ {
+  "id": "session-1-nonce-127",
+  "source": "Session of 2026-11-22. The reels after the last round and the balance: 02-rng/01b-bet-127.png. The reels that won the extra rounds: 02-rng/01e-bet-127-entry-1.png. Bet record: 02-rng/01c-bet-127-record.png, with the nonce and the seeds on 01d-bet-127-nonce.png. The bet record shows every round: round 0 on the record itself, the others on 02-rng/01f-bet-127-round-01.png to 01f-bet-127-round-10.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-01.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 127,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s4",
+       "s3",
+       "wild"
+      ],
+      [
+       "s2",
+       "s9",
+       "s6",
+       "s6"
+      ],
+      [
+       "s2",
+       "s7",
+       "scatter",
+       "scatter"
+      ],
+      [
+       "s9",
+       "s5",
+       "wild",
+       "scatter"
+      ],
+      [
+       "s9",
+       "samurai",
+       "s2"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s1",
+       "wild",
+       "s4"
+      ],
+      [
+       "s5",
+       "s5",
+       "wild",
+       "s6"
+      ],
+      [
+       "samurai",
+       "scatter",
+       "s9",
+       "samurai"
+      ],
+      [
+       "samurai",
+       "s9",
+       "s5",
+       "wild"
+      ],
+      [
+       "s5",
+       "s4",
+       "s5"
+      ]
+     ],
+     "spinMultiplier": 7,
+     "paylines": [
+      {
+       "line": 4,
+       "symbol": "s9",
+       "multiplier": 1.5
+      },
+      {
+       "line": 16,
+       "symbol": "s9",
+       "multiplier": 3
+      },
+      {
+       "line": 26,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 30,
+       "symbol": "samurai",
+       "multiplier": 2
+      }
+     ]
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s5",
+       "s3",
+       "s5"
+      ],
+      [
+       "s7",
+       "s4",
+       "s1",
+       "s5"
+      ],
+      [
+       "samurai",
+       "s9",
+       "s3",
+       "s9"
+      ],
+      [
+       "s9",
+       "samurai",
+       "s6",
+       "wild"
+      ],
+      [
+       "samurai",
+       "s9",
+       "s3"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s4",
+       "wild",
+       "s2"
+      ],
+      [
+       "scatter",
+       "s6",
+       "s1",
+       "s8"
+      ],
+      [
+       "s2",
+       "s5",
+       "s3",
+       "samurai"
+      ],
+      [
+       "s5",
+       "s4",
+       "samurai",
+       "samurai"
+      ],
+      [
+       "s4",
+       "s1",
+       "s8"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s4",
+       "s6",
+       "s9"
+      ],
+      [
+       "samurai",
+       "s3",
+       "s4",
+       "s5"
+      ],
+      [
+       "s2",
+       "scatter",
+       "s6",
+       "wild"
+      ],
+      [
+       "s1",
+       "s9",
+       "s3",
+       "s7"
+      ],
+      [
+       "s2",
+       "s7",
+       "s5"
+      ]
+     ],
+     "spinMultiplier": 1.5,
+     "paylines": [
+      {
+       "line": 38,
+       "symbol": "s4",
+       "multiplier": 1.5
+      }
+     ]
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "samurai",
+       "s7",
+       "s8"
+      ],
+      [
+       "wild",
+       "s6",
+       "s9",
+       "s8"
+      ],
+      [
+       "s5",
+       "scatter",
+       "s9",
+       "s1"
+      ],
+      [
+       "s9",
+       "s3",
+       "samurai",
+       "samurai"
+      ],
+      [
+       "s6",
+       "s1",
+       "s2"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s4",
+       "s5",
+       "s7"
+      ],
+      [
+       "s2",
+       "s3",
+       "s5",
+       "samurai"
+      ],
+      [
+       "s5",
+       "samurai",
+       "s5",
+       "s1"
+      ],
+      [
+       "samurai",
+       "s3",
+       "s5",
+       "s5"
+      ],
+      [
+       "s5",
+       "s7",
+       "s1"
+      ]
+     ],
+     "spinMultiplier": 6,
+     "paylines": [
+      {
+       "line": 4,
+       "symbol": "s5",
+       "multiplier": 4
+      },
+      {
+       "line": 16,
+       "symbol": "s5",
+       "multiplier": 2
+      }
+     ]
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s1",
+       "s2",
+       "s9"
+      ],
+      [
+       "s1",
+       "s6",
+       "s4",
+       "s9"
+      ],
+      [
+       "s8",
+       "s9",
+       "s3",
+       "samurai"
+      ],
+      [
+       "scatter",
+       "s3",
+       "s9",
+       "s1"
+      ],
+      [
+       "samurai",
+       "s1",
+       "s1"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s2",
+       "s9",
+       "s5"
+      ],
+      [
+       "wild",
+       "s2",
+       "s2",
+       "samurai"
+      ],
+      [
+       "s9",
+       "s8",
+       "s6",
+       "s8"
+      ],
+      [
+       "s8",
+       "s1",
+       "s1",
+       "s9"
+      ],
+      [
+       "s8",
+       "s9",
+       "s5"
+      ]
+     ],
+     "spinMultiplier": 1.5,
+     "paylines": [
+      {
+       "line": 39,
+       "symbol": "s9",
+       "multiplier": 1.5
+      }
+     ]
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s9",
+       "s9",
+       "samurai"
+      ],
+      [
+       "s6",
+       "scatter",
+       "s4",
+       "s5"
+      ],
+      [
+       "s7",
+       "s5",
+       "s1",
+       "wild"
+      ],
+      [
+       "s5",
+       "s5",
+       "s9",
+       "s6"
+      ],
+      [
+       "s3",
+       "s4",
+       "s8"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "bonus",
+     "view": [
+      [
+       "s9",
+       "s7",
+       "s6"
+      ],
+      [
+       "wild",
+       "s9",
+       "s8",
+       "s8"
+      ],
+      [
+       "s6",
+       "s1",
+       "s4",
+       "s9"
+      ],
+      [
+       "s7",
+       "s7",
+       "s8",
+       "s6"
+      ],
+      [
+       "s8",
+       "s8",
+       "wild"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 16,
+   "multiplierListed": 16,
+   "payout": 0.016,
+   "balanceChange": 0.015,
+   "betId": "536095923370",
+   "multiplierOnRecord": 16,
+   "roundMultipliersOnRecord": [
+    0,
+    7,
+    0,
+    0,
+    1.5,
+    0,
+    6,
+    0,
+    1.5,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "id": "session-1-nonce-128",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-01.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 128,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s9",
+       "samurai",
+       "s6"
+      ],
+      [
+       "s3",
+       "s6",
+       "s8",
+       "s7"
+      ],
+      [
+       "s7",
+       "s9",
+       "samurai",
+       "s6"
+      ],
+      [
+       "s2",
+       "s6",
+       "s2",
+       "wild"
+      ],
+      [
+       "s3",
+       "wild",
+       "s9"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536096074392"
+  }
+ },
+ {
+  "id": "session-1-nonce-129",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-01.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 129,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s8",
+       "s5",
+       "s1"
+      ],
+      [
+       "s6",
+       "s7",
+       "samurai",
+       "s2"
+      ],
+      [
+       "wild",
+       "s5",
+       "s1",
+       "s4"
+      ],
+      [
+       "s9",
+       "s9",
+       "samurai",
+       "s2"
+      ],
+      [
+       "s1",
+       "s3",
+       "s4"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536096138143"
+  }
+ },
+ {
+  "id": "session-1-nonce-130",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-01.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 130,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s8",
+       "s9",
+       "s3"
+      ],
+      [
+       "s7",
+       "wild",
+       "s1",
+       "s3"
+      ],
+      [
+       "s6",
+       "s5",
+       "s9",
+       "s9"
+      ],
+      [
+       "s9",
+       "s7",
+       "s7",
+       "s3"
+      ],
+      [
+       "s4",
+       "s4",
+       "s2"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536096201445"
+  }
+ },
+ {
+  "id": "session-1-nonce-131",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-01.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 131,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s3",
+       "samurai",
+       "s4"
+      ],
+      [
+       "s6",
+       "wild",
+       "s7",
+       "scatter"
+      ],
+      [
+       "samurai",
+       "samurai",
+       "samurai",
+       "s5"
+      ],
+      [
+       "s2",
+       "s9",
+       "s5",
+       "s2"
+      ],
+      [
+       "s8",
+       "s3",
+       "s2"
+      ]
+     ],
+     "spinMultiplier": 3,
+     "paylines": [
+      {
+       "line": 3,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 9,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 15,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 21,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 27,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      },
+      {
+       "line": 31,
+       "symbol": "samurai",
+       "multiplier": 0.5
+      }
+     ]
+    }
+   ],
+   "multiplier": 3,
+   "multiplierListed": 3,
+   "payout": 0.003,
+   "balanceChange": 0.002,
+   "betId": "536096263774"
+  }
+ },
+ {
+  "id": "session-1-nonce-132",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-01.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 132,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s6",
+       "s1",
+       "s1"
+      ],
+      [
+       "s7",
+       "s5",
+       "s5",
+       "s5"
+      ],
+      [
+       "scatter",
+       "scatter",
+       "s6",
+       "s3"
+      ],
+      [
+       "s6",
+       "s3",
+       "s6",
+       "s8"
+      ],
+      [
+       "s9",
+       "s4",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536096326390"
+  }
+ },
+ {
+  "id": "session-1-nonce-133",
+  "source": "Session of 2026-11-22. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-01.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 133,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s2",
+       "s4",
+       "s1"
+      ],
+      [
+       "s2",
+       "s7",
+       "s1",
+       "s7"
+      ],
+      [
+       "s1",
+       "s3",
+       "s9",
+       "s2"
+      ],
+      [
+       "s9",
+       "s9",
+       "s9",
+       "scatter"
+      ],
+      [
+       "s9",
+       "s1",
+       "s8"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    }
+   ],
+   "multiplier": 0,
+   "multiplierListed": 0,
+   "payout": 0,
+   "balanceChange": -0.001,
+   "betId": "536096390073"
+  }
+ },
+ {
+  "id": "session-1-nonce-134",
+  "source": "Session of 2026-11-22. The reels after the last round and the balance: 02-rng/01b-bet-134.png. The reels that won the extra rounds: 02-rng/01e-bet-134-entry-1.png. Bet record: 02-rng/01c-bet-134-record.png, with the nonce and the seeds on 01d-bet-134-nonce.png. The bet record shows every round: round 0 on the record itself, the others on 02-rng/01f-bet-134-round-01.png to 01f-bet-134-round-05.png. The account's bet list with the amount, the multiplier, the payout and the bet ID: 02-rng/01h-bet-list-page-01.png.",
+  "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+  "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+  "clientSeed": "fgbluesamurai20261122q6pg",
+  "nonce": 134,
+  "bet": {
+   "amount": 0.001,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "type": "regular",
+     "view": [
+      [
+       "s2",
+       "s1",
+       "s7"
+      ],
+      [
+       "s4",
+       "s3",
+       "s1",
+       "s2"
+      ],
+      [
+       "s2",
+       "s2",
+       "s2",
+       "s5"
+      ],
+      [
+       "wild",
+       "s2",
+       "s8",
+       "s4"
+      ],
+      [
+       "samurai",
+       "samurai",
+       "samurai"
+      ]
+     ],
+     "spinMultiplier": 0,
+     "paylines": []
+    },
+    {
+     "type": "special",
+     "view": [
+      [
+       "s2",
+       "s1",
+       "s9",
+       "s8"
+      ],
+      [
+       "s4",
+       "wild",
+       "samurai",
+       "s9"
+      ],
+      [
+       "s2",
+       "s5",
+       "s9",
+       "scatter"
+      ]
+     ],
+     "spinMultiplier": 1
+    },
+    {
+     "type": "special",
+     "view": [
+      [
+       "s2",
+       "s3",
+       "samurai",
+       "s7"
+      ],
+      [
+       "s2",
+       "s4",
+       "samurai",
+       "s2"
+      ],
+      [
+       "s3",
+       "samurai",
+       "s4",
+       "s5"
+      ]
+     ],
+     "spinMultiplier": 2
+    },
+    {
+     "type": "special",
+     "view": [
+      [
+       "s1",
+       "s9",
+       "samurai",
+       "s5"
+      ],
+      [
+       "s9",
+       "s6",
+       "samurai",
+       "s2"
+      ],
+      [
+       "samurai",
+       "samurai",
+       "s6",
+       "s3"
+      ]
+     ],
+     "spinMultiplier": 2.5
+    },
+    {
+     "type": "special",
+     "view": [
+      [
+       "s2",
+       "s6",
+       "samurai",
+       "s8"
+      ],
+      [
+       "s1",
+       "s8",
+       "samurai",
+       "s1"
+      ],
+      [
+       "samurai",
+       "samurai",
+       "s2",
+       "s2"
+      ]
+     ],
+     "spinMultiplier": 2.5
+    },
+    {
+     "type": "special",
+     "view": [
+      [
+       "scatter",
+       "scatter",
+       "samurai",
+       "scatter"
+      ],
+      [
+       "s4",
+       "s7",
+       "samurai",
+       "samurai"
+      ],
+      [
+       "samurai",
+       "samurai",
+       "s4",
+       "scatter"
+      ]
+     ],
+     "spinMultiplier": 5
+    }
+   ],
+   "multiplier": 5,
+   "multiplierListed": 5,
+   "payout": 0.005,
+   "balanceChange": 0.004,
+   "betId": "536096453996",
+   "multiplierOnRecord": 5,
+   "roundMultipliersOnRecord": [
+    0,
+    1,
+    1,
+    0.5,
+    0,
+    2.5
+   ]
+  }
+ }
+]

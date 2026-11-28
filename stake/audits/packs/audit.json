@@ -1,0 +1,32 @@
+{
+  "auditId": "FG-PF-2026-11-STK-PACKS-001",
+  "casino": "stake",
+  "game": "packs",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 72,
+  "notApplicable": [
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Packs has no settings. The pay table of the game is on the screenshots 03-game-logic/01b-pay-table-1.png to 01b-pay-table-6.png"
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Packs has no settings. The pay table of the game is on the screenshots 03-game-logic/01b-pay-table-1.png to 01b-pay-table-6.png"
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Packs has no settings. The pay table of the game is on the screenshots 03-game-logic/01b-pay-table-1.png to 01b-pay-table-6.png"
+    }
+  ],
+  "files": 88,
+  "bundleHash": "f282f2d867e7b992829cc6938f42ea3eeb70698f170f089f05b4842973ef67cb"
+}

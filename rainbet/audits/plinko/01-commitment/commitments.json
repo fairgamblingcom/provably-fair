@@ -1,0 +1,14 @@
+[
+  {
+    "serverSeedHash": "aa5df9cc424b1aa8d8f0e3b6e4cdd68f15df57bde0c08d60093cbf2f8efc42dc",
+    "serverSeed": "9295cfbb12102020962110fdc9474697ce19d48d3dfaae47859e145482423d9f",
+    "clientSeed": "fgplinko20261127sj0m",
+    "nonces": "0 to 14",
+    "nonceAfterPlay": 15,
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "b5b960ff8928f9826be77e9d68e24211f6c62c316d6ea3002a407d2d57ee70f5",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png",
+    "note": "The client seed of this session was set by the rotation at the end of the Mines session"
+  }
+]

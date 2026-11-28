@@ -1,0 +1,618 @@
+[
+ {
+  "id": "verifier-first",
+  "source": "Rainbet's verifier for the first bet, nonce 0 (02-rng/02-verifier-first.png). The verifier shows ranks without suits and lists the player's third card first, so the ranks are compared as a set",
+  "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+  "clientSeed": "fgbaccarat20261127y34g",
+  "nonce": 0,
+  "expected": {
+   "verifier": {
+    "player": [
+     "A",
+     "4",
+     "A"
+    ],
+    "banker": [
+     "J",
+     "3",
+     "2"
+    ],
+    "playerTotal": 6,
+    "bankerTotal": 5,
+    "winner": "player"
+   }
+  }
+ },
+ {
+  "id": "verifier-last",
+  "source": "Rainbet's verifier for the last bet, nonce 14 (02-rng/04-verifier-last.png). The verifier shows ranks without suits and lists the player's third card first, so the ranks are compared as a set",
+  "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+  "clientSeed": "fgbaccarat20261127y34g",
+  "nonce": 14,
+  "expected": {
+   "verifier": {
+    "player": [
+     "J",
+     "6"
+    ],
+    "banker": [
+     "A",
+     "5"
+    ],
+    "playerTotal": 6,
+    "bankerTotal": 6,
+    "winner": "tie"
+   }
+  }
+ },
+ {
+  "id": "verifier-123",
+  "source": "Rainbet's verifier, server seed 123, client seed 123, nonce 1 (02-rng/02a-verifier-123.png). The verifier shows ranks without suits and lists the player's third card first, so the ranks are compared as a set",
+  "serverSeed": "123",
+  "clientSeed": "123",
+  "nonce": 1,
+  "expected": {
+   "verifier": {
+    "player": [
+     "5",
+     "6",
+     "7"
+    ],
+    "banker": [
+     "A",
+     "10",
+     "Q"
+    ],
+    "playerTotal": 8,
+    "bankerTotal": 1,
+    "winner": "player"
+   }
+  }
+ },
+ {
+  "id": "second-test",
+  "source": "Rainbet's verifier, server seed fairgambling, client seed baccarattest, nonce 1 (02-rng/06-precision-test.png). The verifier shows ranks without suits and lists the player's third card first, so the ranks are compared as a set",
+  "serverSeed": "fairgambling",
+  "clientSeed": "baccarattest",
+  "nonce": 1,
+  "expected": {
+   "verifier": {
+    "player": [
+     "8",
+     "3",
+     "8"
+    ],
+    "banker": [
+     "2",
+     "10",
+     "7"
+    ],
+    "playerTotal": 9,
+    "bankerTotal": 9,
+    "winner": "tie"
+   }
+  }
+ },
+ {
+  "id": "session-1-nonce-0",
+  "source": "Session of 2026-11-27, bet 1: 02-rng/01b-bet-01.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "87e7371d986e7cc404b749c98dd05aad560e78bed50b25c61c61f80adf1f43fc",
+  "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+  "clientSeed": "fgbaccarat20261127y34g",
+  "nonce": 0,
+  "expected": {
+   "playerCards": [
+    "4h",
+    "Ac",
+    "Ad"
+   ],
+   "bankerCards": [
+    "Jd",
+    "3c",
+    "2h"
+   ],
+   "playerTotal": 6,
+   "bankerTotal": 5,
+   "winner": "player",
+   "isNatural": false,
+   "wagers": [
+    {
+     "selection": "player",
+     "amount": 0.1,
+     "payout": 0.2
+    }
+   ],
+   "totalPayout": 0.2,
+   "betId": "b50c7c94-a5c3-45b8-8545-1841232cc241"
+  }
+ },
+ {
+  "id": "session-1-nonce-1",
+  "source": "Session of 2026-11-27, bet 2: 02-rng/01b-bet-02.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "87e7371d986e7cc404b749c98dd05aad560e78bed50b25c61c61f80adf1f43fc",
+  "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+  "clientSeed": "fgbaccarat20261127y34g",
+  "nonce": 1,
+  "expected": {
+   "playerCards": [
+    "7c",
+    "Qs"
+   ],
+   "bankerCards": [
+    "Jc",
+    "Kh",
+    "8d"
+   ],
+   "playerTotal": 7,
+   "bankerTotal": 8,
+   "winner": "banker",
+   "isNatural": false,
+   "wagers": [
+    {
+     "selection": "banker",
+     "amount": 0.1,
+     "payout": 0.195
+    }
+   ],
+   "totalPayout": 0.195,
+   "betId": "5f18905d-f0e2-45b0-b02e-b9bb2b6a686f"
+  }
+ },
+ {
+  "id": "session-1-nonce-2",
+  "source": "Session of 2026-11-27, bet 3: 02-rng/01b-bet-03.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "87e7371d986e7cc404b749c98dd05aad560e78bed50b25c61c61f80adf1f43fc",
+  "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+  "clientSeed": "fgbaccarat20261127y34g",
+  "nonce": 2,
+  "expected": {
+   "playerCards": [
+    "Kd",
+    "7d"
+   ],
+   "bankerCards": [
+    "9d",
+    "As",
+    "5c"
+   ],
+   "playerTotal": 7,
+   "bankerTotal": 5,
+   "winner": "player",
+   "isNatural": false,
+   "wagers": [
+    {
+     "selection": "tie",
+     "amount": 0.1,
+     "payout": 0
+    }
+   ],
+   "totalPayout": 0,
+   "betId": "b0d092d5-5f9f-438d-ace8-8ff6b58974e9"
+  }
+ },
+ {
+  "id": "session-1-nonce-3",
+  "source": "Session of 2026-11-27, bet 4: 02-rng/01b-bet-04.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "87e7371d986e7cc404b749c98dd05aad560e78bed50b25c61c61f80adf1f43fc",
+  "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+  "clientSeed": "fgbaccarat20261127y34g",
+  "nonce": 3,
+  "expected": {
+   "playerCards": [
+    "5s",
+    "5c"
+   ],
+   "bankerCards": [
+    "8c",
+    "Qs"
+   ],
+   "playerTotal": 0,
+   "bankerTotal": 8,
+   "winner": "banker",
+   "isNatural": true,
+   "wagers": [
+    {
+     "selection": "player",
+     "amount": 0.1,
+     "payout": 0
+    },
+    {
+     "selection": "player_pair",
+     "amount": 0.1,
+     "payout": 1.2
+    }
+   ],
+   "totalPayout": 1.2,
+   "betId": "867e267e-eb90-4b2f-8411-6127dea467a8"
+  }
+ },
+ {
+  "id": "session-1-nonce-4",
+  "source": "Session of 2026-11-27, bet 5: 02-rng/01b-bet-05.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "87e7371d986e7cc404b749c98dd05aad560e78bed50b25c61c61f80adf1f43fc",
+  "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+  "clientSeed": "fgbaccarat20261127y34g",
+  "nonce": 4,
+  "expected": {
+   "playerCards": [
+    "Tc",
+    "9d"
+   ],
+   "bankerCards": [
+    "Qs",
+    "Jh"
+   ],
+   "playerTotal": 9,
+   "bankerTotal": 0,
+   "winner": "player",
+   "isNatural": true,
+   "wagers": [
+    {
+     "selection": "banker",
+     "amount": 0.1,
+     "payout": 0
+    },
+    {
+     "selection": "banker_bonus",
+     "amount": 0.1,
+     "payout": 0
+    }
+   ],
+   "totalPayout": 0,
+   "betId": "0a50b50f-d08d-4c59-8ac4-7ad7e4620308"
+  }
+ },
+ {
+  "id": "session-1-nonce-5",
+  "source": "Session of 2026-11-27, bet 6: 02-rng/01b-bet-06.png. Bet record: 02-rng/01c-bet-06-record.png and 01d-bet-06-nonce.png.",
+  "serverSeedHash": "87e7371d986e7cc404b749c98dd05aad560e78bed50b25c61c61f80adf1f43fc",
+  "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+  "clientSeed": "fgbaccarat20261127y34g",
+  "nonce": 5,
+  "expected": {
+   "playerCards": [
+    "3d",
+    "9s"
+   ],
+   "bankerCards": [
+    "9c",
+    "9d"
+   ],
+   "playerTotal": 2,
+   "bankerTotal": 8,
+   "winner": "banker",
+   "isNatural": true,
+   "wagers": [
+    {
+     "selection": "tie",
+     "amount": 0.1,
+     "payout": 0
+    },
+    {
+     "selection": "either_pair",
+     "amount": 0.1,
+     "payout": 0.6
+    }
+   ],
+   "totalPayout": 0.6,
+   "betId": "0dc7ff9e-e77a-4ea7-97b9-dae10aec662a"
+  }
+ },
+ {
+  "id": "session-1-nonce-6",
+  "source": "Session of 2026-11-27, bet 7: 02-rng/01b-bet-07.png. Bet record: 02-rng/01c-bet-07-record.png and 01d-bet-07-nonce.png.",
+  "serverSeedHash": "87e7371d986e7cc404b749c98dd05aad560e78bed50b25c61c61f80adf1f43fc",
+  "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+  "clientSeed": "fgbaccarat20261127y34g",
+  "nonce": 6,
+  "expected": {
+   "playerCards": [
+    "Qh",
+    "3d"
+   ],
+   "bankerCards": [
+    "Qd",
+    "9h"
+   ],
+   "playerTotal": 3,
+   "bankerTotal": 9,
+   "winner": "banker",
+   "isNatural": true,
+   "wagers": [
+    {
+     "selection": "player",
+     "amount": 0.1,
+     "payout": 0
+    },
+    {
+     "selection": "player_bonus",
+     "amount": 0.1,
+     "payout": 0
+    }
+   ],
+   "totalPayout": 0,
+   "betId": "e6de2568-652d-44ca-bda9-be8f1bd0198f"
+  }
+ },
+ {
+  "id": "session-1-nonce-7",
+  "source": "Session of 2026-11-27, bet 8: 02-rng/01b-bet-08.png. Bet record: 02-rng/01c-bet-08-record.png and 01d-bet-08-nonce.png.",
+  "serverSeedHash": "87e7371d986e7cc404b749c98dd05aad560e78bed50b25c61c61f80adf1f43fc",
+  "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+  "clientSeed": "fgbaccarat20261127y34g",
+  "nonce": 7,
+  "expected": {
+   "playerCards": [
+    "3d",
+    "7s",
+    "Js"
+   ],
+   "bankerCards": [
+    "3s",
+    "9d",
+    "3d"
+   ],
+   "playerTotal": 0,
+   "bankerTotal": 5,
+   "winner": "banker",
+   "isNatural": false,
+   "wagers": [
+    {
+     "selection": "banker",
+     "amount": 0.1,
+     "payout": 0.195
+    }
+   ],
+   "totalPayout": 0.195,
+   "betId": "d4418554-8b04-4554-94b0-7cc6c6d28d7c"
+  }
+ },
+ {
+  "id": "session-1-nonce-8",
+  "source": "Session of 2026-11-27, bet 9: 02-rng/01b-bet-09.png. Bet record: 02-rng/01c-bet-09-record.png and 01d-bet-09-nonce.png.",
+  "serverSeedHash": "87e7371d986e7cc404b749c98dd05aad560e78bed50b25c61c61f80adf1f43fc",
+  "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+  "clientSeed": "fgbaccarat20261127y34g",
+  "nonce": 8,
+  "expected": {
+   "playerCards": [
+    "8s",
+    "8s"
+   ],
+   "bankerCards": [
+    "Kd",
+    "Js",
+    "Qc"
+   ],
+   "playerTotal": 6,
+   "bankerTotal": 0,
+   "winner": "player",
+   "isNatural": false,
+   "wagers": [
+    {
+     "selection": "player",
+     "amount": 0.1,
+     "payout": 0.2
+    }
+   ],
+   "totalPayout": 0.2,
+   "betId": "300387a7-f9b2-41c1-bfae-99dfb2a1567c"
+  }
+ },
+ {
+  "id": "session-1-nonce-9",
+  "source": "Session of 2026-11-27, bet 10: 02-rng/01b-bet-10.png. Bet record: 02-rng/01c-bet-10-record.png and 01d-bet-10-nonce.png.",
+  "serverSeedHash": "87e7371d986e7cc404b749c98dd05aad560e78bed50b25c61c61f80adf1f43fc",
+  "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+  "clientSeed": "fgbaccarat20261127y34g",
+  "nonce": 9,
+  "expected": {
+   "playerCards": [
+    "6s",
+    "As"
+   ],
+   "bankerCards": [
+    "9d",
+    "7s"
+   ],
+   "playerTotal": 7,
+   "bankerTotal": 6,
+   "winner": "player",
+   "isNatural": false,
+   "wagers": [
+    {
+     "selection": "player",
+     "amount": 0.1,
+     "payout": 0.2
+    },
+    {
+     "selection": "banker_pair",
+     "amount": 0.1,
+     "payout": 0
+    }
+   ],
+   "totalPayout": 0.2,
+   "betId": "5541bb92-355b-47a9-b65e-1a5cf77ebd1e"
+  }
+ },
+ {
+  "id": "session-1-nonce-10",
+  "source": "Session of 2026-11-27, bet 11: 02-rng/01b-bet-11.png. Bet record: 02-rng/01c-bet-11-record.png and 01d-bet-11-nonce.png.",
+  "serverSeedHash": "87e7371d986e7cc404b749c98dd05aad560e78bed50b25c61c61f80adf1f43fc",
+  "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+  "clientSeed": "fgbaccarat20261127y34g",
+  "nonce": 10,
+  "expected": {
+   "playerCards": [
+    "Jh",
+    "Ah",
+    "6h"
+   ],
+   "bankerCards": [
+    "Ac",
+    "2d",
+    "4h"
+   ],
+   "playerTotal": 7,
+   "bankerTotal": 7,
+   "winner": "tie",
+   "isNatural": false,
+   "wagers": [
+    {
+     "selection": "banker",
+     "amount": 0.1,
+     "payout": 0.1
+    },
+    {
+     "selection": "perfect_pair",
+     "amount": 0.1,
+     "payout": 0
+    }
+   ],
+   "totalPayout": 0.1,
+   "betId": "9a499172-e46b-4eaf-928c-21782219f640"
+  }
+ },
+ {
+  "id": "session-1-nonce-11",
+  "source": "Session of 2026-11-27, bet 12: 02-rng/01b-bet-12.png. Bet record: 02-rng/01c-bet-12-record.png and 01d-bet-12-nonce.png.",
+  "serverSeedHash": "87e7371d986e7cc404b749c98dd05aad560e78bed50b25c61c61f80adf1f43fc",
+  "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+  "clientSeed": "fgbaccarat20261127y34g",
+  "nonce": 11,
+  "expected": {
+   "playerCards": [
+    "7h",
+    "Ks"
+   ],
+   "bankerCards": [
+    "3h",
+    "Qs",
+    "Td"
+   ],
+   "playerTotal": 7,
+   "bankerTotal": 3,
+   "winner": "player",
+   "isNatural": false,
+   "wagers": [
+    {
+     "selection": "player",
+     "amount": 0.1,
+     "payout": 0.2
+    },
+    {
+     "selection": "banker_bonus",
+     "amount": 0.1,
+     "payout": 0
+    }
+   ],
+   "totalPayout": 0.2,
+   "betId": "12d783b1-ac94-47a8-94be-a4b7022b6b29"
+  }
+ },
+ {
+  "id": "session-1-nonce-12",
+  "source": "Session of 2026-11-27, bet 13: 02-rng/01b-bet-13.png. Bet record: 02-rng/01c-bet-13-record.png and 01d-bet-13-nonce.png.",
+  "serverSeedHash": "87e7371d986e7cc404b749c98dd05aad560e78bed50b25c61c61f80adf1f43fc",
+  "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+  "clientSeed": "fgbaccarat20261127y34g",
+  "nonce": 12,
+  "expected": {
+   "playerCards": [
+    "5h",
+    "4c"
+   ],
+   "bankerCards": [
+    "2s",
+    "6s"
+   ],
+   "playerTotal": 9,
+   "bankerTotal": 8,
+   "winner": "player",
+   "isNatural": true,
+   "wagers": [
+    {
+     "selection": "banker",
+     "amount": 0.1,
+     "payout": 0
+    },
+    {
+     "selection": "player_pair",
+     "amount": 0.1,
+     "payout": 0
+    }
+   ],
+   "totalPayout": 0,
+   "betId": "c29fd486-dba5-4ad6-b617-882bf11e5488"
+  }
+ },
+ {
+  "id": "session-1-nonce-13",
+  "source": "Session of 2026-11-27, bet 14: 02-rng/01b-bet-14.png. Bet record: 02-rng/01c-bet-14-record.png and 01d-bet-14-nonce.png.",
+  "serverSeedHash": "87e7371d986e7cc404b749c98dd05aad560e78bed50b25c61c61f80adf1f43fc",
+  "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+  "clientSeed": "fgbaccarat20261127y34g",
+  "nonce": 13,
+  "expected": {
+   "playerCards": [
+    "5s",
+    "7h",
+    "5d"
+   ],
+   "bankerCards": [
+    "Jc",
+    "2s",
+    "6c"
+   ],
+   "playerTotal": 7,
+   "bankerTotal": 8,
+   "winner": "banker",
+   "isNatural": false,
+   "wagers": [
+    {
+     "selection": "tie",
+     "amount": 0.1,
+     "payout": 0
+    }
+   ],
+   "totalPayout": 0,
+   "betId": "20aa481d-14c6-4f1f-9fa4-ef72f89e3d37"
+  }
+ },
+ {
+  "id": "session-1-nonce-14",
+  "source": "Session of 2026-11-27, bet 15: 02-rng/01b-bet-15.png. Bet record: 02-rng/01c-bet-15-record.png and 01d-bet-15-nonce.png.",
+  "serverSeedHash": "87e7371d986e7cc404b749c98dd05aad560e78bed50b25c61c61f80adf1f43fc",
+  "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+  "clientSeed": "fgbaccarat20261127y34g",
+  "nonce": 14,
+  "expected": {
+   "playerCards": [
+    "Js",
+    "6h"
+   ],
+   "bankerCards": [
+    "Ah",
+    "5d"
+   ],
+   "playerTotal": 6,
+   "bankerTotal": 6,
+   "winner": "tie",
+   "isNatural": false,
+   "wagers": [
+    {
+     "selection": "player",
+     "amount": 0.1,
+     "payout": 0.1
+    },
+    {
+     "selection": "perfect_pair",
+     "amount": 0.1,
+     "payout": 0
+    }
+   ],
+   "totalPayout": 0.1,
+   "betId": "b1236e4b-b12c-4cdb-b431-75c2d509886f"
+  }
+ }
+]

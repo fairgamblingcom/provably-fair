@@ -1,0 +1,12 @@
+[
+  {
+    "serverSeedHash": "3c35508d240b059d742b82f6cc7ae3d69a2283f6d830402e16eaff10954ddc9c",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonces": "1 to 16",
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "98d1640e9a3c51e274d68326f7ad05b571795399e7bb177465af40b7c5e6339e",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png"
+  }
+]

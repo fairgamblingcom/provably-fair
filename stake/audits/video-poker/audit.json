@@ -1,0 +1,32 @@
+{
+  "auditId": "FG-PF-2026-11-STK-VIDEO-POKER-001",
+  "casino": "stake",
+  "game": "video-poker",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-22",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 101,
+  "notApplicable": [
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Video Poker has no settings. The pay table is on 03-game-logic/01-default.png, and with the payouts of a bet of 0.1 on 03-game-logic/01a-pay-table.png."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Video Poker has no settings. The pay table is on 03-game-logic/01-default.png, and with the payouts of a bet of 0.1 on 03-game-logic/01a-pay-table.png."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Video Poker has no settings. The pay table is on 03-game-logic/01-default.png, and with the payouts of a bet of 0.1 on 03-game-logic/01a-pay-table.png."
+    }
+  ],
+  "files": 117,
+  "bundleHash": "ac8cbb35a97dbd4b82e825f0dd39341de06f2e33c9f523f85a9a8fb4317d920d"
+}

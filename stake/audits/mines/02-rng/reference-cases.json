@@ -1,0 +1,570 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123, nonce 1 and 1 mine: 02-rng/02a-calculation-page-123.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "settings": {
+      "mines": 1
+    },
+    "expected": {
+      "mines": [
+        11
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Stake's calculation page: 02-rng/06-precision-test.png. All four bytes put the mine on tile 19, the first three alone would put it on tile 18.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "minestest",
+    "nonce": 678084,
+    "settings": {
+      "mines": 1
+    },
+    "expected": {
+      "mines": [
+        19
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-21. The board with every mine: 02-rng/01b-bet-01.png. Win or loss and payout: 02-rng/01-history.png and 01a-history-continued.png (row 15 from the top). Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+    "serverSeedHash": "2580701ac92d36a6cd938b0c57736f4bd2e55f72bd5866312f9091991bd51582",
+    "serverSeed": "93479fd82e996de415d53fd2ab8b58af51c60c7d73f632424db9d58f8ee73d3a",
+    "clientSeed": "fgmines20261121iveg",
+    "nonce": 1,
+    "settings": {
+      "mines": 1
+    },
+    "bet": {
+      "opened": [
+        12
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "mines": [
+        21
+      ],
+      "minesOnBoard": [
+        21
+      ],
+      "win": true,
+      "payout": 0.0103125
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-21. The board with every mine: 02-rng/01b-bet-02.png. Win or loss and payout: 02-rng/01-history.png and 01a-history-continued.png (row 14 from the top).",
+    "serverSeedHash": "2580701ac92d36a6cd938b0c57736f4bd2e55f72bd5866312f9091991bd51582",
+    "serverSeed": "93479fd82e996de415d53fd2ab8b58af51c60c7d73f632424db9d58f8ee73d3a",
+    "clientSeed": "fgmines20261121iveg",
+    "nonce": 2,
+    "settings": {
+      "mines": 1
+    },
+    "bet": {
+      "opened": [
+        0
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "minesOnBoard": [
+        8
+      ],
+      "win": true,
+      "payout": 0.0103125
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-21. The board with every mine: 02-rng/01b-bet-03.png. Win or loss and payout: 02-rng/01-history.png and 01a-history-continued.png (row 13 from the top).",
+    "serverSeedHash": "2580701ac92d36a6cd938b0c57736f4bd2e55f72bd5866312f9091991bd51582",
+    "serverSeed": "93479fd82e996de415d53fd2ab8b58af51c60c7d73f632424db9d58f8ee73d3a",
+    "clientSeed": "fgmines20261121iveg",
+    "nonce": 3,
+    "settings": {
+      "mines": 1
+    },
+    "bet": {
+      "opened": [
+        1
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "minesOnBoard": [
+        13
+      ],
+      "win": true,
+      "payout": 0.0103125
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-21. The board with every mine: 02-rng/01b-bet-04.png. Win or loss and payout: 02-rng/01-history.png and 01a-history-continued.png (row 12 from the top).",
+    "serverSeedHash": "2580701ac92d36a6cd938b0c57736f4bd2e55f72bd5866312f9091991bd51582",
+    "serverSeed": "93479fd82e996de415d53fd2ab8b58af51c60c7d73f632424db9d58f8ee73d3a",
+    "clientSeed": "fgmines20261121iveg",
+    "nonce": 4,
+    "settings": {
+      "mines": 3
+    },
+    "bet": {
+      "opened": [
+        0,
+        1
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "minesOnBoard": [
+        16,
+        18,
+        21
+      ],
+      "win": true,
+      "payout": 0.01285714
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-21. The board with every mine: 02-rng/01b-bet-05.png. Win or loss and payout: 02-rng/01-history.png and 01a-history-continued.png (row 11 from the top).",
+    "serverSeedHash": "2580701ac92d36a6cd938b0c57736f4bd2e55f72bd5866312f9091991bd51582",
+    "serverSeed": "93479fd82e996de415d53fd2ab8b58af51c60c7d73f632424db9d58f8ee73d3a",
+    "clientSeed": "fgmines20261121iveg",
+    "nonce": 5,
+    "settings": {
+      "mines": 3
+    },
+    "bet": {
+      "opened": [
+        0,
+        1
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "minesOnBoard": [
+        2,
+        14,
+        21
+      ],
+      "win": true,
+      "payout": 0.01285714
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-21. The board with every mine: 02-rng/01b-bet-06.png. Win or loss and payout: 02-rng/01-history.png and 01a-history-continued.png (row 10 from the top).",
+    "serverSeedHash": "2580701ac92d36a6cd938b0c57736f4bd2e55f72bd5866312f9091991bd51582",
+    "serverSeed": "93479fd82e996de415d53fd2ab8b58af51c60c7d73f632424db9d58f8ee73d3a",
+    "clientSeed": "fgmines20261121iveg",
+    "nonce": 6,
+    "settings": {
+      "mines": 3
+    },
+    "bet": {
+      "opened": [
+        0,
+        1
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "minesOnBoard": [
+        18,
+        21,
+        22
+      ],
+      "win": true,
+      "payout": 0.01285714
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-21. The board with every mine: 02-rng/01b-bet-07.png. Win or loss and payout: 02-rng/01-history.png and 01a-history-continued.png (row 9 from the top). Bet record: 06-production/02-bet-loss.png.",
+    "serverSeedHash": "2580701ac92d36a6cd938b0c57736f4bd2e55f72bd5866312f9091991bd51582",
+    "serverSeed": "93479fd82e996de415d53fd2ab8b58af51c60c7d73f632424db9d58f8ee73d3a",
+    "clientSeed": "fgmines20261121iveg",
+    "nonce": 7,
+    "settings": {
+      "mines": 7
+    },
+    "bet": {
+      "opened": [
+        0,
+        1,
+        2
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "minesOnBoard": [
+        2,
+        4,
+        8,
+        9,
+        13,
+        14,
+        17
+      ],
+      "win": false,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-21. The board with every mine: 02-rng/01b-bet-08.png. Win or loss and payout: 02-rng/01-history.png and 01a-history-continued.png (row 8 from the top). Bet record: 06-production/01-bet-win.png and 01-commitment/04-seed-revealed.png.",
+    "serverSeedHash": "2580701ac92d36a6cd938b0c57736f4bd2e55f72bd5866312f9091991bd51582",
+    "serverSeed": "93479fd82e996de415d53fd2ab8b58af51c60c7d73f632424db9d58f8ee73d3a",
+    "clientSeed": "fgmines20261121iveg",
+    "nonce": 8,
+    "settings": {
+      "mines": 7
+    },
+    "bet": {
+      "opened": [
+        0,
+        1,
+        2
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "minesOnBoard": [
+        3,
+        4,
+        6,
+        13,
+        14,
+        23,
+        24
+      ],
+      "win": true,
+      "payout": 0.02790441
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-21. The board with every mine: 02-rng/01b-bet-09.png. Win or loss and payout: 02-rng/01-history.png and 01a-history-continued.png (row 7 from the top).",
+    "serverSeedHash": "2580701ac92d36a6cd938b0c57736f4bd2e55f72bd5866312f9091991bd51582",
+    "serverSeed": "93479fd82e996de415d53fd2ab8b58af51c60c7d73f632424db9d58f8ee73d3a",
+    "clientSeed": "fgmines20261121iveg",
+    "nonce": 9,
+    "settings": {
+      "mines": 7
+    },
+    "bet": {
+      "opened": [
+        0,
+        1
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "minesOnBoard": [
+        1,
+        9,
+        12,
+        16,
+        18,
+        19,
+        21
+      ],
+      "win": false,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-21. The board with every mine: 02-rng/01b-bet-10.png. Win or loss and payout: 02-rng/01-history.png and 01a-history-continued.png (row 6 from the top).",
+    "serverSeedHash": "2580701ac92d36a6cd938b0c57736f4bd2e55f72bd5866312f9091991bd51582",
+    "serverSeed": "93479fd82e996de415d53fd2ab8b58af51c60c7d73f632424db9d58f8ee73d3a",
+    "clientSeed": "fgmines20261121iveg",
+    "nonce": 10,
+    "settings": {
+      "mines": 12
+    },
+    "bet": {
+      "opened": [
+        0
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "minesOnBoard": [
+        1,
+        3,
+        4,
+        5,
+        8,
+        12,
+        13,
+        15,
+        18,
+        21,
+        22,
+        24
+      ],
+      "win": true,
+      "payout": 0.01903846
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-21. The board with every mine: 02-rng/01b-bet-11.png. Win or loss and payout: 02-rng/01-history.png and 01a-history-continued.png (row 5 from the top).",
+    "serverSeedHash": "2580701ac92d36a6cd938b0c57736f4bd2e55f72bd5866312f9091991bd51582",
+    "serverSeed": "93479fd82e996de415d53fd2ab8b58af51c60c7d73f632424db9d58f8ee73d3a",
+    "clientSeed": "fgmines20261121iveg",
+    "nonce": 11,
+    "settings": {
+      "mines": 12
+    },
+    "bet": {
+      "opened": [
+        0
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "minesOnBoard": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        11,
+        12,
+        15,
+        20,
+        21,
+        22,
+        23
+      ],
+      "win": true,
+      "payout": 0.01903846
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-21. The board with every mine: 02-rng/01b-bet-12.png. Win or loss and payout: 02-rng/01-history.png and 01a-history-continued.png (row 4 from the top).",
+    "serverSeedHash": "2580701ac92d36a6cd938b0c57736f4bd2e55f72bd5866312f9091991bd51582",
+    "serverSeed": "93479fd82e996de415d53fd2ab8b58af51c60c7d73f632424db9d58f8ee73d3a",
+    "clientSeed": "fgmines20261121iveg",
+    "nonce": 12,
+    "settings": {
+      "mines": 12
+    },
+    "bet": {
+      "opened": [
+        0
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "minesOnBoard": [
+        1,
+        2,
+        3,
+        7,
+        10,
+        11,
+        12,
+        13,
+        18,
+        19,
+        21,
+        24
+      ],
+      "win": true,
+      "payout": 0.01903846
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-21. The board with every mine: 02-rng/01b-bet-13.png. Win or loss and payout: 02-rng/01-history.png and 01a-history-continued.png (row 3 from the top).",
+    "serverSeedHash": "2580701ac92d36a6cd938b0c57736f4bd2e55f72bd5866312f9091991bd51582",
+    "serverSeed": "93479fd82e996de415d53fd2ab8b58af51c60c7d73f632424db9d58f8ee73d3a",
+    "clientSeed": "fgmines20261121iveg",
+    "nonce": 13,
+    "settings": {
+      "mines": 24
+    },
+    "bet": {
+      "opened": [
+        0
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "minesOnBoard": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24
+      ],
+      "win": false,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-21. The board with every mine: 02-rng/01b-bet-14.png. Win or loss and payout: 02-rng/01-history.png and 01a-history-continued.png (row 2 from the top).",
+    "serverSeedHash": "2580701ac92d36a6cd938b0c57736f4bd2e55f72bd5866312f9091991bd51582",
+    "serverSeed": "93479fd82e996de415d53fd2ab8b58af51c60c7d73f632424db9d58f8ee73d3a",
+    "clientSeed": "fgmines20261121iveg",
+    "nonce": 14,
+    "settings": {
+      "mines": 24
+    },
+    "bet": {
+      "opened": [
+        0
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "minesOnBoard": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "win": false,
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-21. The board with every mine: 02-rng/01b-bet-15.png. Win or loss and payout: 02-rng/01-history.png and 01a-history-continued.png (row 1 from the top). Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "2580701ac92d36a6cd938b0c57736f4bd2e55f72bd5866312f9091991bd51582",
+    "serverSeed": "93479fd82e996de415d53fd2ab8b58af51c60c7d73f632424db9d58f8ee73d3a",
+    "clientSeed": "fgmines20261121iveg",
+    "nonce": 15,
+    "settings": {
+      "mines": 24
+    },
+    "bet": {
+      "opened": [
+        0
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "mines": [
+        19,
+        23,
+        17,
+        4,
+        3,
+        21,
+        20,
+        18,
+        5,
+        13,
+        10,
+        8,
+        7,
+        16,
+        15,
+        11,
+        0,
+        12,
+        9,
+        1,
+        22,
+        14,
+        24,
+        6
+      ],
+      "minesOnBoard": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "win": false,
+      "payout": 0
+    }
+  }
+]

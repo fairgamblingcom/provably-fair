@@ -1,0 +1,702 @@
+[
+  {
+    "id": "bet-1",
+    "source": "Round 1 of the session of 2026-11-24, bet 6XV6e1Xg4byX3WEGnE: record 02-rng/01c-bet-01-record.png, Verify tab 02-rng/01d-bet-01-nonce.png, the round at its end 02-rng/01b-bet-01.png",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 0,
+    "bet": {
+      "startCard": "5",
+      "steps": [
+        {
+          "guess": "upper",
+          "offered": "Higher or Same 69.23% / Lower or Same 38.46%"
+        }
+      ],
+      "cashedOut": true
+    },
+    "expected": {
+      "cards": [
+        "J"
+      ],
+      "shownOnCards": [
+        "1.44x"
+      ],
+      "multiplierOnRecord": "1.44",
+      "balanceAfterCashout": {
+        "uncashoutable_balance": "4.239038983835799400",
+        "cashoutable_balance": "0.756202844428040089"
+      }
+    },
+    "serverSeedHash": "fae93df447441af16ad6552a8cc44ce0bbaf5944a50ef4088954bf1ccbb88913"
+  },
+  {
+    "id": "bet-2",
+    "source": "Round 2 of the session of 2026-11-24, bet gbbVVQSHIhm8oDiDq6: record 02-rng/01c-bet-02-record.png, Verify tab 02-rng/01d-bet-02-nonce.png",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 1,
+    "bet": {
+      "startCard": "J",
+      "steps": [
+        {
+          "guess": "lower",
+          "offered": "Higher or Same 23.08% / Lower or Same 84.62%"
+        }
+      ],
+      "cashedOut": false
+    },
+    "expected": {
+      "cards": [
+        "K"
+      ],
+      "shownOnCards": [
+        "0.00x"
+      ],
+      "multiplierOnRecord": "0.00"
+    }
+  },
+  {
+    "id": "bet-3",
+    "source": "Round 3 of the session of 2026-11-24, bet qTTW07a3tjIhvlCYVh: record 02-rng/01c-bet-03-record.png, Verify tab 02-rng/01d-bet-03-nonce.png",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 2,
+    "bet": {
+      "startCard": "K",
+      "steps": [
+        {
+          "guess": "lower",
+          "offered": "Same 7.69% / Lower 92.31%"
+        },
+        {
+          "guess": "upper",
+          "offered": "Higher or Same 69.23% / Lower or Same 38.46%"
+        }
+      ],
+      "cashedOut": false
+    },
+    "expected": {
+      "cards": [
+        "5",
+        "A"
+      ],
+      "shownOnCards": [
+        "1.08x",
+        "0.00x"
+      ],
+      "multiplierOnRecord": "0.00"
+    }
+  },
+  {
+    "id": "bet-4",
+    "source": "Round 4 of the session of 2026-11-24, bet kAA5AM7KxzvLnDRYPx: record 02-rng/01c-bet-04-record.png, Verify tab 02-rng/01d-bet-04-nonce.png",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 3,
+    "bet": {
+      "startCard": "A",
+      "steps": [
+        {
+          "guess": "skip",
+          "offered": "Higher 92.31% / Same 7.69%"
+        },
+        {
+          "guess": "upper",
+          "offered": "Higher or Same 69.23% / Lower or Same 38.46%"
+        }
+      ],
+      "cashedOut": true
+    },
+    "expected": {
+      "cards": [
+        "5",
+        "6"
+      ],
+      "shownOnCards": [
+        "Skip",
+        "1.44x"
+      ],
+      "multiplierOnRecord": "1.44",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "4.209002339129257600",
+        "cashoutable_balance": "0.756202844428040089"
+      },
+      "balanceAfterCashout": {
+        "uncashoutable_balance": "4.209002339129257600",
+        "cashoutable_balance": "0.770664932620078733"
+      }
+    }
+  },
+  {
+    "id": "bet-5",
+    "source": "Round 5 of the session of 2026-11-24, bet miioieOxONa2RJqBB4H: record 02-rng/01c-bet-05-record.png, Verify tab 02-rng/01d-bet-05-nonce.png",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 4,
+    "bet": {
+      "startCard": "6",
+      "steps": [
+        {
+          "guess": "lower",
+          "offered": "Higher or Same 61.54% / Lower or Same 46.15%"
+        },
+        {
+          "guess": "lower",
+          "offered": "Higher or Same 69.23% / Lower or Same 38.46%"
+        }
+      ],
+      "cashedOut": false
+    },
+    "expected": {
+      "cards": [
+        "5",
+        "Q"
+      ],
+      "shownOnCards": [
+        "2.16x",
+        "0.00x"
+      ],
+      "multiplierOnRecord": "0.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "4.198990124227077000",
+        "cashoutable_balance": "0.770664932620078733"
+      }
+    }
+  },
+  {
+    "id": "bet-6",
+    "source": "Round 6 of the session of 2026-11-24, bet kAA5AY3KQNaXko6DRo: record 02-rng/01c-bet-06-record.png, Verify tab 02-rng/01d-bet-06-nonce.png",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 5,
+    "bet": {
+      "startCard": "Q",
+      "steps": [
+        {
+          "guess": "upper",
+          "offered": "Higher or Same 15.38% / Lower or Same 92.31%"
+        }
+      ],
+      "cashedOut": false
+    },
+    "expected": {
+      "cards": [
+        "10"
+      ],
+      "shownOnCards": [
+        "0.00x"
+      ],
+      "multiplierOnRecord": "0.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "4.188977909324896400",
+        "cashoutable_balance": "0.770664932620078733"
+      }
+    }
+  },
+  {
+    "id": "bet-7",
+    "source": "Round 7 of the session of 2026-11-24, bet Yjjhj2BEtK4WzHWzAV: record 02-rng/01c-bet-07-record.png, Verify tab 02-rng/01d-bet-07-nonce.png",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 6,
+    "bet": {
+      "startCard": "10",
+      "steps": [
+        {
+          "guess": "upper",
+          "offered": "Higher or Same 30.77% / Lower or Same 76.92%"
+        }
+      ],
+      "cashedOut": false
+    },
+    "expected": {
+      "cards": [
+        "4"
+      ],
+      "shownOnCards": [
+        "0.00x"
+      ],
+      "multiplierOnRecord": "0.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "4.178965694422715800",
+        "cashoutable_balance": "0.770664932620078733"
+      }
+    }
+  },
+  {
+    "id": "bet-8",
+    "source": "Round 8 of the session of 2026-11-24, bet N22cY9HzxsA3lUrzvmV: record 02-rng/01c-bet-08-record.png, Verify tab 02-rng/01d-bet-08-nonce.png",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 7,
+    "bet": {
+      "startCard": "4",
+      "steps": [
+        {
+          "guess": "lower",
+          "offered": "Higher or Same 76.92% / Lower or Same 30.77%"
+        },
+        {
+          "guess": "upper",
+          "offered": "Higher 92.31% / Same 7.69%"
+        }
+      ],
+      "cashedOut": true
+    },
+    "expected": {
+      "cards": [
+        "A",
+        "8"
+      ],
+      "shownOnCards": [
+        "3.25x",
+        "3.52x"
+      ],
+      "multiplierOnRecord": "3.52",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "4.168953479520535200",
+        "cashoutable_balance": "0.770664932620078733"
+      },
+      "balanceAfterCashout": {
+        "uncashoutable_balance": "4.168953479520535200",
+        "cashoutable_balance": "0.805916272588172929"
+      }
+    }
+  },
+  {
+    "id": "bet-9",
+    "source": "Round 9 of the session of 2026-11-24, bet T447OBY18EXPTevWrL: record 02-rng/01c-bet-09-record.png, Verify tab 02-rng/01d-bet-09-nonce.png",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 8,
+    "bet": {
+      "startCard": "8",
+      "steps": [
+        {
+          "guess": "skip",
+          "offered": "Higher or Same 46.15% / Lower or Same 61.54%"
+        },
+        {
+          "guess": "skip",
+          "offered": "Higher or Same 46.15% / Lower or Same 61.54%"
+        },
+        {
+          "guess": "upper",
+          "offered": "Higher or Same 46.15% / Lower or Same 61.54%"
+        }
+      ],
+      "cashedOut": true
+    },
+    "expected": {
+      "cards": [
+        "8",
+        "8",
+        "Q"
+      ],
+      "shownOnCards": [
+        "Skip",
+        "Skip",
+        "2.16x"
+      ],
+      "multiplierOnRecord": "2.16",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "4.158941264618354600",
+        "cashoutable_balance": "0.805916272588172929"
+      },
+      "balanceAfterCashout": {
+        "uncashoutable_balance": "4.158941264618354600",
+        "cashoutable_balance": "0.827609404876230896"
+      }
+    }
+  },
+  {
+    "id": "bet-10",
+    "source": "Round 10 of the session of 2026-11-24, bet Z33nWsvMdV41RPHF2TF: record 02-rng/01c-bet-10-record.png, Verify tab 02-rng/01d-bet-10-nonce.png",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 9,
+    "bet": {
+      "startCard": "Q",
+      "steps": [
+        {
+          "guess": "upper",
+          "offered": "Higher or Same 15.38% / Lower or Same 92.31%"
+        }
+      ],
+      "cashedOut": false
+    },
+    "expected": {
+      "cards": [
+        "3"
+      ],
+      "shownOnCards": [
+        "0.00x"
+      ],
+      "multiplierOnRecord": "0.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "4.148929049716174000",
+        "cashoutable_balance": "0.827609404876230896"
+      }
+    }
+  },
+  {
+    "id": "bet-11",
+    "source": "Round 11 of the session of 2026-11-24, bet 2BBEwjVYMk2x2LJg1dX: record 02-rng/01c-bet-11-record.png, Verify tab 02-rng/01d-bet-11-nonce.png",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 10,
+    "bet": {
+      "startCard": "3",
+      "steps": [
+        {
+          "guess": "lower",
+          "offered": "Higher or Same 84.62% / Lower or Same 23.08%"
+        }
+      ],
+      "cashedOut": false
+    },
+    "expected": {
+      "cards": [
+        "10"
+      ],
+      "shownOnCards": [
+        "0.00x"
+      ],
+      "multiplierOnRecord": "0.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "4.138916834813993400",
+        "cashoutable_balance": "0.827609404876230896"
+      }
+    }
+  },
+  {
+    "id": "bet-12",
+    "source": "Round 12 of the session of 2026-11-24, bet wGG9LHQfxPWTc2Uhvz: record 02-rng/01c-bet-12-record.png, Verify tab 02-rng/01d-bet-12-nonce.png",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 11,
+    "bet": {
+      "startCard": "10",
+      "steps": [
+        {
+          "guess": "upper",
+          "offered": "Higher or Same 30.77% / Lower or Same 76.92%"
+        }
+      ],
+      "cashedOut": false
+    },
+    "expected": {
+      "cards": [
+        "3"
+      ],
+      "shownOnCards": [
+        "0.00x"
+      ],
+      "multiplierOnRecord": "0.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "4.128904619911812800",
+        "cashoutable_balance": "0.827609404876230896"
+      }
+    }
+  },
+  {
+    "id": "bet-13",
+    "source": "Round 13 of the session of 2026-11-24, bet daaOyGD4HSrThPJBxz: record 02-rng/01c-bet-13-record.png, Verify tab 02-rng/01d-bet-13-nonce.png",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 12,
+    "bet": {
+      "startCard": "3",
+      "steps": [
+        {
+          "guess": "skip",
+          "offered": "Higher or Same 84.62% / Lower or Same 23.08%"
+        },
+        {
+          "guess": "lower",
+          "offered": "Higher or Same 76.92% / Lower or Same 30.77%"
+        }
+      ],
+      "cashedOut": false
+    },
+    "expected": {
+      "cards": [
+        "4",
+        "9"
+      ],
+      "shownOnCards": [
+        "Skip",
+        "0.00x"
+      ],
+      "multiplierOnRecord": "0.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "4.118892405009632200",
+        "cashoutable_balance": "0.827609404876230896"
+      }
+    }
+  },
+  {
+    "id": "bet-14",
+    "source": "Round 14 of the session of 2026-11-24, bet zYYuhCrcQMysn1IuM7: record 02-rng/01c-bet-14-record.png, Verify tab 02-rng/01d-bet-14-nonce.png",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 13,
+    "bet": {
+      "startCard": "9",
+      "steps": [
+        {
+          "guess": "lower",
+          "offered": "Higher or Same 38.46% / Lower or Same 69.23%"
+        }
+      ],
+      "cashedOut": false
+    },
+    "expected": {
+      "cards": [
+        "K"
+      ],
+      "shownOnCards": [
+        "0.00x"
+      ],
+      "multiplierOnRecord": "0.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "4.108880190107451600",
+        "cashoutable_balance": "0.827609404876230896"
+      }
+    }
+  },
+  {
+    "id": "bet-15",
+    "source": "Round 15 of the session of 2026-11-24, bet HZZXqZOVfOikfckNvS: record 02-rng/01c-bet-15-record.png, Verify tab 02-rng/01d-bet-15-nonce.png, the round at its end 02-rng/01b-bet-15.png",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 14,
+    "bet": {
+      "startCard": "K",
+      "steps": [
+        {
+          "guess": "upper",
+          "offered": "Same 7.69% / Lower 92.31%"
+        }
+      ],
+      "cashedOut": false
+    },
+    "expected": {
+      "cards": [
+        "J"
+      ],
+      "shownOnCards": [
+        "0.00x"
+      ],
+      "multiplierOnRecord": "0.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "4.098867975205271000",
+        "cashoutable_balance": "0.827609404876230896"
+      }
+    }
+  },
+  {
+    "id": "verifier-nonce-0",
+    "source": "Duel's verifier, 02-rng/02-verifier-first.png: the next 50 cards for nonce 0",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 0,
+    "expected": {
+      "next50Ranks": [
+        "J",
+        "A",
+        "Q",
+        "9",
+        "4",
+        "8",
+        "J",
+        "A",
+        "8",
+        "4",
+        "4",
+        "7",
+        "10",
+        "7",
+        "A",
+        "Q",
+        "2",
+        "6",
+        "8",
+        "5",
+        "9",
+        "K",
+        "K",
+        "A",
+        "5",
+        "6",
+        "6",
+        "Q",
+        "3",
+        "10",
+        "2",
+        "4",
+        "7",
+        "4",
+        "6",
+        "10",
+        "7",
+        "J",
+        "10",
+        "10",
+        "3",
+        "Q",
+        "Q",
+        "10",
+        "A",
+        "9",
+        "2",
+        "10",
+        "K",
+        "K"
+      ],
+      "first18Cards": [
+        "JD",
+        "AC",
+        "QH",
+        "9D",
+        "4C",
+        "8H",
+        "JH",
+        "AD",
+        "8C",
+        "4D",
+        "4H",
+        "7D",
+        "10S",
+        "7C",
+        "AS",
+        "QD",
+        "2D",
+        "6S"
+      ]
+    }
+  },
+  {
+    "id": "verifier-nonce-14",
+    "source": "Duel's verifier, 02-rng/04-verifier-last.png: the next 50 cards for nonce 14",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 14,
+    "expected": {
+      "next50Ranks": [
+        "J",
+        "J",
+        "8",
+        "A",
+        "8",
+        "9",
+        "7",
+        "K",
+        "J",
+        "4",
+        "3",
+        "J",
+        "2",
+        "J",
+        "10",
+        "K",
+        "J",
+        "4",
+        "7",
+        "2",
+        "A",
+        "2",
+        "J",
+        "6",
+        "10",
+        "J",
+        "A",
+        "K",
+        "4",
+        "7",
+        "9",
+        "7",
+        "7",
+        "8",
+        "A",
+        "4",
+        "Q",
+        "4",
+        "2",
+        "10",
+        "J",
+        "2",
+        "9",
+        "7",
+        "7",
+        "7",
+        "6",
+        "A",
+        "2",
+        "A"
+      ]
+    }
+  },
+  {
+    "id": "verifier-nonce-8",
+    "source": "Duel's verifier, 02-rng/06-precision-test.png: the next 50 cards for nonce 8",
+    "serverSeed": "5008ce0ba70bc42c0a7f13b7baa4ad0a6e1d7ed1a18c69b87802ec08abe2ab65",
+    "clientSeed": "fghilo20261124mqpm",
+    "nonce": 8,
+    "expected": {
+      "next50Ranks": [
+        "8",
+        "8",
+        "Q",
+        "2",
+        "6",
+        "9",
+        "Q",
+        "6",
+        "Q",
+        "3",
+        "J",
+        "3",
+        "9",
+        "9",
+        "A",
+        "3",
+        "4",
+        "5",
+        "9",
+        "3",
+        "4",
+        "9",
+        "6",
+        "K",
+        "K",
+        "Q",
+        "9",
+        "9",
+        "5",
+        "9",
+        "3",
+        "9",
+        "8",
+        "6",
+        "9",
+        "3",
+        "8",
+        "8",
+        "J",
+        "J",
+        "8",
+        "5",
+        "9",
+        "7",
+        "5",
+        "9",
+        "5",
+        "6",
+        "2",
+        "8"
+      ]
+    }
+  }
+]

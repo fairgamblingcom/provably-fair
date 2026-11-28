@@ -1,0 +1,14 @@
+{
+  "bets": 10000,
+  "blocks": 10,
+  "failures": 0,
+  "won": 1166,
+  "lost": 8834,
+  "multipliersShown": 207,
+  "multipliersPaid": 159,
+  "multipliersTotal": 300,
+  "highestPaid": 569.25,
+  "highestShown": 1442.0999999999995,
+  "cashoutRepliesWithSinglePrecisionMultiplier": 843,
+  "payoutsWithFractionsBelowEightDecimals": 708
+}

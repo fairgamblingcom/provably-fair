@@ -1,0 +1,160 @@
+{
+  "date": "2026-11-26",
+  "stake": "0 USDT, the game takes bets of 0 and plays them as normal rounds",
+  "bets": [
+    {
+      "bet": 1,
+      "betId": "ChRix3DQZQ1yq1z5fBZmY",
+      "target": "2",
+      "amount": "0",
+      "payout": "0",
+      "multiplier": 2,
+      "resultRaw": "1f32208ffb0a72a87a165f4dd965dd026741cc23ff1febe6e6740e24d9434a33",
+      "resultValue": "8.12416812271842129068",
+      "resultShown": "8.12",
+      "balanceBefore": "4.82208760",
+      "balanceAfter": "4.82208760"
+    },
+    {
+      "bet": 2,
+      "betId": "ChRizNLAWJsyzS6pyX8Nv",
+      "target": "1.01",
+      "amount": "0",
+      "payout": "0",
+      "multiplier": 1.01,
+      "resultRaw": "90eeb07f713a5926b4a9521f2c4644121d7c05731e597bd4dc93b61e64dfed30",
+      "resultValue": "1.74867754753922246097",
+      "resultShown": "1.74",
+      "balanceBefore": "4.82208760",
+      "balanceAfter": "4.82208760"
+    },
+    {
+      "bet": 3,
+      "betId": "ChRj1uZ9bGyqD3Xo9MXSB",
+      "target": "10",
+      "amount": "0",
+      "payout": "0",
+      "multiplier": 0,
+      "resultRaw": "d2caad3053bb02c89b9cabd5f582daf2200dbc62601c293f00e002ec7eeec51e",
+      "resultValue": "1.20232435033529069164",
+      "resultShown": "1.20",
+      "balanceBefore": "4.82208760",
+      "balanceAfter": "4.82208760"
+    },
+    {
+      "bet": 4,
+      "betId": "ChRj3ScDn1wsq2KRx1FRD",
+      "target": "100",
+      "amount": "0",
+      "payout": "0",
+      "multiplier": 0,
+      "resultRaw": "51a4dd49cd12bd1b821d93a7ba68706793ec1136f94f6dff02d75b011a2388a3",
+      "resultValue": "3.10420845406350846888",
+      "resultShown": "3.10",
+      "balanceBefore": "4.82208760",
+      "balanceAfter": "4.82208760"
+    },
+    {
+      "bet": 5,
+      "betId": "ChRj4yh2FQWtKPWwhLGne",
+      "target": "1000000",
+      "amount": "0",
+      "payout": "0",
+      "multiplier": 0,
+      "resultRaw": "6752eafcd3f5ddba06ca3639713a7332cff86e44b770d50e335409d733235acf",
+      "resultValue": "2.4528691287363107085",
+      "resultShown": "2.45",
+      "balanceBefore": "4.82208760",
+      "balanceAfter": "4.82208760"
+    }
+  ],
+  "verifier": [
+    {
+      "clientSeed": "limbotest",
+      "serverSeed": "fairgambling",
+      "nonce": 69109824,
+      "shown": "1000000.00x",
+      "shownOn20261122": "983580.29x"
+    },
+    {
+      "clientSeed": "limbotest",
+      "serverSeed": "fairgambling",
+      "nonce": 42,
+      "shown": "1.00x",
+      "shownOn20261122": "0.99x"
+    },
+    {
+      "clientSeed": "limbotest",
+      "serverSeed": "fairgambling",
+      "nonce": 445,
+      "shown": "54.33x",
+      "shownOn20261122": "54.32x"
+    },
+    {
+      "clientSeed": "limbotest",
+      "serverSeed": "fairgambling",
+      "nonce": 1510,
+      "shown": "1796.53x"
+    },
+    {
+      "clientSeed": "limbotest",
+      "serverSeed": "fairgambling",
+      "nonce": 1704,
+      "shown": "1120.92x"
+    },
+    {
+      "clientSeed": "limbotest",
+      "serverSeed": "fairgambling",
+      "nonce": 1736,
+      "shown": "1310.70x"
+    },
+    {
+      "clientSeed": "limbotest",
+      "serverSeed": "fairgambling",
+      "nonce": 2581,
+      "shown": "25030.71x"
+    },
+    {
+      "clientSeed": "limbotest",
+      "serverSeed": "fairgambling",
+      "nonce": 3540,
+      "shown": "1837.23x"
+    },
+    {
+      "clientSeed": "limbotest",
+      "serverSeed": "fairgambling",
+      "nonce": 4858,
+      "shown": "433.00x"
+    },
+    {
+      "clientSeed": "limbotest",
+      "serverSeed": "fairgambling",
+      "nonce": 14857,
+      "shown": "10642.44x"
+    },
+    {
+      "clientSeed": "limbotest",
+      "serverSeed": "fairgambling",
+      "nonce": 32920,
+      "shown": "62436.01x"
+    },
+    {
+      "clientSeed": "limbotest",
+      "serverSeed": "fairgambling",
+      "nonce": 38902,
+      "shown": "18325.52x"
+    },
+    {
+      "clientSeed": "limbotest",
+      "serverSeed": "fairgambling",
+      "nonce": 40789,
+      "shown": "18337.62x"
+    },
+    {
+      "clientSeed": "limbotest",
+      "serverSeed": "fairgambling",
+      "nonce": 46411,
+      "shown": "32940.94x"
+    }
+  ]
+}

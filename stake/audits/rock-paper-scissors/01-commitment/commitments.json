@@ -1,0 +1,12 @@
+[
+  {
+    "serverSeedHash": "49807a9e895822e2b08b11c57c6bdc31feb9f6f640245e56d0619d4b1ac8eaf2",
+    "serverSeed": "6aeb9904608abecce8698c505b4620802590d18baf98a989cbbdb3b66d36a4c4",
+    "clientSeed": "fgrockpaperscissors202611214yzk",
+    "nonces": "1 to 15",
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "23e25c01cca38437ebc6e90aea8148820c599ee4ad6cc78c8f7a9df8f71d68b9",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png"
+  }
+]

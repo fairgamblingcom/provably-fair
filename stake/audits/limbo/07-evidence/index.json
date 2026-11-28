@@ -1,0 +1,737 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:52:49.040Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:01:13.342Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:01:17.894Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:01:56.474Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:00:56.458Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 5 down to 1 of the session, the newest at the top. The rows below bet 1 are bets of an earlier session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:00:58.205Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round: the result, the target multiplier, the win chance and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:54:01.499Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the round: the result, the target multiplier, the win chance and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:54:32.968Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round: the result, the target multiplier, the win chance and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:54:54.330Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the round: the result, the target multiplier, the win chance and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:55:15.702Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round: the result, the target multiplier, the win chance and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:55:37.078Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round: the result, the target multiplier, the win chance and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:57:04.671Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round: the result, the target multiplier, the win chance and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:57:25.989Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round: the result, the target multiplier, the win chance and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:57:47.348Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round: the result, the target multiplier, the win chance and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:58:08.674Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round: the result, the target multiplier, the win chance and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:58:30.063Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round: the result, the target multiplier, the win chance and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:58:58.391Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round: the result, the target multiplier, the win chance and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:59:19.730Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round: the result, the target multiplier, the win chance and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:59:41.144Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round: the result, the target multiplier, the win chance and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:00:02.519Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: the result, the target multiplier, the win chance and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:00:24.019Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the result, the target multiplier, the amounts and the bet ID, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:02:56.399Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the result, the target multiplier, the amounts and the bet ID, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:03:08.220Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the result, the target multiplier, the amounts and the bet ID, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:03:20.042Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the result, the target multiplier, the amounts and the bet ID, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:03:31.919Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the result, the target multiplier, the amounts and the bet ID, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:03:43.653Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the result, the target multiplier, the amounts and the bet ID, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:03:55.433Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the result, the target multiplier, the amounts and the bet ID, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:04:07.266Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the result, the target multiplier, the amounts and the bet ID, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:04:19.154Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the result, the target multiplier, the amounts and the bet ID, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:04:31.025Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the result, the target multiplier, the amounts and the bet ID, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:04:42.896Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the result, the target multiplier, the amounts and the bet ID, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:04:54.736Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the result, the target multiplier, the amounts and the bet ID, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:05:06.540Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the result, the target multiplier, the amounts and the bet ID, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:05:18.422Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the result, the target multiplier, the amounts and the bet ID, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:05:30.244Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the result, the target multiplier, the amounts and the bet ID, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:05:42.087Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 1. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:03:01.347Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 2. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:03:13.132Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 3. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:03:25.006Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 4. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:03:36.814Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 5. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:03:48.557Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 6. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:04:00.379Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 7. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:04:12.232Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 8. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:04:24.092Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 9. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:04:35.985Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 10. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:04:47.835Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 11. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:04:59.675Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 12. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:05:11.492Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 13. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:05:23.334Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 14. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:05:35.195Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 15. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:05:47.034Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:06:03.587Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-123.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123 and nonce 1: the result and its calculation",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:06:20.358Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:06:05.087Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:06:11.952Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:06:13.511Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:06:27.123Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:08:15.264Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:53:06.318Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:53:08.602Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "03-game-logic/03a-limit-test-1.png",
+      "shows": "The target field with 1.00 typed in, before leaving the field: what the game shows and whether the Bet button is locked",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:53:22.362Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "file": "03-game-logic/03a-limit-test-2.png",
+      "shows": "The target field with 1000000.01 typed in, before leaving the field: what the game shows and whether the Bet button is locked",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:53:25.558Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T10:53:10.914Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:02:02.855Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:02:38.822Z",
+      "pageTitle": "Limbo Casino Game Online - Play Best Stake Original Games"
+    }
+  ]
+}

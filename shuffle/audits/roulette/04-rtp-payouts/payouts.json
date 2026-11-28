@@ -1,0 +1,1689 @@
+{
+  "statedRtp": {
+    "value": 97.3,
+    "range": null,
+    "byBet": null,
+    "source": "The game page states 97.30 %, house edge 2.70 % (03-game-logic/04b-description.png)"
+  },
+  "rule": {
+    "pockets": "37 pockets, 0 to 36, European wheel with a single zero",
+    "multiplier": "36 divided by the number of pockets a bet covers, paid on the stake of that bet, stake included",
+    "win": "a bet wins when the pocket is one of the pockets it covers, 0 is covered by its straight bet only",
+    "rounds": "a round can hold several bets, every bet is settled on its own against the same pocket"
+  },
+  "betTypes": [
+    {
+      "type": "straight",
+      "name": "Straight Up",
+      "odds": "35:1",
+      "multiplier": 36,
+      "pockets": 1,
+      "bets": 37
+    },
+    {
+      "type": "split",
+      "name": "Split",
+      "odds": "17:1",
+      "multiplier": 18,
+      "pockets": 2,
+      "bets": 57
+    },
+    {
+      "type": "street",
+      "name": "Street",
+      "odds": "11:1",
+      "multiplier": 12,
+      "pockets": 3,
+      "bets": 12
+    },
+    {
+      "type": "corner",
+      "name": "Corner",
+      "odds": "8:1",
+      "multiplier": 9,
+      "pockets": 4,
+      "bets": 22
+    },
+    {
+      "type": "six-line",
+      "name": "Six Line",
+      "odds": "5:1",
+      "multiplier": 6,
+      "pockets": 6,
+      "bets": 11
+    },
+    {
+      "type": "dozen",
+      "name": "Dozen",
+      "odds": "2:1",
+      "multiplier": 3,
+      "pockets": 12,
+      "bets": 3
+    },
+    {
+      "type": "column",
+      "name": "Column",
+      "odds": "2:1",
+      "multiplier": 3,
+      "pockets": 12,
+      "bets": 3
+    },
+    {
+      "type": "red",
+      "name": "Red",
+      "odds": "1:1",
+      "multiplier": 2,
+      "pockets": 18,
+      "bets": 1
+    },
+    {
+      "type": "black",
+      "name": "Black",
+      "odds": "1:1",
+      "multiplier": 2,
+      "pockets": 18,
+      "bets": 1
+    },
+    {
+      "type": "even",
+      "name": "Even",
+      "odds": "1:1",
+      "multiplier": 2,
+      "pockets": 18,
+      "bets": 1
+    },
+    {
+      "type": "odd",
+      "name": "Odd",
+      "odds": "1:1",
+      "multiplier": 2,
+      "pockets": 18,
+      "bets": 1
+    },
+    {
+      "type": "low",
+      "name": "Low (1 to 18)",
+      "odds": "1:1",
+      "multiplier": 2,
+      "pockets": 18,
+      "bets": 1
+    },
+    {
+      "type": "high",
+      "name": "High (19 to 36)",
+      "odds": "1:1",
+      "multiplier": 2,
+      "pockets": 18,
+      "bets": 1
+    }
+  ],
+  "red": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    12,
+    14,
+    16,
+    18,
+    19,
+    21,
+    23,
+    25,
+    27,
+    30,
+    32,
+    34,
+    36
+  ],
+  "source": {
+    "odds": "https://shuffle.com/games/originals/roulette, read 2026-11-20",
+    "statedRtp": "97.30 %, house edge 2.70 %, same page",
+    "layout": "standard European layout: numbers 1 to 36 in 12 rows of three, standard red and black pockets",
+    "notCounted": "bets that combine 0 with neighbouring numbers, the page does not list them",
+    "evidence": [
+      "03-game-logic/01-default.png",
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/03-highest.png"
+    ]
+  },
+  "configurations": [
+    {
+      "id": "straight-0",
+      "type": "straight",
+      "pockets": [
+        0
+      ]
+    },
+    {
+      "id": "straight-1",
+      "type": "straight",
+      "pockets": [
+        1
+      ]
+    },
+    {
+      "id": "straight-2",
+      "type": "straight",
+      "pockets": [
+        2
+      ]
+    },
+    {
+      "id": "straight-3",
+      "type": "straight",
+      "pockets": [
+        3
+      ]
+    },
+    {
+      "id": "straight-4",
+      "type": "straight",
+      "pockets": [
+        4
+      ]
+    },
+    {
+      "id": "straight-5",
+      "type": "straight",
+      "pockets": [
+        5
+      ]
+    },
+    {
+      "id": "straight-6",
+      "type": "straight",
+      "pockets": [
+        6
+      ]
+    },
+    {
+      "id": "straight-7",
+      "type": "straight",
+      "pockets": [
+        7
+      ]
+    },
+    {
+      "id": "straight-8",
+      "type": "straight",
+      "pockets": [
+        8
+      ]
+    },
+    {
+      "id": "straight-9",
+      "type": "straight",
+      "pockets": [
+        9
+      ]
+    },
+    {
+      "id": "straight-10",
+      "type": "straight",
+      "pockets": [
+        10
+      ]
+    },
+    {
+      "id": "straight-11",
+      "type": "straight",
+      "pockets": [
+        11
+      ]
+    },
+    {
+      "id": "straight-12",
+      "type": "straight",
+      "pockets": [
+        12
+      ]
+    },
+    {
+      "id": "straight-13",
+      "type": "straight",
+      "pockets": [
+        13
+      ]
+    },
+    {
+      "id": "straight-14",
+      "type": "straight",
+      "pockets": [
+        14
+      ]
+    },
+    {
+      "id": "straight-15",
+      "type": "straight",
+      "pockets": [
+        15
+      ]
+    },
+    {
+      "id": "straight-16",
+      "type": "straight",
+      "pockets": [
+        16
+      ]
+    },
+    {
+      "id": "straight-17",
+      "type": "straight",
+      "pockets": [
+        17
+      ]
+    },
+    {
+      "id": "straight-18",
+      "type": "straight",
+      "pockets": [
+        18
+      ]
+    },
+    {
+      "id": "straight-19",
+      "type": "straight",
+      "pockets": [
+        19
+      ]
+    },
+    {
+      "id": "straight-20",
+      "type": "straight",
+      "pockets": [
+        20
+      ]
+    },
+    {
+      "id": "straight-21",
+      "type": "straight",
+      "pockets": [
+        21
+      ]
+    },
+    {
+      "id": "straight-22",
+      "type": "straight",
+      "pockets": [
+        22
+      ]
+    },
+    {
+      "id": "straight-23",
+      "type": "straight",
+      "pockets": [
+        23
+      ]
+    },
+    {
+      "id": "straight-24",
+      "type": "straight",
+      "pockets": [
+        24
+      ]
+    },
+    {
+      "id": "straight-25",
+      "type": "straight",
+      "pockets": [
+        25
+      ]
+    },
+    {
+      "id": "straight-26",
+      "type": "straight",
+      "pockets": [
+        26
+      ]
+    },
+    {
+      "id": "straight-27",
+      "type": "straight",
+      "pockets": [
+        27
+      ]
+    },
+    {
+      "id": "straight-28",
+      "type": "straight",
+      "pockets": [
+        28
+      ]
+    },
+    {
+      "id": "straight-29",
+      "type": "straight",
+      "pockets": [
+        29
+      ]
+    },
+    {
+      "id": "straight-30",
+      "type": "straight",
+      "pockets": [
+        30
+      ]
+    },
+    {
+      "id": "straight-31",
+      "type": "straight",
+      "pockets": [
+        31
+      ]
+    },
+    {
+      "id": "straight-32",
+      "type": "straight",
+      "pockets": [
+        32
+      ]
+    },
+    {
+      "id": "straight-33",
+      "type": "straight",
+      "pockets": [
+        33
+      ]
+    },
+    {
+      "id": "straight-34",
+      "type": "straight",
+      "pockets": [
+        34
+      ]
+    },
+    {
+      "id": "straight-35",
+      "type": "straight",
+      "pockets": [
+        35
+      ]
+    },
+    {
+      "id": "straight-36",
+      "type": "straight",
+      "pockets": [
+        36
+      ]
+    },
+    {
+      "id": "split-1-2",
+      "type": "split",
+      "pockets": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "split-2-3",
+      "type": "split",
+      "pockets": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "split-4-5",
+      "type": "split",
+      "pockets": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "split-5-6",
+      "type": "split",
+      "pockets": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "split-7-8",
+      "type": "split",
+      "pockets": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "split-8-9",
+      "type": "split",
+      "pockets": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "split-10-11",
+      "type": "split",
+      "pockets": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "split-11-12",
+      "type": "split",
+      "pockets": [
+        11,
+        12
+      ]
+    },
+    {
+      "id": "split-13-14",
+      "type": "split",
+      "pockets": [
+        13,
+        14
+      ]
+    },
+    {
+      "id": "split-14-15",
+      "type": "split",
+      "pockets": [
+        14,
+        15
+      ]
+    },
+    {
+      "id": "split-16-17",
+      "type": "split",
+      "pockets": [
+        16,
+        17
+      ]
+    },
+    {
+      "id": "split-17-18",
+      "type": "split",
+      "pockets": [
+        17,
+        18
+      ]
+    },
+    {
+      "id": "split-19-20",
+      "type": "split",
+      "pockets": [
+        19,
+        20
+      ]
+    },
+    {
+      "id": "split-20-21",
+      "type": "split",
+      "pockets": [
+        20,
+        21
+      ]
+    },
+    {
+      "id": "split-22-23",
+      "type": "split",
+      "pockets": [
+        22,
+        23
+      ]
+    },
+    {
+      "id": "split-23-24",
+      "type": "split",
+      "pockets": [
+        23,
+        24
+      ]
+    },
+    {
+      "id": "split-25-26",
+      "type": "split",
+      "pockets": [
+        25,
+        26
+      ]
+    },
+    {
+      "id": "split-26-27",
+      "type": "split",
+      "pockets": [
+        26,
+        27
+      ]
+    },
+    {
+      "id": "split-28-29",
+      "type": "split",
+      "pockets": [
+        28,
+        29
+      ]
+    },
+    {
+      "id": "split-29-30",
+      "type": "split",
+      "pockets": [
+        29,
+        30
+      ]
+    },
+    {
+      "id": "split-31-32",
+      "type": "split",
+      "pockets": [
+        31,
+        32
+      ]
+    },
+    {
+      "id": "split-32-33",
+      "type": "split",
+      "pockets": [
+        32,
+        33
+      ]
+    },
+    {
+      "id": "split-34-35",
+      "type": "split",
+      "pockets": [
+        34,
+        35
+      ]
+    },
+    {
+      "id": "split-35-36",
+      "type": "split",
+      "pockets": [
+        35,
+        36
+      ]
+    },
+    {
+      "id": "split-1-4",
+      "type": "split",
+      "pockets": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "split-2-5",
+      "type": "split",
+      "pockets": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "split-3-6",
+      "type": "split",
+      "pockets": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "split-4-7",
+      "type": "split",
+      "pockets": [
+        4,
+        7
+      ]
+    },
+    {
+      "id": "split-5-8",
+      "type": "split",
+      "pockets": [
+        5,
+        8
+      ]
+    },
+    {
+      "id": "split-6-9",
+      "type": "split",
+      "pockets": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "split-7-10",
+      "type": "split",
+      "pockets": [
+        7,
+        10
+      ]
+    },
+    {
+      "id": "split-8-11",
+      "type": "split",
+      "pockets": [
+        8,
+        11
+      ]
+    },
+    {
+      "id": "split-9-12",
+      "type": "split",
+      "pockets": [
+        9,
+        12
+      ]
+    },
+    {
+      "id": "split-10-13",
+      "type": "split",
+      "pockets": [
+        10,
+        13
+      ]
+    },
+    {
+      "id": "split-11-14",
+      "type": "split",
+      "pockets": [
+        11,
+        14
+      ]
+    },
+    {
+      "id": "split-12-15",
+      "type": "split",
+      "pockets": [
+        12,
+        15
+      ]
+    },
+    {
+      "id": "split-13-16",
+      "type": "split",
+      "pockets": [
+        13,
+        16
+      ]
+    },
+    {
+      "id": "split-14-17",
+      "type": "split",
+      "pockets": [
+        14,
+        17
+      ]
+    },
+    {
+      "id": "split-15-18",
+      "type": "split",
+      "pockets": [
+        15,
+        18
+      ]
+    },
+    {
+      "id": "split-16-19",
+      "type": "split",
+      "pockets": [
+        16,
+        19
+      ]
+    },
+    {
+      "id": "split-17-20",
+      "type": "split",
+      "pockets": [
+        17,
+        20
+      ]
+    },
+    {
+      "id": "split-18-21",
+      "type": "split",
+      "pockets": [
+        18,
+        21
+      ]
+    },
+    {
+      "id": "split-19-22",
+      "type": "split",
+      "pockets": [
+        19,
+        22
+      ]
+    },
+    {
+      "id": "split-20-23",
+      "type": "split",
+      "pockets": [
+        20,
+        23
+      ]
+    },
+    {
+      "id": "split-21-24",
+      "type": "split",
+      "pockets": [
+        21,
+        24
+      ]
+    },
+    {
+      "id": "split-22-25",
+      "type": "split",
+      "pockets": [
+        22,
+        25
+      ]
+    },
+    {
+      "id": "split-23-26",
+      "type": "split",
+      "pockets": [
+        23,
+        26
+      ]
+    },
+    {
+      "id": "split-24-27",
+      "type": "split",
+      "pockets": [
+        24,
+        27
+      ]
+    },
+    {
+      "id": "split-25-28",
+      "type": "split",
+      "pockets": [
+        25,
+        28
+      ]
+    },
+    {
+      "id": "split-26-29",
+      "type": "split",
+      "pockets": [
+        26,
+        29
+      ]
+    },
+    {
+      "id": "split-27-30",
+      "type": "split",
+      "pockets": [
+        27,
+        30
+      ]
+    },
+    {
+      "id": "split-28-31",
+      "type": "split",
+      "pockets": [
+        28,
+        31
+      ]
+    },
+    {
+      "id": "split-29-32",
+      "type": "split",
+      "pockets": [
+        29,
+        32
+      ]
+    },
+    {
+      "id": "split-30-33",
+      "type": "split",
+      "pockets": [
+        30,
+        33
+      ]
+    },
+    {
+      "id": "split-31-34",
+      "type": "split",
+      "pockets": [
+        31,
+        34
+      ]
+    },
+    {
+      "id": "split-32-35",
+      "type": "split",
+      "pockets": [
+        32,
+        35
+      ]
+    },
+    {
+      "id": "split-33-36",
+      "type": "split",
+      "pockets": [
+        33,
+        36
+      ]
+    },
+    {
+      "id": "street-1-2-3",
+      "type": "street",
+      "pockets": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "street-4-5-6",
+      "type": "street",
+      "pockets": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "street-7-8-9",
+      "type": "street",
+      "pockets": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "street-10-11-12",
+      "type": "street",
+      "pockets": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "street-13-14-15",
+      "type": "street",
+      "pockets": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "street-16-17-18",
+      "type": "street",
+      "pockets": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "id": "street-19-20-21",
+      "type": "street",
+      "pockets": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "street-22-23-24",
+      "type": "street",
+      "pockets": [
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "id": "street-25-26-27",
+      "type": "street",
+      "pockets": [
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "id": "street-28-29-30",
+      "type": "street",
+      "pockets": [
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "street-31-32-33",
+      "type": "street",
+      "pockets": [
+        31,
+        32,
+        33
+      ]
+    },
+    {
+      "id": "street-34-35-36",
+      "type": "street",
+      "pockets": [
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "id": "corner-1-2-4-5",
+      "type": "corner",
+      "pockets": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "corner-2-3-5-6",
+      "type": "corner",
+      "pockets": [
+        2,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "corner-4-5-7-8",
+      "type": "corner",
+      "pockets": [
+        4,
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "corner-5-6-8-9",
+      "type": "corner",
+      "pockets": [
+        5,
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "corner-7-8-10-11",
+      "type": "corner",
+      "pockets": [
+        7,
+        8,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "corner-8-9-11-12",
+      "type": "corner",
+      "pockets": [
+        8,
+        9,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "corner-10-11-13-14",
+      "type": "corner",
+      "pockets": [
+        10,
+        11,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "corner-11-12-14-15",
+      "type": "corner",
+      "pockets": [
+        11,
+        12,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "corner-13-14-16-17",
+      "type": "corner",
+      "pockets": [
+        13,
+        14,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "corner-14-15-17-18",
+      "type": "corner",
+      "pockets": [
+        14,
+        15,
+        17,
+        18
+      ]
+    },
+    {
+      "id": "corner-16-17-19-20",
+      "type": "corner",
+      "pockets": [
+        16,
+        17,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "corner-17-18-20-21",
+      "type": "corner",
+      "pockets": [
+        17,
+        18,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "corner-19-20-22-23",
+      "type": "corner",
+      "pockets": [
+        19,
+        20,
+        22,
+        23
+      ]
+    },
+    {
+      "id": "corner-20-21-23-24",
+      "type": "corner",
+      "pockets": [
+        20,
+        21,
+        23,
+        24
+      ]
+    },
+    {
+      "id": "corner-22-23-25-26",
+      "type": "corner",
+      "pockets": [
+        22,
+        23,
+        25,
+        26
+      ]
+    },
+    {
+      "id": "corner-23-24-26-27",
+      "type": "corner",
+      "pockets": [
+        23,
+        24,
+        26,
+        27
+      ]
+    },
+    {
+      "id": "corner-25-26-28-29",
+      "type": "corner",
+      "pockets": [
+        25,
+        26,
+        28,
+        29
+      ]
+    },
+    {
+      "id": "corner-26-27-29-30",
+      "type": "corner",
+      "pockets": [
+        26,
+        27,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "corner-28-29-31-32",
+      "type": "corner",
+      "pockets": [
+        28,
+        29,
+        31,
+        32
+      ]
+    },
+    {
+      "id": "corner-29-30-32-33",
+      "type": "corner",
+      "pockets": [
+        29,
+        30,
+        32,
+        33
+      ]
+    },
+    {
+      "id": "corner-31-32-34-35",
+      "type": "corner",
+      "pockets": [
+        31,
+        32,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "corner-32-33-35-36",
+      "type": "corner",
+      "pockets": [
+        32,
+        33,
+        35,
+        36
+      ]
+    },
+    {
+      "id": "six-line-1-2-3-4-5-6",
+      "type": "six-line",
+      "pockets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "six-line-4-5-6-7-8-9",
+      "type": "six-line",
+      "pockets": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "six-line-7-8-9-10-11-12",
+      "type": "six-line",
+      "pockets": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "six-line-10-11-12-13-14-15",
+      "type": "six-line",
+      "pockets": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "six-line-13-14-15-16-17-18",
+      "type": "six-line",
+      "pockets": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "id": "six-line-16-17-18-19-20-21",
+      "type": "six-line",
+      "pockets": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "six-line-19-20-21-22-23-24",
+      "type": "six-line",
+      "pockets": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "id": "six-line-22-23-24-25-26-27",
+      "type": "six-line",
+      "pockets": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "id": "six-line-25-26-27-28-29-30",
+      "type": "six-line",
+      "pockets": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "six-line-28-29-30-31-32-33",
+      "type": "six-line",
+      "pockets": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ]
+    },
+    {
+      "id": "six-line-31-32-33-34-35-36",
+      "type": "six-line",
+      "pockets": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "id": "dozen-1",
+      "type": "dozen",
+      "pockets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "dozen-2",
+      "type": "dozen",
+      "pockets": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "id": "dozen-3",
+      "type": "dozen",
+      "pockets": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "id": "column-1",
+      "type": "column",
+      "pockets": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16,
+        19,
+        22,
+        25,
+        28,
+        31,
+        34
+      ]
+    },
+    {
+      "id": "column-2",
+      "type": "column",
+      "pockets": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17,
+        20,
+        23,
+        26,
+        29,
+        32,
+        35
+      ]
+    },
+    {
+      "id": "column-3",
+      "type": "column",
+      "pockets": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33,
+        36
+      ]
+    },
+    {
+      "id": "red",
+      "type": "red",
+      "pockets": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        12,
+        14,
+        16,
+        18,
+        19,
+        21,
+        23,
+        25,
+        27,
+        30,
+        32,
+        34,
+        36
+      ]
+    },
+    {
+      "id": "black",
+      "type": "black",
+      "pockets": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        11,
+        13,
+        15,
+        17,
+        20,
+        22,
+        24,
+        26,
+        28,
+        29,
+        31,
+        33,
+        35
+      ]
+    },
+    {
+      "id": "even",
+      "type": "even",
+      "pockets": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd",
+      "pockets": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35
+      ]
+    },
+    {
+      "id": "low",
+      "type": "low",
+      "pockets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "id": "high",
+      "type": "high",
+      "pockets": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    }
+  ],
+  "session": {
+    "betTypesPlayed": {
+      "straight": [
+        {
+          "bet": 1,
+          "field": "17",
+          "won": false
+        },
+        {
+          "bet": 15,
+          "field": "0",
+          "won": false
+        }
+      ],
+      "red": [
+        {
+          "bet": 2,
+          "field": "COLOR_RED",
+          "won": false
+        },
+        {
+          "bet": 15,
+          "field": "COLOR_RED",
+          "won": false
+        }
+      ],
+      "black": [
+        {
+          "bet": 3,
+          "field": "COLOR_BLACK",
+          "won": true
+        }
+      ],
+      "even": [
+        {
+          "bet": 4,
+          "field": "PARITY_EVEN",
+          "won": false
+        }
+      ],
+      "odd": [
+        {
+          "bet": 5,
+          "field": "PARITY_ODD",
+          "won": true
+        }
+      ],
+      "low": [
+        {
+          "bet": 6,
+          "field": "HALF_LOW",
+          "won": false
+        }
+      ],
+      "high": [
+        {
+          "bet": 7,
+          "field": "HALF_HIGH",
+          "won": false
+        }
+      ],
+      "dozen": [
+        {
+          "bet": 8,
+          "field": "DOZEN_FIRST",
+          "won": false
+        },
+        {
+          "bet": 9,
+          "field": "DOZEN_THIRD",
+          "won": true
+        }
+      ],
+      "column": [
+        {
+          "bet": 10,
+          "field": "COLUMN_TOP",
+          "won": true
+        },
+        {
+          "bet": 11,
+          "field": "COLUMN_BOTTOM",
+          "won": true
+        }
+      ],
+      "split": [
+        {
+          "bet": 12,
+          "field": "8-top",
+          "won": false
+        }
+      ],
+      "corner": [
+        {
+          "bet": 13,
+          "field": "8-corner",
+          "won": true
+        }
+      ],
+      "street": [
+        {
+          "bet": 14,
+          "field": "3-top",
+          "won": false
+        }
+      ]
+    },
+    "note": "A winning bet of the session shows the multiplier of its type on its bet record. Types without a winning bet rest on the rule that every bet pays 36 divided by the number of pockets it covers."
+  }
+}

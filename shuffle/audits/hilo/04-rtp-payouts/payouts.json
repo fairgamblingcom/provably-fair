@@ -1,0 +1,33 @@
+{
+  "statedRtp": {
+    "value": 99,
+    "range": null,
+    "byBet": null,
+    "source": "The description under the game states an edge of 1.00 % (03-game-logic/04c-description.png)"
+  },
+  "rule": {
+    "cards": "an unlimited deck: every card drawn is floor(float × 52) in the order of the documentation, the ace is the lowest card and the king the highest",
+    "startCard": "the start card of a round is not drawn from the seeds: it is the card the page shows, the last card of the round before or a card swapped in with Skip before the bet",
+    "guesses": "higher or same and lower or same. On an ace: higher, or same. On a king: same, or lower. Skip draws the next card without a guess.",
+    "multiplier": "0.99 × the product of 13 / ranks that win over all correct guesses. A wrong guess loses the stake.",
+    "payout": "the stake times the multiplier at the moment of the cash-out. The game shows the multiplier with two decimals, cut off."
+  },
+  "source": {
+    "multipliers": "Shuffle's server sends the multiplier after every guess, and the game states the chance and the multiplier of both guesses for every card: 02-rng/01e-bet-NN-card-KK.png. All values of the session follow from the rule.",
+    "statedRtp": "The description under the game states an edge of 1.00 % (03-game-logic/04c-description.png)."
+  },
+  "settings": [
+    {
+      "screenshot": "03-game-logic/02-lowest.png",
+      "shown": "Higher 92.31% Same 7.69%, start card A"
+    },
+    {
+      "screenshot": "03-game-logic/04-odd.png",
+      "shown": "Higher / same 38.46% Lower / same 69.23%, start card 9"
+    },
+    {
+      "screenshot": "03-game-logic/03-highest.png",
+      "shown": "Same 7.69% Lower 92.31%, start card K"
+    }
+  ]
+}

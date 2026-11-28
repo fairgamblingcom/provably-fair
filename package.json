@@ -1,0 +1,12 @@
+{
+  "name": "provably-fair",
+  "version": "1.0.0",
+  "description": "Provably fair audits of crypto casino originals by FairGambling",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "verify": "node verify.mjs",
+    "manifest": "node verify.mjs --manifest"
+  }
+}

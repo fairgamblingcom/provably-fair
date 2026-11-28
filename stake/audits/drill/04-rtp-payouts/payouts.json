@@ -1,0 +1,77 @@
+{
+ "statedRtp": {
+  "value": 98,
+  "range": null,
+  "byBet": null,
+  "source": "Stake's documentation: \"Game event translation with houseEdge of 0.98 (2%)\" (stake/docs/provably-fair-2026-11-20.md, section Drill)"
+ },
+ "rule": {
+  "multiplier": "per drill: 1.00 if the float is below 0.02, otherwise 0.98 / (1 − float), at most 2,000,000; shown cut to two decimals",
+  "statedChance": "98 divided by the target, in percent",
+  "win": "the picked drill reaches the target or more",
+  "payout": "bet amount times the target"
+ },
+ "limits": {
+  "minTarget": 1.01,
+  "maxTarget": 2000000,
+  "maxChance": 97.02970297,
+  "minChance": 0.000049,
+  "evidence": [
+   "03-game-logic/02-lowest.png",
+   "03-game-logic/02a-below-minimum-rejected.png",
+   "03-game-logic/03-highest.png",
+   "03-game-logic/03a-above-maximum-rejected.png"
+  ]
+ },
+ "source": "The formula is in Stake's documentation and on its calculation page. The limits and the stated win chance are read from the game on 2026-11-21.",
+ "configurations": [
+  {
+   "target": 1.01
+  },
+  {
+   "target": 1.02
+  },
+  {
+   "target": 1.1
+  },
+  {
+   "target": 1.5
+  },
+  {
+   "target": 1.96
+  },
+  {
+   "target": 2
+  },
+  {
+   "target": 3.33
+  },
+  {
+   "target": 5
+  },
+  {
+   "target": 10
+  },
+  {
+   "target": 49
+  },
+  {
+   "target": 100
+  },
+  {
+   "target": 1000
+  },
+  {
+   "target": 9900
+  },
+  {
+   "target": 100000
+  },
+  {
+   "target": 1000000
+  },
+  {
+   "target": 2000000
+  }
+ ]
+}

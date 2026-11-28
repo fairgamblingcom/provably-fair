@@ -1,0 +1,64 @@
+{
+  "statedRtp": {
+    "value": 98.29,
+    "range": null,
+    "byBet": null,
+    "source": "The Description tab under the game on stake.com: \"RTP: 98.29%\", read on 2026-11-28 (03-game-logic/04d-stated-rtp.png)"
+  },
+  "rule": {
+    "deal": "five gems, each one of seven kinds",
+    "payout": "bet amount times the multiplier of the way the five gems group"
+  },
+  "limits": {
+    "settings": "none",
+    "maxMultiplier": 50,
+    "evidence": [
+      "03-game-logic/01b-row-1.png"
+    ]
+  },
+  "source": "Read from the game on 2026-11-21 by pointing at every payout row, one screenshot each. The game shows the chance in percent, rounded to two decimals.",
+  "rows": [
+    {
+      "hand": "five of a kind",
+      "multiplier": 50,
+      "statedChancePercent": 0.04,
+      "evidence": "03-game-logic/01b-row-1.png"
+    },
+    {
+      "hand": "four of a kind",
+      "multiplier": 5,
+      "statedChancePercent": 1.25,
+      "evidence": "03-game-logic/01b-row-2.png"
+    },
+    {
+      "hand": "full house",
+      "multiplier": 4,
+      "statedChancePercent": 2.5,
+      "evidence": "03-game-logic/01b-row-3.png"
+    },
+    {
+      "hand": "three of a kind",
+      "multiplier": 3,
+      "statedChancePercent": 12.49,
+      "evidence": "03-game-logic/01b-row-4.png"
+    },
+    {
+      "hand": "two pairs",
+      "multiplier": 2,
+      "statedChancePercent": 18.74,
+      "evidence": "03-game-logic/01b-row-5.png"
+    },
+    {
+      "hand": "one pair",
+      "multiplier": 0.1,
+      "statedChancePercent": 49.98,
+      "evidence": "03-game-logic/01b-row-6.png"
+    },
+    {
+      "hand": "five different gems",
+      "multiplier": 0,
+      "statedChancePercent": 14.99,
+      "evidence": "03-game-logic/01b-row-7.png"
+    }
+  ]
+}

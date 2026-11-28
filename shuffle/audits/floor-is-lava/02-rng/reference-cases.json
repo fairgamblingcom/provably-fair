@@ -1,0 +1,3003 @@
+[
+  {
+    "id": "verifier-123",
+    "source": "Shuffle's verifier with server seed 123, client seed 123, nonce 1 and Toxic: 02-rng/02a-verifier-123.png and 02c-verifier-123-fields.png. The number on a tile is its place in the order in which the tiles of level 1 fall.",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "orderOfTileLevel1": [
+        29,
+        17,
+        15,
+        45,
+        1,
+        38,
+        27,
+        37,
+        6,
+        34,
+        39,
+        43,
+        48,
+        22,
+        21,
+        19,
+        9,
+        23,
+        13,
+        2,
+        30,
+        32,
+        35,
+        12,
+        41,
+        10,
+        33,
+        44,
+        25,
+        42,
+        31,
+        40,
+        36,
+        49,
+        47,
+        8,
+        5,
+        24,
+        7,
+        16,
+        14,
+        4,
+        18,
+        28,
+        3,
+        26,
+        46,
+        20,
+        11
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Shuffle's verifier at Easy: 02-rng/06-precision-test.png and 06a-precision-test-fields.png. With all four bytes of the first float tile 4 is the first tile of level 1 to fall. With the first three bytes alone it would be tile 3.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "lavatest",
+    "nonce": 86711,
+    "expected": {
+      "orderOfTileLevel1": [
+        10,
+        18,
+        39,
+        48,
+        1,
+        36,
+        35,
+        6,
+        42,
+        25,
+        2,
+        45,
+        32,
+        23,
+        29,
+        34,
+        7,
+        31,
+        16,
+        47,
+        9,
+        30,
+        44,
+        11,
+        5,
+        15,
+        24,
+        33,
+        27,
+        37,
+        41,
+        8,
+        21,
+        28,
+        43,
+        26,
+        46,
+        13,
+        49,
+        38,
+        19,
+        4,
+        17,
+        20,
+        22,
+        40,
+        3,
+        14,
+        12
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-01.png. The game after the round that was survived: 02-rng/01e-bet-01-round-01.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-01-record.png, with the seeds and the nonce on 01d-bet-01-nonce.png. Shuffle's verifier for this round: 02-rng/02-verifier-first.png and 02b-verifier-first-fields.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 1,
+    "bet": {
+      "difficulty": "medium",
+      "picks": [
+        24,
+        24
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 24,
+          "dropped": [
+            47,
+            38,
+            21,
+            33,
+            26,
+            41,
+            35,
+            31,
+            7,
+            37,
+            18
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.26368421052631578947"
+        },
+        {
+          "level": 0,
+          "tile": 24,
+          "dropped": [
+            15,
+            30,
+            46,
+            12,
+            42,
+            6,
+            11,
+            25,
+            24,
+            0,
+            9
+          ],
+          "status": "LOST",
+          "multiplier": "0"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        29,
+        39,
+        17,
+        40,
+        14
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01263684",
+          "current": "1.26",
+          "next": "1.77",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "medium",
+      "levelOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.89574960",
+      "balanceAfterTheRound": "4.88574960",
+      "betId": "ChKwUM4RMhSuJagwcjuhU",
+      "orderOfTileLevel1": [
+        21,
+        43,
+        38,
+        37,
+        30,
+        23,
+        17,
+        9,
+        44,
+        22,
+        25,
+        18,
+        15,
+        31,
+        49,
+        12,
+        28,
+        47,
+        11,
+        26,
+        34,
+        3,
+        29,
+        39,
+        20,
+        19,
+        5,
+        33,
+        24,
+        45,
+        13,
+        8,
+        41,
+        4,
+        42,
+        7,
+        40,
+        10,
+        2,
+        46,
+        48,
+        6,
+        16,
+        32,
+        35,
+        36,
+        14,
+        1,
+        27
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-02.png. The game after each of the 3 rounds that were survived: 02-rng/01e-bet-02-round-01.png to round-03.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-02-record.png, with the seeds and the nonce on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 2,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        0,
+        0,
+        0
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 0,
+          "dropped": [
+            34,
+            36,
+            18,
+            9,
+            42,
+            30,
+            29
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.14333333333333333333"
+        },
+        {
+          "level": 0,
+          "tile": 0,
+          "dropped": [
+            7,
+            25,
+            44,
+            33,
+            46,
+            2,
+            26
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.372"
+        },
+        {
+          "level": 0,
+          "tile": 0,
+          "dropped": [
+            8,
+            31,
+            32,
+            48,
+            40,
+            1,
+            6
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.715"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        16,
+        39,
+        10,
+        15,
+        0,
+        4,
+        41
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01143333",
+          "current": "1.14",
+          "next": "1.37",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 2,
+          "cashout": "0.01372000",
+          "current": "1.37",
+          "next": "1.71",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 3,
+          "cashout": "0.01715000",
+          "current": "1.71",
+          "next": "2.28",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.715,
+      "multiplierOnRecord": 1.71,
+      "difficultyOnRecord": "easy",
+      "levelOnRecord": 1,
+      "payout": 0.01715,
+      "payoutSent": 0.01715,
+      "balanceBeforeTheBet": "4.88574960",
+      "balanceAfterTheRound": "4.89289960",
+      "betId": "ChKwbuFNLXWD95wGNzwCo"
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-03.png. The game after the round that was survived: 02-rng/01e-bet-03-round-01.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-03-record.png, with the seeds and the nonce on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 3,
+    "bet": {
+      "difficulty": "hard",
+      "picks": [
+        10
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 10,
+          "dropped": [
+            38,
+            43,
+            36,
+            14,
+            9,
+            25,
+            35,
+            6,
+            32,
+            12,
+            22,
+            34,
+            17,
+            33,
+            23,
+            13,
+            37,
+            19,
+            41,
+            24,
+            26,
+            11,
+            8
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.84692307692307692308"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        10,
+        42,
+        5
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01846923",
+          "current": "1.84",
+          "next": "16.00",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.846923076923077,
+      "multiplierOnRecord": 1.84,
+      "difficultyOnRecord": "hard",
+      "levelOnRecord": 1,
+      "payout": 0.01846923,
+      "payoutSent": 0.01846923,
+      "balanceBeforeTheBet": "4.89289960",
+      "balanceAfterTheRound": "4.90136883",
+      "betId": "ChKwjLPehuHd9Jwnks3Xv"
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-04.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-04-record.png, with the seeds and the nonce on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 4,
+    "bet": {
+      "difficulty": "toxic",
+      "picks": [
+        5
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 5,
+          "dropped": [
+            36,
+            17,
+            40,
+            43,
+            32,
+            0,
+            23,
+            26,
+            22,
+            7,
+            30,
+            14,
+            46,
+            10,
+            47,
+            39,
+            8,
+            20,
+            27,
+            16,
+            41,
+            21,
+            12,
+            45,
+            34,
+            6,
+            38,
+            31,
+            35,
+            11,
+            5,
+            24,
+            29,
+            48,
+            33,
+            25,
+            9,
+            42,
+            13,
+            28,
+            2,
+            37,
+            15,
+            19,
+            44,
+            1,
+            18,
+            4
+          ],
+          "status": "LOST",
+          "multiplier": "0"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        3
+      ],
+      "statedAfterEveryRound": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "toxic",
+      "levelOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.90136883",
+      "balanceAfterTheRound": "4.89136883",
+      "betId": "ChKwokLRb6cyp7hv92Qgj"
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-05.png. The game after each of the 2 rounds that were survived: 02-rng/01e-bet-05-round-01.png to round-02.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-05-record.png, with the seeds and the nonce on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 5,
+    "bet": {
+      "difficulty": "medium",
+      "picks": [
+        1,
+        2
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 1,
+          "dropped": [
+            16,
+            26,
+            15,
+            9,
+            23,
+            20,
+            6,
+            17,
+            46,
+            12,
+            44
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.26368421052631578947"
+        },
+        {
+          "level": 0,
+          "tile": 2,
+          "dropped": [
+            21,
+            47,
+            27,
+            10,
+            0,
+            3,
+            29,
+            37,
+            35,
+            34,
+            14
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.77851851851851851852"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        33,
+        7,
+        45,
+        11,
+        43
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01263684",
+          "current": "1.26",
+          "next": "1.77",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 2,
+          "cashout": "0.01778518",
+          "current": "1.77",
+          "next": "3.00",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.7785185185185186,
+      "multiplierOnRecord": 1.77,
+      "difficultyOnRecord": "medium",
+      "levelOnRecord": 1,
+      "payout": 0.01778518,
+      "payoutSent": 0.01778518,
+      "balanceBeforeTheBet": "4.89136883",
+      "balanceAfterTheRound": "4.89915402",
+      "betId": "ChKwrnmMWc665tgYvxiys"
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-06.png. The game after each of the 5 rounds that were survived: 02-rng/01e-bet-06-round-01.png to round-05.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-06-record.png, with the seeds and the nonce on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 6,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 48,
+          "dropped": [
+            11,
+            31,
+            38,
+            37,
+            21,
+            0,
+            33
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.14333333333333333333"
+        },
+        {
+          "level": 0,
+          "tile": 48,
+          "dropped": [
+            44,
+            12,
+            45,
+            2,
+            17,
+            4,
+            22
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.372"
+        },
+        {
+          "level": 0,
+          "tile": 48,
+          "dropped": [
+            3,
+            14,
+            47,
+            10,
+            36,
+            29,
+            8
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.715"
+        },
+        {
+          "level": 0,
+          "tile": 48,
+          "dropped": [
+            18,
+            34,
+            24,
+            26,
+            9,
+            20,
+            35
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "2.28666666666666666667"
+        },
+        {
+          "level": 0,
+          "tile": 48,
+          "dropped": [
+            39,
+            15,
+            16,
+            5,
+            27,
+            40,
+            13
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "3.43"
+        },
+        {
+          "level": 0,
+          "tile": 48,
+          "dropped": [
+            41,
+            28,
+            43,
+            7,
+            23,
+            48,
+            46
+          ],
+          "status": "LOST",
+          "multiplier": "0"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        19,
+        1,
+        30,
+        6,
+        32,
+        25,
+        42
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01143333",
+          "current": "1.14",
+          "next": "1.37",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 2,
+          "cashout": "0.01372000",
+          "current": "1.37",
+          "next": "1.71",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 3,
+          "cashout": "0.01715000",
+          "current": "1.71",
+          "next": "2.28",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 4,
+          "cashout": "0.02286666",
+          "current": "2.28",
+          "next": "3.43",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 5,
+          "cashout": "0.03430000",
+          "current": "3.43",
+          "next": "6.86",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "easy",
+      "levelOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.89915402",
+      "balanceAfterTheRound": "4.88915402",
+      "betId": "ChKwxg2TooGpL4iDb8MBk"
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-07.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-07-record.png, with the seeds and the nonce on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 7,
+    "bet": {
+      "difficulty": "hard",
+      "picks": [
+        30
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 30,
+          "dropped": [
+            36,
+            44,
+            25,
+            0,
+            11,
+            1,
+            29,
+            41,
+            19,
+            22,
+            14,
+            17,
+            34,
+            30,
+            21,
+            5,
+            47,
+            38,
+            9,
+            32,
+            40,
+            7,
+            46
+          ],
+          "status": "LOST",
+          "multiplier": "0"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        48,
+        28,
+        6
+      ],
+      "statedAfterEveryRound": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "hard",
+      "levelOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.88915402",
+      "balanceAfterTheRound": "4.87915402",
+      "betId": "ChKx99Qmqoirdg4tXw9Ff"
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-08.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-08-record.png, with the seeds and the nonce on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 8,
+    "bet": {
+      "difficulty": "toxic",
+      "picks": [
+        24
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 24,
+          "dropped": [
+            12,
+            32,
+            30,
+            46,
+            35,
+            2,
+            39,
+            19,
+            27,
+            17,
+            11,
+            9,
+            21,
+            44,
+            7,
+            33,
+            43,
+            3,
+            6,
+            20,
+            42,
+            14,
+            22,
+            18,
+            1,
+            16,
+            26,
+            29,
+            41,
+            47,
+            36,
+            4,
+            37,
+            48,
+            38,
+            5,
+            15,
+            45,
+            10,
+            25,
+            28,
+            24,
+            31,
+            8,
+            0,
+            13,
+            40,
+            23
+          ],
+          "status": "LOST",
+          "multiplier": "0"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        34
+      ],
+      "statedAfterEveryRound": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "toxic",
+      "levelOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.87915402",
+      "balanceAfterTheRound": "4.86915402",
+      "betId": "ChKxCC1NgWDWjnxDbvsxn"
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-09.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-09-record.png, with the seeds and the nonce on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 9,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        7
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 7,
+          "dropped": [
+            31,
+            3,
+            44,
+            16,
+            1,
+            7,
+            33
+          ],
+          "status": "LOST",
+          "multiplier": "0"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        30,
+        13,
+        23,
+        27,
+        12,
+        43,
+        21
+      ],
+      "statedAfterEveryRound": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "easy",
+      "levelOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.86915402",
+      "balanceAfterTheRound": "4.85915402",
+      "betId": "ChKxFuBhqK7ebUQqgTr6s"
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-10.png. The game after each of the 3 rounds that were survived: 02-rng/01e-bet-10-round-01.png to round-03.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-10-record.png, with the seeds and the nonce on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 10,
+    "bet": {
+      "difficulty": "medium",
+      "picks": [
+        40,
+        40,
+        40,
+        40
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 40,
+          "dropped": [
+            39,
+            10,
+            27,
+            28,
+            13,
+            38,
+            23,
+            35,
+            3,
+            2,
+            34
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.26368421052631578947"
+        },
+        {
+          "level": 0,
+          "tile": 40,
+          "dropped": [
+            48,
+            9,
+            25,
+            17,
+            6,
+            19,
+            32,
+            8,
+            15,
+            1,
+            14
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.77851851851851851852"
+        },
+        {
+          "level": 0,
+          "tile": 40,
+          "dropped": [
+            4,
+            12,
+            29,
+            7,
+            42,
+            31,
+            16,
+            5,
+            36,
+            26,
+            33
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "3.00125"
+        },
+        {
+          "level": 0,
+          "tile": 40,
+          "dropped": [
+            18,
+            24,
+            44,
+            47,
+            45,
+            11,
+            0,
+            30,
+            37,
+            40,
+            46
+          ],
+          "status": "LOST",
+          "multiplier": "0"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        21,
+        20,
+        41,
+        22,
+        43
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01263684",
+          "current": "1.26",
+          "next": "1.77",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 2,
+          "cashout": "0.01778518",
+          "current": "1.77",
+          "next": "3.00",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 3,
+          "cashout": "0.03001250",
+          "current": "3.00",
+          "next": "9.60",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "medium",
+      "levelOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.85915402",
+      "balanceAfterTheRound": "4.84915402",
+      "betId": "ChKxJwctaXqctp7ELRmkD"
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-11.png. The game after the round that was survived: 02-rng/01e-bet-11-round-01.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-11-record.png, with the seeds and the nonce on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 11,
+    "bet": {
+      "difficulty": "hard",
+      "picks": [
+        3
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 3,
+          "dropped": [
+            0,
+            35,
+            14,
+            44,
+            2,
+            38,
+            10,
+            48,
+            41,
+            36,
+            33,
+            15,
+            16,
+            21,
+            30,
+            24,
+            29,
+            12,
+            32,
+            42,
+            23,
+            7,
+            37
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.84692307692307692308"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        6,
+        8,
+        3
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01846923",
+          "current": "1.84",
+          "next": "16.00",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.846923076923077,
+      "multiplierOnRecord": 1.84,
+      "difficultyOnRecord": "hard",
+      "levelOnRecord": 1,
+      "payout": 0.01846923,
+      "payoutSent": 0.01846923,
+      "balanceBeforeTheBet": "4.84915402",
+      "balanceAfterTheRound": "4.85762325",
+      "betId": "ChKxSPqfKDKXrnConbNz6"
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-12.png. The game after each of the 2 rounds that were survived: 02-rng/01e-bet-12-round-01.png to round-02.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-12-record.png, with the seeds and the nonce on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 12,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        33,
+        33
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 33,
+          "dropped": [
+            15,
+            41,
+            3,
+            37,
+            39,
+            5,
+            22
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.14333333333333333333"
+        },
+        {
+          "level": 0,
+          "tile": 33,
+          "dropped": [
+            16,
+            47,
+            46,
+            48,
+            45,
+            26,
+            1
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.372"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        18,
+        0,
+        30,
+        36,
+        43,
+        8,
+        29
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01143333",
+          "current": "1.14",
+          "next": "1.37",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 2,
+          "cashout": "0.01372000",
+          "current": "1.37",
+          "next": "1.71",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.372,
+      "multiplierOnRecord": 1.37,
+      "difficultyOnRecord": "easy",
+      "levelOnRecord": 1,
+      "payout": 0.01372,
+      "payoutSent": 0.01372,
+      "balanceBeforeTheBet": "4.85762325",
+      "balanceAfterTheRound": "4.86134325",
+      "betId": "ChKxWpiz7XNubSkspNeTj"
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-13.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-13-record.png, with the seeds and the nonce on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 13,
+    "bet": {
+      "difficulty": "toxic",
+      "picks": [
+        0
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 0,
+          "dropped": [
+            16,
+            30,
+            18,
+            19,
+            45,
+            13,
+            44,
+            29,
+            14,
+            28,
+            43,
+            9,
+            25,
+            11,
+            3,
+            38,
+            7,
+            1,
+            40,
+            0,
+            6,
+            20,
+            42,
+            8,
+            41,
+            33,
+            39,
+            36,
+            5,
+            22,
+            26,
+            37,
+            48,
+            17,
+            31,
+            23,
+            2,
+            47,
+            27,
+            24,
+            21,
+            10,
+            46,
+            12,
+            34,
+            15,
+            35,
+            4
+          ],
+          "status": "LOST",
+          "multiplier": "0"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        32
+      ],
+      "statedAfterEveryRound": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "toxic",
+      "levelOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.86134325",
+      "balanceAfterTheRound": "4.85134325",
+      "betId": "ChKxcfVHKD3PmvsNtjoJF"
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-14.png. The game after the round that was survived: 02-rng/01e-bet-14-round-01.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-14-record.png, with the seeds and the nonce on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 14,
+    "bet": {
+      "difficulty": "medium",
+      "picks": [
+        17
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 17,
+          "dropped": [
+            10,
+            40,
+            32,
+            30,
+            29,
+            7,
+            47,
+            25,
+            44,
+            4,
+            31
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.26368421052631578947"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        8,
+        15,
+        26,
+        42,
+        12
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01263684",
+          "current": "1.26",
+          "next": "1.77",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.2636842105263157,
+      "multiplierOnRecord": 1.26,
+      "difficultyOnRecord": "medium",
+      "levelOnRecord": 1,
+      "payout": 0.01263684,
+      "payoutSent": 0.01263684,
+      "balanceBeforeTheBet": "4.85134325",
+      "balanceAfterTheRound": "4.85398009",
+      "betId": "ChKxfhoGg486S6n7dbwBU"
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-15.png. The game after each of the 4 rounds that were survived: 02-rng/01e-bet-15-round-01.png to round-04.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-15-record.png, with the seeds and the nonce on 01d-bet-15-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 15,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        25,
+        25,
+        25,
+        25
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 25,
+          "dropped": [
+            37,
+            45,
+            40,
+            16,
+            26,
+            9,
+            0
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.14333333333333333333"
+        },
+        {
+          "level": 0,
+          "tile": 25,
+          "dropped": [
+            44,
+            8,
+            33,
+            48,
+            23,
+            41,
+            46
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.372"
+        },
+        {
+          "level": 0,
+          "tile": 25,
+          "dropped": [
+            4,
+            30,
+            35,
+            17,
+            39,
+            43,
+            21
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.715"
+        },
+        {
+          "level": 0,
+          "tile": 25,
+          "dropped": [
+            38,
+            22,
+            28,
+            1,
+            7,
+            3,
+            31
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "2.28666666666666666667"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        13,
+        36,
+        6,
+        14,
+        47,
+        24,
+        18
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01143333",
+          "current": "1.14",
+          "next": "1.37",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 2,
+          "cashout": "0.01372000",
+          "current": "1.37",
+          "next": "1.71",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 3,
+          "cashout": "0.01715000",
+          "current": "1.71",
+          "next": "2.28",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 4,
+          "cashout": "0.02286666",
+          "current": "2.28",
+          "next": "3.43",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 2.2866666666666666,
+      "multiplierOnRecord": 2.28,
+      "difficultyOnRecord": "easy",
+      "levelOnRecord": 1,
+      "payout": 0.02286666,
+      "payoutSent": 0.02286666,
+      "balanceBeforeTheBet": "4.85398009",
+      "balanceAfterTheRound": "4.86684676",
+      "betId": "ChKxk6RfWT23fnLMbjrM8"
+    }
+  },
+  {
+    "id": "session-1-nonce-16",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-16.png. The game after each of the 5 rounds that were survived: 02-rng/01e-bet-16-round-01.png to round-05.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-16-record.png, with the seeds and the nonce on 01d-bet-16-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 16,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 24,
+          "dropped": [
+            21,
+            22,
+            30,
+            15,
+            18,
+            44,
+            6
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.14333333333333333333"
+        },
+        {
+          "level": 0,
+          "tile": 24,
+          "dropped": [
+            13,
+            29,
+            10,
+            28,
+            11,
+            33,
+            47
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.372"
+        },
+        {
+          "level": 0,
+          "tile": 24,
+          "dropped": [
+            4,
+            41,
+            26,
+            23,
+            0,
+            9,
+            7
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.715"
+        },
+        {
+          "level": 0,
+          "tile": 24,
+          "dropped": [
+            25,
+            40,
+            17,
+            35,
+            46,
+            19,
+            37
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "2.28666666666666666667"
+        },
+        {
+          "level": 0,
+          "tile": 24,
+          "dropped": [
+            32,
+            16,
+            38,
+            43,
+            8,
+            39,
+            12
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "3.43"
+        },
+        {
+          "level": 0,
+          "tile": 24,
+          "dropped": [
+            24,
+            14,
+            3,
+            34,
+            5,
+            2,
+            1
+          ],
+          "status": "LOST",
+          "multiplier": "0"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        36,
+        45,
+        48,
+        42,
+        27,
+        20,
+        31
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01143333",
+          "current": "1.14",
+          "next": "1.37",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 2,
+          "cashout": "0.01372000",
+          "current": "1.37",
+          "next": "1.71",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 3,
+          "cashout": "0.01715000",
+          "current": "1.71",
+          "next": "2.28",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 4,
+          "cashout": "0.02286666",
+          "current": "2.28",
+          "next": "3.43",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 5,
+          "cashout": "0.03430000",
+          "current": "3.43",
+          "next": "6.86",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "easy",
+      "levelOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.86684676",
+      "balanceAfterTheRound": "4.85684676",
+      "betId": "ChKxvEzdTsDoA6DJtjGRd"
+    }
+  },
+  {
+    "id": "session-1-nonce-17",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-17.png. The game after each of the 2 rounds that were survived: 02-rng/01e-bet-17-round-01.png to round-02.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-17-record.png, with the seeds and the nonce on 01d-bet-17-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 17,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        10,
+        10,
+        10
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 10,
+          "dropped": [
+            2,
+            15,
+            48,
+            9,
+            16,
+            5,
+            7
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.14333333333333333333"
+        },
+        {
+          "level": 0,
+          "tile": 10,
+          "dropped": [
+            4,
+            14,
+            21,
+            37,
+            30,
+            22,
+            44
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.372"
+        },
+        {
+          "level": 0,
+          "tile": 10,
+          "dropped": [
+            35,
+            36,
+            29,
+            26,
+            27,
+            24,
+            10
+          ],
+          "status": "LOST",
+          "multiplier": "0"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        34,
+        23,
+        46,
+        40,
+        12,
+        43,
+        3
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01143333",
+          "current": "1.14",
+          "next": "1.37",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 2,
+          "cashout": "0.01372000",
+          "current": "1.37",
+          "next": "1.71",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "easy",
+      "levelOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.85684676",
+      "balanceAfterTheRound": "4.84684676",
+      "betId": "ChKy6eQKtJPgxBFGp9HF2"
+    }
+  },
+  {
+    "id": "session-1-nonce-18",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-18.png. The game after each of the 5 rounds that were survived: 02-rng/01e-bet-18-round-01.png to round-05.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-18-record.png, with the seeds and the nonce on 01d-bet-18-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 18,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        38,
+        38,
+        38,
+        38,
+        38,
+        38
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 38,
+          "dropped": [
+            9,
+            34,
+            21,
+            2,
+            33,
+            13,
+            35
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.14333333333333333333"
+        },
+        {
+          "level": 0,
+          "tile": 38,
+          "dropped": [
+            22,
+            4,
+            41,
+            31,
+            23,
+            27,
+            1
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.372"
+        },
+        {
+          "level": 0,
+          "tile": 38,
+          "dropped": [
+            0,
+            45,
+            7,
+            3,
+            12,
+            18,
+            11
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.715"
+        },
+        {
+          "level": 0,
+          "tile": 38,
+          "dropped": [
+            43,
+            42,
+            39,
+            28,
+            8,
+            37,
+            20
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "2.28666666666666666667"
+        },
+        {
+          "level": 0,
+          "tile": 38,
+          "dropped": [
+            25,
+            46,
+            40,
+            47,
+            30,
+            32,
+            19
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "3.43"
+        },
+        {
+          "level": 0,
+          "tile": 38,
+          "dropped": [
+            14,
+            17,
+            38,
+            10,
+            24,
+            26,
+            5
+          ],
+          "status": "LOST",
+          "multiplier": "0"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        15,
+        16,
+        36,
+        48,
+        44,
+        29,
+        6
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01143333",
+          "current": "1.14",
+          "next": "1.37",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 2,
+          "cashout": "0.01372000",
+          "current": "1.37",
+          "next": "1.71",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 3,
+          "cashout": "0.01715000",
+          "current": "1.71",
+          "next": "2.28",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 4,
+          "cashout": "0.02286666",
+          "current": "2.28",
+          "next": "3.43",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 5,
+          "cashout": "0.03430000",
+          "current": "3.43",
+          "next": "6.86",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "easy",
+      "levelOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.84684676",
+      "balanceAfterTheRound": "4.83684676",
+      "betId": "ChKyCb6ZGd6oTx1oiV5Zg"
+    }
+  },
+  {
+    "id": "session-1-nonce-19",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-19.png. The game after the round that was survived: 02-rng/01e-bet-19-round-01.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-19-record.png, with the seeds and the nonce on 01d-bet-19-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 19,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        3,
+        3
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 3,
+          "dropped": [
+            5,
+            7,
+            37,
+            25,
+            18,
+            31,
+            9
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.14333333333333333333"
+        },
+        {
+          "level": 0,
+          "tile": 3,
+          "dropped": [
+            36,
+            23,
+            29,
+            42,
+            6,
+            3,
+            19
+          ],
+          "status": "LOST",
+          "multiplier": "0"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        34,
+        8,
+        32,
+        2,
+        45,
+        14,
+        22
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01143333",
+          "current": "1.14",
+          "next": "1.37",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "easy",
+      "levelOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.83684676",
+      "balanceAfterTheRound": "4.82684676",
+      "betId": "ChKyNxhrRG5hbSJGtjsyx"
+    }
+  },
+  {
+    "id": "session-1-nonce-20",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-20.png. The game after each of the 3 rounds that were survived: 02-rng/01e-bet-20-round-01.png to round-03.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-20-record.png, with the seeds and the nonce on 01d-bet-20-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 20,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        45,
+        45,
+        45,
+        45
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 45,
+          "dropped": [
+            38,
+            7,
+            8,
+            29,
+            41,
+            15,
+            18
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.14333333333333333333"
+        },
+        {
+          "level": 0,
+          "tile": 45,
+          "dropped": [
+            11,
+            28,
+            16,
+            3,
+            36,
+            9,
+            31
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.372"
+        },
+        {
+          "level": 0,
+          "tile": 45,
+          "dropped": [
+            17,
+            20,
+            40,
+            24,
+            25,
+            2,
+            6
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.715"
+        },
+        {
+          "level": 0,
+          "tile": 45,
+          "dropped": [
+            32,
+            39,
+            45,
+            23,
+            13,
+            46,
+            47
+          ],
+          "status": "LOST",
+          "multiplier": "0"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        44,
+        10,
+        4,
+        22,
+        5,
+        48,
+        42
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01143333",
+          "current": "1.14",
+          "next": "1.37",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 2,
+          "cashout": "0.01372000",
+          "current": "1.37",
+          "next": "1.71",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 3,
+          "cashout": "0.01715000",
+          "current": "1.71",
+          "next": "2.28",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "easy",
+      "levelOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.82684676",
+      "balanceAfterTheRound": "4.81684676",
+      "betId": "ChKyTSmRC1LveMj3hoHJq"
+    }
+  },
+  {
+    "id": "session-1-nonce-21",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-21.png. The game after each of the 2 rounds that were survived: 02-rng/01e-bet-21-round-01.png to round-02.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-21-record.png, with the seeds and the nonce on 01d-bet-21-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 21,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        12,
+        12,
+        12
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 12,
+          "dropped": [
+            15,
+            43,
+            9,
+            7,
+            14,
+            11,
+            30
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.14333333333333333333"
+        },
+        {
+          "level": 0,
+          "tile": 12,
+          "dropped": [
+            39,
+            23,
+            37,
+            17,
+            25,
+            26,
+            24
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.372"
+        },
+        {
+          "level": 0,
+          "tile": 12,
+          "dropped": [
+            28,
+            38,
+            12,
+            48,
+            36,
+            4,
+            20
+          ],
+          "status": "LOST",
+          "multiplier": "0"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        40,
+        18,
+        3,
+        32,
+        13,
+        22,
+        34
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01143333",
+          "current": "1.14",
+          "next": "1.37",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 2,
+          "cashout": "0.01372000",
+          "current": "1.37",
+          "next": "1.71",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "easy",
+      "levelOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.81684676",
+      "balanceAfterTheRound": "4.80684676",
+      "betId": "ChKybexchZZd3ttD2pJ6k"
+    }
+  },
+  {
+    "id": "session-1-nonce-22",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-22.png. The game after each of the 3 rounds that were survived: 02-rng/01e-bet-22-round-01.png to round-03.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-22-record.png, with the seeds and the nonce on 01d-bet-22-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 22,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        30,
+        30,
+        30,
+        30
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 30,
+          "dropped": [
+            10,
+            28,
+            25,
+            43,
+            38,
+            26,
+            42
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.14333333333333333333"
+        },
+        {
+          "level": 0,
+          "tile": 30,
+          "dropped": [
+            31,
+            11,
+            18,
+            44,
+            8,
+            14,
+            37
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.372"
+        },
+        {
+          "level": 0,
+          "tile": 30,
+          "dropped": [
+            46,
+            4,
+            20,
+            47,
+            41,
+            12,
+            1
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.715"
+        },
+        {
+          "level": 0,
+          "tile": 30,
+          "dropped": [
+            45,
+            9,
+            15,
+            40,
+            35,
+            30,
+            39
+          ],
+          "status": "LOST",
+          "multiplier": "0"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        33,
+        24,
+        3,
+        22,
+        7,
+        36,
+        29
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01143333",
+          "current": "1.14",
+          "next": "1.37",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 2,
+          "cashout": "0.01372000",
+          "current": "1.37",
+          "next": "1.71",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 3,
+          "cashout": "0.01715000",
+          "current": "1.71",
+          "next": "2.28",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "easy",
+      "levelOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.80684676",
+      "balanceAfterTheRound": "4.79684676",
+      "betId": "ChKyhcesic1TWF4EHxK9t"
+    }
+  },
+  {
+    "id": "session-1-nonce-23",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-23.png. The game after each of the 3 rounds that were survived: 02-rng/01e-bet-23-round-01.png to round-03.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-23-record.png, with the seeds and the nonce on 01d-bet-23-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 23,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 5,
+          "dropped": [
+            4,
+            25,
+            15,
+            7,
+            42,
+            19,
+            2
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.14333333333333333333"
+        },
+        {
+          "level": 0,
+          "tile": 5,
+          "dropped": [
+            3,
+            0,
+            10,
+            30,
+            6,
+            27,
+            21
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.372"
+        },
+        {
+          "level": 0,
+          "tile": 5,
+          "dropped": [
+            14,
+            48,
+            36,
+            8,
+            45,
+            29,
+            31
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.715"
+        },
+        {
+          "level": 0,
+          "tile": 5,
+          "dropped": [
+            5,
+            1,
+            33,
+            24,
+            16,
+            46,
+            35
+          ],
+          "status": "LOST",
+          "multiplier": "0"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        11,
+        23,
+        47,
+        22,
+        26,
+        38,
+        41
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01143333",
+          "current": "1.14",
+          "next": "1.37",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 2,
+          "cashout": "0.01372000",
+          "current": "1.37",
+          "next": "1.71",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 3,
+          "cashout": "0.01715000",
+          "current": "1.71",
+          "next": "2.28",
+          "levelShown": 1
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "easy",
+      "levelOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.79684676",
+      "balanceAfterTheRound": "4.78684676",
+      "betId": "ChKyq5xtHtPBTD5qPEuPJ"
+    }
+  },
+  {
+    "id": "session-1-nonce-24",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-24.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-24-record.png, with the seeds and the nonce on 01d-bet-24-nonce.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 24,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        41
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 41,
+          "dropped": [
+            42,
+            45,
+            0,
+            13,
+            41,
+            18,
+            38
+          ],
+          "status": "LOST",
+          "multiplier": "0"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        21,
+        16,
+        31,
+        33,
+        19,
+        35,
+        2
+      ],
+      "statedAfterEveryRound": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "easy",
+      "levelOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.78684676",
+      "balanceAfterTheRound": "4.77684676",
+      "betId": "ChKyxXGbVAgW6ssuLmgAD"
+    }
+  },
+  {
+    "id": "session-1-nonce-25",
+    "source": "Session of 2026-11-23. The board after the round and the balance: 02-rng/01b-bet-25.png. The game after each of the 7 rounds that were survived: 02-rng/01e-bet-25-round-01.png to round-07.png. Bet record with the board, the difficulty and the level: 02-rng/01c-bet-25-record.png, with the seeds and the nonce on 01d-bet-25-nonce.png. Shuffle's verifier for this round: 02-rng/04-verifier-last.png and 04a-verifier-last-fields.png, levels 2 and 3 on 04b-verifier-last-level-2.png and 04b-verifier-last-level-3.png.",
+    "serverSeedHash": "c688af4240969bf52166927fd2cd09fbc3a276f2030f78bc148325f8eeb47217",
+    "serverSeed": "e9cced2699c4055ec88dab8c43a65f161bb5f3e6baba47b811633b0136e7116f",
+    "clientSeed": "fgfloorislava20261123754m",
+    "nonce": 25,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "picks": [
+        {
+          "level": 0,
+          "tile": 19,
+          "dropped": [
+            18,
+            36,
+            24,
+            41,
+            14,
+            11,
+            29
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.14333333333333333333"
+        },
+        {
+          "level": 0,
+          "tile": 19,
+          "dropped": [
+            12,
+            17,
+            45,
+            37,
+            38,
+            23,
+            5
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.372"
+        },
+        {
+          "level": 0,
+          "tile": 19,
+          "dropped": [
+            7,
+            26,
+            0,
+            22,
+            32,
+            6,
+            34
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "1.715"
+        },
+        {
+          "level": 0,
+          "tile": 19,
+          "dropped": [
+            27,
+            42,
+            9,
+            33,
+            21,
+            3,
+            20
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "2.28666666666666666667"
+        },
+        {
+          "level": 0,
+          "tile": 19,
+          "dropped": [
+            48,
+            1,
+            4,
+            35,
+            15,
+            28,
+            31
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "3.43"
+        },
+        {
+          "level": 0,
+          "tile": 19,
+          "dropped": [
+            47,
+            10,
+            39,
+            46,
+            13,
+            2,
+            43
+          ],
+          "status": "LEVEL_COMPLETE",
+          "multiplier": "6.86"
+        },
+        {
+          "level": 1,
+          "tile": 19,
+          "dropped": [
+            37,
+            34,
+            36,
+            16,
+            14,
+            46,
+            13
+          ],
+          "status": "IN_PROGRESS",
+          "multiplier": "8.00333333333333333333"
+        }
+      ],
+      "survivorsOfLastLevel": [
+        6,
+        30,
+        27,
+        9,
+        33,
+        45,
+        2
+      ],
+      "statedAfterEveryRound": [
+        {
+          "afterPick": 1,
+          "cashout": "0.01143333",
+          "current": "1.14",
+          "next": "1.37",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 2,
+          "cashout": "0.01372000",
+          "current": "1.37",
+          "next": "1.71",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 3,
+          "cashout": "0.01715000",
+          "current": "1.71",
+          "next": "2.28",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 4,
+          "cashout": "0.02286666",
+          "current": "2.28",
+          "next": "3.43",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 5,
+          "cashout": "0.03430000",
+          "current": "3.43",
+          "next": "6.86",
+          "levelShown": 1
+        },
+        {
+          "afterPick": 6,
+          "cashout": "0.06860000",
+          "current": "6.86",
+          "next": "8.00",
+          "levelShown": 2
+        },
+        {
+          "afterPick": 7,
+          "cashout": "0.08003333",
+          "current": "8.00",
+          "next": "9.60",
+          "levelShown": 2
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 8.003333333333334,
+      "multiplierOnRecord": 8,
+      "difficultyOnRecord": "easy",
+      "levelOnRecord": 2,
+      "payout": 0.08003333,
+      "payoutSent": 0.08003333,
+      "balanceBeforeTheBet": "4.77684676",
+      "balanceAfterTheRound": "4.84688009",
+      "betId": "ChKz1Z83ymBVaDApACGz5",
+      "orderOfTileLevel1": [
+        17,
+        30,
+        41,
+        27,
+        31,
+        14,
+        20,
+        15,
+        45,
+        24,
+        37,
+        6,
+        8,
+        40,
+        5,
+        33,
+        47,
+        9,
+        1,
+        49,
+        28,
+        26,
+        18,
+        13,
+        3,
+        48,
+        16,
+        22,
+        34,
+        7,
+        43,
+        35,
+        19,
+        25,
+        21,
+        32,
+        2,
+        11,
+        12,
+        38,
+        44,
+        4,
+        23,
+        42,
+        46,
+        10,
+        39,
+        36,
+        29
+      ],
+      "orderOfTileLevel2": [
+        23,
+        38,
+        49,
+        20,
+        28,
+        15,
+        43,
+        35,
+        13,
+        46,
+        25,
+        11,
+        42,
+        7,
+        5,
+        34,
+        4,
+        8,
+        33,
+        19,
+        14,
+        37,
+        12,
+        32,
+        27,
+        17,
+        22,
+        45,
+        36,
+        40,
+        44,
+        21,
+        16,
+        47,
+        2,
+        29,
+        3,
+        1,
+        39,
+        31,
+        10,
+        18,
+        30,
+        9,
+        24,
+        48,
+        6,
+        26,
+        41
+      ],
+      "orderOfTileLevel3": [
+        15,
+        20,
+        43,
+        49,
+        42,
+        30,
+        40,
+        38,
+        45,
+        46,
+        27,
+        16,
+        8,
+        19,
+        6,
+        36,
+        31,
+        24,
+        13,
+        10,
+        39,
+        12,
+        41,
+        1,
+        17,
+        7,
+        32,
+        48,
+        14,
+        28,
+        34,
+        35,
+        37,
+        2,
+        18,
+        11,
+        25,
+        5,
+        21,
+        4,
+        3,
+        29,
+        23,
+        44,
+        9,
+        33,
+        26,
+        47,
+        22
+      ]
+    }
+  }
+]

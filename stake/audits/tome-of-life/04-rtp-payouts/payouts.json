@@ -1,0 +1,1308 @@
+{
+ "statedRtp": {
+  "value": 97.84,
+  "range": null,
+  "byBet": null,
+  "source": "The description of the game on Stake: RTP 97.84 % (03-game-logic/01a-description-rtp.png)"
+ },
+ "rule": {
+  "reels": "five reels with three rows; one float per reel gives the position in the middle row, the row above shows the position before it and the row below the position after it",
+  "lines": "a bet on n lines plays lines 1 to n; a line pays for equal symbols from the left reel on",
+  "payout": "line payouts are in bets per line, the healers pay in total bets; a wild in place of another symbol doubles the line win; three or more healers give 15 free spins in which wins pay three times"
+ },
+ "limits": {
+  "lines": {
+   "min": 1,
+   "max": 20
+  },
+  "evidence": [
+   "03-game-logic/02-lowest.png",
+   "03-game-logic/03-highest.png",
+   "03-game-logic/04-odd.png"
+  ]
+ },
+ "source": "The reels are read from Stake's calculation page (02-rng/02b-reel-strips-1.png to 02b-reel-strips-3.png). The rules, the pay table and the lines are read from the game, Game Info: 03-game-logic/01d-game-info-rules.png, 03-game-logic/01e-game-info-pay-table.png and 01f-game-info-pay-table-continued.png, 03-game-logic/01g-game-info-paylines.png. The pay table gives the payouts as multiples of the whole bet on 20 lines, where a line carries 0.05 of the bet, so the payout in bets per line is 20 times the number shown. Stake states an RTP of 97.84 %: 03-game-logic/01a-description-rtp.png.",
+ "reels": [
+  [
+   "five",
+   "queen",
+   "ten",
+   "three",
+   "jack",
+   "ace",
+   "four",
+   "ten",
+   "queen",
+   "two",
+   "nine",
+   "ten",
+   "scatter",
+   "queen",
+   "jack",
+   "wild",
+   "queen",
+   "ace",
+   "two",
+   "king",
+   "one",
+   "queen",
+   "five",
+   "king",
+   "four",
+   "ten",
+   "one",
+   "nine",
+   "three",
+   "ten"
+  ],
+  [
+   "queen",
+   "jack",
+   "three",
+   "queen",
+   "ace",
+   "wild",
+   "queen",
+   "jack",
+   "five",
+   "nine",
+   "queen",
+   "three",
+   "king",
+   "one",
+   "jack",
+   "two",
+   "ten",
+   "one",
+   "nine",
+   "scatter",
+   "ace",
+   "four",
+   "ten",
+   "king",
+   "two",
+   "jack",
+   "queen",
+   "five",
+   "jack",
+   "four"
+  ],
+  [
+   "king",
+   "nine",
+   "five",
+   "ten",
+   "three",
+   "king",
+   "jack",
+   "wild",
+   "queen",
+   "ten",
+   "three",
+   "nine",
+   "jack",
+   "one",
+   "ace",
+   "ten",
+   "four",
+   "ace",
+   "king",
+   "one",
+   "nine",
+   "ten",
+   "two",
+   "queen",
+   "nine",
+   "four",
+   "king",
+   "five",
+   "nine",
+   "scatter"
+  ],
+  [
+   "king",
+   "nine",
+   "five",
+   "ace",
+   "two",
+   "jack",
+   "one",
+   "ten",
+   "four",
+   "jack",
+   "three",
+   "queen",
+   "five",
+   "jack",
+   "ten",
+   "four",
+   "ace",
+   "queen",
+   "scatter",
+   "ten",
+   "king",
+   "three",
+   "jack",
+   "four",
+   "nine",
+   "ace",
+   "two",
+   "nine",
+   "ace",
+   "wild"
+  ],
+  [
+   "three",
+   "ten",
+   "jack",
+   "two",
+   "king",
+   "ten",
+   "wild",
+   "king",
+   "nine",
+   "one",
+   "ten",
+   "five",
+   "ace",
+   "jack",
+   "scatter",
+   "nine",
+   "ace",
+   "four",
+   "queen",
+   "ace",
+   "four",
+   "ten",
+   "five",
+   "queen",
+   "three",
+   "nine",
+   "wild",
+   "jack",
+   "two",
+   "queen",
+   "king",
+   "five",
+   "jack",
+   "ten",
+   "three",
+   "queen",
+   "four",
+   "nine",
+   "one",
+   "ace",
+   "nine"
+  ]
+ ],
+ "lines": [
+  {
+   "line": 1,
+   "rows": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "line": 2,
+   "rows": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "line": 3,
+   "rows": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "line": 4,
+   "rows": [
+    0,
+    1,
+    2,
+    1,
+    0
+   ]
+  },
+  {
+   "line": 5,
+   "rows": [
+    2,
+    1,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "line": 6,
+   "rows": [
+    0,
+    0,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "line": 7,
+   "rows": [
+    2,
+    2,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "line": 8,
+   "rows": [
+    1,
+    0,
+    1,
+    2,
+    1
+   ]
+  },
+  {
+   "line": 9,
+   "rows": [
+    1,
+    2,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "line": 10,
+   "rows": [
+    0,
+    1,
+    1,
+    1,
+    2
+   ]
+  },
+  {
+   "line": 11,
+   "rows": [
+    2,
+    1,
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "line": 12,
+   "rows": [
+    1,
+    0,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "line": 13,
+   "rows": [
+    1,
+    2,
+    2,
+    1,
+    0
+   ]
+  },
+  {
+   "line": 14,
+   "rows": [
+    1,
+    1,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "line": 15,
+   "rows": [
+    1,
+    1,
+    2,
+    1,
+    0
+   ]
+  },
+  {
+   "line": 16,
+   "rows": [
+    0,
+    0,
+    1,
+    2,
+    1
+   ]
+  },
+  {
+   "line": 17,
+   "rows": [
+    2,
+    2,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "line": 18,
+   "rows": [
+    1,
+    0,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "line": 19,
+   "rows": [
+    1,
+    2,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "line": 20,
+   "rows": [
+    0,
+    0,
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "payTable": [
+  {
+   "symbol": "wild",
+   "name": "Tome",
+   "inGame": {
+    "2": 0.5,
+    "3": 10,
+    "4": 100,
+    "5": 500
+   },
+   "seen": {}
+  },
+  {
+   "symbol": "four",
+   "name": "Hand",
+   "inGame": {
+    "3": 0.5,
+    "4": 3.75,
+    "5": 12.5
+   },
+   "seen": {
+    "3": [
+     "bet 17, line 15"
+    ]
+   }
+  },
+  {
+   "symbol": "queen",
+   "name": "Aqua Rune",
+   "inGame": {
+    "3": 0.25,
+    "4": 1.25,
+    "5": 5
+   },
+   "seen": {
+    "3": [
+     "bet 28, round 8 (free spin), line 6",
+     "bet 28, round 14 (free spin), line 2",
+     "bet 28, round 14 (free spin), line 6",
+     "bet 33, round 17 (free spin), line 8",
+     "bet 33, round 17 (free spin), line 9",
+     "bet 33, round 17 (free spin), line 12",
+     "bet 33, round 17 (free spin), line 18",
+     "bet 33, round 17 (free spin), line 19",
+     "bet 33, round 18 (free spin), line 1",
+     "bet 33, round 18 (free spin), line 8",
+     "bet 33, round 18 (free spin), line 18"
+    ]
+   }
+  },
+  {
+   "symbol": "one",
+   "name": "Green Skull",
+   "inGame": {
+    "2": 0.1,
+    "3": 1.25,
+    "4": 5,
+    "5": 37.5
+   },
+   "seen": {
+    "2": [
+     "bet 4, line 3",
+     "bet 4, line 7",
+     "bet 4, line 17",
+     "bet 11, line 4",
+     "bet 11, line 10",
+     "bet 33, round 24 (free spin), line 3",
+     "bet 33, round 24 (free spin), line 7",
+     "bet 33, round 24 (free spin), line 17",
+     "bet 33, round 29 (free spin), line 5",
+     "bet 33, round 29 (free spin), line 11"
+    ]
+   }
+  },
+  {
+   "symbol": "five",
+   "name": "Eye Pendant",
+   "inGame": {
+    "3": 0.5,
+    "4": 2.5,
+    "5": 12.5
+   },
+   "seen": {
+    "3": [
+     "bet 33, round 13 (free spin), line 3"
+    ]
+   }
+  },
+  {
+   "symbol": "jack",
+   "name": "Yellow Rune",
+   "inGame": {
+    "3": 0.25,
+    "4": 1.25,
+    "5": 5
+   },
+   "seen": {
+    "3": [
+     "bet 28, round 14 (free spin), line 5"
+    ],
+    "4": [
+     "bet 31, line 11"
+    ]
+   }
+  },
+  {
+   "symbol": "two",
+   "name": "Red Bat",
+   "inGame": {
+    "2": 0.1,
+    "3": 1.25,
+    "4": 5,
+    "5": 37.5
+   },
+   "seen": {
+    "2": [
+     "bet 8, line 8",
+     "bet 8, line 12",
+     "bet 8, line 18",
+     "bet 13, line 1",
+     "bet 13, line 14",
+     "bet 13, line 15",
+     "bet 33, round 6 (free spin), line 9",
+     "bet 33, round 6 (free spin), line 13",
+     "bet 33, round 6 (free spin), line 19",
+     "bet 33, round 17 (free spin), line 3",
+     "bet 33, round 17 (free spin), line 7",
+     "bet 33, round 17 (free spin), line 17",
+     "bet 33, round 21 (free spin), line 2",
+     "bet 33, round 21 (free spin), line 6",
+     "bet 33, round 21 (free spin), line 16",
+     "bet 33, round 21 (free spin), line 20",
+     "bet 33, round 28 (free spin), line 5",
+     "bet 33, round 28 (free spin), line 11"
+    ]
+   }
+  },
+  {
+   "symbol": "ace",
+   "name": "Purple Rune",
+   "inGame": {
+    "3": 0.5,
+    "4": 2.5,
+    "5": 6.25
+   },
+   "seen": {
+    "3": [
+     "bet 17, line 4"
+    ]
+   }
+  },
+  {
+   "symbol": "ten",
+   "name": "Red Rune",
+   "inGame": {
+    "3": 0.25,
+    "4": 1.25,
+    "5": 5
+   },
+   "seen": {
+    "3": [
+     "bet 16, line 7",
+     "bet 16, line 17"
+    ],
+    "4": [
+     "bet 33, round 23 (free spin), line 12"
+    ]
+   }
+  },
+  {
+   "symbol": "three",
+   "name": "Blue Pendant",
+   "inGame": {
+    "3": 0.75,
+    "4": 5,
+    "5": 20
+   },
+   "seen": {
+    "3": [
+     "bet 33, round 15 (free spin), line 10"
+    ]
+   }
+  },
+  {
+   "symbol": "king",
+   "name": "Blue Rune",
+   "inGame": {
+    "3": 0.25,
+    "4": 2.5,
+    "5": 5
+   },
+   "seen": {
+    "3": [
+     "bet 33, round 6 (free spin), line 3"
+    ]
+   }
+  },
+  {
+   "symbol": "nine",
+   "name": "Green Rune",
+   "inGame": {
+    "2": 0.1,
+    "3": 0.25,
+    "4": 1.25,
+    "5": 5
+   },
+   "seen": {
+    "2": [
+     "bet 11, line 9",
+     "bet 11, line 13",
+     "bet 11, line 19",
+     "bet 33, round 22 (free spin), line 11"
+    ],
+    "4": [
+     "bet 33, round 22 (free spin), line 5"
+    ]
+   }
+  },
+  {
+   "symbol": "scatter",
+   "name": "Healer",
+   "inGame": {
+    "2": 2,
+    "3": 6,
+    "4": 50,
+    "5": 500
+   },
+   "seen": {
+    "2": [
+     "bet 5",
+     "bet 33, round 3 (free spin)",
+     "bet 33, round 6 (free spin)",
+     "bet 33, round 22 (free spin)",
+     "bet 33, round 27 (free spin)"
+    ],
+    "3": [
+     "bet 28",
+     "bet 33, round 11 (free spin)"
+    ]
+   }
+  }
+ ],
+ "winsSeen": [
+  {
+   "bet": 4,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 3,
+   "symbol": "one",
+   "hits": 2,
+   "multiplier": 0.2
+  },
+  {
+   "bet": 4,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 7,
+   "symbol": "one",
+   "hits": 2,
+   "multiplier": 0.2
+  },
+  {
+   "bet": 4,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 17,
+   "symbol": "one",
+   "hits": 2,
+   "multiplier": 0.2
+  },
+  {
+   "bet": 5,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "symbol": "scatter",
+   "multiplier": 2
+  },
+  {
+   "bet": 8,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 8,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.1
+  },
+  {
+   "bet": 8,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 12,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.1
+  },
+  {
+   "bet": 8,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 18,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.1
+  },
+  {
+   "bet": 11,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 4,
+   "symbol": "one",
+   "hits": 2,
+   "multiplier": 0.1
+  },
+  {
+   "bet": 11,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 9,
+   "symbol": "nine",
+   "hits": 2,
+   "multiplier": 0.1
+  },
+  {
+   "bet": 11,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 10,
+   "symbol": "one",
+   "hits": 2,
+   "multiplier": 0.1
+  },
+  {
+   "bet": 11,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 13,
+   "symbol": "nine",
+   "hits": 2,
+   "multiplier": 0.1
+  },
+  {
+   "bet": 11,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 19,
+   "symbol": "nine",
+   "hits": 2,
+   "multiplier": 0.1
+  },
+  {
+   "bet": 13,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 1,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.1
+  },
+  {
+   "bet": 13,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 14,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.1
+  },
+  {
+   "bet": 13,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 15,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.1
+  },
+  {
+   "bet": 16,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 7,
+   "symbol": "ten",
+   "hits": 3,
+   "multiplier": 0.25
+  },
+  {
+   "bet": 16,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 17,
+   "symbol": "ten",
+   "hits": 3,
+   "multiplier": 0.25
+  },
+  {
+   "bet": 17,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 4,
+   "symbol": "ace",
+   "hits": 3,
+   "multiplier": 1
+  },
+  {
+   "bet": 17,
+   "round": 0,
+   "free": false,
+   "lines": 20,
+   "line": 15,
+   "symbol": "four",
+   "hits": 3,
+   "multiplier": 1
+  },
+  {
+   "bet": 28,
+   "round": 0,
+   "free": false,
+   "lines": 7,
+   "symbol": "scatter",
+   "multiplier": 6
+  },
+  {
+   "bet": 28,
+   "round": 8,
+   "free": true,
+   "lines": 7,
+   "line": 6,
+   "symbol": "queen",
+   "hits": 3,
+   "multiplier": 4.285714285714286
+  },
+  {
+   "bet": 28,
+   "round": 14,
+   "free": true,
+   "lines": 7,
+   "line": 2,
+   "symbol": "queen",
+   "hits": 3,
+   "multiplier": 4.285714285714286
+  },
+  {
+   "bet": 28,
+   "round": 14,
+   "free": true,
+   "lines": 7,
+   "line": 5,
+   "symbol": "jack",
+   "hits": 3,
+   "multiplier": 4.285714285714286
+  },
+  {
+   "bet": 28,
+   "round": 14,
+   "free": true,
+   "lines": 7,
+   "line": 6,
+   "symbol": "queen",
+   "hits": 3,
+   "multiplier": 2.142857142857143
+  },
+  {
+   "bet": 31,
+   "round": 0,
+   "free": false,
+   "lines": 13,
+   "line": 11,
+   "symbol": "jack",
+   "hits": 4,
+   "multiplier": 1.9230769230769231
+  },
+  {
+   "bet": 33,
+   "round": 3,
+   "free": true,
+   "lines": 20,
+   "symbol": "scatter",
+   "multiplier": 6
+  },
+  {
+   "bet": 33,
+   "round": 6,
+   "free": true,
+   "lines": 20,
+   "line": 3,
+   "symbol": "king",
+   "hits": 3,
+   "multiplier": 1.5
+  },
+  {
+   "bet": 33,
+   "round": 6,
+   "free": true,
+   "lines": 20,
+   "line": 9,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.6000000000000001
+  },
+  {
+   "bet": 33,
+   "round": 6,
+   "free": true,
+   "lines": 20,
+   "line": 13,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.6000000000000001
+  },
+  {
+   "bet": 33,
+   "round": 6,
+   "free": true,
+   "lines": 20,
+   "line": 19,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.6000000000000001
+  },
+  {
+   "bet": 33,
+   "round": 6,
+   "free": true,
+   "lines": 20,
+   "symbol": "scatter",
+   "multiplier": 6
+  },
+  {
+   "bet": 33,
+   "round": 11,
+   "free": true,
+   "lines": 20,
+   "symbol": "scatter",
+   "multiplier": 18
+  },
+  {
+   "bet": 33,
+   "round": 13,
+   "free": true,
+   "lines": 20,
+   "line": 3,
+   "symbol": "five",
+   "hits": 3,
+   "multiplier": 3
+  },
+  {
+   "bet": 33,
+   "round": 15,
+   "free": true,
+   "lines": 20,
+   "line": 10,
+   "symbol": "three",
+   "hits": 3,
+   "multiplier": 4.5
+  },
+  {
+   "bet": 33,
+   "round": 17,
+   "free": true,
+   "lines": 20,
+   "line": 3,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.6000000000000001
+  },
+  {
+   "bet": 33,
+   "round": 17,
+   "free": true,
+   "lines": 20,
+   "line": 7,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.6000000000000001
+  },
+  {
+   "bet": 33,
+   "round": 17,
+   "free": true,
+   "lines": 20,
+   "line": 8,
+   "symbol": "queen",
+   "hits": 3,
+   "multiplier": 0.75
+  },
+  {
+   "bet": 33,
+   "round": 17,
+   "free": true,
+   "lines": 20,
+   "line": 9,
+   "symbol": "queen",
+   "hits": 3,
+   "multiplier": 1.5
+  },
+  {
+   "bet": 33,
+   "round": 17,
+   "free": true,
+   "lines": 20,
+   "line": 12,
+   "symbol": "queen",
+   "hits": 3,
+   "multiplier": 1.5
+  },
+  {
+   "bet": 33,
+   "round": 17,
+   "free": true,
+   "lines": 20,
+   "line": 17,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.6000000000000001
+  },
+  {
+   "bet": 33,
+   "round": 17,
+   "free": true,
+   "lines": 20,
+   "line": 18,
+   "symbol": "queen",
+   "hits": 3,
+   "multiplier": 0.75
+  },
+  {
+   "bet": 33,
+   "round": 17,
+   "free": true,
+   "lines": 20,
+   "line": 19,
+   "symbol": "queen",
+   "hits": 3,
+   "multiplier": 1.5
+  },
+  {
+   "bet": 33,
+   "round": 18,
+   "free": true,
+   "lines": 20,
+   "line": 1,
+   "symbol": "queen",
+   "hits": 3,
+   "multiplier": 0.75
+  },
+  {
+   "bet": 33,
+   "round": 18,
+   "free": true,
+   "lines": 20,
+   "line": 8,
+   "symbol": "queen",
+   "hits": 3,
+   "multiplier": 1.5
+  },
+  {
+   "bet": 33,
+   "round": 18,
+   "free": true,
+   "lines": 20,
+   "line": 18,
+   "symbol": "queen",
+   "hits": 3,
+   "multiplier": 1.5
+  },
+  {
+   "bet": 33,
+   "round": 21,
+   "free": true,
+   "lines": 20,
+   "line": 2,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.6000000000000001
+  },
+  {
+   "bet": 33,
+   "round": 21,
+   "free": true,
+   "lines": 20,
+   "line": 6,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.6000000000000001
+  },
+  {
+   "bet": 33,
+   "round": 21,
+   "free": true,
+   "lines": 20,
+   "line": 16,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.6000000000000001
+  },
+  {
+   "bet": 33,
+   "round": 21,
+   "free": true,
+   "lines": 20,
+   "line": 20,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.6000000000000001
+  },
+  {
+   "bet": 33,
+   "round": 22,
+   "free": true,
+   "lines": 20,
+   "line": 5,
+   "symbol": "nine",
+   "hits": 4,
+   "multiplier": 7.5
+  },
+  {
+   "bet": 33,
+   "round": 22,
+   "free": true,
+   "lines": 20,
+   "line": 11,
+   "symbol": "nine",
+   "hits": 2,
+   "multiplier": 0.6000000000000001
+  },
+  {
+   "bet": 33,
+   "round": 22,
+   "free": true,
+   "lines": 20,
+   "symbol": "scatter",
+   "multiplier": 6
+  },
+  {
+   "bet": 33,
+   "round": 23,
+   "free": true,
+   "lines": 20,
+   "line": 12,
+   "symbol": "ten",
+   "hits": 4,
+   "multiplier": 3.75
+  },
+  {
+   "bet": 33,
+   "round": 24,
+   "free": true,
+   "lines": 20,
+   "line": 3,
+   "symbol": "one",
+   "hits": 2,
+   "multiplier": 0.6000000000000001
+  },
+  {
+   "bet": 33,
+   "round": 24,
+   "free": true,
+   "lines": 20,
+   "line": 7,
+   "symbol": "one",
+   "hits": 2,
+   "multiplier": 0.6000000000000001
+  },
+  {
+   "bet": 33,
+   "round": 24,
+   "free": true,
+   "lines": 20,
+   "line": 17,
+   "symbol": "one",
+   "hits": 2,
+   "multiplier": 0.6000000000000001
+  },
+  {
+   "bet": 33,
+   "round": 27,
+   "free": true,
+   "lines": 20,
+   "symbol": "scatter",
+   "multiplier": 6
+  },
+  {
+   "bet": 33,
+   "round": 28,
+   "free": true,
+   "lines": 20,
+   "line": 5,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.30000000000000004
+  },
+  {
+   "bet": 33,
+   "round": 28,
+   "free": true,
+   "lines": 20,
+   "line": 11,
+   "symbol": "two",
+   "hits": 2,
+   "multiplier": 0.30000000000000004
+  },
+  {
+   "bet": 33,
+   "round": 29,
+   "free": true,
+   "lines": 20,
+   "line": 5,
+   "symbol": "one",
+   "hits": 2,
+   "multiplier": 0.30000000000000004
+  },
+  {
+   "bet": 33,
+   "round": 29,
+   "free": true,
+   "lines": 20,
+   "line": 11,
+   "symbol": "one",
+   "hits": 2,
+   "multiplier": 0.30000000000000004
+  }
+ ],
+ "rules": [
+  {
+   "rule": "The stop of a reel is the position in the middle row, the top row is the position before it",
+   "status": "observed in all 77 rounds",
+   "evidence": "02-rng/01b-bet-01.png, 02-rng/02-verifier-first.png"
+  },
+  {
+   "rule": "A bet on n lines plays lines 1 to n and splits the bet evenly between them",
+   "status": "observed with 1, 7, 13 and 20 lines",
+   "evidence": "03-game-logic/02-lowest.png, 03-game-logic/04-odd.png"
+  },
+  {
+   "rule": "All symbols pay left to right, by the pay table",
+   "status": "stated in the game rules and observed for every win of the session",
+   "evidence": "03-game-logic/01d-game-info-rules.png"
+  },
+  {
+   "rule": "A wild stands for every symbol except the scatter, and a combination in which it does pays double",
+   "status": "stated in the game rules and observed",
+   "evidence": "03-game-logic/01d-game-info-rules.png"
+  },
+  {
+   "rule": "Two or more healers anywhere pay in total bets, whatever the number of lines",
+   "status": "stated in the pay table and observed",
+   "evidence": "03-game-logic/01e-game-info-pay-table.png and 01f-game-info-pay-table-continued.png"
+  },
+  {
+   "rule": "Three healers start 15 free spins, played with the lines and the stake of the bet",
+   "status": "observed",
+   "evidence": "02-rng/01c-bet-28-record.png"
+  },
+  {
+   "rule": "All wins during bonus rounds are tripled, line wins and scatter wins",
+   "status": "stated in the game rules and observed",
+   "evidence": "03-game-logic/01d-game-info-rules.png, 02-rng/01f-bet-28-round-01.png and following"
+  },
+  {
+   "rule": "Round r of a bet uses the five floats after the floats of the rounds before it",
+   "status": "observed in every free spin and on Stake's calculation page",
+   "evidence": "02-rng/05a-verifier-nonce-33-round-29.png"
+  },
+  {
+   "rule": "Three or more healers in a free spin add 15 free spins",
+   "status": "observed",
+   "evidence": "02-rng/01f-bet-33-round-11.png"
+  },
+  {
+   "rule": "Bonus rounds are capped at 180 free spins",
+   "status": "stated in the game rules, not reached in the session",
+   "evidence": "03-game-logic/01d-game-info-rules.png"
+  },
+  {
+   "rule": "A line of five wilds is not tripled in a bonus round",
+   "status": "stated in the game rules, not seen in the session",
+   "evidence": "03-game-logic/01d-game-info-rules.png"
+  },
+  {
+   "rule": "If wilds alone and a symbol with wilds would pay on the same line, only the higher prize is paid, and one prize if they are equal",
+   "status": "stated in the game rules; an equal case was seen in the session of Scarab Spin and listed under the symbol",
+   "evidence": "03-game-logic/01d-game-info-rules.png"
+  },
+  {
+   "rule": "A bought bonus costs 37 bets and starts with the first of 15 free spins, without a paid spin",
+   "status": "stated in the game rules and observed",
+   "evidence": "02-rng/01g-bet-33-buy-bonus-price.png, 02-rng/01c-bet-33-record.png"
+  }
+ ],
+ "bonusBuyPriceInBets": 37
+}

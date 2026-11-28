@@ -1,0 +1,7 @@
+[
+  {
+    "date": "2026-11-21",
+    "event": "First session",
+    "detail": "15 bets on client seed fgrockpaperscissors202611214yzk, nonces 1 to 15, 30 rounds. Seed commitment, rotation and the outcome of every round reproduce. Algorithm written and checked against Stake's calculation page, exact RTP computed, 10,000,000 games simulated. 13 standard screenshots and 66 extras taken, including the multiplier after every round, the bet record of every bet, Stake's calculation for the first and the last bet and the precision test."
+  }
+]

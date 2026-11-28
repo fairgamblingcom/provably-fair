@@ -1,0 +1,8 @@
+{
+  "plans": 53,
+  "inputsPerFloat": 4294967296,
+  "minRtp": 0.9799999924702569,
+  "maxRtp": 0.9800000054761768,
+  "maxMultiplier": 5649504.98,
+  "chanceOfMaxMultiplier": 1.73466524265004e-7
+}

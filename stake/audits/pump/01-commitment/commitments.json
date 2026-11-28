@@ -1,0 +1,12 @@
+[
+  {
+    "serverSeedHash": "c470f88fedcd7af8acdb81ac23eb85f7fb225c907582b9a9cc4f3eb6c53e7444",
+    "serverSeed": "3b34753fec9ab32b4a3d1616ea39655d75dc9bb58fc9c18a7c647166f1492e63",
+    "clientSeed": "fgpump20261121785n",
+    "nonces": "1 to 15",
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "e175ca7f8dc8d05b6d0b620fa34b6a14bcb49a5892c81b61c2592bbabf6ba14f",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png"
+  }
+]

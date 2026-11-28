@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-STK-MINES-001",
+  "casino": "stake",
+  "game": "mines",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 36,
+  "notApplicable": [],
+  "files": 55,
+  "bundleHash": "5efa998f8a3abeaa34d2b8ffdd9fe76294181105ff5b93181d2d56fca109068b"
+}

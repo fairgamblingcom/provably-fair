@@ -1,0 +1,1353 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:45:31.530Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:49:46.718Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:49:51.351Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:55:20.905Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:49:37.094Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01a-history-continued-2.png",
+      "shows": "Bet history, continued: bets 5 down to 1 of the session, the newest at the top. The rows below bet 1 are bets of an earlier session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:49:40.765Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 16 down to 5 of the session, the newest at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:49:38.925Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "After bet 2: the multipliers of bet 2 (0.5×) and bet 1 (8.5×) at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:47:21.380Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:47:23.823Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:47:42.092Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:47:45.878Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:47:49.576Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:47:53.294Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:47:56.987Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:48:01.904Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:48:05.559Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:48:09.396Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:48:13.254Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:48:18.177Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:48:21.993Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:48:25.740Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-16.png",
+      "shows": "Bet 16 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:48:29.507Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-17.png",
+      "shows": "Bet 17 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:48:34.426Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-18.png",
+      "shows": "Bet 18 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:48:38.136Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-19.png",
+      "shows": "Bet 19 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:48:41.924Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-20.png",
+      "shows": "Bet 20 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:48:45.714Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-21.png",
+      "shows": "Bet 21 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:49:01.765Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-22.png",
+      "shows": "Bet 22 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:49:05.462Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-23.png",
+      "shows": "Bet 23 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:49:09.212Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-24.png",
+      "shows": "Bet 24 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:49:12.934Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-25.png",
+      "shows": "Bet 25 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:49:16.724Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-26.png",
+      "shows": "Bet 26 right after the throw: the dart on the board, the multiplier of this bet at the top right and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:49:20.452Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:55:05.596Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:54:54.534Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:54:43.456Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:54:32.378Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:54:21.311Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:54:08.497Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:53:57.412Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:53:46.390Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:53:35.296Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:53:24.198Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:53:13.139Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:53:02.103Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:52:51.044Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:52:39.853Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:52:28.823Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-16-record.png",
+      "shows": "Bet record of the bet with nonce 16: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:52:09.403Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-17-record.png",
+      "shows": "Bet record of the bet with nonce 17: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:51:58.151Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-18-record.png",
+      "shows": "Bet record of the bet with nonce 18: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:51:47.024Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-19-record.png",
+      "shows": "Bet record of the bet with nonce 19: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:51:36.054Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-20-record.png",
+      "shows": "Bet record of the bet with nonce 20: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:51:25.020Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-21-record.png",
+      "shows": "Bet record of the bet with nonce 21: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:51:13.970Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-22-record.png",
+      "shows": "Bet record of the bet with nonce 22: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:51:02.901Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-23-record.png",
+      "shows": "Bet record of the bet with nonce 23: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:50:51.908Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-24-record.png",
+      "shows": "Bet record of the bet with nonce 24: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:50:40.874Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-25-record.png",
+      "shows": "Bet record of the bet with nonce 25: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:50:29.873Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-26-record.png",
+      "shows": "Bet record of the bet with nonce 26: the board with the dart, the difficulty, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:50:18.868Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 1. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:55:10.601Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 2. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:54:59.544Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 3. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:54:48.469Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 4. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:54:37.357Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 5. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:54:26.343Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 6. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:54:13.492Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 7. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:54:02.443Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 8. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:53:51.374Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 9. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:53:40.350Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 10. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:53:29.165Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 11. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:53:18.161Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 12. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:53:07.106Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 13. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:52:56.052Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 14. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:52:44.957Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 15. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:52:33.818Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-16-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 16. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:52:14.408Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-17-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 17. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:52:03.330Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-18-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 18. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:51:52.023Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-19-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 19. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:51:41.029Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-20-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 20. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:51:30.022Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-21-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 21. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:51:18.958Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-22-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 22. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:51:07.922Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-23-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 23. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:50:56.857Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-24-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 24. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:50:45.882Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-25-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 25. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:50:34.853Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-26-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 26. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:50:23.833Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:56:44.298Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 1 at Easy: the dart on the board",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:57:01.448Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:56:45.946Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:56:52.816Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:56:54.507Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:57:08.582Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:57:45.424Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:46:29.691Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/02a-easy-payout-1.png",
+      "shows": "The board at Easy with a bet amount of 0.1, pointing at payout 1 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:45:38.139Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/02a-easy-payout-2.png",
+      "shows": "The board at Easy with a bet amount of 0.1, pointing at payout 2 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:45:39.597Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/02a-easy-payout-3.png",
+      "shows": "The board at Easy with a bet amount of 0.1, pointing at payout 3 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:45:41.033Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/02a-easy-payout-4.png",
+      "shows": "The board at Easy with a bet amount of 0.1, pointing at payout 4 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:45:42.434Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/02a-easy-payout-5.png",
+      "shows": "The board at Easy with a bet amount of 0.1, pointing at payout 5 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:45:43.822Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/02a-easy-payout-6.png",
+      "shows": "The board at Easy with a bet amount of 0.1, pointing at payout 6 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:45:45.209Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:46:27.200Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/03a-expert-payout-1.png",
+      "shows": "The board at Expert with a bet amount of 0.1, pointing at payout 1 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:46:08.327Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/03a-expert-payout-2.png",
+      "shows": "The board at Expert with a bet amount of 0.1, pointing at payout 2 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:46:09.734Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/03a-expert-payout-3.png",
+      "shows": "The board at Expert with a bet amount of 0.1, pointing at payout 3 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:46:11.108Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/03a-expert-payout-4.png",
+      "shows": "The board at Expert with a bet amount of 0.1, pointing at payout 4 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:46:12.506Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/03a-expert-payout-5.png",
+      "shows": "The board at Expert with a bet amount of 0.1, pointing at payout 5 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:46:13.897Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/03a-expert-payout-6.png",
+      "shows": "The board at Expert with a bet amount of 0.1, pointing at payout 6 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:46:15.295Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:46:32.068Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04a-hard-payout-1.png",
+      "shows": "The board at Hard with a bet amount of 0.1, pointing at payout 1 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:45:58.256Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04a-hard-payout-2.png",
+      "shows": "The board at Hard with a bet amount of 0.1, pointing at payout 2 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:45:59.626Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04a-hard-payout-3.png",
+      "shows": "The board at Hard with a bet amount of 0.1, pointing at payout 3 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:46:01.018Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04a-hard-payout-4.png",
+      "shows": "The board at Hard with a bet amount of 0.1, pointing at payout 4 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:46:02.408Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04a-hard-payout-5.png",
+      "shows": "The board at Hard with a bet amount of 0.1, pointing at payout 5 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:46:03.801Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04a-hard-payout-6.png",
+      "shows": "The board at Hard with a bet amount of 0.1, pointing at payout 6 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:46:05.188Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04b-medium-payout-1.png",
+      "shows": "The board at Medium with a bet amount of 0.1, pointing at payout 1 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:45:48.281Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04b-medium-payout-2.png",
+      "shows": "The board at Medium with a bet amount of 0.1, pointing at payout 2 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:45:49.674Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04b-medium-payout-3.png",
+      "shows": "The board at Medium with a bet amount of 0.1, pointing at payout 3 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:45:51.040Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04b-medium-payout-4.png",
+      "shows": "The board at Medium with a bet amount of 0.1, pointing at payout 4 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:45:52.431Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04b-medium-payout-5.png",
+      "shows": "The board at Medium with a bet amount of 0.1, pointing at payout 5 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:45:53.851Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04b-medium-payout-6.png",
+      "shows": "The board at Medium with a bet amount of 0.1, pointing at payout 6 of 6: the multiplier, its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:45:55.224Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04d-stated-rtp.png",
+      "shows": "The Description tab under the game: Stake states an RTP of 98.00 %",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-28T00:10:36.496Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:55:27.416Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T20:55:33.923Z",
+      "pageTitle": "Darts Casino Game by Stake Originals - Play Darts on Stake.com"
+    }
+  ]
+}

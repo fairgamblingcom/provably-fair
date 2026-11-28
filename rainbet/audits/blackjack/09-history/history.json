@@ -1,0 +1,7 @@
+[
+  {
+    "date": "2026-11-27",
+    "event": "Audit started and first session",
+    "detail": "Algorithm written from Rainbet's verifier code and checked against it. Deal order read from the session, payouts from the rules. 15 hands of 0.10 on client seed fgblackjack20261127meve, nonces 0 to 14. Seed commitment, rotation and every card reproduce. Exact RTP of both side bets, RTP of the main bet for basic strategy under four readings of the rules, 1,000,000 rounds simulated. 13 standard screenshots, 3 not applicable and 40 extras taken."
+  }
+]

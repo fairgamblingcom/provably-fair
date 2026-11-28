@@ -1,0 +1,1128 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:13:33.520Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:34:55.434Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:35:02.322Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:40:52.775Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:35:11.557Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 7 down to 1 of the session, the newest at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:35:13.104Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round: the board with all gems and mines shown, the number of mines and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:15:32.635Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the round: the board with all gems and mines shown, the number of mines and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:17:55.234Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round: the board with all gems and mines shown, the number of mines and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:18:34.842Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the round: the board with all gems and mines shown, the number of mines and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:20:09.358Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round: the board with all gems and mines shown, the number of mines and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:20:55.040Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round: the board with all gems and mines shown, the number of mines and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:21:53.055Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round: the board with all gems and mines shown, the number of mines and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:22:32.932Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round: the board with all gems and mines shown, the number of mines and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:23:12.561Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round: the board with all gems and mines shown, the number of mines and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:25:43.822Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round: the board with all gems and mines shown, the number of mines and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:26:23.881Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round: the board with all gems and mines shown, the number of mines and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:27:21.586Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round: the board with all gems and mines shown, the number of mines and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:30:30.535Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round: the board with all gems and mines shown, the number of mines and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:32:43.387Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round: the board with all gems and mines shown, the number of mines and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:33:59.850Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: the board with all gems and mines shown, the number of mines and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:34:40.341Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the board with the tiles revealed and all mines shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:38:40.406Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the board with the tiles revealed and all mines shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:38:27.548Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the board with the tiles revealed and all mines shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:38:14.013Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the board with the tiles revealed and all mines shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:38:01.307Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the board with the tiles revealed and all mines shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:37:49.263Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the board with the tiles revealed and all mines shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:37:37.119Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the board with the tiles revealed and all mines shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:37:24.758Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the board with the tiles revealed and all mines shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:37:12.589Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the board with the tiles revealed and all mines shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:37:00.399Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the board with the tiles revealed and all mines shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:36:48.358Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the board with the tiles revealed and all mines shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:36:35.462Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the board with the tiles revealed and all mines shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:36:22.297Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the board with the tiles revealed and all mines shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:36:08.903Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the board with the tiles revealed and all mines shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:35:56.354Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the board with the tiles revealed and all mines shown, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:35:43.687Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 1 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:38:45.846Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 2 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:38:32.358Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 3 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:38:19.101Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 4 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:38:05.964Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 5 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:37:53.880Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 6 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:37:41.774Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 7 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:37:29.637Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 8 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:37:17.137Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 9 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:37:05.111Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 10 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:36:53.040Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 11 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:36:40.902Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 12 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:36:27.231Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 13 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:36:14.072Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 14 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:36:01.125Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 15 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:35:48.660Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-01-tile-01.png",
+      "shows": "Bet 1 with 3 mines after tile 1 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:14:54.539Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-01-tile-02.png",
+      "shows": "Bet 1 with 3 mines after tile 2 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:15:13.832Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-02-tile-01.png",
+      "shows": "Bet 2 with 1 mine after tile 1 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:16:22.892Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-02-tile-02.png",
+      "shows": "Bet 2 with 1 mine after tile 2 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:16:41.280Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-02-tile-03.png",
+      "shows": "Bet 2 with 1 mine after tile 3 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:16:59.744Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-02-tile-04.png",
+      "shows": "Bet 2 with 1 mine after tile 4 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:17:18.183Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-02-tile-05.png",
+      "shows": "Bet 2 with 1 mine after tile 5 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:17:36.537Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-04-tile-01.png",
+      "shows": "Bet 4 with 5 mines after tile 1 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:19:13.678Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-04-tile-02.png",
+      "shows": "Bet 4 with 5 mines after tile 2 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:19:32.124Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-04-tile-03.png",
+      "shows": "Bet 4 with 5 mines after tile 3 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:19:50.614Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-06-tile-01.png",
+      "shows": "Bet 6 with 2 mines after tile 1 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:21:33.803Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-09-tile-01.png",
+      "shows": "Bet 9 with 4 mines after tile 1 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:23:51.321Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-09-tile-02.png",
+      "shows": "Bet 9 with 4 mines after tile 2 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:24:10.005Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-09-tile-03.png",
+      "shows": "Bet 9 with 4 mines after tile 3 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:24:28.871Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-09-tile-04.png",
+      "shows": "Bet 9 with 4 mines after tile 4 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:24:47.688Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-09-tile-05.png",
+      "shows": "Bet 9 with 4 mines after tile 5 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:25:06.336Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-09-tile-06.png",
+      "shows": "Bet 9 with 4 mines after tile 6 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:25:24.940Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-11-tile-01.png",
+      "shows": "Bet 11 with 15 mines after tile 1 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:27:02.823Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-12-tile-01.png",
+      "shows": "Bet 12 with 1 mine after tile 1 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:28:00.269Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-12-tile-02.png",
+      "shows": "Bet 12 with 1 mine after tile 2 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:28:18.671Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-12-tile-03.png",
+      "shows": "Bet 12 with 1 mine after tile 3 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:28:37.128Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-12-tile-04.png",
+      "shows": "Bet 12 with 1 mine after tile 4 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:28:55.640Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-12-tile-05.png",
+      "shows": "Bet 12 with 1 mine after tile 5 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:29:14.138Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-12-tile-06.png",
+      "shows": "Bet 12 with 1 mine after tile 6 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:29:32.936Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-12-tile-07.png",
+      "shows": "Bet 12 with 1 mine after tile 7 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:29:51.923Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-12-tile-08.png",
+      "shows": "Bet 12 with 1 mine after tile 8 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:30:11.480Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-13-tile-01.png",
+      "shows": "Bet 13 with 3 mines after tile 1 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:31:09.643Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-13-tile-02.png",
+      "shows": "Bet 13 with 3 mines after tile 2 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:31:28.459Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-13-tile-03.png",
+      "shows": "Bet 13 with 3 mines after tile 3 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:31:46.935Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-13-tile-04.png",
+      "shows": "Bet 13 with 3 mines after tile 4 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:32:05.633Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-13-tile-05.png",
+      "shows": "Bet 13 with 3 mines after tile 5 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:32:24.399Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-14-tile-01.png",
+      "shows": "Bet 14 with 6 mines after tile 1 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:33:22.499Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-14-tile-02.png",
+      "shows": "Bet 14 with 6 mines after tile 2 was revealed: the amount to cash out, the current multiplier and the multiplier of the next tile",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:33:41.021Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:41:14.136Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02a-verifier-123.png",
+      "shows": "Shuffle's verifier for server seed 123, client seed 123 and nonce 1: the result",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:41:27.223Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02b-verifier-first-fields.png",
+      "shows": "Shuffle's verifier for the first bet, scrolled down: the client seed, the revealed server seed and nonce 1",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:41:16.877Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02c-verifier-123-fields.png",
+      "shows": "Shuffle's verifier for server seed 123, client seed 123 and nonce 1, scrolled down to the fields",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:41:29.920Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:41:02.296Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/04a-verifier-last-fields.png",
+      "shows": "Shuffle's verifier for the last bet, scrolled down: the client seed, the revealed server seed and the nonce",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:41:05.305Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:41:40.122Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/06a-precision-test-fields.png",
+      "shows": "Shuffle's verifier for the precision test input, scrolled down: client seed minestest, server seed fairgambling and nonce 678084",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:41:42.725Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:38:34.569Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:42:04.295Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:42:07.967Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:42:11.632Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04c-description.png",
+      "shows": "The description under the game: released Dec 2022, edge 1.00 %, and the start of Shuffle's text about the game",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:42:22.357Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:40:35.194Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:40:42.570Z",
+      "pageTitle": "Play Mines Casino Game Online | Shuffle - VIP Crypto Casino"
+    }
+  ]
+}

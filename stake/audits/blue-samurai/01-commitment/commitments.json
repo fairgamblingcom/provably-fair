@@ -1,0 +1,12 @@
+[
+  {
+    "serverSeedHash": "76d8bf8e99d10752c90d6a649a82a0ebcca9ea87e14907afa09b5c16612f566a",
+    "serverSeed": "bef6bbe28c315f726b2f09847c3ff0ba3c3c464b223d9314eb65fe7ddb5c59a3",
+    "clientSeed": "fgbluesamurai20261122q6pg",
+    "nonces": "1 to 134",
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "8f9ca2be1eec690e1992864453023b9d5f25bb0efd2f76227f0d89c70ae2ee26",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png"
+  }
+]

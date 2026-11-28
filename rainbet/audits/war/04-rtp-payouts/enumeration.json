@@ -1,0 +1,57 @@
+{
+  "chanceOfATie": 0.07469879518072287,
+  "chanceOfTiesInARow": [
+    0.07469879518072287,
+    0.005580718494569877,
+    0.00041699319139544273,
+    0.00003116230362237562
+  ],
+  "tieSideBetChances": [
+    0.069118076686153,
+    0.005163725303174434,
+    0.0003858308877730672,
+    0.00003116230362237562
+  ],
+  "colouredTieSideBetChances": [
+    0.036180468691121216,
+    0.001360701899120534,
+    0.00005102105379746782,
+    0.000001709938558578473
+  ],
+  "publishedChances": {
+    "tie": [
+      0.06911888,
+      0.00516309,
+      0.00038567,
+      0.00003113
+    ],
+    "colouredTie": [
+      0.0361809,
+      0.00136031,
+      0.00005097,
+      0.0000017
+    ]
+  },
+  "largestDifferenceToPublished": 8.033138469976109e-7,
+  "main": {
+    "perStaked": 0.9655510980673422,
+    "perMainBet": 0.9629778065976737,
+    "surrenderPerMainBet": 0.9626506024096386,
+    "stated": 0.9656,
+    "atHighestBet": 0.9655221017534333,
+    "note": "perStaked counts the raise as staked, perMainBet counts only the main bet"
+  },
+  "sideBets": {
+    "tie": 0.9532898654905826,
+    "colouredTie": 0.9534093728726545,
+    "stated": {
+      "tie": 0.9532,
+      "colouredTie": 0.9533
+    },
+    "atHighestSideBet": {
+      "tie": 0.9473378654987088,
+      "colouredTie": 0.9152674605759694
+    },
+    "tieIfThePlayerSurrendersOnTheFirstTie": 0.8216867469879515
+  }
+}

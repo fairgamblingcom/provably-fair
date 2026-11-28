@@ -1,0 +1,618 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:20:05.998Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:31:15.040Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:31:20.118Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:32:13.228Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:33:08.354Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round: the roll, the target, the win chance, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:24:38.734Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the round: the roll, the target, the win chance, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:25:52.415Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round: the roll, the target, the win chance, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:26:21.776Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the round: the roll, the target, the win chance, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:26:44.237Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round: the roll, the target, the win chance, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:27:06.775Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round: the roll, the target, the win chance, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:27:29.302Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round: the roll, the target, the win chance, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:27:51.831Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round: the roll, the target, the win chance, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:28:14.424Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round: the roll, the target, the win chance, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:28:36.872Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round: the roll, the target, the win chance, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:29:07.420Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round: the roll, the target, the win chance, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:29:29.895Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round: the roll, the target, the win chance, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:29:52.363Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round: the roll, the target, the win chance, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:30:14.861Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round: the roll, the target, the win chance, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:30:37.344Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: the roll, the target, the win chance, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:30:59.775Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of bet 6: the result, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:36:22.396Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of bet 7: the result, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:34:54.339Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of bet 8: the result, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:34:44.205Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of bet 9: the result, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:34:34.017Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of bet 10: the result, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:34:23.868Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of bet 11: the result, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:34:13.696Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of bet 12: the result, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:34:03.578Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of bet 13: the result, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:33:53.450Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of bet 14: the result, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:33:43.312Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of bet 15: the result, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:33:33.131Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:36:26.364Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:34:58.278Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:34:48.142Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:34:38.000Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:34:27.837Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:34:17.676Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:34:07.535Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:33:57.396Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:33:47.286Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:33:37.093Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:39:05.408Z",
+      "pageTitle": "Provably Fair Dice Game Verifier - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/02a-verifier-123.png",
+      "shows": "Rainbet's verifier for server seed 123, client seed 123 and nonce 1: 72.35",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:39:26.165Z",
+      "pageTitle": "Provably Fair Dice Game Verifier - Rainbet Casino"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Rainbet's verifier for the first bet, scrolled to the code it runs. The verifier shows the result and the code, not the single steps of the calculation. The address bar holds the full revealed server seed, which the bet record cuts off",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:39:06.554Z",
+      "pageTitle": "Provably Fair Dice Game Verifier - Rainbet Casino"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:39:15.793Z",
+      "pageTitle": "Provably Fair Dice Game Verifier - Rainbet Casino"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Rainbet's verifier for the last bet, scrolled to the code it runs. The verifier shows the result and the code, not the single steps of the calculation. The address bar holds the full revealed server seed, which the bet record cuts off",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:39:16.911Z",
+      "pageTitle": "Provably Fair Dice Game Verifier - Rainbet Casino"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:39:35.405Z",
+      "pageTitle": "Provably Fair Dice Game Verifier - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/06b-extra-bet-0.20.png",
+      "shows": "The extra bet of 0.20 after the round: the roll, the target, the win chance, the multiplier and the balance",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:38:09.720Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet 🔇"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:40:11.843Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "file": "03-game-logic/01a-rules.png",
+      "shows": "The rules of Dice in the game: results from 0.00 to 99.99 (10,000 possibilities), a tie wins on Roll Over and loses on Roll Under, bets from 0.10 to 12,500, RTP 99.00 %",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:25:08.567Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:23:52.898Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:23:55.937Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:23:41.237Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:36:43.682Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T11:36:51.890Z",
+      "pageTitle": "Crypto Dice Casino Game - Rainbet"
+    }
+  ]
+}

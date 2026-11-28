@@ -1,0 +1,32 @@
+{
+  "auditId": "FG-PF-2026-11-STK-BLACKJACK-001",
+  "casino": "stake",
+  "game": "blackjack",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 99.43,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 214,
+  "notApplicable": [
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Blackjack has no settings. The table with its two stated payouts is on 03-game-logic/01-default.png, and the decisions on offer are on the screenshots of the hands."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Blackjack has no settings. The table with its two stated payouts is on 03-game-logic/01-default.png, and the decisions on offer are on the screenshots of the hands."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Blackjack has no settings. The table with its two stated payouts is on 03-game-logic/01-default.png, and the decisions on offer are on the screenshots of the hands."
+    }
+  ],
+  "files": 230,
+  "bundleHash": "72e949185de1764886cd7b5ec844c5840fe8c8630357802091c2f28d3a11b3de"
+}

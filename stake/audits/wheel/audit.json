@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-STK-WHEEL-001",
+  "casino": "stake",
+  "game": "wheel",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 79,
+  "notApplicable": [],
+  "files": 95,
+  "bundleHash": "da834649795542b30f1f06372c16d645b88aff1f285e689e2d06820402230153"
+}

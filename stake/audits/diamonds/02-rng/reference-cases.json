@@ -1,0 +1,381 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123 and nonce 1: 02-rng/02a-calculation-page-123.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "gems": [
+        "red",
+        "blue",
+        "pink",
+        "pink",
+        "blue"
+      ],
+      "multiplier": 2
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Stake's calculation page: 02-rng/06-precision-test.png. All four bytes make the first gem yellow and the hand five different gems. The first three alone would make it purple and the hand one pair.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "diamondstest",
+    "nonce": 541939,
+    "expected": {
+      "gems": [
+        "yellow",
+        "purple",
+        "green",
+        "cyan",
+        "red"
+      ],
+      "multiplier": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-21. The five gems after the deal: 02-rng/01b-bet-01.png. Bet record: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 15 from the top). Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+    "serverSeedHash": "cdc8c7c001dab2f7cfea8a0804689c2b6b6436310440d947c5ebea90a3c8e14d",
+    "serverSeed": "76eb56db47be9a65859d08c73a353c0198b62283a1ff8a6e22de15cb1365c14b",
+    "clientSeed": "fgdiamonds202611212e4y",
+    "nonce": 1,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "gems": [
+        "green",
+        "green",
+        "blue",
+        "cyan",
+        "cyan"
+      ],
+      "multiplier": 2.0,
+      "payout": 0.02
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-21. The five gems after the deal: 02-rng/01b-bet-02.png. Bet record: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 14 from the top).",
+    "serverSeedHash": "cdc8c7c001dab2f7cfea8a0804689c2b6b6436310440d947c5ebea90a3c8e14d",
+    "serverSeed": "76eb56db47be9a65859d08c73a353c0198b62283a1ff8a6e22de15cb1365c14b",
+    "clientSeed": "fgdiamonds202611212e4y",
+    "nonce": 2,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "gems": [
+        "purple",
+        "green",
+        "green",
+        "blue",
+        "yellow"
+      ],
+      "multiplier": 0.1,
+      "payout": 0.001
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-21. The five gems after the deal: 02-rng/01b-bet-03.png. Bet record: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 13 from the top).",
+    "serverSeedHash": "cdc8c7c001dab2f7cfea8a0804689c2b6b6436310440d947c5ebea90a3c8e14d",
+    "serverSeed": "76eb56db47be9a65859d08c73a353c0198b62283a1ff8a6e22de15cb1365c14b",
+    "clientSeed": "fgdiamonds202611212e4y",
+    "nonce": 3,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "gems": [
+        "green",
+        "purple",
+        "blue",
+        "red",
+        "green"
+      ],
+      "multiplier": 0.1,
+      "payout": 0.001
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-21. The five gems after the deal: 02-rng/01b-bet-04.png. Bet record: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 12 from the top).",
+    "serverSeedHash": "cdc8c7c001dab2f7cfea8a0804689c2b6b6436310440d947c5ebea90a3c8e14d",
+    "serverSeed": "76eb56db47be9a65859d08c73a353c0198b62283a1ff8a6e22de15cb1365c14b",
+    "clientSeed": "fgdiamonds202611212e4y",
+    "nonce": 4,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "gems": [
+        "blue",
+        "green",
+        "red",
+        "red",
+        "yellow"
+      ],
+      "multiplier": 0.1,
+      "payout": 0.001
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-21. The five gems after the deal: 02-rng/01b-bet-05.png. Bet record: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 11 from the top).",
+    "serverSeedHash": "cdc8c7c001dab2f7cfea8a0804689c2b6b6436310440d947c5ebea90a3c8e14d",
+    "serverSeed": "76eb56db47be9a65859d08c73a353c0198b62283a1ff8a6e22de15cb1365c14b",
+    "clientSeed": "fgdiamonds202611212e4y",
+    "nonce": 5,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "gems": [
+        "red",
+        "yellow",
+        "pink",
+        "yellow",
+        "blue"
+      ],
+      "multiplier": 0.1,
+      "payout": 0.001
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-21. The five gems after the deal: 02-rng/01b-bet-06.png. Bet record: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 10 from the top).",
+    "serverSeedHash": "cdc8c7c001dab2f7cfea8a0804689c2b6b6436310440d947c5ebea90a3c8e14d",
+    "serverSeed": "76eb56db47be9a65859d08c73a353c0198b62283a1ff8a6e22de15cb1365c14b",
+    "clientSeed": "fgdiamonds202611212e4y",
+    "nonce": 6,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "gems": [
+        "red",
+        "cyan",
+        "cyan",
+        "purple",
+        "yellow"
+      ],
+      "multiplier": 0.1,
+      "payout": 0.001
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-21. The five gems after the deal: 02-rng/01b-bet-07.png. Bet record: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 9 from the top).",
+    "serverSeedHash": "cdc8c7c001dab2f7cfea8a0804689c2b6b6436310440d947c5ebea90a3c8e14d",
+    "serverSeed": "76eb56db47be9a65859d08c73a353c0198b62283a1ff8a6e22de15cb1365c14b",
+    "clientSeed": "fgdiamonds202611212e4y",
+    "nonce": 7,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "gems": [
+        "red",
+        "green",
+        "cyan",
+        "red",
+        "green"
+      ],
+      "multiplier": 2.0,
+      "payout": 0.02
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-21. The five gems after the deal: 02-rng/01b-bet-08.png. Bet record: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 8 from the top).",
+    "serverSeedHash": "cdc8c7c001dab2f7cfea8a0804689c2b6b6436310440d947c5ebea90a3c8e14d",
+    "serverSeed": "76eb56db47be9a65859d08c73a353c0198b62283a1ff8a6e22de15cb1365c14b",
+    "clientSeed": "fgdiamonds202611212e4y",
+    "nonce": 8,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "gems": [
+        "pink",
+        "yellow",
+        "pink",
+        "cyan",
+        "purple"
+      ],
+      "multiplier": 0.1,
+      "payout": 0.001
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-21. The five gems after the deal: 02-rng/01b-bet-09.png. Bet record: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 7 from the top).",
+    "serverSeedHash": "cdc8c7c001dab2f7cfea8a0804689c2b6b6436310440d947c5ebea90a3c8e14d",
+    "serverSeed": "76eb56db47be9a65859d08c73a353c0198b62283a1ff8a6e22de15cb1365c14b",
+    "clientSeed": "fgdiamonds202611212e4y",
+    "nonce": 9,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "gems": [
+        "cyan",
+        "cyan",
+        "yellow",
+        "yellow",
+        "yellow"
+      ],
+      "multiplier": 4.0,
+      "payout": 0.04
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-21. The five gems after the deal: 02-rng/01b-bet-10.png. Bet record: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 6 from the top).",
+    "serverSeedHash": "cdc8c7c001dab2f7cfea8a0804689c2b6b6436310440d947c5ebea90a3c8e14d",
+    "serverSeed": "76eb56db47be9a65859d08c73a353c0198b62283a1ff8a6e22de15cb1365c14b",
+    "clientSeed": "fgdiamonds202611212e4y",
+    "nonce": 10,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "gems": [
+        "red",
+        "purple",
+        "blue",
+        "purple",
+        "red"
+      ],
+      "multiplier": 2.0,
+      "payout": 0.02
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-21. The five gems after the deal: 02-rng/01b-bet-11.png. Bet record: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 5 from the top).",
+    "serverSeedHash": "cdc8c7c001dab2f7cfea8a0804689c2b6b6436310440d947c5ebea90a3c8e14d",
+    "serverSeed": "76eb56db47be9a65859d08c73a353c0198b62283a1ff8a6e22de15cb1365c14b",
+    "clientSeed": "fgdiamonds202611212e4y",
+    "nonce": 11,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "gems": [
+        "blue",
+        "red",
+        "purple",
+        "green",
+        "blue"
+      ],
+      "multiplier": 0.1,
+      "payout": 0.001
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-21. The five gems after the deal: 02-rng/01b-bet-12.png. Bet record: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 4 from the top).",
+    "serverSeedHash": "cdc8c7c001dab2f7cfea8a0804689c2b6b6436310440d947c5ebea90a3c8e14d",
+    "serverSeed": "76eb56db47be9a65859d08c73a353c0198b62283a1ff8a6e22de15cb1365c14b",
+    "clientSeed": "fgdiamonds202611212e4y",
+    "nonce": 12,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "gems": [
+        "pink",
+        "green",
+        "pink",
+        "yellow",
+        "cyan"
+      ],
+      "multiplier": 0.1,
+      "payout": 0.001
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-21. The five gems after the deal: 02-rng/01b-bet-13.png. Bet record: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 3 from the top).",
+    "serverSeedHash": "cdc8c7c001dab2f7cfea8a0804689c2b6b6436310440d947c5ebea90a3c8e14d",
+    "serverSeed": "76eb56db47be9a65859d08c73a353c0198b62283a1ff8a6e22de15cb1365c14b",
+    "clientSeed": "fgdiamonds202611212e4y",
+    "nonce": 13,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "gems": [
+        "pink",
+        "yellow",
+        "cyan",
+        "yellow",
+        "yellow"
+      ],
+      "multiplier": 3.0,
+      "payout": 0.03
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-21. The five gems after the deal: 02-rng/01b-bet-14.png. Bet record: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 2 from the top).",
+    "serverSeedHash": "cdc8c7c001dab2f7cfea8a0804689c2b6b6436310440d947c5ebea90a3c8e14d",
+    "serverSeed": "76eb56db47be9a65859d08c73a353c0198b62283a1ff8a6e22de15cb1365c14b",
+    "clientSeed": "fgdiamonds202611212e4y",
+    "nonce": 14,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "gems": [
+        "yellow",
+        "yellow",
+        "blue",
+        "yellow",
+        "cyan"
+      ],
+      "multiplier": 3.0,
+      "payout": 0.03
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-21. The five gems after the deal: 02-rng/01b-bet-15.png. Bet record: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png. History: 02-rng/01-history.png and 01a-history-continued.png (row 1 from the top). Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "cdc8c7c001dab2f7cfea8a0804689c2b6b6436310440d947c5ebea90a3c8e14d",
+    "serverSeed": "76eb56db47be9a65859d08c73a353c0198b62283a1ff8a6e22de15cb1365c14b",
+    "clientSeed": "fgdiamonds202611212e4y",
+    "nonce": 15,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "gems": [
+        "yellow",
+        "blue",
+        "yellow",
+        "pink",
+        "red"
+      ],
+      "multiplier": 0.1,
+      "payout": 0.001
+    }
+  }
+]

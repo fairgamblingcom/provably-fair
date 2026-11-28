@@ -1,0 +1,14 @@
+[
+  {
+    "serverSeedHash": "87e7371d986e7cc404b749c98dd05aad560e78bed50b25c61c61f80adf1f43fc",
+    "serverSeed": "b5b7b722bfbdb92b3ee37f5d65ac6db99ae1d22c0373ada4ec164639d65f04df",
+    "clientSeed": "fgbaccarat20261127y34g",
+    "nonces": "0 to 14",
+    "nonceAfterPlay": 15,
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "75d0da9960928fce5aed995d3173ddbcf09db5a13fa348a757cb07f044abc2be",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png",
+    "note": "The client seed of this session was set by the rotation at the end of the Moles session"
+  }
+]

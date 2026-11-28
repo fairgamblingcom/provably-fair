@@ -1,0 +1,28 @@
+{
+  "auditId": "FG-PF-2026-11-GAM-MINES-001",
+  "casino": "gamdom",
+  "game": "mines",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-24",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 30,
+  "notApplicable": [
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Gamdom's verifier, the CodeSandbox the Verify bet link of the bet record opens, shows the mines and the multipliers. It shows no calculation steps."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Gamdom's verifier, the CodeSandbox the Verify bet link of the bet record opens, shows the mines and the multipliers. It shows no calculation steps."
+    }
+  ],
+  "files": 46,
+  "bundleHash": "4ef96cf5e68ea654c89368dc33baa404642387649516f5ee9d7bc2b34894bef0"
+}

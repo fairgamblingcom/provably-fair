@@ -1,0 +1,7 @@
+[
+  {
+    "date": "2026-11-27",
+    "event": "Audit started and first session",
+    "detail": "Algorithm written from Rainbet's verifier code and checked against it. Payouts read from the rules of the game. 15 bets of one 0.10 chip on client seed fgroulette20261127ld6q, nonces 0 to 14, on every outside bet and three single numbers. Seed commitment, rotation and every winning number reproduce. Exact RTP of all 20 kinds of bet, 1,000,000 spins simulated. 16 standard screenshots and 41 extras taken."
+  }
+]

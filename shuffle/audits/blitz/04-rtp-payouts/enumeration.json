@@ -1,0 +1,11 @@
+{
+  "settings": 32,
+  "minRtp": 0.98,
+  "maxRtp": 0.98,
+  "maxMultiplier": 15181603.619200455,
+  "chanceOfMaxMultiplier": 6.455181050574762e-8,
+  "inputsPerCard": {
+    "min": 82595524,
+    "max": 82595525
+  }
+}

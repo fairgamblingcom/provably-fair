@@ -1,0 +1,12 @@
+[
+  {
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonces": "1 to 20",
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "3efd797ec1d09ca453aa85c01f837904fc7831e36bccea25836e64f7a56cff7f",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png"
+  }
+]

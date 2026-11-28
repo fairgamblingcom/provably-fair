@@ -1,0 +1,807 @@
+[
+  {
+    "id": "documentation-example",
+    "source": "shuffle/docs/provably-fair-2026-11-22.md, Game Events, section Coinflip: client seed abc, server seed def, nonce 1 give 20 flips, written as 0 for heads and 1 for tails",
+    "serverSeed": "def",
+    "clientSeed": "abc",
+    "nonce": 1,
+    "expected": {
+      "values": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "verifier-123",
+    "source": "Shuffle's verifier with server seed 123, client seed 123 and nonce 1: 02-rng/02a-verifier-123.png and 02c-verifier-123-fields.png. The verifier shows 20 flips.",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "flips": [
+        "HEADS",
+        "TAILS",
+        "TAILS",
+        "TAILS",
+        "TAILS",
+        "HEADS",
+        "HEADS",
+        "TAILS",
+        "TAILS",
+        "HEADS",
+        "TAILS",
+        "TAILS",
+        "HEADS",
+        "TAILS",
+        "HEADS",
+        "HEADS",
+        "TAILS",
+        "HEADS",
+        "HEADS",
+        "TAILS"
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-22. Classic mode. The coin after the flip and the balance: 02-rng/01b-bet-01.png. Bet record with the flips: 02-rng/01c-bet-01-record.png, with the seeds and the nonce on 01d-bet-01-nonce.png. Shuffle's verifier for this bet: 02-rng/02-verifier-first.png and 02b-verifier-first-fields.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 1,
+    "bet": {
+      "mode": "classic",
+      "side": "HEADS"
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "TAILS"
+      ],
+      "multiplierSent": "0",
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "flipsOnRecord": 1,
+      "payout": 0,
+      "balanceBeforeTheBet": "4.83692112",
+      "balanceAfterTheBet": "4.82692112",
+      "betId": "ChJisPGzUooXBUdMVArJh",
+      "payoutSent": 0,
+      "flipsInVerifier": [
+        "TAILS",
+        "TAILS",
+        "TAILS",
+        "HEADS",
+        "HEADS",
+        "TAILS",
+        "HEADS",
+        "TAILS",
+        "TAILS",
+        "HEADS",
+        "HEADS",
+        "HEADS",
+        "HEADS",
+        "HEADS",
+        "HEADS",
+        "TAILS",
+        "HEADS",
+        "HEADS",
+        "TAILS",
+        "TAILS"
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-22. Classic mode. The coin after the flip and the balance: 02-rng/01b-bet-02.png. Bet record with the flips: 02-rng/01c-bet-02-record.png, with the seeds and the nonce on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 2,
+    "bet": {
+      "mode": "classic",
+      "side": "TAILS"
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "HEADS"
+      ],
+      "multiplierSent": "0",
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "flipsOnRecord": 1,
+      "payout": 0,
+      "balanceBeforeTheBet": "4.82692112",
+      "balanceAfterTheBet": "4.81692112",
+      "betId": "ChJivQ7vSxp1oWBmnkGuk",
+      "payoutSent": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-22. Classic mode. The coin after the flip and the balance: 02-rng/01b-bet-03.png. Bet record with the flips: 02-rng/01c-bet-03-record.png, with the seeds and the nonce on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 3,
+    "bet": {
+      "mode": "classic",
+      "side": "HEADS"
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "HEADS"
+      ],
+      "multiplierSent": "1.96",
+      "multiplier": 1.96,
+      "multiplierOnRecord": 1.96,
+      "flipsOnRecord": 1,
+      "payout": 0.0196,
+      "balanceBeforeTheBet": "4.81692112",
+      "balanceAfterTheBet": "4.82652112",
+      "betId": "ChJix2hsjWhqdyyTUfiCz",
+      "payoutSent": 0.0196
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-22. Classic mode. The coin after the flip and the balance: 02-rng/01b-bet-04.png. Bet record with the flips: 02-rng/01c-bet-04-record.png, with the seeds and the nonce on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 4,
+    "bet": {
+      "mode": "classic",
+      "side": "TAILS"
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "TAILS"
+      ],
+      "multiplierSent": "1.96",
+      "multiplier": 1.96,
+      "multiplierOnRecord": 1.96,
+      "flipsOnRecord": 1,
+      "payout": 0.0196,
+      "balanceBeforeTheBet": "4.82652112",
+      "balanceAfterTheBet": "4.83612112",
+      "betId": "ChJiyiTKxgQsze79k9qNH",
+      "payoutSent": 0.0196
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-22. Classic mode. The coin after the flip and the balance: 02-rng/01b-bet-05.png. Bet record with the flips: 02-rng/01c-bet-05-record.png, with the seeds and the nonce on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 5,
+    "bet": {
+      "mode": "classic",
+      "side": "HEADS"
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "HEADS"
+      ],
+      "multiplierSent": "1.96",
+      "multiplier": 1.96,
+      "multiplierOnRecord": 1.96,
+      "flipsOnRecord": 1,
+      "payout": 0.0196,
+      "balanceBeforeTheBet": "4.83612112",
+      "balanceAfterTheBet": "4.84572112",
+      "betId": "ChJj1NcHTW4twdxcXkAKW",
+      "payoutSent": 0.0196
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-22. Target mode. The coins after the flips and the balance: 02-rng/01b-bet-06.png. Bet record with the flips: 02-rng/01c-bet-06-record.png, with the seeds and the nonce on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 6,
+    "bet": {
+      "mode": "target",
+      "coins": 1,
+      "min": 1,
+      "side": "HEADS"
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "HEADS"
+      ],
+      "multiplierSent": "1.96",
+      "multiplierStated": "1.9600",
+      "chanceStated": "50.00",
+      "minOnRecord": 1,
+      "minLabelOnRecord": "Min. Heads",
+      "multiplier": 1.96,
+      "multiplierOnRecord": 1.96,
+      "flipsOnRecord": 1,
+      "payout": 0.0196,
+      "balanceBeforeTheBet": "4.84572112",
+      "balanceAfterTheBet": "4.85532112",
+      "betId": "ChJj3NGzWXmRkfbxu7KzU",
+      "payoutSent": 0.0196
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-22. Target mode. The coins after the flips and the balance: 02-rng/01b-bet-07.png. Bet record with the flips: 02-rng/01c-bet-07-record.png, with the seeds and the nonce on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 7,
+    "bet": {
+      "mode": "target",
+      "coins": 5,
+      "min": 3,
+      "side": "TAILS"
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "HEADS",
+        "TAILS",
+        "TAILS",
+        "TAILS",
+        "HEADS"
+      ],
+      "multiplierSent": "1.96",
+      "multiplierStated": "1.9600",
+      "chanceStated": "50.00",
+      "minOnRecord": 3,
+      "minLabelOnRecord": "Min. Tails",
+      "multiplier": 1.96,
+      "multiplierOnRecord": 1.96,
+      "flipsOnRecord": 5,
+      "payout": 0.0196,
+      "balanceBeforeTheBet": "4.85532112",
+      "balanceAfterTheBet": "4.86492112",
+      "betId": "ChJj5nvsRzt5YDjtNMt6B",
+      "payoutSent": 0.0196
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-22. Target mode. The coins after the flips and the balance: 02-rng/01b-bet-08.png. Bet record with the flips: 02-rng/01c-bet-08-record.png, with the seeds and the nonce on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 8,
+    "bet": {
+      "mode": "target",
+      "coins": 10,
+      "min": 5,
+      "side": "HEADS"
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "HEADS",
+        "TAILS",
+        "TAILS",
+        "HEADS",
+        "TAILS",
+        "HEADS",
+        "HEADS",
+        "TAILS",
+        "TAILS",
+        "TAILS"
+      ],
+      "multiplierSent": "0",
+      "multiplierStated": "1.5729",
+      "chanceStated": "62.30",
+      "minOnRecord": 5,
+      "minLabelOnRecord": "Min. Heads",
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "flipsOnRecord": 10,
+      "payout": 0,
+      "balanceBeforeTheBet": "4.86492112",
+      "balanceAfterTheBet": "4.85492112",
+      "betId": "ChJj7i6iRdHySKRWxwe9n",
+      "payoutSent": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-22. Target mode. The coins after the flips and the balance: 02-rng/01b-bet-09.png. Bet record with the flips: 02-rng/01c-bet-09-record.png, with the seeds and the nonce on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 9,
+    "bet": {
+      "mode": "target",
+      "coins": 20,
+      "min": 9,
+      "side": "TAILS"
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "HEADS",
+        "TAILS",
+        "HEADS",
+        "TAILS",
+        "TAILS",
+        "HEADS",
+        "TAILS",
+        "TAILS",
+        "TAILS",
+        "TAILS",
+        "HEADS",
+        "HEADS",
+        "TAILS",
+        "HEADS",
+        "HEADS",
+        "TAILS",
+        "HEADS",
+        "TAILS",
+        "HEADS",
+        "HEADS"
+      ],
+      "multiplierSent": "1.3096742651913140783",
+      "multiplierStated": "1.3097",
+      "chanceStated": "74.83",
+      "minOnRecord": 9,
+      "minLabelOnRecord": "Min. Tails",
+      "multiplier": 1.309674265191314,
+      "multiplierOnRecord": 1.3,
+      "flipsOnRecord": 20,
+      "payout": 0.01309674,
+      "balanceBeforeTheBet": "4.85492112",
+      "balanceAfterTheBet": "4.85801787",
+      "betId": "ChJj9aVNvaSpHvo783Rjj",
+      "payoutSent": 0.01309674
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-22. Target mode. The coins after the flips and the balance: 02-rng/01b-bet-10.png. Bet record with the flips: 02-rng/01c-bet-10-record.png, with the seeds and the nonce on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 10,
+    "bet": {
+      "mode": "target",
+      "coins": 7,
+      "min": 5,
+      "side": "HEADS"
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "HEADS",
+        "TAILS",
+        "TAILS",
+        "TAILS",
+        "HEADS",
+        "HEADS",
+        "TAILS"
+      ],
+      "multiplierSent": "0",
+      "multiplierStated": "4.3255",
+      "chanceStated": "22.66",
+      "minOnRecord": 5,
+      "minLabelOnRecord": "Min. Heads",
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "flipsOnRecord": 7,
+      "payout": 0,
+      "balanceBeforeTheBet": "4.85801787",
+      "balanceAfterTheBet": "4.84801787",
+      "betId": "ChJjBTL52f4a4szyUc3mW",
+      "payoutSent": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-22. Classic mode with Continuous switched on. The game after the first flip: 02-rng/01e-bet-11-flip-01.png. The server's answer to the flip of this bet is not on file. The flip is on the bet record and on the screenshot after the flip. Bet record with the flips: 02-rng/01c-bet-11-record.png, with the seeds and the nonce on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 11,
+    "bet": {
+      "mode": "continuous",
+      "sides": [
+        "HEADS"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "cashedOut": false,
+      "cashOutStated": [],
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "flipsOnRecord": 1,
+      "payout": 0,
+      "balanceBeforeTheBet": "4.84801787",
+      "balanceAfterTheBet": "4.83801787",
+      "betId": "ChJjDn9xuWr5TYjSDxFb6"
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-22. Classic mode with Continuous switched on. The game after the round and the balance: 02-rng/01b-bet-12.png. The game after the first flip: 02-rng/01e-bet-12-flip-01.png. Bet record with the flips: 02-rng/01c-bet-12-record.png, with the seeds and the nonce on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 12,
+    "bet": {
+      "mode": "continuous",
+      "sides": [
+        "TAILS",
+        "HEADS"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "TAILS",
+        "TAILS"
+      ],
+      "multipliersSent": [
+        "1.96",
+        "0"
+      ],
+      "cashedOut": false,
+      "cashOutStated": [
+        "0.01960000"
+      ],
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "flipsOnRecord": 2,
+      "payout": 0,
+      "balanceBeforeTheBet": "4.83801787",
+      "balanceAfterTheBet": "4.82801787",
+      "betId": "ChJjH5MuBGpqDC5LW3HHd",
+      "payoutSent": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-22. Classic mode with Continuous switched on. The game after the round and the balance: 02-rng/01b-bet-13.png. Bet record with the flips: 02-rng/01c-bet-13-record.png, with the seeds and the nonce on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 13,
+    "bet": {
+      "mode": "continuous",
+      "sides": [
+        "HEADS"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "TAILS"
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "cashedOut": false,
+      "cashOutStated": [],
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "flipsOnRecord": 1,
+      "payout": 0,
+      "balanceBeforeTheBet": "4.82801787",
+      "balanceAfterTheBet": "4.81801787",
+      "betId": "ChJjNypSa96jgTFYNiWHw",
+      "payoutSent": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-22. Classic mode with Continuous switched on. The game after the round and the balance: 02-rng/01b-bet-14.png. Bet record with the flips: 02-rng/01c-bet-14-record.png, with the seeds and the nonce on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 14,
+    "bet": {
+      "mode": "continuous",
+      "sides": [
+        "TAILS"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "HEADS"
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "cashedOut": false,
+      "cashOutStated": [],
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "flipsOnRecord": 1,
+      "payout": 0,
+      "balanceBeforeTheBet": "4.81801787",
+      "balanceAfterTheBet": "4.80801787",
+      "betId": "ChJjQh7QePqGZ6aZRUDrW",
+      "payoutSent": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-22. Classic mode with Continuous switched on. The game after the round and the balance: 02-rng/01b-bet-15.png. Bet record with the flips: 02-rng/01c-bet-15-record.png, with the seeds and the nonce on 01d-bet-15-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 15,
+    "bet": {
+      "mode": "continuous",
+      "sides": [
+        "TAILS"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "HEADS"
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "cashedOut": false,
+      "cashOutStated": [],
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "flipsOnRecord": 1,
+      "payout": 0,
+      "balanceBeforeTheBet": "4.80801787",
+      "balanceAfterTheBet": "4.79801787",
+      "betId": "ChJjSLtYPXV9DCBSFbRaY",
+      "payoutSent": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-16",
+    "source": "Session of 2026-11-22. Classic mode with Continuous switched on. The game after the round and the balance: 02-rng/01b-bet-16.png. Bet record with the flips: 02-rng/01c-bet-16-record.png, with the seeds and the nonce on 01d-bet-16-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 16,
+    "bet": {
+      "mode": "continuous",
+      "sides": [
+        "HEADS"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "TAILS"
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "cashedOut": false,
+      "cashOutStated": [],
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "flipsOnRecord": 1,
+      "payout": 0,
+      "balanceBeforeTheBet": "4.79801787",
+      "balanceAfterTheBet": "4.78801787",
+      "betId": "ChJjUQ94L9HWF73N35z7J",
+      "payoutSent": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-17",
+    "source": "Session of 2026-11-22. Classic mode with Continuous switched on. The game after the round and the balance: 02-rng/01b-bet-17.png. The game after the first flip: 02-rng/01e-bet-17-flip-01.png. Bet record with the flips: 02-rng/01c-bet-17-record.png, with the seeds and the nonce on 01d-bet-17-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 17,
+    "bet": {
+      "mode": "continuous",
+      "sides": [
+        "TAILS"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "TAILS"
+      ],
+      "multipliersSent": [
+        "1.96"
+      ],
+      "cashedOut": true,
+      "cashOutStated": [
+        "0.01960000"
+      ],
+      "multiplier": 1.96,
+      "multiplierOnRecord": 1.96,
+      "flipsOnRecord": 1,
+      "payout": 0.0196,
+      "balanceBeforeTheBet": "4.78801787",
+      "balanceAfterTheBet": "4.79761787",
+      "betId": "ChJjW3ok99gr5sW2Hi82b",
+      "payoutSent": 0.0196
+    }
+  },
+  {
+    "id": "session-1-nonce-18",
+    "source": "Session of 2026-11-22. Classic mode with Continuous switched on. The game after the round and the balance: 02-rng/01b-bet-18.png. The game after the first flip: 02-rng/01e-bet-18-flip-01.png. Bet record with the flips: 02-rng/01c-bet-18-record.png, with the seeds and the nonce on 01d-bet-18-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 18,
+    "bet": {
+      "mode": "continuous",
+      "sides": [
+        "HEADS",
+        "HEADS"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "HEADS",
+        "TAILS"
+      ],
+      "multipliersSent": [
+        "1.96",
+        "0"
+      ],
+      "cashedOut": false,
+      "cashOutStated": [
+        "0.01960000"
+      ],
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "flipsOnRecord": 2,
+      "payout": 0,
+      "balanceBeforeTheBet": "4.79761787",
+      "balanceAfterTheBet": "4.78761787",
+      "betId": "ChJjZ37QTpJMu5fTGH1b8",
+      "payoutSent": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-19",
+    "source": "Session of 2026-11-22. Classic mode with Continuous switched on. The game after the round and the balance: 02-rng/01b-bet-19.png. The game after each of the first 2 flips: 02-rng/01e-bet-19-flip-01.png, 02-rng/01e-bet-19-flip-02.png. Bet record with the flips: 02-rng/01c-bet-19-record.png, with the seeds and the nonce on 01d-bet-19-nonce.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 19,
+    "bet": {
+      "mode": "continuous",
+      "sides": [
+        "TAILS",
+        "TAILS"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "TAILS",
+        "TAILS"
+      ],
+      "multipliersSent": [
+        "1.96",
+        "3.92"
+      ],
+      "cashedOut": true,
+      "cashOutStated": [
+        "0.01960000",
+        "0.03920000"
+      ],
+      "multiplier": 3.92,
+      "multiplierOnRecord": 3.92,
+      "flipsOnRecord": 2,
+      "payout": 0.0392,
+      "balanceBeforeTheBet": "4.78761787",
+      "balanceAfterTheBet": "4.81681787",
+      "betId": "ChJjccmJVPGA4Mn7BBf6h",
+      "payoutSent": 0.0392
+    }
+  },
+  {
+    "id": "session-1-nonce-20",
+    "source": "Session of 2026-11-22. Classic mode with Continuous switched on. The game after the round and the balance: 02-rng/01b-bet-20.png. Bet record with the flips: 02-rng/01c-bet-20-record.png, with the seeds and the nonce on 01d-bet-20-nonce.png. Shuffle's verifier for this bet: 02-rng/04-verifier-last.png and 04a-verifier-last-fields.png.",
+    "serverSeedHash": "29ece6e7c318011d497ec3f03a5b23522c1f99c2da96cb51f23e344ce4f1c48a",
+    "serverSeed": "3d4b60572b331d70a9561cb84b84693129dd160b3f29b384f4707f3a6925bfcf",
+    "clientSeed": "fgcoinflip20261122h22o",
+    "nonce": 20,
+    "bet": {
+      "mode": "continuous",
+      "sides": [
+        "HEADS"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "flips": [
+        "TAILS"
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "cashedOut": false,
+      "cashOutStated": [],
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "flipsOnRecord": 1,
+      "payout": 0,
+      "balanceBeforeTheBet": "4.81681787",
+      "balanceAfterTheBet": "4.80681787",
+      "betId": "ChJjh5Mp8dWLF9uxagGTR",
+      "payoutSent": 0,
+      "flipsInVerifier": [
+        "TAILS",
+        "HEADS",
+        "TAILS",
+        "TAILS",
+        "HEADS",
+        "HEADS",
+        "TAILS",
+        "TAILS",
+        "TAILS",
+        "TAILS",
+        "HEADS",
+        "TAILS",
+        "HEADS",
+        "TAILS",
+        "HEADS",
+        "HEADS",
+        "TAILS",
+        "HEADS",
+        "TAILS",
+        "HEADS"
+      ]
+    }
+  }
+]

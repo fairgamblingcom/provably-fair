@@ -1,0 +1,22 @@
+[
+  {
+    "date": "2026-11-22",
+    "event": "Audit started",
+    "detail": "First bet placed: up at a leverage of 1000, closed after two ticks. The hash of its round is revealed when the round ends."
+  },
+  {
+    "date": "2026-11-23",
+    "event": "First bet recomputed",
+    "detail": "Code written, with its own inverse of the normal distribution. It reproduces the five prices of the documentation's example to ten decimals. The round of bet 1 has ended and its hash is revealed: the prices of ticks 324016 to 324018 that follow from it are the entry and the exit price on the bet record, and the exit tick is the first below the bust price."
+  },
+  {
+    "date": "2026-11-24",
+    "event": "Second bet recomputed",
+    "detail": "The round of bet 2 has ended and its hash is revealed. Ticks 212544 to 212589 reproduce the exit price on the record and the tick of the cash-out, and the payout is the multiple at the exit price less the documented fee of 2 %, cut to eight decimals. Both bets entered at the tick of the time they were placed, counted from 00:00 UTC."
+  },
+  {
+    "date": "2026-11-25",
+    "event": "Third bet",
+    "detail": "Third bet placed: up at a leverage of 100 with a cash-out at 1.50, closed by the game after 36 seconds with a payout of 0.01513368. The hash of its round is revealed after 24:00 UTC."
+  }
+]

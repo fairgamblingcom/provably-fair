@@ -1,0 +1,49 @@
+{
+  "firstGuess": {
+    "options": 26,
+    "min": 0.9561538461538461,
+    "max": 0.9623076923076923
+  },
+  "boundsByGuesses": [
+    {
+      "guesses": 1,
+      "rtpMin": 0.956153846153846,
+      "rtpMax": 0.9623076923076924,
+      "multipliers": 12
+    },
+    {
+      "guesses": 2,
+      "rtpMin": 0.9528994082840236,
+      "rtpMax": 0.9649704142011836,
+      "multipliers": 87
+    },
+    {
+      "guesses": 3,
+      "rtpMin": 0.9516977696859353,
+      "rtpMax": 0.9674283113336369,
+      "multipliers": 629
+    },
+    {
+      "guesses": 4,
+      "rtpMin": 0.9494793599663878,
+      "rtpMax": 0.9692433738314489,
+      "multipliers": 3821
+    }
+  ],
+  "maxPayout": 500000,
+  "maxBet": 50000,
+  "firstGuessesCappedAtMaxBet": [
+    {
+      "card": "A",
+      "action": "same",
+      "multiplier": 12.48,
+      "rtpAtMaxBet": 0.7692307692307693
+    },
+    {
+      "card": "K",
+      "action": "same",
+      "multiplier": 12.48,
+      "rtpAtMaxBet": 0.7692307692307693
+    }
+  ]
+}

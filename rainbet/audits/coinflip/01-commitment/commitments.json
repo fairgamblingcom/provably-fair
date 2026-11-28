@@ -1,0 +1,14 @@
+[
+  {
+    "serverSeedHash": "775ab961052b365f3decc71b4ebb959a94022b16760b903e499355e94683c5f0",
+    "serverSeed": "4ef14f6e1406d050615a59e9fe5edb939cc8c3214e07f634eac3e2a0f151b49b",
+    "clientSeed": "fgcoinflip202611272toc",
+    "nonces": "0 to 14",
+    "nonceAfterPlay": 15,
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "52e58938b6ef1a0ca1b1f57146807923574712d8609e09b9197ca91bf31f46d0",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png",
+    "note": "The client seed of this session was set by the rotation at the end of the Limbo session, which is 03-seeds-after-rotation.png of rainbet/audits/limbo"
+  }
+]

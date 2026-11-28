@@ -1,0 +1,1044 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "",
+      "na": "The spins were played on the seed pair that became active at the rotation after the second Blackjack session. Its hash 86d1f540…f36d with nonce 0 is on duel/audits/blackjack/01-commitment/03a-seeds-after-rotation.png, taken before the first spin; 02-seeds-after-play.png shows the same hash with nonce 15."
+    },
+    {
+      "file": "01-commitment/01a-seeds-before.png",
+      "shows": "Session 2: the Fairness panel before the bonus buy, with the new client seed, the active server seed hash and nonce 0",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T17:55:32.911Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:54:09.326Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "01-commitment/02a-seeds-after-play.png",
+      "shows": "Session 2: the Fairness panel after the further spin, nonce 2",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T18:00:42.825Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:54:15.904Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "01-commitment/03a-seeds-after-rotation.png",
+      "shows": "Session 2: the Fairness panel after the rotation: the next hash shown before play is now the active hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T18:00:49.458Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T14:02:28.945Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T14:02:19.970Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Spin 1 at its end: the reels after the last tumble, the win and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:48:01.344Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Spin 2 at its end: the reels after the last tumble, the win and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:49:03.089Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Spin 3 at its end: the reels after the last tumble, the win and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:49:25.612Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Spin 4 at its end: the reels after the last tumble, the win and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:49:48.371Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Spin 5 at its end: the reels after the last tumble, the win and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:50:10.942Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Spin 6 at its end: the reels after the last tumble, the win and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:50:33.491Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Spin 7 at its end: the reels after the last tumble, the win and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:50:56.023Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Spin 8 at its end: the reels after the last tumble, the win and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:51:18.631Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Spin 9 at its end: the reels after the last tumble, the win and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:51:41.187Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Spin 10 at its end: the reels after the last tumble, the win and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:52:03.753Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Spin 11 at its end: the reels after the last tumble, the win and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:52:26.311Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Spin 12 at its end: the reels after the last tumble, the win and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:52:48.897Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Spin 13 at its end: the reels after the last tumble, the win and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:53:11.465Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Spin 14 at its end: the reels after the last tumble, the win and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:53:33.969Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Spin 15 at its end: the reels after the last tumble, the win and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:53:56.551Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of bet 1: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:58:11.819Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of bet 2: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:58:01.190Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of bet 3: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:57:50.632Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of bet 4: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:57:40.054Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of bet 5: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:57:29.465Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of bet 6: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:57:18.862Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of bet 7: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:57:08.223Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of bet 8: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:56:57.570Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of bet 9: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:56:46.847Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of bet 10: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:56:36.347Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of bet 11: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:56:25.833Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of bet 12: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:56:15.334Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of bet 13: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:56:04.803Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of bet 14: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:55:54.308Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of bet 15: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:54:41.902Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01c-bet-16-record.png",
+      "shows": "Bet record of the bought bonus (bet 16): wager 25.00, multiplier 0.88x, payout 22.02",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T18:01:39.914Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01c-bet-17-record.png",
+      "shows": "Bet record of the further spin at 0.20 (bet 17): multiplier 0.50x, payout 0.10",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T18:01:29.371Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The Verify tab of the record of bet 1: the client seed, the revealed server seed and nonce 0",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:58:15.671Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The Verify tab of the record of bet 2: the client seed, the revealed server seed and nonce 1",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:58:05.052Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The Verify tab of the record of bet 3: the client seed, the revealed server seed and nonce 2",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:57:54.475Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The Verify tab of the record of bet 4: the client seed, the revealed server seed and nonce 3",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:57:43.899Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The Verify tab of the record of bet 5: the client seed, the revealed server seed and nonce 4",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:57:33.331Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The Verify tab of the record of bet 6: the client seed, the revealed server seed and nonce 5",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:57:22.732Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The Verify tab of the record of bet 7: the client seed, the revealed server seed and nonce 6",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:57:12.118Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The Verify tab of the record of bet 8: the client seed, the revealed server seed and nonce 7",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:57:01.517Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The Verify tab of the record of bet 9: the client seed, the revealed server seed and nonce 8",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:56:50.818Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The Verify tab of the record of bet 10: the client seed, the revealed server seed and nonce 9",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:56:40.180Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The Verify tab of the record of bet 11: the client seed, the revealed server seed and nonce 10",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:56:29.662Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The Verify tab of the record of bet 12: the client seed, the revealed server seed and nonce 11",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:56:19.150Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The Verify tab of the record of bet 13: the client seed, the revealed server seed and nonce 12",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:56:08.631Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The Verify tab of the record of bet 14: the client seed, the revealed server seed and nonce 13",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:55:58.129Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The Verify tab of the record of bet 15: the client seed, the revealed server seed and nonce 14",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:55:47.633Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01d-bet-16-nonce.png",
+      "shows": "The Verify tab of the bonus record: round index 0, the client seed, the revealed server seed and nonce 0",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T18:01:43.752Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01d-bet-17-nonce.png",
+      "shows": "The Verify tab of the record of bet 17: the client seed, the revealed server seed and nonce 1",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T18:01:33.195Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01f-bonus-01-start.png",
+      "shows": "The bought bonus after its trigger spin: 4 bonus symbols paid 0.60 (3x) and won 10 free spins",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T17:57:20.699Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "02-rng/01g-bonus-round-00.png",
+      "shows": "The Verify tab of the bonus record at round index 0 (free spin 1): the bonus weights, the multiplier of the free spin and the tumbles it played",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T18:02:32.826Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01g-bonus-round-01.png",
+      "shows": "The Verify tab of the bonus record at round index 1 (free spin 2): the bonus weights, the multiplier of the free spin and the tumbles it played",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T18:02:36.424Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01g-bonus-round-02.png",
+      "shows": "The Verify tab of the bonus record at round index 2 (free spin 3): the bonus weights, the multiplier of the free spin and the tumbles it played",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T18:02:39.972Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01g-bonus-round-03.png",
+      "shows": "The Verify tab of the bonus record at round index 3 (free spin 4): the bonus weights, the multiplier of the free spin and the tumbles it played",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T18:02:43.536Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01g-bonus-round-04.png",
+      "shows": "The Verify tab of the bonus record at round index 4 (free spin 5): the bonus weights, the multiplier of the free spin and the tumbles it played",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T18:02:47.100Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01g-bonus-round-05.png",
+      "shows": "The Verify tab of the bonus record at round index 5 (free spin 6): the bonus weights, the multiplier of the free spin and the tumbles it played",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T18:02:50.658Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01g-bonus-round-06.png",
+      "shows": "The Verify tab of the bonus record at round index 6 (free spin 7): the bonus weights, the multiplier of the free spin and the tumbles it played",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T18:02:54.211Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01g-bonus-round-07.png",
+      "shows": "The Verify tab of the bonus record at round index 7 (free spin 8): the bonus weights, the multiplier of the free spin and the tumbles it played",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T18:02:57.756Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01g-bonus-round-08.png",
+      "shows": "The Verify tab of the bonus record at round index 8 (free spin 9): the bonus weights, the multiplier of the free spin and the tumbles it played",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T18:03:01.292Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "file": "02-rng/01g-bonus-round-09.png",
+      "shows": "The Verify tab of the bonus record at round index 9 (free spin 10): the bonus weights, the multiplier of the free spin and the tumbles it played",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T18:03:04.840Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T14:03:35.884Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Duel's verifier shows the generated grid, the played grid and its code on one screen: 02-verifier-first.png and 04-verifier-last.png."
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T14:03:47.546Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Duel's verifier shows the generated grid, the played grid and its code on one screen: 02-verifier-first.png and 04-verifier-last.png."
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "",
+      "na": "Every symbol is a whole-number pick from integer weights; there is no precision to test. All 21 grids of the session are recomputed by run.mjs."
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-25",
+      "capturedAt": "2026-11-25T11:30:48.419Z",
+      "pageTitle": "Groomer's Van | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/01a-rules.png",
+      "shows": "The rules window of the game: symbols pay anywhere, free spins, bonus buys, tumbling, wilds, multipliers, RTP 100 % in the base game and the bonus game, max multi 5,000x",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:46:07.559Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "03-game-logic/01b-paytable-base.png",
+      "shows": "The Symbols tab for the base game: the pay of each symbol for 8, 9, 10, 11 and 12 or more in the grid, the wild and the bonus symbol",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:46:26.771Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "03-game-logic/01c-before-bonus-buy.png",
+      "shows": "The game at its default stake of 2.00: the Buy Bonus sign shows 250, 125 times the stake",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T17:54:51.624Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "03-game-logic/01c-paytable-base-end.png",
+      "shows": "The same tab scrolled down: the wild, and the bonus symbol with its free spins and pays",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:46:36.206Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "03-game-logic/01d-bonus-buy-price.png",
+      "shows": "The game at the lowest stake of 0.20: the Buy Bonus sign shows 25, 125 times the stake",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T17:55:51.014Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "03-game-logic/01d-paytable-bonus.png",
+      "shows": "The Symbols tab for the bonus game",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:46:39.305Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "03-game-logic/01e-bonus-buy-confirm.png",
+      "shows": "The bonus buy dialog before the purchase: \"Do you want to buy 10 free spins?\", Bet 25.00",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-27T17:56:34.227Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "file": "03-game-logic/01e-paytable-bonus-end.png",
+      "shows": "The bonus game tab scrolled down",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T13:46:40.605Z",
+      "pageTitle": "Groomer's Van | Duel 🔇"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "The only setting is the stake. The pay table of both game modes is on 03-game-logic/01b to 01e."
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "The only setting is the stake. The pay table of both game modes is on 03-game-logic/01b to 01e."
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "",
+      "na": "The only setting is the stake. The pay table of both game modes is on 03-game-logic/01b to 01e."
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T14:02:39.759Z",
+      "pageTitle": "Duel"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-25",
+      "redacted": "The public chat is pixelated.",
+      "capturedAt": "2026-11-25T14:02:50.920Z",
+      "pageTitle": "Duel"
+    }
+  ]
+}

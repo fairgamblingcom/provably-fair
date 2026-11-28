@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-STK-TOME-OF-LIFE-001",
+  "casino": "stake",
+  "game": "tome-of-life",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-22",
+  "statedRtp": 97.84,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 180,
+  "notApplicable": [],
+  "files": 196,
+  "bundleHash": "18dea92e0a78433799be7dca01b78f5d030fe92ec278991e4a4135130316da0b"
+}

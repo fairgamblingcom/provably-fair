@@ -1,0 +1,636 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:41:42.248Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:53:08.373Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:53:13.471Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:55:57.018Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:53:19.639Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the deal: the player's card, the dealer's card, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:42:06.920Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the deal: the player's card, the dealer's card, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:42:43.402Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the deal: the player's card, the dealer's card, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:43:04.442Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the deal: the player's card, the dealer's card, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:43:25.509Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the deal: the player's card, the dealer's card, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:44:03.839Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the deal: the player's card, the dealer's card, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:49:16.717Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the deal: the player's card, the dealer's card, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:49:37.798Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the deal: the player's card, the dealer's card, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:49:58.901Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the deal: the player's card, the dealer's card, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:50:19.982Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the deal: the player's card, the dealer's card, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:50:41.084Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the deal: the player's card, the dealer's card, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:51:07.739Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the deal: the player's card, the dealer's card, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:51:28.762Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the deal: the player's card, the dealer's card, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:51:49.809Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the deal: the player's card, the dealer's card, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:52:10.836Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the deal: the player's card, the dealer's card, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:52:51.468Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of bet 6: the cards, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:55:16.974Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of bet 7: the cards, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:55:04.873Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of bet 8: the cards, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:54:52.750Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of bet 9: the cards, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:54:40.613Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of bet 10: the cards, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:54:28.518Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of bet 11: the cards, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:54:16.411Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of bet 12: the cards, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:54:04.311Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of bet 13: the cards, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:53:52.170Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of bet 14: the cards, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:53:39.989Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of bet 15: the cards, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:53:27.853Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:55:20.932Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:55:08.812Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:54:56.707Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:54:44.574Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:54:32.453Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:54:20.354Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:54:08.256Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:53:56.154Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:53:43.976Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:53:31.823Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01e-bet-05-war.png",
+      "shows": "Bet 5 after going to war: the burned cards, the war cards and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:48:55.619Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Rainbet's verifier for the first bet (nonce 0): the cards it draws, in draw order. The first two are the player's and the dealer's card",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:56:22.483Z",
+      "pageTitle": "Provably Fair War - Rainbet"
+    },
+    {
+      "file": "02-rng/02a-verifier-123.png",
+      "shows": "Rainbet's verifier for server seed 123, client seed 123 and nonce 1",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:56:43.314Z",
+      "pageTitle": "Provably Fair War - Rainbet"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Rainbet's verifier for the first bet, scrolled to the code it runs. The verifier shows the cards and the code, not the single steps. The address bar holds the full revealed server seed",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:56:23.635Z",
+      "pageTitle": "Provably Fair War - Rainbet"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Rainbet's verifier for the last bet (nonce 14): the cards it draws, in draw order",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:56:32.875Z",
+      "pageTitle": "Provably Fair War - Rainbet"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Rainbet's verifier for the last bet, scrolled to the code it runs. The verifier shows the cards and the code, not the single steps. The address bar holds the full revealed server seed",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:56:34.033Z",
+      "pageTitle": "Provably Fair War - Rainbet"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Rainbet's verifier for server seed fairgambling, client seed wartest, nonce 1. War deals whole cards with no rounding, so this is a second input checked against our code",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:56:52.562Z",
+      "pageTitle": "Provably Fair War - Rainbet"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:57:13.200Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/01a-rules.png",
+      "shows": "The game rules of Rainbet War, opened with the info button next to Fair Play",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:41:05.600Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/01b-payouts.png",
+      "shows": "The payout tab of the game rules: the main bet and both tie side bets with the chance and payout of one to four ties",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:41:08.013Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "War has no setting to choose: the main bet always pays 1:1, and the side bets and their payouts are fixed in the rules (03-game-logic/01a-rules.png and 01b-payouts.png)"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "War has no setting to choose: the main bet always pays 1:1, and the side bets and their payouts are fixed in the rules (03-game-logic/01a-rules.png and 01b-payouts.png)"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "",
+      "na": "War has no setting to choose: the main bet always pays 1:1, and the side bets and their payouts are fixed in the rules (03-game-logic/01a-rules.png and 01b-payouts.png)"
+    },
+    {
+      "file": "03-game-logic/04b-table.png",
+      "shows": "The War table before a bet: the main bet, Tie and Coloured Tie, and the chips",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:41:21.089Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:56:05.109Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T16:56:13.231Z",
+      "pageTitle": "Casino War Game with Real Money - Rainbet"
+    }
+  ]
+}

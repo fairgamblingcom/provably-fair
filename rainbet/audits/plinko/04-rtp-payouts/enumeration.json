@@ -1,0 +1,54 @@
+{
+  "tables": 36,
+  "lowMediumHigh": {
+    "min": 0.9890625,
+    "max": 0.9916015625
+  },
+  "rain": [
+    {
+      "rows": 8,
+      "rtpWithoutRainBuckets": 0.5984375000000001,
+      "chanceOfARainBucket": 0.0625
+    },
+    {
+      "rows": 9,
+      "rtpWithoutRainBuckets": 0.7546875,
+      "chanceOfARainBucket": 0.03515625
+    },
+    {
+      "rows": 10,
+      "rtpWithoutRainBuckets": 0.8548828125,
+      "chanceOfARainBucket": 0.01953125
+    },
+    {
+      "rows": 11,
+      "rtpWithoutRainBuckets": 0.6478515625,
+      "chanceOfARainBucket": 0.0537109375
+    },
+    {
+      "rows": 12,
+      "rtpWithoutRainBuckets": 0.77587890625,
+      "chanceOfARainBucket": 0.0322265625
+    },
+    {
+      "rows": 13,
+      "rtpWithoutRainBuckets": 0.5508544921875,
+      "chanceOfARainBucket": 0.06982421875
+    },
+    {
+      "rows": 14,
+      "rtpWithoutRainBuckets": 0.70653076171875,
+      "chanceOfARainBucket": 0.04443359375
+    },
+    {
+      "rows": 15,
+      "rtpWithoutRainBuckets": 0.8006225585937501,
+      "chanceOfARainBucket": 0.02777099609375
+    },
+    {
+      "rows": 16,
+      "rtpWithoutRainBuckets": 0.633709716796875,
+      "chanceOfARainBucket": 0.0555419921875
+    }
+  ]
+}

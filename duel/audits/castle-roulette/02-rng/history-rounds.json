@@ -1,0 +1,997 @@
+{
+ "source": "Duel's list of the last 100 finished rounds (/api/v2/metadata/roulette), read twice on 2026-11-25 at 11:58 and 12:15 CET and merged",
+ "rounds": [
+  {
+   "id": 1163848,
+   "serverSeedHashed": "d57a652a6226bf8712cdc122e40dcc9b0d041bfa24e12a138f98257d213cb9e2",
+   "serverSeed": "b3eca543f36567d009d22481730e281d58803ddddeba14a3b21a198c89187a33",
+   "drandRound": 34266012,
+   "drandValue": "a006b1897ea2217ad45fa299c31ce316122f35d8b4e34f7a488d6962858da2a5c8b91f75f719558abfa3b699ffbca2da",
+   "roll": 45
+  },
+  {
+   "id": 1163849,
+   "serverSeedHashed": "4b2673a3776018085d7a647cab8b1168c03504b0c52677f82a71c1dbba2eec3b",
+   "serverSeed": "b5b440daa3f371b2a18d0c7c525568e74621c6959cd24d818787c313d10adb0c",
+   "drandRound": 34266022,
+   "drandValue": "97c23f505f689626ef076d0054257615f0543e40bc080d4f648e54d888662c65dad316202761388813e2bac992bf68ac",
+   "roll": 40
+  },
+  {
+   "id": 1163850,
+   "serverSeedHashed": "579216517c1b9a3d91e64334955f3cd75377a711304bcad00ccc22911cc0a190",
+   "serverSeed": "c148a29a91b3d889f42b322f9e6d02c92916df4ebc0736901238ce9902602827",
+   "drandRound": 34266032,
+   "drandValue": "aa95ecf170064d4943777f8324b911f1229b9c0429c28edaf198f64692dfacdc6c8abbb8d54da38f3b90fc3406c4d6e9",
+   "roll": 10
+  },
+  {
+   "id": 1163851,
+   "serverSeedHashed": "467535cf23357f0cb5582dc367c0ef550135d0ad658ebfafca3682734797c55f",
+   "serverSeed": "9635de4cdea01a63b5db9973366fa901bd631cf533953b150dd1b7fe4b6b13c6",
+   "drandRound": 34266042,
+   "drandValue": "8b3599823b37154a19a5deb8aa000e9562b4c310312271fac160f07faf5ad1506fd1fa34f496413d83452953533ae7d2",
+   "roll": 11
+  },
+  {
+   "id": 1163852,
+   "serverSeedHashed": "63df5a6dbcb9fad130bb148b4f51102e637e811c12afeea38292204b679c204f",
+   "serverSeed": "616ec54691b2e405e8e105141b753d85c838d466c7265530a90b47e2294c9080",
+   "drandRound": 34266052,
+   "drandValue": "b0d942799d883aebc4bf86f07d4d5e3b955a13a5231375940f2745b106b01240f28096a0a75c830d34db4cc0534db8c0",
+   "roll": 32
+  },
+  {
+   "id": 1163853,
+   "serverSeedHashed": "a3f1abec690c35507adf7bd92d323d392e16702c0201a114d1da23f5ec31adb2",
+   "serverSeed": "6b2d0a6007009260be7b0451d2ddd79c4fcf0f3571b9dcbc9c4dea99ac233e9c",
+   "drandRound": 34266062,
+   "drandValue": "b82811bcbc38d2adc195d6867b9c4e43483d052af9295e520e8770aa36e56d4719d4a57ec6e6a2c45592794567eff1ed",
+   "roll": 7
+  },
+  {
+   "id": 1163854,
+   "serverSeedHashed": "f4732058b8869243f2c2b3b85d03a6ff812535cf53becb9ba45b68ecf65fac19",
+   "serverSeed": "3af504466b5ac972fd9d167c7dec024795b105dc810ce0aec9cb03a4f3cbeee1",
+   "drandRound": 34266072,
+   "drandValue": "80ab3d91ffd2042bef948bfdebd563d3add6a55135037fa499018f43c137a5ab1e4c7c8ba9f39e3e751c96b980a4e337",
+   "roll": 46
+  },
+  {
+   "id": 1163855,
+   "serverSeedHashed": "329651ca1d52ac393b51675642b432de873541129d6066b40c9a582c85a59adb",
+   "serverSeed": "a2db0becafc427290d543772ab46c7d7e44db72aa9b52b6f958d47b64bd63518",
+   "drandRound": 34266082,
+   "drandValue": "b88488a97a7a5ad767444e40694b49936736e78bbf76a1ce7be28df14e0445a48f045cfd3a263d90a74bdea9561ba257",
+   "roll": 4
+  },
+  {
+   "id": 1163856,
+   "serverSeedHashed": "cc888b5fe7f270669bac14115081f84a4f04ec176e924c083db14966dab564cc",
+   "serverSeed": "0879e925499197028d969508c09902d07e076b2e25d6b628d9bf16953f9a2340",
+   "drandRound": 34266092,
+   "drandValue": "8fd7c302a541213693112f58109b680d28e6206b47a5b2df5b9065f8ddd26be653d012637e51db81c0a47165b4051355",
+   "roll": 34
+  },
+  {
+   "id": 1163857,
+   "serverSeedHashed": "9164dd6522ebaa191840e540affbf7bb07fd137a1c92bd336be23b9d60fa4d0b",
+   "serverSeed": "f39a14f5705b9f6802ff9e1bb657906eba137415bbe166eb00db64d5cc208578",
+   "drandRound": 34266102,
+   "drandValue": "88551634cbaaf2c7845b494dd4a3b1f4d2759c4d0d9862f801400cd8ad7cfffd221681594874e93f1535a3c84fe5ae8e",
+   "roll": 12
+  },
+  {
+   "id": 1163858,
+   "serverSeedHashed": "3db67d6f903a9b7d1ba25e50af655c154ac6f8e3b7d67bfed54bb6ba18af7ebd",
+   "serverSeed": "b62205a9c9865dd94264bdfeb1dd6d497c182eab260e4fd56e3c10883de074d9",
+   "drandRound": 34266112,
+   "drandValue": "897ccf97bddf1db5199f142e0fcfab3bcef390c5f7b641a8d0469f6f4bcaa9ad3005716b327b73bd11e196f44d912eb7",
+   "roll": 18
+  },
+  {
+   "id": 1163859,
+   "serverSeedHashed": "18bc41d59273f81485dbbd9476851dd445c2a748828dde8c73a8230190a0e0a3",
+   "serverSeed": "f8d16c75e01c4339c807b01ac371d99a620ed8d4eb9ec874f012f83b8c3e4198",
+   "drandRound": 34266122,
+   "drandValue": "ae8c6eac50a13e350129799bf932cca6f1b04d2f2395c970f2304abd5514a9dac49d9f53d1fdc65504f48367ddb1ee3c",
+   "roll": 0
+  },
+  {
+   "id": 1163860,
+   "serverSeedHashed": "4bcf43b76ba48cf5c5cc7fdcff9de5c0e6eb5b0cd97595e5ffe481294f272591",
+   "serverSeed": "8793b473b762db518b6954556bdcb5cb654de9798d97fd4b216bdd7b78225500",
+   "drandRound": 34266132,
+   "drandValue": "b6067ed1702103574f454495eb8bff422264ecf6e85c66fb5edefdde19e9d5120b9ff06ef15a5b573dabe8259c2e0b0d",
+   "roll": 30
+  },
+  {
+   "id": 1163861,
+   "serverSeedHashed": "7bfa679fcc5f8b7996f4279d75a0b7f4b98433c7863c723e8c34e2509d3b1932",
+   "serverSeed": "e6e12a149b901c9dc8ccb88ff654d7b28996d351aa5677ebd0a0f7fa7cfe8bd9",
+   "drandRound": 34266142,
+   "drandValue": "ac1c31c8087ccb89552abc6ce2b7bc88a5b33185d7de8bad34e1c517a567b3a82716e0adbee0d34ff3ba260e2e87a9a5",
+   "roll": 9
+  },
+  {
+   "id": 1163862,
+   "serverSeedHashed": "f5c95dae0680c0cbddbf31b9ef16fd7046f94722f879b0cbe27806ac9b5c0d68",
+   "serverSeed": "259a198b0be3a0d985427b331ee9b7e76692277225b79548b4367982e8fcd8cf",
+   "drandRound": 34266152,
+   "drandValue": "86ffd90d3c69c81bf701b7d9c96197354641b75d7b3a2d858ebc2e39eb3eaead5a044b191d4c0b801bc7fda9db8aa3a9",
+   "roll": 41
+  },
+  {
+   "id": 1163863,
+   "serverSeedHashed": "1be041027ee532ffb68c576b8b0775a1202af4c02cd02031ce7cde41c4015a48",
+   "serverSeed": "5a2b3878b7c8c8624336aaa6622add547c29fc89f289412854fabedb619c81c1",
+   "drandRound": 34266162,
+   "drandValue": "ad2e50b29c5deef717b057e498d35be1e2925a3c25048fe2b5e5ae2ff744e43ac5a6f06e842142d428b3e53e2ceff1ad",
+   "roll": 24
+  },
+  {
+   "id": 1163864,
+   "serverSeedHashed": "dc91ee5e98da040238af74e809db41318cbcb8b746ba828670e2dca357c62c67",
+   "serverSeed": "f074bb766216d0a0fbe314d6c012603b797eb0fdc681090b675055f6102e30d2",
+   "drandRound": 34266172,
+   "drandValue": "afbd922bac8906280d36d425db77ae8abcedb8b4926f5c2497ba528786125cf43f63db8ee76f0c746b9cbc893ef3ec7b",
+   "roll": 29
+  },
+  {
+   "id": 1163865,
+   "serverSeedHashed": "65768aa6fafb2414639adeee6100a68b662f92558e3e853688fc927396767f00",
+   "serverSeed": "878566867fe285124554a171f377bd2809be400b2c2da1e93ce8501774c57f84",
+   "drandRound": 34266182,
+   "drandValue": "aa68cafa8c2a7bcc860f70b3d11022be5632d561fca75a911b782aeb8b3121ca3f24604daed1d4a748b24ec3afd89a30",
+   "roll": 1
+  },
+  {
+   "id": 1163866,
+   "serverSeedHashed": "95d582a87627b7c9d767d90a10931f427029a0bd152b1b93e89ab01082c011cc",
+   "serverSeed": "d145facad071d6e3c3d5f453abfdc0ad37b22ef3b41f294e6eddf635d3f59423",
+   "drandRound": 34266192,
+   "drandValue": "b770d531b2c10d3905840d7e461c610a9dc4a07f65193efbf5d27fed532a0a487d5cb9ad2c189b952606404ac6073b9e",
+   "roll": 31
+  },
+  {
+   "id": 1163867,
+   "serverSeedHashed": "a86aadce5dbf031d327f35fa1090548bf832667c738b0d44a44a2e1520a445b6",
+   "serverSeed": "4764721c674f7c77ad7ce76ba71c94104423e5f9e9b95400f01ef965d2c0f238",
+   "drandRound": 34266202,
+   "drandValue": "8dd7ee8333eea3fea214854c434999af15a87e62d62c6c39f2e4db35767681bd960eed5d86d4920060444494af44dcc1",
+   "roll": 44
+  },
+  {
+   "id": 1163868,
+   "serverSeedHashed": "c36dc48097493597e4ce876e17aff8ee100d593e4a24a5f439e71423253d6966",
+   "serverSeed": "4031539b7f7f73bd25aa0a953c8511faee6f783d4d8757f5ced08186795894bf",
+   "drandRound": 34266212,
+   "drandValue": "b11ce2dea57b72f479bf952422ec7f2cf0bfc8e0a00c6d46eedf7171c53cdb631d240e10f352d376e72af343fe55f681",
+   "roll": 35
+  },
+  {
+   "id": 1163869,
+   "serverSeedHashed": "1b01ce9d0b1513c276ef76e72f2f68f6524ac9107a1107496b2631537a74732d",
+   "serverSeed": "adce21c7eb6856ae1059ef06988542dbac7b4834c4c699ff544c544e3baf482e",
+   "drandRound": 34266222,
+   "drandValue": "94a07ca3d617e8b1f843b4d11a4659fe018e8f3c4ae9b153c305923e77f7ce994792aef4f22f3676b6c7c7dc746e555b",
+   "roll": 3
+  },
+  {
+   "id": 1163870,
+   "serverSeedHashed": "2467ab588065af0c2efd61b69f0cb32e5dd7f59ab98a26afc88e214e163cf631",
+   "serverSeed": "c90cc1a16ed172267f69f540f27d8367c7cf863e55db4d16613c2caf304f6be8",
+   "drandRound": 34266232,
+   "drandValue": "87ec567abaa63e5e11d16b56407fe7407622971e78d0a6aacbb04f3415c2c7fd2f5c2e657f7de71df457c774df4ea311",
+   "roll": 1
+  },
+  {
+   "id": 1163871,
+   "serverSeedHashed": "a47003211b352ad22d566e7ea0a45ac34271f2c83f31dc52e8a4e71df8066a00",
+   "serverSeed": "1010f49ae6b88e28dacd06ba3533d847d8a249a8aa3ec49113fec9b565ad5b3e",
+   "drandRound": 34266242,
+   "drandValue": "a17a2bfee6c17183021697f8b7c57e15a332016d1345625abe0e1208e9d93815cf6b6ad3e576432b1e918788de29f470",
+   "roll": 31
+  },
+  {
+   "id": 1163872,
+   "serverSeedHashed": "bab7cfcebc56a36c7a24e45cbc6cdb6736e7596cf9a39917a915e6400bf61670",
+   "serverSeed": "d63aada8b415d89a6ba66e3d512cf5450db545d6bccd1a00704553a7b1898134",
+   "drandRound": 34266252,
+   "drandValue": "b38cf87fa90ceea07a3fac6674c80ba81d9ec5aa8538e31925c692359d677a766953b2f132f30e43884e1a9c19fbab16",
+   "roll": 23
+  },
+  {
+   "id": 1163873,
+   "serverSeedHashed": "6b61a8fbc56e441de1c6011a5bca1c770a16f15439c395bf28371770ff0141ab",
+   "serverSeed": "cb2015d1a51f78682f4850d09259b0a9c60a1039aa6a364ebb13d4c96d543fbe",
+   "drandRound": 34266262,
+   "drandValue": "af053b38f9d7c8c4ee044a0d5bfea13805c95b1229af4afbbb43ef841c0c5e6506c07511acb4d2d663bc61e92d5d5cc7",
+   "roll": 7
+  },
+  {
+   "id": 1163874,
+   "serverSeedHashed": "4ba879aeff97e292245a4315fac0d1f5097b411139a99d3ce355520807489981",
+   "serverSeed": "828f1d8e43c48f4e42b0a1ed0c0dea96a7f7c9d935730d6898db4038386bab0a",
+   "drandRound": 34266272,
+   "drandValue": "8b8833fcb86e53af83f487f90f9fa14e8e2c42cb15f15d3ec6f040a894881e1bc5c6c23cecbdd32e6d30604caf6bdf6f",
+   "roll": 39
+  },
+  {
+   "id": 1163875,
+   "serverSeedHashed": "d315ca41a9a313d4910702f1a5f004493703990f772d08c6f992f4098ad71ad4",
+   "serverSeed": "4b6b5ec25862b460a6da2a4d2eeb66c517f5c6ceef73918940a1553d81a952fe",
+   "drandRound": 34266282,
+   "drandValue": "8977fe3eee69711b83beb37d81bb35d7a9d980d2670a279c930ca124bfaad557299b7b11d30e30e65c49abf6865828b9",
+   "roll": 23
+  },
+  {
+   "id": 1163876,
+   "serverSeedHashed": "4c6dc47fc8f78ce7e0c2225aa81b42df98000990d5e9f26788790433975ed4a8",
+   "serverSeed": "10f72da709fd0ed8b909671b7cfc2719c6a31b8d6b1ddef268e7a3c12eb89cdc",
+   "drandRound": 34266292,
+   "drandValue": "a49ceb2f4e47e4b02c2cecce30fac2d67d910e79cabd46553702a263a6cb5aaba051010a15fbe42a1fca7dd608383c5f",
+   "roll": 39
+  },
+  {
+   "id": 1163877,
+   "serverSeedHashed": "b846e2bed46f59ee683befce83beb4d869361a91f189a7266cec8cae761588e5",
+   "serverSeed": "6e567129732255d27b3a2726cfb03c604b65716175b0d00672ef86db508e33b6",
+   "drandRound": 34266302,
+   "drandValue": "8831a0dd7d78eb8411c5c6de45599af25bb5c46bbc2bd4d72db50b8e3763ab23c2e4fe7af4c9045c2a9e9e084bd2028c",
+   "roll": 44
+  },
+  {
+   "id": 1163878,
+   "serverSeedHashed": "90e668cdc64dc5417c034377690a5eec5dbeffdb36450d82f241eca78ab2a452",
+   "serverSeed": "5860084643207bf18fcc06b840e8b2e6195463df5a858d9118a4c03de0633144",
+   "drandRound": 34266312,
+   "drandValue": "a78067bab87ecac0283af8e72e7ca3f816ec9a955351dc77a092d6c189aafe8192d084ac6e8500bcb734b6fa7bf789b3",
+   "roll": 38
+  },
+  {
+   "id": 1163879,
+   "serverSeedHashed": "b2c69ddda8e9f2e8586af83c8871bcc4562afb82d744ae3ddac3febf6e4f940e",
+   "serverSeed": "16065882d4b5f5b2394ef95bb54f0bb379b188f78110bc22ac0898d53ea3c155",
+   "drandRound": 34266322,
+   "drandValue": "8833bd672ca75b93fbe0e8dd0e61c7a09b6c0cb5b4064b6331da6fd3598286d65c2f13ce7b0fe83d32fdc99a904828ac",
+   "roll": 4
+  },
+  {
+   "id": 1163880,
+   "serverSeedHashed": "4ad3eba30deda6e3a09f47811592412f4dcee41047559860187f793bafec0b73",
+   "serverSeed": "ffeb359ba0901f5ec4ea88df005866c082701d3aaa6b78f186ea6013a49ca668",
+   "drandRound": 34266332,
+   "drandValue": "8bce137c6128faf801e1d76e2016220b58254f010019e077450f70efadb0a78c7f41dc4ab1ea4c7c2d67aa330c722d0c",
+   "roll": 41
+  },
+  {
+   "id": 1163881,
+   "serverSeedHashed": "12bf5bdf2ac29ca7aa212bb560faeaa6737744126f4e3080d703f29700656b4d",
+   "serverSeed": "c2f9062007601da829d84b4929223950c13fc5e023bc5adf8a0d4a7ad594d3db",
+   "drandRound": 34266342,
+   "drandValue": "8ba9a6832e55dae871583f66b268fa32e974923f66a3dd1df39d5bc43d1182067c4624449493d2c162c27fa932c90137",
+   "roll": 5
+  },
+  {
+   "id": 1163882,
+   "serverSeedHashed": "42872cc9a32fba79bdd11649f697ef5dd6e984493f83de4b45d719acd3f36369",
+   "serverSeed": "b4d856bcab077e21b12e911ef9fdddb537bed830d8a91ad3221875a758dbbb9e",
+   "drandRound": 34266352,
+   "drandValue": "93e200c060c344716e3b390dcf3f5b3a989fb233b1bae939354ea4f5f48367f3917b7c11b87c93088948262673c6e13e",
+   "roll": 18
+  },
+  {
+   "id": 1163883,
+   "serverSeedHashed": "358f5d7075116ea2f2a0554d722a06cf97318b983e98b492004e3fd88b868076",
+   "serverSeed": "4980da0bfb21ef4b022938764cf8bae45ed5e07bab902cab8d9246fbd5c2f371",
+   "drandRound": 34266362,
+   "drandValue": "b0dcc7ecf8467d73d57a2e6676da1f2632e9eac3b2618c7d951988f46c2bb52a930bcfeab86c347e05b1f71d29cc2ceb",
+   "roll": 45
+  },
+  {
+   "id": 1163884,
+   "serverSeedHashed": "79bec9b3fcf135ddf65496cf78ba101e0a44bbf67153fc77161e5e940c75be5b",
+   "serverSeed": "eeea35a95b61319d1c05084b096ce5cb80b573aac21dc14caeda87ef5f250f57",
+   "drandRound": 34266372,
+   "drandValue": "8f9c6024e30c72a68e39bc8efe8450bfa828570923c82e486fe3b33aa1837293691f0d9631584c2da8d3f31e4d58a3bb",
+   "roll": 26
+  },
+  {
+   "id": 1163885,
+   "serverSeedHashed": "1edddd26fe99e131d15e05613aa362c94d5a6195d03cefa82732ccff74b456ee",
+   "serverSeed": "5d74b9ae926f6b13351a3e4ed21229d5e4d121b11f7d8bb356481e6dcb9c9f8a",
+   "drandRound": 34266382,
+   "drandValue": "a2ce80e46e8f2e8d48b1a1053fd5e208cfd9e23e6eae0014f60fef66df92e71acdc1d932876433d6dcf0e4f79cba5d18",
+   "roll": 8
+  },
+  {
+   "id": 1163886,
+   "serverSeedHashed": "30ca843b7cff22b90febaa3986ee73beaa04cd8a3885dff7ff6e23e65dedf5b4",
+   "serverSeed": "212754ec7235652f40c4b0e53eaa4e3cb68818701705dcdd2a9c89f94f7cf4d3",
+   "drandRound": 34266392,
+   "drandValue": "8f6eaa0638ffd5a53a5d9d1afdfb5c041664b9fa6ab3578085fcd4b353ed8fcd2e3221aeaed38620ed928704a96bc978",
+   "roll": 30
+  },
+  {
+   "id": 1163887,
+   "serverSeedHashed": "f611e2f71a4719575b41c789ec995d68401bb44c08b17bf9282234b4a64c2689",
+   "serverSeed": "fcbb1d2b2c1acbad519de08e23aed9cdb28d0334c3a6adc37d0933ed0e8e2847",
+   "drandRound": 34266402,
+   "drandValue": "a6a78f140707c05f3e73f16459edc881051fda1b2766423607bf68dec7b623d9f996f3fb0f42b3888d625572b9748057",
+   "roll": 27
+  },
+  {
+   "id": 1163888,
+   "serverSeedHashed": "1239cc22c57470048c28ebada8782b77c79e4f52b249cb8f9d1e31c9d9ee1b9b",
+   "serverSeed": "2b9f3db3f775b61461d503f2dd2a01d884584d92977d0b4b5c82d30c6d66844d",
+   "drandRound": 34266412,
+   "drandValue": "aa60be62763f833ab42f65636bbf574420bf37da5c2f965a0713c3a443573e7faa79f62f05478b8d805a487a554610eb",
+   "roll": 9
+  },
+  {
+   "id": 1163889,
+   "serverSeedHashed": "3f617835bfbb4593e2881e15859095b81f3309c08c1b007ec6a768c608afbdbb",
+   "serverSeed": "6f6c6a9d088d6d749ac21dc2ed5abf8336e11387c183564691a894a3ca4a284b",
+   "drandRound": 34266422,
+   "drandValue": "8d3e95fd401c88b7b5081e950bbf641b5dcc429863c14653abe038b792781133a7d2c829479cb514a59ff5e3ea95da65",
+   "roll": 24
+  },
+  {
+   "id": 1163890,
+   "serverSeedHashed": "163d2db9f8c4f327b86ca22cf42c1259b4e217e6814f0fa527b2e9c74bd12fe6",
+   "serverSeed": "d334ccf41aff361572e219690e079afee4267ce839be26d508364e8aa4298bd0",
+   "drandRound": 34266432,
+   "drandValue": "8738fe181bde5eb925edfb7fab5ce895a256900ee0efe33ed3b5443f6b2969074bc81542fce9ec20684f5be75b1342f1",
+   "roll": 21
+  },
+  {
+   "id": 1163891,
+   "serverSeedHashed": "2152d2616be0c8252b603598d69cea26d3684fac816f609657cdc313bbf80617",
+   "serverSeed": "617aec0878a30ebf0e9dc74a76359263ce625b3a6563769873b544aa34ad76b5",
+   "drandRound": 34266442,
+   "drandValue": "a943fbcd470ab7ca50c6b1a3ce59aae2190d860be0a0f7ddb2fbef2e790b850a47654ebf26cbf71a3d3cc031f09fa944",
+   "roll": 24
+  },
+  {
+   "id": 1163892,
+   "serverSeedHashed": "b9b03e3c686d19e1f10f84e292c8d5e54e3155384968a0897077844c9971a4d2",
+   "serverSeed": "f918dbe117a6dd5b9a0bd1dc30aa3de1111024eba8d196dcbeaf90a535953004",
+   "drandRound": 34266452,
+   "drandValue": "910cf8a99f21104113b6d7176420c2416f02c1409bcfcde134da449b26b06425be4fc5aa1a6668c5c958429eed800ce5",
+   "roll": 24
+  },
+  {
+   "id": 1163893,
+   "serverSeedHashed": "685dffb8c64ed22dcd830bb1ad125d0ad8010c91295523fc3522b0db2c88c4f8",
+   "serverSeed": "4499848d9a8fb5ae33007a577418ac744bb508a52ab4e0ecfa24d52268c778e6",
+   "drandRound": 34266462,
+   "drandValue": "8b1949f56c26527562d1cef563c74164905af7ff443ddb2a00f349fedf85e4af4f4486e6e36b57e1a5e70fe727e1b117",
+   "roll": 20
+  },
+  {
+   "id": 1163894,
+   "serverSeedHashed": "05f2bbb26b401b2dc3f0a7b5b15fae081e7fd15652e69974aff6e04a4916847a",
+   "serverSeed": "a4ecbe9c49ac0a992e194f4882b4a89cf605a0fd26e1a949e8805eeee0bbb39b",
+   "drandRound": 34266472,
+   "drandValue": "940dc02b66494270d9a94bdf8b81e20f0cbd1fb5131ef72c925c1e190ae92ce432eb46f10eb03edd5a7a6a1f19c06989",
+   "roll": 37
+  },
+  {
+   "id": 1163895,
+   "serverSeedHashed": "63ff05a17900bc36a8a6bfe32240dfffd399ad03ddb0becb846e8358bfb260c8",
+   "serverSeed": "55ee7afecb892fd531e70817929b17fbdd5298c4bca9a6ba5b06b5c6aca639c9",
+   "drandRound": 34266482,
+   "drandValue": "affdcac967e6b3640d56e10303548632db0b0ced6fc5b119df3a0bcff1552411c888db6d681d35069c7dcb46d14d648f",
+   "roll": 5
+  },
+  {
+   "id": 1163896,
+   "serverSeedHashed": "2664e15ba1ff5a8ab80d1694b0a1ad16fcc87cfc407d21861c56ded7dd8932f8",
+   "serverSeed": "c5f169ae4fd783b4501c1f2fa602515a255f39167d9491035bd10744196d326a",
+   "drandRound": 34266492,
+   "drandValue": "985afa14157deadf33e458471c2b43ed48b0cd50ec2df8bf45b819a29f5e062234f3b6534e57db39f4df1fd89209f0ba",
+   "roll": 11
+  },
+  {
+   "id": 1163897,
+   "serverSeedHashed": "74d4cb10c159a2357102aa012d85a214d4a732217cf800af3f5c8eaeee4cfb23",
+   "serverSeed": "b44197965bbb60c78c24401a9d5cd7d63655c564bd424f368cc11a54efef251e",
+   "drandRound": 34266502,
+   "drandValue": "b9f6697871cd12c0d52b50dc12b19fcb487c986a1f31c1327f106e1d6a20ef5c42929558631ff913555f5b9d1710dfea",
+   "roll": 23
+  },
+  {
+   "id": 1163898,
+   "serverSeedHashed": "0af705b3c4ba1ee4acdc4728de78fac1b15e97c084f10314233d5dbded41be40",
+   "serverSeed": "88be19ee1460d040b8d5d3ce43c509f00d0605d1cf9a2027357a81a4f721ead4",
+   "drandRound": 34266512,
+   "drandValue": "abb7e0e1e6765c06af722f8269a5df09769770e65a61856228138608867c5b25f470613211275a3c863b219df63b9bcb",
+   "roll": 9
+  },
+  {
+   "id": 1163899,
+   "serverSeedHashed": "b9085acf5aac0136a7829e1e20db8aa5a3bb4dfd729c243270e30948c9f64220",
+   "serverSeed": "066609d68255131f74f0b5787213e38bab43f76d54c84c13890765b532eec102",
+   "drandRound": 34266522,
+   "drandValue": "b3a47f0065505c31b621874748fbf086134225d87740e5d6d9398cd1f1c659f558fd8150be47d156ae284af0d59c7c4b",
+   "roll": 10
+  },
+  {
+   "id": 1163900,
+   "serverSeedHashed": "d2a67d422e8daeca981b1d109ff6d68f53b8ff44e5e9550129733a5189ed9220",
+   "serverSeed": "76824a24f0afcd94a6e38adbd1fbd262d25ea580869fecdb9db20b830d294018",
+   "drandRound": 34266532,
+   "drandValue": "8fb9d7f47a003573bff8fca33eb2efca2ff594b4fd9688bb91d897584ac4f7600263e0d9aadfcbdddd1a1fac6baa5df2",
+   "roll": 41
+  },
+  {
+   "id": 1163901,
+   "serverSeedHashed": "24b6df260b450ef57b5ea78d2f5e009fa0fa859cd147106928fc3fab2903c3cf",
+   "serverSeed": "e27dae95fb9c8084bc81b835d08f01688b1368b51093edb6f4ff52349e3d21ea",
+   "drandRound": 34266542,
+   "drandValue": "b9ed259ac46bfadd01936e3c9ae3882165302915bee0924d9578cb64d5f4b3630093b399641796f278e106cacb252ede",
+   "roll": 25
+  },
+  {
+   "id": 1163902,
+   "serverSeedHashed": "b54c862acaaa71ecc3f3d66e6c12334f8f908d76954c2de5e1fd6ec0132a1b99",
+   "serverSeed": "4652e79acab80754de0096e99325122f8d37554a90cb6f57b3445dbbc264da41",
+   "drandRound": 34266552,
+   "drandValue": "92dfaa7df09853ea2889183a5e4e9813b7bcaf40c7153bd313be24ab7fdca97eea78b1020b5f05948eb7a71cbf4f8904",
+   "roll": 29
+  },
+  {
+   "id": 1163903,
+   "serverSeedHashed": "25ca4da164741531ea4db2f8151c6791ee6db4b5219caa364bd7424bd96ac608",
+   "serverSeed": "5f752804751fba7e8b116445e90c40f847e04c5de63b97d6e5aee6889cff77b2",
+   "drandRound": 34266562,
+   "drandValue": "83b1554c8df276c23b6f49be850456c744e69356b8d841da3aab1b74e95b013db6797053429f50ba5417594d60933f15",
+   "roll": 41
+  },
+  {
+   "id": 1163904,
+   "serverSeedHashed": "25a10db8c9191105ad0e331feb95ce4d04a8a0e84416a2bb42ba3bb88e59d15e",
+   "serverSeed": "9bba77e80d0ea244ab898ecbe8dc8dbbef5dd1e019a61937756e995e4ae822f9",
+   "drandRound": 34266572,
+   "drandValue": "8bf825f02a370ba9109024b32c9d1ebe239eeb9dab7c2048fda8907582fc066c47df7e8ac29fe6f459ba24bc8f232b07",
+   "roll": 3
+  },
+  {
+   "id": 1163905,
+   "serverSeedHashed": "95978f3c0821050fd76e500403cc59d3f43f5b9a407646c96556c6792faaad13",
+   "serverSeed": "9d2f2752346c3d5b0f94fc13740e6cd29df4c34cb89c38994cd6add21ec3ccc3",
+   "drandRound": 34266582,
+   "drandValue": "8ed5959e5499f7e902b0538f28130dbbd85185166d7531ad484a64bf87de1ca35de9cca32eaf24c32e3157890e157166",
+   "roll": 46
+  },
+  {
+   "id": 1163906,
+   "serverSeedHashed": "1dc54975c7ab0b3f411be380ee3efd46083c9f7b2f046494be1beaf53930b515",
+   "serverSeed": "6babe37a30e6e0811ef65812445321972f0df33570261a341eefcd4b327d6b2b",
+   "drandRound": 34266592,
+   "drandValue": "b75b19e29d7a6d83bf3bbda3c43b79a3720626ec4860a63d5704712b2af66fd37f07feb959ddcf4cd52c0643ec0a627e",
+   "roll": 3
+  },
+  {
+   "id": 1163907,
+   "serverSeedHashed": "6bd726e3b72f3bfea5a602ec4689512f8426336d3893ae47cc1b17e2aa15c072",
+   "serverSeed": "180aae86d1a74c148581650cd58da376f81c3a4e07fac67445e5592b285f6ca0",
+   "drandRound": 34266602,
+   "drandValue": "841f304c6e47606f4d063206da0baf9c539810f6c6a5496673b7cad9aa5dd92515347d9aa8d6fa6ef06f8608533746e6",
+   "roll": 1
+  },
+  {
+   "id": 1163908,
+   "serverSeedHashed": "b6a215a698394054fd62a79e56da4e6838fb369ef5773562c80e26fc3239d307",
+   "serverSeed": "e7a69b602f516f7b536e66c7a68ef6e609da2ac7b7635c79b6707c9e082bd763",
+   "drandRound": 34266612,
+   "drandValue": "ad68683c0b50ef9f0c5966766d997c607ddf689b3cfe76d47315e239d6235c7d8ba2e3be89eae14b1e6233b4326949b9",
+   "roll": 14
+  },
+  {
+   "id": 1163909,
+   "serverSeedHashed": "b3866833a8046c45b812cfb8e0ea6b877bda43d26bc8957a6c46c12a23018029",
+   "serverSeed": "e49181827a3dc3d181a4c50093caee098f4c4da9077b70d46c2eb943ea001504",
+   "drandRound": 34266622,
+   "drandValue": "94328ff14c223fd3df6bbf0e1a51586d02bf384c5876358b9c1855cec2b9fe81c2d2ddf3bb925b81f7ab48c90535285a",
+   "roll": 5
+  },
+  {
+   "id": 1163910,
+   "serverSeedHashed": "649730ba1a1bdc16a74252e7f70b7513865a3f448862fdc852dadcd8f85f032b",
+   "serverSeed": "4c8160c5f38f67e85ef0e0728bb431e5804b377ae7a15115d71a5f61ba825ce4",
+   "drandRound": 34266632,
+   "drandValue": "a617c95803c8ec688b7b3904c4fb94156bb1ce58497f11ca9c8c460b1417292c2cb92ed4fe412cecdf0998498c48a22c",
+   "roll": 19
+  },
+  {
+   "id": 1163911,
+   "serverSeedHashed": "db0ff996523a2dd52d27c7b019df68a2e6934be81628d27f4fbb1ca893bc6418",
+   "serverSeed": "e111f3dea646d5d136f38dc13535e0742da5d116982dc5cf79f91a385a721496",
+   "drandRound": 34266642,
+   "drandValue": "a9d13c83841486e19cad0d6def784a507388026b448c442778dbd5bf312c2035cfe7f296c4cc3fe87c1104f4a5720b9f",
+   "roll": 7
+  },
+  {
+   "id": 1163912,
+   "serverSeedHashed": "e38aa1032436b6f67ae3b411115059e304936277232e4362516173aad40b4c62",
+   "serverSeed": "fb6cab233c08d918c26120aebb3c47b1bfd44903fb26b38553ea087edbbaac87",
+   "drandRound": 34266652,
+   "drandValue": "b2b47732e19324b5d3126a02019a4a20f3f1a171399561142dd756c8460bfa8c7821be503340fbdeb0adc387ee5cf361",
+   "roll": 41
+  },
+  {
+   "id": 1163913,
+   "serverSeedHashed": "3915d77affac756ab8b1203f942d762593d3734e55ca08f1e2b2b02b14ea5b72",
+   "serverSeed": "733adf89d089a60d7db4c0a180d249770388225a7e29e87982f3df8f2d0ed17d",
+   "drandRound": 34266662,
+   "drandValue": "88a04c15a8d8544ce043599f480f7bdc15c6e4edbab4201e684acdbdbcf3f90573e39ad0aad47c938a13717ea17563f0",
+   "roll": 37
+  },
+  {
+   "id": 1163914,
+   "serverSeedHashed": "187a73ebd3ae38bbc2534f750d68bd341bfc577ea325e8bb04c5364ead84f201",
+   "serverSeed": "ad5a41091472fa585158fa5ab98cd41755fd9d37f614da75ab8372aa5b9e26c1",
+   "drandRound": 34266672,
+   "drandValue": "880409f1c3409d6207929a2b48ce6498494577ec93670c31decac121e593b22f0d050cb7f9397ce96492e215fded5528",
+   "roll": 36
+  },
+  {
+   "id": 1163915,
+   "serverSeedHashed": "270bd26e905ad98b1a865f0004b39de0c7740a6de61ce70996338756225b0bfd",
+   "serverSeed": "6ac7226fa0160ab788e92d35069ce9bb74d9a19ce660733b5f7b0e1f070b4c9b",
+   "drandRound": 34266682,
+   "drandValue": "ae973709eb77297cf70e61db7f6e6bc45582717463ddcf20be0734968ebec68747be89b8e4cffa71edd83d12d720e997",
+   "roll": 14
+  },
+  {
+   "id": 1163916,
+   "serverSeedHashed": "752a15f5d36aeac31192014246b85d32ce2fee01fbdad36f5b5ab6a69aeb2a2f",
+   "serverSeed": "27fc26425cd2607a6951e7bcb712a91e4459e67f3aa92c05eddbde049dab7a6d",
+   "drandRound": 34266692,
+   "drandValue": "8317d60b3c7f96680ef201b37cd70bcd3eecfbc106bce179cf7c1ff7916fd8fb310d698b207ff456adec6aad73819ed4",
+   "roll": 5
+  },
+  {
+   "id": 1163917,
+   "serverSeedHashed": "5389906ebb0884c1d98befc01c5498d8bee6274651e8ab31be130d315847db98",
+   "serverSeed": "ccba290c975e950fa6e6239a3d884dc6e719815829298e98f6643e2eec07b575",
+   "drandRound": 34266702,
+   "drandValue": "9818fe9636aed15033eee90fdf7cc2c649506fde9e17aac25aabcb7a2d285cdce78d7a6da068be662cc0ca0df9cd0a58",
+   "roll": 37
+  },
+  {
+   "id": 1163918,
+   "serverSeedHashed": "f465b0e764becc7463db5bf7aaba36a011d2fd1a39cfc9b429eee9496a94e790",
+   "serverSeed": "7d851a70a9e9c3020194262bf20073968cdd96536f9cb784438dd356118dc798",
+   "drandRound": 34266712,
+   "drandValue": "a9904fcd089b8efec22ef6c59955d508d79c3b6304af5a4e7f5113d24592126f3731d9ba18627369b89aa0afe1a1b807",
+   "roll": 17
+  },
+  {
+   "id": 1163919,
+   "serverSeedHashed": "e804100fcbe7c41676af51081f865e5f167b3de6141f841eb3a26ee6a14d18ba",
+   "serverSeed": "278cfe0030b3b6a282c16f4d56cd7524d81dc71e05320743cbdcc3d4960c7178",
+   "drandRound": 34266722,
+   "drandValue": "8291e8c2f968b10e6a4ddfc3338919508721f632c3b5e9f7a2610b563069e34a7bc7a41d12aaa8686287c05d756e004e",
+   "roll": 14
+  },
+  {
+   "id": 1163920,
+   "serverSeedHashed": "0fa40a7b55c70a70ba500257f5307dd251973a3154a3e00dbe91ad355c2d0bd2",
+   "serverSeed": "67c23520a9528e73572991ca2504082b00f6fe71002551af894b882a988d66e0",
+   "drandRound": 34266732,
+   "drandValue": "9516f3f3a3c8dc3a2f695b251d5542ddd4e28dbf2e4c3af30d5693ba3b76ac1179cdb0da35ec6348dcd0c49f6de4c24d",
+   "roll": 11
+  },
+  {
+   "id": 1163921,
+   "serverSeedHashed": "78997a02029f735d77764604e31792bf20b0ca02b4400ca1522907adfa86af93",
+   "serverSeed": "55612140a6b96906182b9f6b7aad10ba0c7c32b1d5cc3484b55c7cf4f83c9943",
+   "drandRound": 34266742,
+   "drandValue": "b90868bfe241c1f6710d86239e92a393d73d0c010d913ee744cc3359a903af23fa4a545cabed6e6ec58a3feef0e650c6",
+   "roll": 1
+  },
+  {
+   "id": 1163922,
+   "serverSeedHashed": "08857ec4515a0a499f4fd4ed505c30dc4aaf1fe0f3239703f6bebbcc8a5b87cf",
+   "serverSeed": "29d54c549ee89d5f9aa16e8a3f7eddca6490581881733db73439d285080db26c",
+   "drandRound": 34266752,
+   "drandValue": "b8db48e4b3ce730ca38308ed28a919de7c2db8ed87b6b5501fb4bc5337b5b42b175de9b13a1921e95eb4837611bc396c",
+   "roll": 22
+  },
+  {
+   "id": 1163923,
+   "serverSeedHashed": "d2fcd2d80767042c1d4c9b73dc85ba48ec27acaad1bc650fbd477c7766a43cc0",
+   "serverSeed": "415bd80e761e3b25d60e0711554c8c15a13740079da5341e9ed884a9e760fabf",
+   "drandRound": 34266762,
+   "drandValue": "b553f62e2bac55b8836172a799c228b9b02def394345eec6f549a2f33524387c687a9c274bebfa32ad9d06b37488574a",
+   "roll": 10
+  },
+  {
+   "id": 1163924,
+   "serverSeedHashed": "ed6aff2a59708ccaf38923628aa6d25139c6b9e8d31c3fd01a37be3d9209b404",
+   "serverSeed": "3e71175d82a5a41f7ccdea878007f7ea101a44465821c3c18db0ef0fcce37229",
+   "drandRound": 34266772,
+   "drandValue": "a2817d56ec22f454e331f78bf6b75f48a723fe322511a98fa891433ac6c8aeb41fb3374872ed39f52add7ef28bfb50f4",
+   "roll": 22
+  },
+  {
+   "id": 1163925,
+   "serverSeedHashed": "3b9e94be71a9a2ce53bd15fe921a5b627fc0591bd09b77b0db490124b0539b0b",
+   "serverSeed": "5e597bdc9b1c73e3613a94e7d386ade4bda0a02eab5edab7a4144be37673b4af",
+   "drandRound": 34266782,
+   "drandValue": "b28fa84c6bd00040950aecdec9a8a324fc6087e841c35d833a89a2220d60e77a8b5fc3642e1567ce128db9c29f125cc7",
+   "roll": 29
+  },
+  {
+   "id": 1163926,
+   "serverSeedHashed": "08f055445cc4901dfe801b6a9c67667866b33db8fe09fd9db3ba814dda62f86e",
+   "serverSeed": "3e777052e51528049a868ea7b586e7124190a3026845879130de7c79fd49262b",
+   "drandRound": 34266792,
+   "drandValue": "b8de7e376bdeb907440f9e71f35d299189fb95d8b5613474a3e9f3bd4f3c04ceeb0c7d9aa8fb66c5945d343ed652c1ae",
+   "roll": 44
+  },
+  {
+   "id": 1163927,
+   "serverSeedHashed": "50826329db38f6dd84aea168ccc78d3c6604a161c6ff5e47318810cf234aab31",
+   "serverSeed": "ff56b73490193a21ad0137c6ce73712e1b72b45607f43cf91a35066999aaa91c",
+   "drandRound": 34266802,
+   "drandValue": "9892ed749abadf3e4da6c458e793f5cad29b8003777b9ab44dbf8782edd04622e8939b27e0a7546df670ccaaca866c30",
+   "roll": 36
+  },
+  {
+   "id": 1163928,
+   "serverSeedHashed": "f7b78d6b84fae3322ea65ce31d6966a5a626a13f1b7302047fc840010366aef6",
+   "serverSeed": "aa60f6032e74b3622eb192078a64b340489d5c8a70640f1b73220a388457c318",
+   "drandRound": 34266812,
+   "drandValue": "affd5054d240fc9f2baf3dcf9aab9dc5f88daaba20f9b6969ea25f70b77ef16a1dca27678dd31633b6ee069148ec73ec",
+   "roll": 44
+  },
+  {
+   "id": 1163929,
+   "serverSeedHashed": "dfc3df5dc5f892c327e3c04ae65515f302105085112608b3582cc60cf1750c29",
+   "serverSeed": "d113c2ba2281781347c6e80b65b574b4d4244637e5fa2b1036ae9e4da63360c4",
+   "drandRound": 34266822,
+   "drandValue": "b5dc412f3aa39a95e21bb3496af7b11228bcce250936852f1acd5aa36aebad0721b540bb494e40a312b6784c223fe6be",
+   "roll": 6
+  },
+  {
+   "id": 1163930,
+   "serverSeedHashed": "1990bb39fdb6bb1c0bbdd0492c0c2f40f1c42f5018e0ffe46fedc89d849b924c",
+   "serverSeed": "c10c838ca40170dd026c422c864bca0155396ec17147a101e3816d25b8377f62",
+   "drandRound": 34266832,
+   "drandValue": "a6b7eaaf3f08d8f987cf5fcd39cf32a02d2dc4ad9923d1a5927bf45c3ec249367d13e7bb63fa3ec5d1621dfd95984bb7",
+   "roll": 25
+  },
+  {
+   "id": 1163931,
+   "serverSeedHashed": "9c03aee0b4e4c18722ff2b6c48bce389f1538f4e61b98a7afdf0c707df9c881e",
+   "serverSeed": "f497a3d3aa970096e44481dcd47408e45523a7c2d4ad1efb4317f7253c46d575",
+   "drandRound": 34266842,
+   "drandValue": "a8cb1e169dcbe55ab518ff1eee0801b4060c900a935557e72597394e4386c9aa192f066c804750eace7950ca011fcdeb",
+   "roll": 22
+  },
+  {
+   "id": 1163932,
+   "serverSeedHashed": "b1b69b584f919e93c816b8d164df3213d0a20ff244808a570a2932ca98e388b7",
+   "serverSeed": "ba78cb908591f8324bcd8694d0d584cc2756b2f22cd30d0fc8415a2de6a3b568",
+   "drandRound": 34266852,
+   "drandValue": "8e09be8b3f416ccb07d2b0fd90d6d130df0ba64e5a2453fabe6d8d3996ccf7d055cb3e5bd7d921bb2a45ded41329cc9b",
+   "roll": 13
+  },
+  {
+   "id": 1163933,
+   "serverSeedHashed": "c3b57f929dea0657885d86d0e0b39b683cc9594cb1af08252fc1e1c277dd904d",
+   "serverSeed": "9d797758278e5a07e3169ecde20db29190b8b3e3d3f29fa30e242135ca4b44ad",
+   "drandRound": 34266862,
+   "drandValue": "8ca940d0868b29e6e482e0dd7b6a57c76284dbf82fe7e1e89c7dffbf1604b36a2d49acd934ec5a3cf01c480bf8fef4c1",
+   "roll": 30
+  },
+  {
+   "id": 1163934,
+   "serverSeedHashed": "213489f991f46c046dc962b5fe5ccf056a4fe0304711b5cf48d503fe8850e59e",
+   "serverSeed": "fb9b75c14491cab6cf07d3e2b4fd043928a4b3d820e00dfedd377e40b3c2bb04",
+   "drandRound": 34266872,
+   "drandValue": "b43e776c6fd77d31279b77154427b84d5e4562c854909f10a45d6937e2544164d415336b4434312264f6d8e4f5ec1a3a",
+   "roll": 0
+  },
+  {
+   "id": 1163935,
+   "serverSeedHashed": "09b2c295a15e407011b25be143bfcf67ebfbd72eedd2f6cdb67ddaef670711a9",
+   "serverSeed": "47550289eafc81035d01a09db327b858afa673845087e32488e4ae1e77733ae7",
+   "drandRound": 34266882,
+   "drandValue": "a928170c0071d35378884ef2c81fef4d5fca13bc5eda4e55bb1a0dbb12ce3b61ad384ebe2c27cd66c6878615443eff0a",
+   "roll": 38
+  },
+  {
+   "id": 1163936,
+   "serverSeedHashed": "6c29226fb22b452e1d49e32b1eb27d2708174d2d3c33348c2dd9deb107a20ea6",
+   "serverSeed": "f5ac25156271fbb3a1831e5971d5f13cac0b473e94328d6a376a4943ca7e11cd",
+   "drandRound": 34266892,
+   "drandValue": "a3c5738c490c4188abd806683a09c6ab4bda0a811346caab0fd14c9168790875645258b5566ddae13a12fd77fa2286c1",
+   "roll": 13
+  },
+  {
+   "id": 1163937,
+   "serverSeedHashed": "209b0ec74f94932ab05029d55564ea4f74fde38de9654e902b5224f54791ac6a",
+   "serverSeed": "4c4808f0ea4d98ceb8adfa66f16260194b876984aca4ac77c2325601b9738f7b",
+   "drandRound": 34266902,
+   "drandValue": "8fdfb7e0fa8c94b7b56c9221707f7819aade351aa593529e69d8b9d29cd6abebfdf63782ef8069f2f61fe1149d31411e",
+   "roll": 6
+  },
+  {
+   "id": 1163938,
+   "serverSeedHashed": "63ed74ae3786be2ff8c1bd874055409916994b21f78f0aadde99f8256ea9cbb2",
+   "serverSeed": "340aa9fbcfbae8b927c5451cf79eb19ebba2318271eef066e05bed1ac818e19a",
+   "drandRound": 34266912,
+   "drandValue": "887b7b86ad490cc102a00b7826fcdeca1ab6ba3661f483fe750f3c6e123641ce29d313ff2f1a5b3a7a2614814942b58e",
+   "roll": 17
+  },
+  {
+   "id": 1163939,
+   "serverSeedHashed": "e8ca58e8e38d038f9274ab7b27e7be67f740cd2b7dcfd257f3f3efb0daaa5dcb",
+   "serverSeed": "5a860dc85804a8a5ecc3af5ea72d0bb4987999aebc9148ecbd18fbbfeb97112a",
+   "drandRound": 34266922,
+   "drandValue": "94c921730d9a434b34d6a675948efced60dc9f043413cc6d4fe74382590c490d884c5333536b6ae5b7c6632d3c03d3f7",
+   "roll": 17
+  },
+  {
+   "id": 1163940,
+   "serverSeedHashed": "59b75168ddde233c5c0f169d7e0b1343baf68016710f012e5cd0f0589f44668c",
+   "serverSeed": "3fa85fc958a4e77b17737ee642d7f3a01e009e1ae973315ead35f996fcf8848d",
+   "drandRound": 34266932,
+   "drandValue": "8843b79694cd0b310dfd6658e53977f242305aace2d96cea54a8c16bfea9a5d0acbd5d6dbe3e1fc021e0cfd0dfe2d22b",
+   "roll": 12
+  },
+  {
+   "id": 1163941,
+   "serverSeedHashed": "fa55b81dacb5738783c790dbb2446fe868152d4a210215a4dda6151266f2dc12",
+   "serverSeed": "050e598c52aaa3067badc07f0fbf1a73db19b2a3844828b20a5b042b904479a1",
+   "drandRound": 34266942,
+   "drandValue": "a7debb38cbcbf221672d94f74a4d26cc66bb7611e51af6e6589efd1b8a4fdca627e74bcc734ae5c22cb2e83b93c13ace",
+   "roll": 28
+  },
+  {
+   "id": 1163942,
+   "serverSeedHashed": "80cafa234b6edafb39ad07a998eadf45dacb2b8ee65b6348ae4a880c13c34ece",
+   "serverSeed": "bafa8329d3b726b87b0dabb715378cdffa9ef7a70dcffb8bfd1a24c7550a5ef6",
+   "drandRound": 34266952,
+   "drandValue": "87bb1f5fb450fd8b08602d89593d1d97ca7717b04533f1378e443c6afa0d232d57c7b7df74ab491eb4c0db47a3810e9d",
+   "roll": 10
+  },
+  {
+   "id": 1163943,
+   "serverSeedHashed": "174a2c1679255e7519019cd31730cfcc1715198d3b82cdc1c5b850aaf49c72cd",
+   "serverSeed": "713321bf14ed46c0d78857bea46b52fabf344308ab739f977a9fbb59ccf97adf",
+   "drandRound": 34266962,
+   "drandValue": "8cb5d7b12481c427b5284e9d4acad6c60e4beda2892ca390e77c857eb7d064739ca51504a3741983863942d0cc8acd82",
+   "roll": 8
+  },
+  {
+   "id": 1163944,
+   "serverSeedHashed": "20b6d825d87b518b8fab2cb55864ce2d520a96271b97f3155b468ee7299950fb",
+   "serverSeed": "41c6b4ffe6a6facacdb3b4ab779d4b8f84f1ffd91c62a7259786bc0dd7e5f72b",
+   "drandRound": 34266972,
+   "drandValue": "813adb6f27427e34e56496f3e1a2c0b4763f97cbd9dfcdab76e1e6e644dda17e72ca13b7dff7455422b76d823e33d485",
+   "roll": 29
+  },
+  {
+   "id": 1163945,
+   "serverSeedHashed": "ee32f0c50e280c082dd5e2efe0f608320663772e3b6e17b47b04c35162c8f6cb",
+   "serverSeed": "3aa964a350f5d7f7731c6826ac1be48e8517fb465fc78055a83b0ce593b29fcc",
+   "drandRound": 34266982,
+   "drandValue": "855f84b20b8c95b4b0c7a0d89e9266c0db7bdc621fdb0a6078ce3cd7777eca359e4293e7b0ea15a118232e992a13df9e",
+   "roll": 4
+  },
+  {
+   "id": 1163946,
+   "serverSeedHashed": "3fab16931bcd8cc5411209502152c181bc93d416f555be8a45c6d0b30209fba6",
+   "serverSeed": "f3275833f5dbfa65a26d316112ded0ffe3e9173204b8c668cdf1305c46affeb1",
+   "drandRound": 34266992,
+   "drandValue": "85ad3ec25a3b53c230b90a234650913a3372323bc9345579e612dc4d66566cbc7ae0c51f324d485ecd45f129daab6d5a",
+   "roll": 30
+  },
+  {
+   "id": 1163947,
+   "serverSeedHashed": "2fe31baf792c1b700348463e6f2d19eb47bbda10ba2994da277d25e5c409290e",
+   "serverSeed": "a614dbf8d2655179e3ff996dd55a9a2bb37206dbec84af5de76df001b75b60ab",
+   "drandRound": 34267002,
+   "drandValue": "84c5b7170df9a0e36f29c943bc96e0ce11e2e3d04b241ef34dd196b52053427821c4e24c7b029bafacf3938414157e87",
+   "roll": 35
+  },
+  {
+   "id": 1163948,
+   "serverSeedHashed": "a708870d39bb2bd9bb3e6fd6804b393e7e9420b45d552f43de708de67964ba4a",
+   "serverSeed": "fda6859af0aebbba891f7fe8b4faf1c345b650b97e085d5daec1df12726db513",
+   "drandRound": 34267012,
+   "drandValue": "802fb67626408dc3232743e1beb01f6791a0b1e377e6491ae275ce8fd9716391215f97c853af4a5d586e21e3dc26fbbe",
+   "roll": 46
+  },
+  {
+   "id": 1163949,
+   "serverSeedHashed": "8a46db92d7fda9e6130c76d687d76e2658751e7274e1faab5792a0da2c5f8194",
+   "serverSeed": "95c6c4c04486cb96331d8efc9726e7788eb68c353ca267497669b37c24b4ac48",
+   "drandRound": 34267022,
+   "drandValue": "85d411d40dfc562594a03df9c14882e40eb5324d852b589c4b1a65dcbc943be1708b2de0a7ef58f9f26600e9631d2c27",
+   "roll": 15
+  },
+  {
+   "id": 1163950,
+   "serverSeedHashed": "d7d13cbaa290c2908004f039cb799c9ee97105ddd2e5e15c9810fe26f0c13b13",
+   "serverSeed": "a103e934b22302be4ea848cc3e5fef08ee8e7956dc478feffcdff2ae050f3399",
+   "drandRound": 34267032,
+   "drandValue": "ad84c3f886f0e777be95028bed383eda74678b4b4c3b6cc63a21e11ca797aca8866d0f50b15e923dd6a861b8009ed942",
+   "roll": 40
+  },
+  {
+   "id": 1163951,
+   "serverSeedHashed": "1e46d7a694c9b1f18e51a65f6a23d632c9656dffe82eeeef737c4f958d3ac0f7",
+   "serverSeed": "39d175a7ce0424aa4122bbf4bd26cc86a1ce42aaa9ad3e8886721cfd089a4c4a",
+   "drandRound": 34267042,
+   "drandValue": "a06e30f0ff06679907e195a7465222c14a584215e3af46554ce566436cfbf4911c37e08c5beb6b58030a83f619ff88f3",
+   "roll": 34
+  },
+  {
+   "id": 1163952,
+   "serverSeedHashed": "f88762bffd7259586aa28b0aaefcd9692f0e7f73bdf3f9fc0f5039bfc9751c9a",
+   "serverSeed": "4f742f434a2f1dd8d1a424c79b08926fdeb3b467a93bee9f7334653d9ff7c37e",
+   "drandRound": 34267052,
+   "drandValue": "acbf431daf71cad30fd65791dc178702dee309e8625a02f22b8609483c47301a23f2065ecc81eb986be64a569a07f755",
+   "roll": 26
+  },
+  {
+   "id": 1163953,
+   "serverSeedHashed": "3787294e12d4e24ab99b498fec4e89c3c3007ce1bb9b894277de321556f53fd9",
+   "serverSeed": "97739d42ef70da9db3ecd61d25912872e462f3ab231d9ac0c330a0e1ec0d7dc0",
+   "drandRound": 34267062,
+   "drandValue": "8887e6d117e5f90cbc25d6839d9baedb13d1795115d698c3446ae855f30e5467991aa2030d3716f13b40b131b530616a",
+   "roll": 42
+  },
+  {
+   "id": 1163954,
+   "serverSeedHashed": "dd94dcb9d4bf99b8eb916be101b04312ac976cfb63728dd1d1fbb926d9bed507",
+   "serverSeed": "5c92467f149dc51b5800834a52179fde0b8355b07bfb640ee7b2cdb7d6b81046",
+   "drandRound": 34267072,
+   "drandValue": "8992b876fd686fac42c370fe755830bb36a1fb986667a3c070896b80c4b426db816de67e29179bb1b0cb95f8243087a8",
+   "roll": 28
+  },
+  {
+   "id": 1163955,
+   "serverSeedHashed": "9f00584802042d25d2792ee13c0a1868f7ba1ba9e8585bcbf514384bdb115bc5",
+   "serverSeed": "de8f47435637f86d0e5f2ee307317989ac7afbbe1382afe1f80a7d00d2c23a13",
+   "drandRound": 34267082,
+   "drandValue": "8b5170c611c7c2681235f3cf6197e3ad8c489a85c2147b41377c391e1c91499bcaa87806b23e099704f1aa78f7ded0fe",
+   "roll": 12
+  },
+  {
+   "id": 1163956,
+   "serverSeedHashed": "1a6358245cd53c180b2e8608abc9d7e48ec80265008cf0d3bc41d606fd24900d",
+   "serverSeed": "c7807b4e66f68ac45074195f8dc91f82f06718ca8b6320ee061774d3809662ff",
+   "drandRound": 34267092,
+   "drandValue": "80827d1ec24a9b85ddaa4ddc111aca1ff65cc90ebd3866a60dc0389f3af07ef69775ab4be60647fca41da6e7d90c1982",
+   "roll": 17
+  },
+  {
+   "id": 1163957,
+   "serverSeedHashed": "729b0a2f7dbcbb4904eceae8e807b321e4cafff9e9c8ca060d322b09aa003b48",
+   "serverSeed": "a2f0cea394f0f7a2123d2b7d56a25ab052152a77af340a7feb45fe9619c2ed70",
+   "drandRound": 34267102,
+   "drandValue": "840621ba3b75d432c31bc3b8a21ff4e48464261b8b989fcade1552f4cf33da457f204417b6512823b14e726ff53eba48",
+   "roll": 39
+  },
+  {
+   "id": 1163958,
+   "serverSeedHashed": "d1895f6ff3609710eaac15ae19a9d5a83dbab131847b3954579dbf21b1828cb4",
+   "serverSeed": "59b685c2df68dbd4f6a78458b3cbf3237a01087ac1ce0b80fc962695280fdd00",
+   "drandRound": 34267112,
+   "drandValue": "a5c251be6c17a5a59c4175a0238e8bd72e17e5a9098364d48046e996b54cfad317ff2679b86ebd536c8b95801bf6dacf",
+   "roll": 11
+  },
+  {
+   "id": 1163959,
+   "serverSeedHashed": "078df74f56d2bb0f862ef72ce174c4e36e192bb52cfcfac383a297f614240834",
+   "serverSeed": "ca6f8b77ef9192dc3dd87b0ed75c2b7c686f3bb750115d087f8bd5423ebb9f65",
+   "drandRound": 34267122,
+   "drandValue": "b5c65389c1b0ed83bef26cd81bb89c82a451785ebe8524eb1745d01c48d5d74d89cc2c8b51521477428bbf7ee7eb7f35",
+   "roll": 26
+  },
+  {
+   "id": 1163960,
+   "serverSeedHashed": "0eba76182aefcfb9bbfe20198ef790aab0e3066a4559287916a330dc31692179",
+   "serverSeed": "845dcffcc3f48820d19ddc0261bf69db335752083f0af43b98a4a0f5d15f112a",
+   "drandRound": 34267132,
+   "drandValue": "aac50c392651de93cc380393b454b94b917db1cdce766761b6ed743b8fdeadc09d4ba42183d863b854bdc61fd186d528",
+   "roll": 37
+  },
+  {
+   "id": 1163961,
+   "serverSeedHashed": "c86a4fd315c37abb2684b17405dcf6eb72cb273898a8b11b9471f4b52aec5a7d",
+   "serverSeed": "c65cf6196b5a29b79a54608c7b20d8a2802a8e956c85ea6e2b60ac7c06991137",
+   "drandRound": 34267142,
+   "drandValue": "8a8856be3d1d117891e5c7f393429ffcff59031275b6442175dedebb3ccfd15bec327e2fe359b5d933d7bebfe8910726",
+   "roll": 42
+  },
+  {
+   "id": 1163962,
+   "serverSeedHashed": "ee080015907186f9a7ad3e0f381dc856dd90f73196f0466e72cd2ec35b9e201d",
+   "serverSeed": "9312695aaef897f49cd8ca54d2fd7a798ba0d97cac9f2a4d7eb49d6d58d46754",
+   "drandRound": 34267152,
+   "drandValue": "a8585a46f9289ec1d416dc66ba720b3a6cadda3a86cfb103de0bdf381136dd9fadeaab28900336128d5054dd959b497b",
+   "roll": 25
+  },
+  {
+   "id": 1163963,
+   "serverSeedHashed": "9171ada79812c68d3f1846b9eb002e68d064ade7b8788b70957647e9a2be8f91",
+   "serverSeed": "913063c8820665d044cf5ace0ff3972cc46d7c8dfd1d3d2f633daa2da34d266c",
+   "drandRound": 34267162,
+   "drandValue": "8b5e4b3dbc2eacc6c56425d30da5b0606a63cb5ee539f44f8da7648624242834e6ed1ac17feb000fc34bc4b3db5626e9",
+   "roll": 30
+  },
+  {
+   "id": 1163964,
+   "serverSeedHashed": "82731cd885f48d451f44011c76ac724055c9e528a38ce2d7c61820977460886f",
+   "serverSeed": "6a8d3ca628802b45c29273b2cd811c0eb551bd9ce9625b1ad5d43023c1ae81fa",
+   "drandRound": 34267172,
+   "drandValue": "ae0de68692a3439fe73aacebb0df48049c47f7c8bd3de3dc64c0e6dd457f2803a4d82f0590872bd230d4acdbb317ab62",
+   "roll": 29
+  },
+  {
+   "id": 1163965,
+   "serverSeedHashed": "0c03457d8c2b6193fa7bdea62cdaa536083226ca3d7333781eac7153f3fcac1c",
+   "serverSeed": "f0efbc6f10fb5c6605acb9601011d7994c0d78587e78899c5774e02334f72f0f",
+   "drandRound": 34267182,
+   "drandValue": "b0b97184fbf0cf05f5fe9d61df0ca8adf6153a337df0ec6aaf3fcb4d816812570c2537c5adbacca6ebc1c539aa84b78a",
+   "roll": 20
+  },
+  {
+   "id": 1163966,
+   "serverSeedHashed": "8f0fccc9bd7d1dfb5b66e46fe84ddea323da16ca3f59b3d6dd91fb18c80ade3d",
+   "serverSeed": "0b42179c244d5132426ad4d75e0a25acaf726c0e87bd6e2bf283f10451c6c86f",
+   "drandRound": 34267192,
+   "drandValue": "842e932648ab60241b4ba82b58dc7561e0edacfbf4351859c37ddb301b29a5ccc136b284af7fc8e2af33cd54265e94bf",
+   "roll": 26
+  },
+  {
+   "id": 1163967,
+   "serverSeedHashed": "607de5bea7d5a1099e7b74ec3514de10c29251f5cc40ea09bf4d9fc17fdbf528",
+   "serverSeed": "daceb761bd8d52fbd95dfd1398b816a3bd7034f658907e7e95c8380150573d2b",
+   "drandRound": 34267202,
+   "drandValue": "a6629ec4d0374d6cbf8c0080604fc07d0bde6460c4a4378e3bf50c1fe120ff981bb9cb50ef50ccef72ddb96a30a506d5",
+   "roll": 27
+  },
+  {
+   "id": 1163968,
+   "serverSeedHashed": "3a02eae42a3129a8a50dd251b44e212a0adf73e5a0c97e18e579964c37271a11",
+   "serverSeed": "d1672d0dba9b2238a64edd37e5a0f3cea4b422f218d2b2ac8bf7107fa4cc40fb",
+   "drandRound": 34267212,
+   "drandValue": "93d698efbe4553f10dc01db7a8457a6dc88b432b1a57c2adf27e0368a35c3b61ba89465c4c950ece3239baad02d1de3b",
+   "roll": 5
+  },
+  {
+   "id": 1163969,
+   "serverSeedHashed": "145fd7b49c16134b42a8da5a794e481689a329590a00c3469a48dfd9afb4eb91",
+   "serverSeed": "1eb3cd4705d033f5360678da4bfc8481e0bbabc2b8e3a87245af9d8443f40856",
+   "drandRound": 34267222,
+   "drandValue": "a3fb092afa120d1698f69b9fb64564ac15c6aa0318cbec4cf114dfb4faebdbb89c809426038e1487e64fad7445ab3f24",
+   "roll": 33
+  },
+  {
+   "id": 1163970,
+   "serverSeedHashed": "a78dd8a7db4b2ee8d605c7c77437bbaf132202e770d3be28a09ce593be5fc95f",
+   "serverSeed": "ce1e36d6827cd8fe1702f8217994905db2b61a440af8d06f0d64abc3ff81ef5d",
+   "drandRound": 34267232,
+   "drandValue": "a51b533a08eef266dd0b17f5790315ed47065a2dd7330b3e93b01c1c013125d6376f5ff4f22ae2ce66d4ba51f66485b9",
+   "roll": 7
+  },
+  {
+   "id": 1163971,
+   "serverSeedHashed": "4a57ce2953ca17d4fffd1225dead29c06135092086faacd80a154e391ac8be6f",
+   "serverSeed": "1ac6e546bfb994d3bd68639f56593f7d60774ca01f926a0930c68d75b2247a11",
+   "drandRound": 34267242,
+   "drandValue": "b062b9573997e5a4d0fe8eca6e1f32c1cefd9e94b8a89ff34376c336e45ef030b05d72448161d7b4ea516564acb14162",
+   "roll": 36
+  }
+ ]
+}

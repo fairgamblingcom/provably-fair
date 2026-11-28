@@ -1,0 +1,40 @@
+{
+  "auditId": "FG-PF-2026-11-DUE-BLACKJACK-001",
+  "casino": "duel",
+  "game": "blackjack",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-24",
+  "statedRtp": 100,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": null,
+  "screenshots": 151,
+  "notApplicable": [
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Duel's verifier shows the result and the code it runs on one screen: 02-verifier-first.png and 04-verifier-last.png."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Duel's verifier shows the result and the code it runs on one screen: 02-verifier-first.png and 04-verifier-last.png."
+    },
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Blackjack has no setting that changes its payouts. The rules are in 02a-rules.png and 02b-sidebet-payouts.png and in 04-rtp-payouts, and the hands of the session show them."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Blackjack has no setting that changes its payouts. The rules are in 02a-rules.png and 02b-sidebet-payouts.png and in 04-rtp-payouts, and the hands of the session show them."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Blackjack has no setting that changes its payouts. The rules are in 02a-rules.png and 02b-sidebet-payouts.png and in 04-rtp-payouts, and the hands of the session show them."
+    }
+  ],
+  "files": 166,
+  "bundleHash": "8f41a9be0df25116f98eacd9cf0458afeb68330379d18b2d50c60d595a7fe905"
+}

@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-RBT-MINES-001",
+  "casino": "rainbet",
+  "game": "mines",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-27",
+  "statedRtp": 96,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 1000000,
+  "screenshots": 53,
+  "notApplicable": [],
+  "files": 69,
+  "bundleHash": "d4632a04276dfe8efc05ff140831a45d8514060536e84c7e12244148297aa3a2"
+}

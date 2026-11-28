@@ -1,0 +1,30 @@
+{
+ "statedRtp": {
+  "value": 96,
+  "range": null,
+  "byBet": null,
+  "source": "The rules state an RTP of 96.00 % (rainbet/audits/mines/03-game-logic/01a-rules.png)"
+ },
+ "rule": {
+  "multiplier": "after k safe tiles on n tiles with m mines: 0.96 × C(n, k) / C(n − m, k)",
+  "cap": "the game pays out at once when the multiplier reaches 1,000,000× or the payout reaches 1,000,000 (rules, 03-game-logic/01a-rules.png)",
+  "grids": [
+   25,
+   36,
+   49,
+   64
+  ],
+  "mines": "1 to n − 1 (the slider counts gems, n − 1 at most)"
+ },
+ "limits": {
+  "minBet": 0.1,
+  "maxBet": 6000,
+  "maxPayout": 1000000,
+  "maxMultiplier": 1000000,
+  "evidence": [
+   "03-game-logic/01a-rules.png",
+   "03-game-logic/02-lowest.png",
+   "03-game-logic/03-highest.png"
+  ]
+ }
+}

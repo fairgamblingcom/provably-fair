@@ -1,0 +1,79 @@
+{
+  "auditId": "FG-PF-2026-11-GAM-HILO-001",
+  "casino": "gamdom",
+  "game": "hilo",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-24",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs"
+  ],
+  "simulationRounds": null,
+  "screenshots": 5,
+  "notApplicable": [
+    {
+      "file": "01-commitment/01-seeds-before.png",
+      "reason": "Hilo runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its fixed bets have the payouts shown on the game."
+    },
+    {
+      "file": "01-commitment/02-seeds-after-play.png",
+      "reason": "Hilo runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its fixed bets have the payouts shown on the game."
+    },
+    {
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "reason": "Hilo runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its fixed bets have the payouts shown on the game."
+    },
+    {
+      "file": "01-commitment/04-seed-revealed.png",
+      "reason": "Hilo runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its fixed bets have the payouts shown on the game."
+    },
+    {
+      "file": "02-rng/01-history.png",
+      "reason": "Hilo runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its fixed bets have the payouts shown on the game."
+    },
+    {
+      "file": "02-rng/02-verifier-first.png",
+      "reason": "Hilo runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its fixed bets have the payouts shown on the game."
+    },
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Hilo runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its fixed bets have the payouts shown on the game."
+    },
+    {
+      "file": "02-rng/04-verifier-last.png",
+      "reason": "Hilo runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its fixed bets have the payouts shown on the game."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Hilo runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its fixed bets have the payouts shown on the game."
+    },
+    {
+      "file": "02-rng/06-precision-test.png",
+      "reason": "Hilo runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its fixed bets have the payouts shown on the game."
+    },
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Hilo runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its fixed bets have the payouts shown on the game."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Hilo runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its fixed bets have the payouts shown on the game."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Hilo runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its fixed bets have the payouts shown on the game."
+    },
+    {
+      "file": "06-production/01-bet-win.png",
+      "reason": "Hilo runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its fixed bets have the payouts shown on the game."
+    },
+    {
+      "file": "06-production/02-bet-loss.png",
+      "reason": "Hilo runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its fixed bets have the payouts shown on the game."
+    }
+  ],
+  "files": 16,
+  "bundleHash": "b4f43f4225254f7189198db07a739f8634f94f3efd34ea6bfd38481fef68c069"
+}

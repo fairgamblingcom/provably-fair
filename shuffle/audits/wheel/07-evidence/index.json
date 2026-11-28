@@ -1,0 +1,1282 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:00:02.419Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:05:56.094Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:06:02.497Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:57:53.331Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:06:11.407Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 7 down to 1 of the session, the newest at the top. The rows below bet 1 are bets of an earlier session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:06:12.768Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the spin: the segment under the pointer, the settings, the multipliers of the wheel and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:00:25.648Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino 🔊"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the spin: the segment under the pointer, the settings, the multipliers of the wheel and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:01:03.645Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino 🔊"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the spin: the segment under the pointer, the settings, the multipliers of the wheel and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:01:24.061Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino 🔊"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the spin: the segment under the pointer, the settings, the multipliers of the wheel and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:01:44.459Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino 🔊"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the spin: the segment under the pointer, the settings, the multipliers of the wheel and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:02:04.858Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino 🔊"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the spin: the segment under the pointer, the settings, the multipliers of the wheel and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:02:25.269Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino 🔊"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the spin: the segment under the pointer, the settings, the multipliers of the wheel and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:02:45.768Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino 🔊"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the spin: the segment under the pointer, the settings, the multipliers of the wheel and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:03:06.202Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino 🔊"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the spin: the segment under the pointer, the settings, the multipliers of the wheel and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:03:26.625Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the spin: the segment under the pointer, the settings, the multipliers of the wheel and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:03:47.298Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the spin: the segment under the pointer, the settings, the multipliers of the wheel and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:04:07.914Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the spin: the segment under the pointer, the settings, the multipliers of the wheel and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:04:54.509Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the spin: the segment under the pointer, the settings, the multipliers of the wheel and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:05:15.322Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the spin: the segment under the pointer, the settings, the multipliers of the wheel and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:05:36.071Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the wheel with the multiplier it stopped on, the risk and the number of segments, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:55:36.746Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the wheel with the multiplier it stopped on, the risk and the number of segments, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:55:24.881Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the wheel with the multiplier it stopped on, the risk and the number of segments, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:55:13.010Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the wheel with the multiplier it stopped on, the risk and the number of segments, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:55:01.139Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the wheel with the multiplier it stopped on, the risk and the number of segments, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:54:49.270Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the wheel with the multiplier it stopped on, the risk and the number of segments, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:54:37.429Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the wheel with the multiplier it stopped on, the risk and the number of segments, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:54:25.552Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the wheel with the multiplier it stopped on, the risk and the number of segments, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:54:13.718Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the wheel with the multiplier it stopped on, the risk and the number of segments, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:54:01.827Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the wheel with the multiplier it stopped on, the risk and the number of segments, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:07:35.901Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the wheel with the multiplier it stopped on, the risk and the number of segments, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:07:23.799Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the wheel with the multiplier it stopped on, the risk and the number of segments, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:07:11.902Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the wheel with the multiplier it stopped on, the risk and the number of segments, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:07:00.033Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the wheel with the multiplier it stopped on, the risk and the number of segments, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:06:48.115Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the wheel with the multiplier it stopped on, the risk and the number of segments, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:06:36.207Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 1 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:55:41.314Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 2 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:55:29.479Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 3 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:55:17.580Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 4 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:55:05.719Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 5 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:54:53.876Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 6 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:54:42.019Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 7 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:54:30.137Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 8 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:54:18.301Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 9 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:54:06.402Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 10 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:07:40.564Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 11 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:07:28.397Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 12 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:07:16.513Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 13 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:07:04.651Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 14 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:06:52.764Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 15 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T18:06:40.781Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:58:20.047Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02a-verifier-123.png",
+      "shows": "Shuffle's verifier for server seed 123, client seed 123 and nonce 1: the result",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:58:29.422Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02b-verifier-first-fields.png",
+      "shows": "Shuffle's verifier for the first bet, scrolled down: the client seed, the revealed server seed and nonce 1",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:58:22.647Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02c-verifier-123-fields.png",
+      "shows": "Shuffle's verifier for server seed 123, client seed 123 and nonce 1, scrolled down to the fields",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:58:32.055Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:58:05.740Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/04a-verifier-last-fields.png",
+      "shows": "Shuffle's verifier for the last bet, scrolled down: the client seed, the revealed server seed and the nonce",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:58:08.386Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:58:45.339Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/06a-precision-test-fields.png",
+      "shows": "Shuffle's verifier for the precision test input, scrolled down: client seed wheeltest, server seed fairgambling and nonce 7255029",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:58:47.948Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:37:44.003Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:59:58.480Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/02a-low-10-payout-1.png",
+      "shows": "The game at Low risk with 10 segments and a bet amount of 0.1, pointing at multiplier 1 of 3: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:59:54.062Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/02a-low-10-payout-2.png",
+      "shows": "The game at Low risk with 10 segments and a bet amount of 0.1, pointing at multiplier 2 of 3: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:59:56.252Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/02a-low-20-payout-1.png",
+      "shows": "The game at Low risk with 20 segments and a bet amount of 0.1, pointing at multiplier 1 of 3: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:02.605Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/02a-low-20-payout-2.png",
+      "shows": "The game at Low risk with 20 segments and a bet amount of 0.1, pointing at multiplier 2 of 3: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:04.816Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/02a-low-20-payout-3.png",
+      "shows": "The game at Low risk with 20 segments and a bet amount of 0.1, pointing at multiplier 3 of 3: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:07.057Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/02a-low-30-payout-1.png",
+      "shows": "The game at Low risk with 30 segments and a bet amount of 0.1, pointing at multiplier 1 of 3: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:11.313Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/02a-low-30-payout-2.png",
+      "shows": "The game at Low risk with 30 segments and a bet amount of 0.1, pointing at multiplier 2 of 3: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:13.533Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/02a-low-30-payout-3.png",
+      "shows": "The game at Low risk with 30 segments and a bet amount of 0.1, pointing at multiplier 3 of 3: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:15.745Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/02a-low-40-payout-1.png",
+      "shows": "The game at Low risk with 40 segments and a bet amount of 0.1, pointing at multiplier 1 of 3: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:20.032Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/02a-low-40-payout-2.png",
+      "shows": "The game at Low risk with 40 segments and a bet amount of 0.1, pointing at multiplier 2 of 3: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:22.238Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/02a-low-40-payout-3.png",
+      "shows": "The game at Low risk with 40 segments and a bet amount of 0.1, pointing at multiplier 3 of 3: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:24.445Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/02a-low-50-payout-1.png",
+      "shows": "The game at Low risk with 50 segments and a bet amount of 0.1, pointing at multiplier 1 of 3: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:28.846Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/02a-low-50-payout-2.png",
+      "shows": "The game at Low risk with 50 segments and a bet amount of 0.1, pointing at multiplier 2 of 3: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:31.073Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/02a-low-50-payout-3.png",
+      "shows": "The game at Low risk with 50 segments and a bet amount of 0.1, pointing at multiplier 3 of 3: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:33.278Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:02:14.289Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/03a-high-10-payout-1.png",
+      "shows": "The game at High risk with 10 segments and a bet amount of 0.1, pointing at multiplier 1 of 2: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:45.624Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/03a-high-10-payout-2.png",
+      "shows": "The game at High risk with 10 segments and a bet amount of 0.1, pointing at multiplier 2 of 2: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:47.847Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/03a-high-20-payout-1.png",
+      "shows": "The game at High risk with 20 segments and a bet amount of 0.1, pointing at multiplier 1 of 2: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:52.034Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/03a-high-20-payout-2.png",
+      "shows": "The game at High risk with 20 segments and a bet amount of 0.1, pointing at multiplier 2 of 2: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:54.269Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/03a-high-30-payout-1.png",
+      "shows": "The game at High risk with 30 segments and a bet amount of 0.1, pointing at multiplier 1 of 2: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:58.554Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/03a-high-30-payout-2.png",
+      "shows": "The game at High risk with 30 segments and a bet amount of 0.1, pointing at multiplier 2 of 2: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:02:00.805Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/03a-high-40-payout-1.png",
+      "shows": "The game at High risk with 40 segments and a bet amount of 0.1, pointing at multiplier 1 of 2: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:02:05.325Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/03a-high-40-payout-2.png",
+      "shows": "The game at High risk with 40 segments and a bet amount of 0.1, pointing at multiplier 2 of 2: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:02:07.559Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/03a-high-50-payout-1.png",
+      "shows": "The game at High risk with 50 segments and a bet amount of 0.1, pointing at multiplier 1 of 2: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:02:12.042Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:15.065Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-10-payout-1.png",
+      "shows": "The game at Medium risk with 10 segments and a bet amount of 0.1, pointing at multiplier 1 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:37.384Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-10-payout-2.png",
+      "shows": "The game at Medium risk with 10 segments and a bet amount of 0.1, pointing at multiplier 2 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:39.709Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-10-payout-3.png",
+      "shows": "The game at Medium risk with 10 segments and a bet amount of 0.1, pointing at multiplier 3 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:41.968Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-10-payout-4.png",
+      "shows": "The game at Medium risk with 10 segments and a bet amount of 0.1, pointing at multiplier 4 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:44.214Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-10-payout-5.png",
+      "shows": "The game at Medium risk with 10 segments and a bet amount of 0.1, pointing at multiplier 5 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:46.568Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-20-payout-1.png",
+      "shows": "The game at Medium risk with 20 segments and a bet amount of 0.1, pointing at multiplier 1 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:50.741Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-20-payout-2.png",
+      "shows": "The game at Medium risk with 20 segments and a bet amount of 0.1, pointing at multiplier 2 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:52.975Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-20-payout-3.png",
+      "shows": "The game at Medium risk with 20 segments and a bet amount of 0.1, pointing at multiplier 3 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:55.194Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-20-payout-4.png",
+      "shows": "The game at Medium risk with 20 segments and a bet amount of 0.1, pointing at multiplier 4 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:57.409Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-20-payout-5.png",
+      "shows": "The game at Medium risk with 20 segments and a bet amount of 0.1, pointing at multiplier 5 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:00:59.627Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-30-payout-1.png",
+      "shows": "The game at Medium risk with 30 segments and a bet amount of 0.1, pointing at multiplier 1 of 6: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:03.907Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-30-payout-2.png",
+      "shows": "The game at Medium risk with 30 segments and a bet amount of 0.1, pointing at multiplier 2 of 6: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:06.135Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-30-payout-3.png",
+      "shows": "The game at Medium risk with 30 segments and a bet amount of 0.1, pointing at multiplier 3 of 6: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:08.382Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-30-payout-4.png",
+      "shows": "The game at Medium risk with 30 segments and a bet amount of 0.1, pointing at multiplier 4 of 6: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:10.614Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-30-payout-5.png",
+      "shows": "The game at Medium risk with 30 segments and a bet amount of 0.1, pointing at multiplier 5 of 6: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:12.854Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-40-payout-1.png",
+      "shows": "The game at Medium risk with 40 segments and a bet amount of 0.1, pointing at multiplier 1 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:19.402Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-40-payout-2.png",
+      "shows": "The game at Medium risk with 40 segments and a bet amount of 0.1, pointing at multiplier 2 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:21.625Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-40-payout-3.png",
+      "shows": "The game at Medium risk with 40 segments and a bet amount of 0.1, pointing at multiplier 3 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:23.847Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-40-payout-4.png",
+      "shows": "The game at Medium risk with 40 segments and a bet amount of 0.1, pointing at multiplier 4 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:26.066Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-40-payout-5.png",
+      "shows": "The game at Medium risk with 40 segments and a bet amount of 0.1, pointing at multiplier 5 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:28.287Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-50-payout-1.png",
+      "shows": "The game at Medium risk with 50 segments and a bet amount of 0.1, pointing at multiplier 1 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:32.695Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-50-payout-2.png",
+      "shows": "The game at Medium risk with 50 segments and a bet amount of 0.1, pointing at multiplier 2 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:34.920Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-50-payout-3.png",
+      "shows": "The game at Medium risk with 50 segments and a bet amount of 0.1, pointing at multiplier 3 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:37.151Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-50-payout-4.png",
+      "shows": "The game at Medium risk with 50 segments and a bet amount of 0.1, pointing at multiplier 4 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:39.353Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04a-medium-50-payout-5.png",
+      "shows": "The game at Medium risk with 50 segments and a bet amount of 0.1, pointing at multiplier 5 of 5: its profit on win and its chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:01:41.550Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-description.png",
+      "shows": "The description under the game: released January 2024, edge 1.00 %, and the start of Shuffle's text about the game",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T20:02:52.397Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:57:36.055Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T19:57:43.194Z",
+      "pageTitle": "Play Wheel Casino Game Online | Shuffle - VIP Crypto Casino"
+    }
+  ]
+}

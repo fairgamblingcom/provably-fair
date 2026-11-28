@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-RBT-TOWER-001",
+  "casino": "rainbet",
+  "game": "tower",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-27",
+  "statedRtp": 96,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 1000000,
+  "screenshots": 59,
+  "notApplicable": [],
+  "files": 75,
+  "bundleHash": "0b2f61e1a8628ee558499773f02bf8b839d5df29054d388089f5c6e430a18f68"
+}

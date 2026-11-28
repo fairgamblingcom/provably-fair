@@ -1,0 +1,12 @@
+[
+  {
+    "serverSeedHash": "d7e6a0903121b7ce47fd241d668977c477d525a8a14ad10716ea61f5fb0a56a0",
+    "serverSeed": "434d57d5714d8e3c839b903002597274b21e14ae0c260a57175e3b18aadc55f0",
+    "clientSeed": "fgblackjack20261124qswb",
+    "nonces": "1 to 15",
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "c9c55b1180e22ae19e8d624b62a5d98f000b1e6bad33928891fba637bd078b76",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png"
+  }
+]

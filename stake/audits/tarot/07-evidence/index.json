@@ -1,0 +1,921 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:19:31.517Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:23:00.158Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:23:04.766Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:27:36.958Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:22:52.379Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 5 down to 1 of the session, the newest at the top. The rows below bet 1 are bets of an earlier session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:22:54.169Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the deal: the three cards with their multipliers, the final multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:20:49.278Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the deal: the three cards with their multipliers, the final multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:20:56.860Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the deal: the three cards with their multipliers, the final multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:21:04.135Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the deal: the three cards with their multipliers, the final multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:21:11.430Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the deal: the three cards with their multipliers, the final multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:21:19.896Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the deal: the three cards with their multipliers, the final multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:21:27.182Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the deal: the three cards with their multipliers, the final multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:21:34.476Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the deal: the three cards with their multipliers, the final multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:21:41.755Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the deal: the three cards with their multipliers, the final multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:21:50.250Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the deal: the three cards with their multipliers, the final multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:21:57.539Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the deal: the three cards with their multipliers, the final multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:22:04.819Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the deal: the three cards with their multipliers, the final multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:22:12.135Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the deal: the three cards with their multipliers, the final multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:22:20.642Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the deal: the three cards with their multipliers, the final multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:22:27.911Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the deal: the three cards with their multipliers, the final multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:22:35.206Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the three cards with their multipliers and the final multiplier, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:27:21.682Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the three cards with their multipliers and the final multiplier, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:27:10.616Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the three cards with their multipliers and the final multiplier, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:26:59.609Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the three cards with their multipliers and the final multiplier, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:26:48.614Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the three cards with their multipliers and the final multiplier, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:26:37.596Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the three cards with their multipliers and the final multiplier, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:26:24.788Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the three cards with their multipliers and the final multiplier, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:26:13.776Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the three cards with their multipliers and the final multiplier, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:26:02.759Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the three cards with their multipliers and the final multiplier, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:25:51.740Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the three cards with their multipliers and the final multiplier, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:25:40.699Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the three cards with their multipliers and the final multiplier, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:25:29.438Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the three cards with their multipliers and the final multiplier, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:25:18.408Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the three cards with their multipliers and the final multiplier, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:25:07.350Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the three cards with their multipliers and the final multiplier, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:24:56.301Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the three cards with their multipliers and the final multiplier, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:24:45.230Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 1. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:27:26.683Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 2. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:27:15.606Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 3. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:27:04.581Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 4. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:26:53.612Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 5. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:26:42.556Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 6. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:26:29.767Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 7. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:26:18.758Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 8. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:26:07.735Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 9. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:25:56.734Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 10. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:25:45.693Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 11. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:25:34.434Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 12. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:25:23.408Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 13. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:25:12.375Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 14. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:25:01.328Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 15. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:24:50.240Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:28:34.885Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 1 at Easy: the three cards and the final multiplier 3.00×",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:28:51.870Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02b-probability-mapping-expert.png",
+      "shows": "Stake's calculation page at expert: the float ranges of the cards, the probability mapping of this difficulty",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:29:21.581Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02b-probability-mapping-hard.png",
+      "shows": "Stake's calculation page at hard: the float ranges of the cards, the probability mapping of this difficulty",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:29:14.572Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02b-probability-mapping-medium.png",
+      "shows": "Stake's calculation page at medium: the float ranges of the cards, the probability mapping of this difficulty",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:29:07.617Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:28:36.526Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:28:43.380Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:28:44.981Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:28:58.999Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06a-precision-test-bytes.png",
+      "shows": "The precision test input scrolled further down: the bytes and the sum of all four bytes for the first card",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:29:00.607Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:30:23.107Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:19:39.652Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "03-game-logic/02a-easy-final-multipliers-1.png",
+      "shows": "The pay table at Easy scrolled down, part 1: final multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:19:40.797Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "03-game-logic/02a-easy-final-multipliers-2.png",
+      "shows": "The pay table at Easy scrolled down, part 2: final multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:19:41.746Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "03-game-logic/02a-easy-final-multipliers-3.png",
+      "shows": "The pay table at Easy scrolled down, part 3: final multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:19:42.718Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:19:45.722Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "03-game-logic/03a-expert-final-multipliers-1.png",
+      "shows": "The pay table at Expert scrolled down, part 1: final multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:19:46.758Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "03-game-logic/03a-expert-final-multipliers-2.png",
+      "shows": "The pay table at Expert scrolled down, part 2: final multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:19:47.707Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "03-game-logic/03a-expert-final-multipliers-3.png",
+      "shows": "The pay table at Expert scrolled down, part 3: final multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:19:48.657Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "03-game-logic/03a-expert-final-multipliers-4.png",
+      "shows": "The pay table at Expert scrolled down, part 4: final multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:19:49.601Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:19:52.493Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "03-game-logic/04a-hard-final-multipliers-1.png",
+      "shows": "The pay table at Hard scrolled down, part 1: final multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:19:53.528Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "03-game-logic/04a-hard-final-multipliers-2.png",
+      "shows": "The pay table at Hard scrolled down, part 2: final multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:19:54.491Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "03-game-logic/04a-hard-final-multipliers-3.png",
+      "shows": "The pay table at Hard scrolled down, part 3: final multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:19:55.434Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "03-game-logic/04a-hard-final-multipliers-4.png",
+      "shows": "The pay table at Hard scrolled down, part 4: final multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:19:56.424Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "03-game-logic/04b-medium-cards.png",
+      "shows": "The pay table at Medium with a bet amount of 0.1: the five gold and the five grey cards with their multipliers and chances",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:19:59.431Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "03-game-logic/04b-medium-final-multipliers-1.png",
+      "shows": "The pay table at Medium scrolled down, part 1: final multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:20:00.495Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "03-game-logic/04b-medium-final-multipliers-2.png",
+      "shows": "The pay table at Medium scrolled down, part 2: final multipliers with the chance of each",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:20:01.466Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "file": "03-game-logic/04d-stated-rtp.png",
+      "shows": "The Description tab under the game: Stake states an RTP of 98.00 %",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-28T00:14:24.208Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:27:43.466Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:27:49.936Z",
+      "pageTitle": "Tarot Casino Game by Stake Originals - Play Tarot on Stake"
+    }
+  ]
+}

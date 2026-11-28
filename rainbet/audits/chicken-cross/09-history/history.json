@@ -1,0 +1,7 @@
+[
+  {
+    "date": "2026-11-27",
+    "event": "Audit started and first session",
+    "detail": "Algorithm written from Rainbet's verifier code and checked against it. 15 bets of 0.10 on client seed fgchicken20261127gpj1, nonces 0 to 14, on all four risk levels. Seed commitment, rotation and every lane reproduce. Exact RTP of all 81 plans and the effect of the maximum payout computed, 1,000,000 rounds simulated. 16 standard screenshots and 38 extras taken."
+  }
+]

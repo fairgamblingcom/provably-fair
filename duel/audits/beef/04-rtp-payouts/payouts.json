@@ -1,0 +1,25 @@
+{
+  "statedRtp": {
+    "value": 100,
+    "range": null,
+    "byBet": null,
+    "source": "Duel's Zero Edge statement presents its originals as zero house edge (duel/docs/provably-fair-2026-11-24.md, section \"Zero Edge\"). Beef itself takes 0.8 % and pays 99.2 %. Duel returns the 0.8 % as rakeback."
+  },
+  "rule": {
+    "deathPoints": "20 positions shuffled as in Mines with rejection sampling; the first 1 (Easy), 3 (Medium), 5 (Hard) or 10 (Extreme) are death points, the lowest one ends the round",
+    "payout": "the multiplier of the last step crossed, from Duel's config, times the stake, not rounded; the board and the record show it rounded to two decimals"
+  },
+  "measured": {
+    "balanceBeforeTheSession": {
+      "uncashoutable_balance": "3.788411298595695000",
+      "cashoutable_balance": "1.138078618442749896"
+    },
+    "rakebackPoolBefore": "0.001757344996221378",
+    "rakebackPoolAfter": "0.002959147700277468",
+    "zeroEdge": "Duel's data lists Beef as cross_road_rounds with house_edge_percentage 0.8; the rakeback pool grew by exactly 0.8 % of the 15 stakes"
+  },
+  "limits": {
+    "steps": "Easy 19, Medium 17, Hard 15, Extreme 10",
+    "minBet": 0.01
+  }
+}

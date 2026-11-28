@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-11-21",
+    "event": "Audit started",
+    "detail": "All 36 payout tables read from the game, one screenshot each. Algorithm written, exact RTP of all 36 settings computed, 10,000,000 rounds simulated."
+  },
+  {
+    "date": "2026-11-21",
+    "event": "First session",
+    "detail": "15 bets on client seed fgplinko202611213uhx, nonces 1 to 15. Seed commitment, rotation and all 15 bets reproduce. 15 standard screenshots and 68 extras taken, including the bet record of every bet and Stake's calculation for the first and the last bet."
+  }
+]

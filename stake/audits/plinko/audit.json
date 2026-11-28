@@ -1,0 +1,24 @@
+{
+  "auditId": "FG-PF-2026-11-STK-PLINKO-001",
+  "casino": "stake",
+  "game": "plinko",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 84,
+  "notApplicable": [
+    {
+      "file": "02-rng/06-precision-test.png",
+      "reason": "A direction only depends on whether the float is below 0.5, which the first byte alone decides. No input can tell a calculation with three bytes from one with four."
+    }
+  ],
+  "files": 100,
+  "bundleHash": "b2a6c0c82b9884c8485078e3d7aa6a9be1b788d9bd09182390aaeecd21ef3607"
+}

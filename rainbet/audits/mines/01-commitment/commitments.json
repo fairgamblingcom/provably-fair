@@ -1,0 +1,14 @@
+[
+  {
+    "serverSeedHash": "259e9f188d5c53e5326c3cac8e3bb3bfc2bfa546481bf3efc2001ac493fd2082",
+    "serverSeed": "a2982c97be0e2d4ae620788bce632dc51858e8d91387a1e2f3ed6375ef8b1966",
+    "clientSeed": "fgmines20261127jzxc",
+    "nonces": "0 to 14",
+    "nonceAfterPlay": 15,
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "aa5df9cc424b1aa8d8f0e3b6e4cdd68f15df57bde0c08d60093cbf2f8efc42dc",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png",
+    "note": "The client seed of this session was set by the rotation at the end of the Keno session"
+  }
+]

@@ -1,0 +1,15 @@
+bet,peek,splitAcesOneCard,doubleAfterSplit,rtp
+main,true,false,true,0.9962695948852006
+main,true,false,false,0.995007456405339
+main,true,true,true,0.9942961198772642
+main,true,true,false,0.9930976336088597
+main,ace,false,true,0.9953216583647411
+main,ace,false,false,0.9940750866304906
+main,ace,true,true,0.9933481833568047
+main,ace,true,false,0.9921652638340113
+main,false,false,true,0.9952290047172011
+main,false,false,false,0.9939824329829505
+main,false,true,true,0.9932685759478805
+main,false,true,false,0.9920856564250871
+perfectPairs,,,,0.9807692307692307
+twentyOnePlusThree,,,,0.9521506599908967

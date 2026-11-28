@@ -1,0 +1,13 @@
+{
+  "source": "The multiplier rule of the game's own code (https://rainbet.com/_next/static/chunks/00evzl-l0jzxg.js), read on 2026-11-27. The rules have no payout table (the Payout tab is disabled) and Rainbet's verifier code has no multipliers. Every multiplier of the session matches the rule",
+  "holes": 7,
+  "edge": 0.04,
+  "multiplierCap": 1000000,
+  "rule": "after round r with k moles: min((7 / k)^(r - 1) * (7 * 0.96 / k), 1,000,000), rounded down to two decimals",
+  "maxPayout": 1000000,
+  "betLimits": {
+    "min": 0.1,
+    "max": 10000
+  },
+  "statedRtp": 0.96
+}

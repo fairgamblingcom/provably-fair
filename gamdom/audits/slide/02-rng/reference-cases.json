@@ -1,0 +1,315 @@
+[
+  {
+    "id": "bet-1",
+    "source": "Bet 1 of the session of 2026-11-24, bet #24522905811: bet record 02-rng/01c-bet-01-record.png, game after the round 02-rng/01b-bet-01.png.",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "serverSeedHash": "c733c66a87478e56da6e6739b1f290e438809711b684a04c1a073057beb9a5ee",
+    "clientSeed": "fgslide20261124yrba",
+    "nonce": 1,
+    "bet": {
+      "betInUnit": 100000,
+      "target": 2.0
+    },
+    "expected": {
+      "multiplierShownCutToTwoDecimals": "1.80",
+      "walletAfterInUnits": 4988234,
+      "note": "the bet went over the WebSocket; the helper waited for an HTTP answer. Frames in slide-frames-01.txt"
+    }
+  },
+  {
+    "id": "bet-2",
+    "source": "Bet 2 of the session of 2026-11-24, bet #24522916108: bet record 02-rng/01c-bet-02-record.png.",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "serverSeedHash": "c733c66a87478e56da6e6739b1f290e438809711b684a04c1a073057beb9a5ee",
+    "clientSeed": "fgslide20261124yrba",
+    "nonce": 2,
+    "bet": {
+      "betInUnit": 100000,
+      "target": 2.0
+    },
+    "expected": {
+      "multiplierShownCutToTwoDecimals": null,
+      "walletAfterInUnits": 5088234,
+      "note": "placed while looking for the answer of the server; all WebSocket messages in slide-frames-02.txt"
+    }
+  },
+  {
+    "id": "bet-3",
+    "source": "Bet 3 of the session of 2026-11-24, bet #24522924765: bet record 02-rng/01c-bet-03-record.png.",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "serverSeedHash": "c733c66a87478e56da6e6739b1f290e438809711b684a04c1a073057beb9a5ee",
+    "clientSeed": "fgslide20261124yrba",
+    "nonce": 3,
+    "bet": {
+      "betInUnit": 100000,
+      "target": 1.5
+    },
+    "expected": {
+      "multiplier": 1.2888,
+      "win": false,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4988234
+    }
+  },
+  {
+    "id": "bet-4",
+    "source": "Bet 4 of the session of 2026-11-24, bet #24522930084: bet record 02-rng/01c-bet-04-record.png.",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "serverSeedHash": "c733c66a87478e56da6e6739b1f290e438809711b684a04c1a073057beb9a5ee",
+    "clientSeed": "fgslide20261124yrba",
+    "nonce": 4,
+    "bet": {
+      "betInUnit": 100000,
+      "target": 1.01
+    },
+    "expected": {
+      "multiplier": 2.2958,
+      "win": true,
+      "winCoins": 151,
+      "winInUnit": 100667,
+      "walletAfterInUnits": 4988901
+    }
+  },
+  {
+    "id": "bet-5",
+    "source": "Bet 5 of the session of 2026-11-24, bet #24522936640: bet record 02-rng/01c-bet-05-record.png.",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "serverSeedHash": "c733c66a87478e56da6e6739b1f290e438809711b684a04c1a073057beb9a5ee",
+    "clientSeed": "fgslide20261124yrba",
+    "nonce": 5,
+    "bet": {
+      "betInUnit": 100000,
+      "target": 3.0
+    },
+    "expected": {
+      "multiplier": 1.0019,
+      "win": false,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4888901
+    }
+  },
+  {
+    "id": "bet-6",
+    "source": "Bet 6 of the session of 2026-11-24, bet #24522943347: bet record 02-rng/01c-bet-06-record.png.",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "serverSeedHash": "c733c66a87478e56da6e6739b1f290e438809711b684a04c1a073057beb9a5ee",
+    "clientSeed": "fgslide20261124yrba",
+    "nonce": 6,
+    "bet": {
+      "betInUnit": 100000,
+      "target": 1.2
+    },
+    "expected": {
+      "multiplier": 1.1436,
+      "win": false,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4788901
+    }
+  },
+  {
+    "id": "bet-7",
+    "source": "Bet 7 of the session of 2026-11-24, bet #24522950091: bet record 02-rng/01c-bet-07-record.png.",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "serverSeedHash": "c733c66a87478e56da6e6739b1f290e438809711b684a04c1a073057beb9a5ee",
+    "clientSeed": "fgslide20261124yrba",
+    "nonce": 7,
+    "bet": {
+      "betInUnit": 100000,
+      "target": 10.0
+    },
+    "expected": {
+      "multiplier": 55.2555,
+      "win": true,
+      "winCoins": 1500,
+      "winInUnit": 1000000,
+      "walletAfterInUnits": 5688901
+    }
+  },
+  {
+    "id": "bet-8",
+    "source": "Bet 8 of the session of 2026-11-24, bet #24522956643: bet record 02-rng/01c-bet-08-record.png.",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "serverSeedHash": "c733c66a87478e56da6e6739b1f290e438809711b684a04c1a073057beb9a5ee",
+    "clientSeed": "fgslide20261124yrba",
+    "nonce": 8,
+    "bet": {
+      "betInUnit": 100000,
+      "target": 1.1
+    },
+    "expected": {
+      "multiplier": 1.2079,
+      "win": true,
+      "winCoins": 165,
+      "winInUnit": 110000,
+      "walletAfterInUnits": 5698901
+    }
+  },
+  {
+    "id": "bet-9",
+    "source": "Bet 9 of the session of 2026-11-24, bet #24522963459: bet record 02-rng/01c-bet-09-record.png.",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "serverSeedHash": "c733c66a87478e56da6e6739b1f290e438809711b684a04c1a073057beb9a5ee",
+    "clientSeed": "fgslide20261124yrba",
+    "nonce": 9,
+    "bet": {
+      "betInUnit": 100000,
+      "target": 2.5
+    },
+    "expected": {
+      "multiplier": 16.5216,
+      "win": true,
+      "winCoins": 375,
+      "winInUnit": 250000,
+      "walletAfterInUnits": 5848901
+    }
+  },
+  {
+    "id": "bet-10",
+    "source": "Bet 10 of the session of 2026-11-24, bet #24522969966: bet record 02-rng/01c-bet-10-record.png.",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "serverSeedHash": "c733c66a87478e56da6e6739b1f290e438809711b684a04c1a073057beb9a5ee",
+    "clientSeed": "fgslide20261124yrba",
+    "nonce": 10,
+    "bet": {
+      "betInUnit": 100000,
+      "target": 1.05
+    },
+    "expected": {
+      "multiplier": 1.0695,
+      "win": true,
+      "winCoins": 157,
+      "winInUnit": 104667,
+      "walletAfterInUnits": 5853568
+    }
+  },
+  {
+    "id": "bet-11",
+    "source": "Bet 11 of the session of 2026-11-24, bet #24522975944: bet record 02-rng/01c-bet-11-record.png.",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "serverSeedHash": "c733c66a87478e56da6e6739b1f290e438809711b684a04c1a073057beb9a5ee",
+    "clientSeed": "fgslide20261124yrba",
+    "nonce": 11,
+    "bet": {
+      "betInUnit": 100000,
+      "target": 100.0
+    },
+    "expected": {
+      "multiplier": 1.5011,
+      "win": false,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 5753568
+    }
+  },
+  {
+    "id": "bet-12",
+    "source": "Bet 12 of the session of 2026-11-24, bet #24522982592: bet record 02-rng/01c-bet-12-record.png.",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "serverSeedHash": "c733c66a87478e56da6e6739b1f290e438809711b684a04c1a073057beb9a5ee",
+    "clientSeed": "fgslide20261124yrba",
+    "nonce": 12,
+    "bet": {
+      "betInUnit": 100000,
+      "target": 1.33
+    },
+    "expected": {
+      "multiplier": 1.2156,
+      "win": false,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 5653568
+    }
+  },
+  {
+    "id": "bet-13",
+    "source": "Bet 13 of the session of 2026-11-24, bet #24522988890: bet record 02-rng/01c-bet-13-record.png.",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "serverSeedHash": "c733c66a87478e56da6e6739b1f290e438809711b684a04c1a073057beb9a5ee",
+    "clientSeed": "fgslide20261124yrba",
+    "nonce": 13,
+    "bet": {
+      "betInUnit": 100000,
+      "target": 5.0
+    },
+    "expected": {
+      "multiplier": 1.0804,
+      "win": false,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 5553568
+    }
+  },
+  {
+    "id": "bet-14",
+    "source": "Bet 14 of the session of 2026-11-24, bet #24522994892: bet record 02-rng/01c-bet-14-record.png.",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "serverSeedHash": "c733c66a87478e56da6e6739b1f290e438809711b684a04c1a073057beb9a5ee",
+    "clientSeed": "fgslide20261124yrba",
+    "nonce": 14,
+    "bet": {
+      "betInUnit": 100000,
+      "target": 1.19
+    },
+    "expected": {
+      "multiplier": 1.7218,
+      "win": true,
+      "winCoins": 178,
+      "winInUnit": 118667,
+      "walletAfterInUnits": 5572235
+    }
+  },
+  {
+    "id": "bet-15",
+    "source": "Bet 15 of the session of 2026-11-24, bet #24523000800: bet record 02-rng/01c-bet-15-record.png, game after the round 02-rng/01b-bet-15.png.",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "serverSeedHash": "c733c66a87478e56da6e6739b1f290e438809711b684a04c1a073057beb9a5ee",
+    "clientSeed": "fgslide20261124yrba",
+    "nonce": 15,
+    "bet": {
+      "betInUnit": 100000,
+      "target": 1.5
+    },
+    "expected": {
+      "multiplier": 1.6854,
+      "win": true,
+      "winCoins": 225,
+      "winInUnit": 150000,
+      "walletAfterInUnits": 5622235
+    }
+  },
+  {
+    "id": "verifier-first",
+    "source": "Gamdom's verifier (the sandbox the Verify bet link of a Slide record opens), 02-rng/02-verifier-first.png",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "clientSeed": "fgslide20261124yrba",
+    "nonce": 1,
+    "expected": {
+      "multiplier": 1.8092
+    }
+  },
+  {
+    "id": "verifier-last",
+    "source": "Gamdom's verifier, 02-rng/04-verifier-last.png",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "clientSeed": "fgslide20261124yrba",
+    "nonce": 15,
+    "expected": {
+      "multiplier": 1.6854
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Gamdom's verifier, 02-rng/06-precision-test.png. Client seed fairgambling, nonce 9: the first 10 hex characters are 1,040,500,469,946, above 10^12, so the second 10 are used.",
+    "serverSeed": "c79e39a81fa337508bda3b5161ba65d8410fdb6d95f084ccd4fefb4f4f746ba7",
+    "clientSeed": "fairgambling",
+    "nonce": 9,
+    "expected": {
+      "step": 2,
+      "num": 2005541055,
+      "multiplier": 2.1201
+    }
+  }
+]

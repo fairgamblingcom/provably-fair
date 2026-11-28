@@ -1,0 +1,27 @@
+{
+  "perfectPairs": 0.9590361445783127,
+  "perfectPairsExact": "398/415",
+  "twentyOnePlusThree": 0.9629608735947469,
+  "mainBestRuleSet": 0.995673,
+  "mainStated": 0.996,
+  "mainShortBy": 0.0003269999999999662,
+  "moreThan16Cards": [
+    {
+      "rules": "double after split, resplit to 4 hands",
+      "share": 0.0000344,
+      "oneIn": 29072,
+      "mostCardsSeen": 28
+    },
+    {
+      "rules": "no double after split, resplit to 4 hands",
+      "share": 0.00002653,
+      "oneIn": 37698,
+      "mostCardsSeen": 28
+    },
+    {
+      "rules": "no resplit",
+      "oneIn": 55000000,
+      "mostCardsSeen": 19
+    }
+  ]
+}

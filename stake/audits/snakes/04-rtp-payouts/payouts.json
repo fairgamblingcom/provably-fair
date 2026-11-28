@@ -1,0 +1,198 @@
+{
+  "statedRtp": {
+    "value": 98.0,
+    "range": null,
+    "byBet": null,
+    "source": "The Description tab under the game on stake.com: \"RTP: 98.00%\", read on 2026-11-28 (03-game-logic/04d-stated-rtp.png)"
+  },
+  "rule": {
+    "game": "up to five rolls of two dice; the sum picks one of eleven tiles; a snake ends the game and pays nothing; the player can cash out after every other roll",
+    "multiplier": "the product of the multipliers of the tiles hit",
+    "payout": "bet amount times the product, not rounded to the two decimals the game displays"
+  },
+  "limits": {
+    "difficulties": {
+      "easy": "1 snake tiles of 11",
+      "medium": "3 snake tiles of 11",
+      "hard": "5 snake tiles of 11",
+      "expert": "7 snake tiles of 11",
+      "master": "9 snake tiles of 11"
+    },
+    "rolls": 5,
+    "minMultiplier": 1.01,
+    "maxMultiplier": 1851776.64,
+    "evidence": [
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/02a-board-medium.png",
+      "03-game-logic/04-odd.png",
+      "03-game-logic/02b-board-expert.png",
+      "03-game-logic/03-highest.png"
+    ]
+  },
+  "source": "Stake's documentation does not give the multipliers. The board of the first roll is read from the game before a bet, one screenshot per difficulty. The board of the later rolls is read from the game during a bet for easy, medium, hard and expert. For master no bet of the session survived the first roll, so its later multiplier of 18.00\u00d7 is read from a bet record, which shows the multiplier of every roll of the bet, also of rolls that were not played.",
+  "sums": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "boards": {
+    "easy": {
+      "firstRoll": [
+        2,
+        1.3,
+        1.2,
+        1.1,
+        1.01,
+        0,
+        1.01,
+        1.1,
+        1.2,
+        1.3,
+        2
+      ],
+      "firstRollEvidence": "03-game-logic/02-lowest.png",
+      "laterRolls": [
+        2,
+        1.3,
+        1.2,
+        1.1,
+        1.08,
+        0,
+        1.08,
+        1.1,
+        1.2,
+        1.3,
+        2
+      ],
+      "laterRollsEvidence": "02-rng/01e-bet-05-roll-2.png"
+    },
+    "medium": {
+      "firstRoll": [
+        4,
+        2.5,
+        1.4,
+        1.11,
+        0,
+        0,
+        0,
+        1.11,
+        1.4,
+        2.5,
+        4
+      ],
+      "firstRollEvidence": "03-game-logic/02a-board-medium.png",
+      "laterRolls": [
+        4,
+        2.5,
+        1.4,
+        1.2,
+        0,
+        0,
+        0,
+        1.2,
+        1.4,
+        2.5,
+        4
+      ],
+      "laterRollsEvidence": "02-rng/01e-bet-30-roll-2.png"
+    },
+    "hard": {
+      "firstRoll": [
+        7.5,
+        3,
+        1.38,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1.38,
+        3,
+        7.5
+      ],
+      "firstRollEvidence": "03-game-logic/04-odd.png",
+      "laterRolls": [
+        7.5,
+        3,
+        1.5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1.5,
+        3,
+        7.5
+      ],
+      "laterRollsEvidence": "02-rng/01b-bet-11.png"
+    },
+    "expert": {
+      "firstRoll": [
+        10,
+        3.82,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3.82,
+        10
+      ],
+      "firstRollEvidence": "03-game-logic/02b-board-expert.png",
+      "laterRolls": [
+        10,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        10
+      ],
+      "laterRollsEvidence": "02-rng/01b-bet-18.png"
+    },
+    "master": {
+      "firstRoll": [
+        17.64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        17.64
+      ],
+      "firstRollEvidence": "03-game-logic/03-highest.png",
+      "laterRolls": [
+        18,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        18
+      ],
+      "laterRollsEvidence": "02-rng/01c-bet-14-record.png"
+    }
+  }
+}

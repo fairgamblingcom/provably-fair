@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-RBT-KENO-001",
+  "casino": "rainbet",
+  "game": "keno",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-27",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 1000000,
+  "screenshots": 103,
+  "notApplicable": [],
+  "files": 120,
+  "bundleHash": "a7ae5036f5cba38d4c470f4372ccde872309247b3c3f2f058fbc6c027b6dd10a"
+}

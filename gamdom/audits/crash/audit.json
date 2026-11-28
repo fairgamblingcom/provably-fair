@@ -1,0 +1,79 @@
+{
+  "auditId": "FG-PF-2026-11-GAM-CRASH-001",
+  "casino": "gamdom",
+  "game": "crash",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-24",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs"
+  ],
+  "simulationRounds": null,
+  "screenshots": 7,
+  "notApplicable": [
+    {
+      "file": "01-commitment/01-seeds-before.png",
+      "reason": "Crash runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal. The chain is checked in 02-rng instead: the hash of every round leads back to the hash of the round before it and to the value Gamdom published."
+    },
+    {
+      "file": "01-commitment/02-seeds-after-play.png",
+      "reason": "Crash runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal. The chain is checked in 02-rng instead: the hash of every round leads back to the hash of the round before it and to the value Gamdom published."
+    },
+    {
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "reason": "Crash runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal. The chain is checked in 02-rng instead: the hash of every round leads back to the hash of the round before it and to the value Gamdom published."
+    },
+    {
+      "file": "01-commitment/04-seed-revealed.png",
+      "reason": "Crash runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal. The chain is checked in 02-rng instead: the hash of every round leads back to the hash of the round before it and to the value Gamdom published."
+    },
+    {
+      "file": "02-rng/01-history.png",
+      "reason": "Not part of this audit. Each of the three bets shows in the list of the last rounds after it (02-rng/01b-bet-01.png to 01b-bet-03.png) and in its bet record (02-rng/01c-bet-01-record.png to 01c-bet-03-record.png)."
+    },
+    {
+      "file": "02-rng/02-verifier-first.png",
+      "reason": "Not part of this audit. Gamdom's verifier for Crash is the sample code on CodeSandbox titled crash-verifier. The rounds are checked against our code in 02-rng/reference-cases.json."
+    },
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Not part of this audit. Whether the crash-verifier sandbox shows calculation steps is not checked yet."
+    },
+    {
+      "file": "02-rng/04-verifier-last.png",
+      "reason": "Not part of this audit. Gamdom's verifier for Crash is the sample code on CodeSandbox titled crash-verifier. The rounds are checked against our code in 02-rng/reference-cases.json."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Not part of this audit. Whether the crash-verifier sandbox shows calculation steps is not checked yet."
+    },
+    {
+      "file": "02-rng/06-precision-test.png",
+      "reason": "Not part of this audit: a round hash where reading fewer than 52 bits gives a different crash point, entered into the crash-verifier sandbox."
+    },
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Not part of this audit: the lowest cash-out target the game accepts. The exact RTP of a range of targets is in 04-rtp-payouts/enumeration.json."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Not part of this audit: the highest cash-out target the game accepts. The exact RTP of a range of targets is in 04-rtp-payouts/enumeration.json."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Not part of this audit: an odd cash-out target. The exact RTP of a range of targets is in 04-rtp-payouts/enumeration.json."
+    },
+    {
+      "file": "06-production/01-bet-win.png",
+      "reason": "The bet record of a winning bet is 02-rng/01c-bet-02-record.png (bet 2, cash-out at 2.00x, round 13.19x)."
+    },
+    {
+      "file": "06-production/02-bet-loss.png",
+      "reason": "The bet record of a losing bet is 02-rng/01c-bet-01-record.png (bet 1, cash-out at 2.00x, round 1.12x)."
+    }
+  ],
+  "files": 17,
+  "bundleHash": "0cd681ccae714e13d8ed58a9b8fb2d51eb7bdbdb4818f79bc091e1c61aa1b334"
+}

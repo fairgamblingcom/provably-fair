@@ -1,0 +1,12 @@
+[
+  {
+    "serverSeedHash": "b09089d6a06a4a976e9451a133aa0a742be327e4c73e79a7ffb3419f3dc66a84",
+    "serverSeed": "b899b103a92bf2fcf10eced97ef00fd496ae4dad56d14fcba404e31d3ef7e43e",
+    "clientSeed": "fgdrill2026112155h8",
+    "nonces": "1 to 20",
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "1ee6ad2d2117abc259f3fc1f2927ba4074123aeddfec17fae90b527f675635c4",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png"
+  }
+]

@@ -1,0 +1,7 @@
+[
+  {
+    "date": "2026-11-27",
+    "event": "Audit started and first session",
+    "detail": "Algorithm written from Rainbet's verifier code, with HMAC-SHA512, and checked against the verifier. 15 rounds of 0.10 on client seed fgmines20261127jzxc, nonces 0 to 14, on all four grids. Seed commitment, rotation and every revealed tile reproduce. Exact RTP of all 4,122 plans including the 1,000,000x cap, 1,000,000 boards simulated. 16 standard screenshots and 37 extras taken."
+  }
+]

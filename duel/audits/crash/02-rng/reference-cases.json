@@ -1,0 +1,51 @@
+[
+  {
+    "id": "bet-1",
+    "source": "Bet 1 of the session of 2026-11-25, bet qTT0EIe3DGFdMmw5cM, cash-out at 2.00: record 02-rng/01c-bet-01-record.png, Verify tab 02-rng/01d-bet-01-round.png",
+    "round": 1523685,
+    "hashReadDuringTheCountdown": "1d10f0c5f6c4393f1ef1dfa179aa804da5f2101af9bc610bf12b2acffdb0dbdf",
+    "drandRoundDuringTheCountdown": null,
+    "serverSeedHashed": "1d10f0c5f6c4393f1ef1dfa179aa804da5f2101af9bc610bf12b2acffdb0dbdf",
+    "serverSeed": "fb648e5e4ed855cce93c79e0cd1393a53722602aecb3ab12136aa699816db688",
+    "drandRound": 34253389,
+    "drandValue": "82b095d3b85182a534ef9ce4a4d6506302c41172d02e8e9564f2650ff1ffbe4fab4573506a8cc65e5dc34b7ac9a2709f",
+    "cashOutAt": 2,
+    "expected": { "crashedAtOnRecord": "1.58", "won": false, "balanceAfter": { "uncashoutable_balance": "3.628171940961206100", "cashoutable_balance": "1.264798422459552309" } }
+  },
+  {
+    "id": "bet-2",
+    "source": "Bet 2 of the session of 2026-11-25, bet qTT0h4P3gcncqjG4Vw, cash-out at 1.50: record 02-rng/01c-bet-02-record.png, Verify tab 02-rng/01d-bet-02-round.png",
+    "round": 1523687,
+    "hashReadDuringTheCountdown": "236a0eb1a2fc6b7265fddf2ffb62a3ee46f0c7940e0d5166f6574b70bad2f37b",
+    "drandRoundDuringTheCountdown": null,
+    "serverSeedHashed": "236a0eb1a2fc6b7265fddf2ffb62a3ee46f0c7940e0d5166f6574b70bad2f37b",
+    "serverSeed": "82f857124d9a89d281c87030b6c5a6720e7da9dc0c4e244408db9b9ada5e1d16",
+    "drandRound": 34253404,
+    "drandValue": "842ddd8aa14bb36e30d990199e594ac42119612f09ff742b8bcbd890e4d37ed92f8ae923ff0dd15977b1cbc01b438ff8",
+    "cashOutAt": 1.5,
+    "expected": { "crashedAtOnRecord": "3.35", "won": true, "balanceAfterTheStake": { "uncashoutable_balance": "3.618157921333727700", "cashoutable_balance": "1.264798422459552309" }, "balanceAfterThePayout": { "uncashoutable_balance": "3.618157921333727700", "cashoutable_balance": "1.279819451900769909" } }
+  },
+  {
+    "id": "bet-3",
+    "source": "Bet 3 of the session of 2026-11-25, bet yIISAPorR04YHV8Sf, cash-out at 1.10: record 02-rng/01c-bet-03-record.png, Verify tab 02-rng/01d-bet-03-round.png",
+    "round": 1523689,
+    "hashReadDuringTheCountdown": "2dee8db6cec28f4b37140f0cb1034460883ecbef637987bee118b53a603c8137",
+    "drandRoundDuringTheCountdown": null,
+    "serverSeedHashed": "2dee8db6cec28f4b37140f0cb1034460883ecbef637987bee118b53a603c8137",
+    "serverSeed": "1acccb8da8ba34956bd3818142d5b7beba2073df3e55dd8b62f82f862302a2e0",
+    "drandRound": 34253436,
+    "drandValue": "850a1a0d37f96cd10621dbee7501b24cc61714afe16ca7981ece014555698659240f07ada16c6ca985479153ed785081",
+    "cashOutAt": 1.1,
+    "expected": { "crashedAtOnRecord": "1.44", "won": true, "balanceAfterTheStake": { "uncashoutable_balance": "3.608143901706249300", "cashoutable_balance": "1.279819451900769909" }, "balanceAfterThePayout": { "uncashoutable_balance": "3.608143901706249300", "cashoutable_balance": "1.290834873490996149" } }
+  },
+  {
+    "id": "round-1523692",
+    "source": "The Fairness panel of the game during round 1523692 (01-commitment/01-seeds-before.png) and after it (01-commitment/02-seeds-after-play.png)",
+    "round": 1523692,
+    "serverSeedHashed": "b914f0d9886064d3f28eee99023a07b32d5d363b495978dd663cc90e0310f848",
+    "serverSeed": "38d0627b6479f8aac872179fcaafe13929a5dc693a08fd70aa36e2c6bbb45d2d",
+    "drandRound": 34253467,
+    "drandValuePrefix": "8e1b34307f16bd54d9eef81aa5698f950d5411f926eac9701edd257958c0ed4ccccf391538ea19fc5",
+    "expected": {}
+  }
+]

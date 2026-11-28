@@ -1,0 +1,457 @@
+{
+  "settings": 15,
+  "inputsPerFloat": 4294967296,
+  "inputsPerSegment": {
+    "10": {
+      "429496729": 4,
+      "429496730": 6
+    },
+    "20": {
+      "214748364": 4,
+      "214748365": 16
+    },
+    "30": {
+      "143165576": 14,
+      "143165577": 16
+    },
+    "40": {
+      "107374182": 24,
+      "107374183": 16
+    },
+    "50": {
+      "85899345": 4,
+      "85899346": 46
+    }
+  },
+  "minRtp": 0.9899999893968925,
+  "maxRtp": 0.9900000010617077,
+  "maxMultiplier": 49.5,
+  "settingsInDetail": [
+    {
+      "segments": 10,
+      "risk": "low",
+      "multipliers": [
+        {
+          "multiplier": 0,
+          "segments": 2,
+          "statedChance": 0.2,
+          "chance": 0.19999999972060323
+        },
+        {
+          "multiplier": 1.2,
+          "segments": 7,
+          "statedChance": 0.7,
+          "chance": 0.7000000001862645
+        },
+        {
+          "multiplier": 1.5,
+          "segments": 1,
+          "statedChance": 0.1,
+          "chance": 0.10000000009313226
+        }
+      ],
+      "maxMultiplier": 1.5,
+      "rtp": 0.9900000003632158
+    },
+    {
+      "segments": 10,
+      "risk": "medium",
+      "multipliers": [
+        {
+          "multiplier": 0,
+          "segments": 5,
+          "statedChance": 0.5,
+          "chance": 0.5
+        },
+        {
+          "multiplier": 1.5,
+          "segments": 2,
+          "statedChance": 0.2,
+          "chance": 0.19999999995343387
+        },
+        {
+          "multiplier": 1.9,
+          "segments": 1,
+          "statedChance": 0.1,
+          "chance": 0.10000000009313226
+        },
+        {
+          "multiplier": 2,
+          "segments": 1,
+          "statedChance": 0.1,
+          "chance": 0.10000000009313226
+        },
+        {
+          "multiplier": 3,
+          "segments": 1,
+          "statedChance": 0.1,
+          "chance": 0.09999999986030161
+        }
+      ],
+      "maxMultiplier": 3,
+      "rtp": 0.9899999998742715
+    },
+    {
+      "segments": 10,
+      "risk": "high",
+      "multipliers": [
+        {
+          "multiplier": 0,
+          "segments": 9,
+          "statedChance": 0.9,
+          "chance": 0.9000000001396984
+        },
+        {
+          "multiplier": 9.9,
+          "segments": 1,
+          "statedChance": 0.1,
+          "chance": 0.09999999986030161
+        }
+      ],
+      "maxMultiplier": 9.9,
+      "rtp": 0.989999998616986
+    },
+    {
+      "segments": 20,
+      "risk": "low",
+      "multipliers": [
+        {
+          "multiplier": 0,
+          "segments": 4,
+          "statedChance": 0.2,
+          "chance": 0.19999999925494194
+        },
+        {
+          "multiplier": 1.2,
+          "segments": 14,
+          "statedChance": 0.7,
+          "chance": 0.7000000006519258
+        },
+        {
+          "multiplier": 1.5,
+          "segments": 2,
+          "statedChance": 0.1,
+          "chance": 0.10000000009313226
+        }
+      ],
+      "maxMultiplier": 1.5,
+      "rtp": 0.9900000009220093
+    },
+    {
+      "segments": 20,
+      "risk": "medium",
+      "multipliers": [
+        {
+          "multiplier": 0,
+          "segments": 10,
+          "statedChance": 0.5,
+          "chance": 0.5
+        },
+        {
+          "multiplier": 1.5,
+          "segments": 2,
+          "statedChance": 0.1,
+          "chance": 0.10000000009313226
+        },
+        {
+          "multiplier": 1.8,
+          "segments": 1,
+          "statedChance": 0.05,
+          "chance": 0.05000000004656613
+        },
+        {
+          "multiplier": 2,
+          "segments": 6,
+          "statedChance": 0.3,
+          "chance": 0.2999999998137355
+        },
+        {
+          "multiplier": 3,
+          "segments": 1,
+          "statedChance": 0.05,
+          "chance": 0.05000000004656613
+        }
+      ],
+      "maxMultiplier": 3,
+      "rtp": 0.9899999999906868
+    },
+    {
+      "segments": 20,
+      "risk": "high",
+      "multipliers": [
+        {
+          "multiplier": 0,
+          "segments": 19,
+          "statedChance": 0.95,
+          "chance": 0.9500000001862645
+        },
+        {
+          "multiplier": 19.8,
+          "segments": 1,
+          "statedChance": 0.05,
+          "chance": 0.049999999813735485
+        }
+      ],
+      "maxMultiplier": 19.8,
+      "rtp": 0.9899999963119626
+    },
+    {
+      "segments": 30,
+      "risk": "low",
+      "multipliers": [
+        {
+          "multiplier": 0,
+          "segments": 6,
+          "statedChance": 0.2,
+          "chance": 0.19999999972060323
+        },
+        {
+          "multiplier": 1.2,
+          "segments": 21,
+          "statedChance": 0.7,
+          "chance": 0.7000000001862645
+        },
+        {
+          "multiplier": 1.5,
+          "segments": 3,
+          "statedChance": 0.1,
+          "chance": 0.10000000009313226
+        }
+      ],
+      "maxMultiplier": 1.5,
+      "rtp": 0.9900000003632158
+    },
+    {
+      "segments": 30,
+      "risk": "medium",
+      "multipliers": [
+        {
+          "multiplier": 0,
+          "segments": 15,
+          "statedChance": 0.5,
+          "chance": 0.5
+        },
+        {
+          "multiplier": 1.5,
+          "segments": 6,
+          "statedChance": 0.2,
+          "chance": 0.19999999995343387
+        },
+        {
+          "multiplier": 1.7,
+          "segments": 1,
+          "statedChance": 0.03333333333333333,
+          "chance": 0.033333333441987634
+        },
+        {
+          "multiplier": 2,
+          "segments": 6,
+          "statedChance": 0.2,
+          "chance": 0.19999999995343387
+        },
+        {
+          "multiplier": 3,
+          "segments": 1,
+          "statedChance": 0.03333333333333333,
+          "chance": 0.03333333320915699
+        },
+        {
+          "multiplier": 4,
+          "segments": 1,
+          "statedChance": 0.03333333333333333,
+          "chance": 0.033333333441987634
+        }
+      ],
+      "maxMultiplier": 4,
+      "rtp": 0.990000000083819
+    },
+    {
+      "segments": 30,
+      "risk": "high",
+      "multipliers": [
+        {
+          "multiplier": 0,
+          "segments": 29,
+          "statedChance": 0.9666666666666667,
+          "chance": 0.966666666790843
+        },
+        {
+          "multiplier": 29.7,
+          "segments": 1,
+          "statedChance": 0.03333333333333333,
+          "chance": 0.03333333320915699
+        }
+      ],
+      "maxMultiplier": 29.7,
+      "rtp": 0.9899999963119626
+    },
+    {
+      "segments": 40,
+      "risk": "low",
+      "multipliers": [
+        {
+          "multiplier": 0,
+          "segments": 8,
+          "statedChance": 0.2,
+          "chance": 0.19999999925494194
+        },
+        {
+          "multiplier": 1.2,
+          "segments": 28,
+          "statedChance": 0.7,
+          "chance": 0.7000000001862645
+        },
+        {
+          "multiplier": 1.5,
+          "segments": 4,
+          "statedChance": 0.1,
+          "chance": 0.10000000055879354
+        }
+      ],
+      "maxMultiplier": 1.5,
+      "rtp": 0.9900000010617077
+    },
+    {
+      "segments": 40,
+      "risk": "medium",
+      "multipliers": [
+        {
+          "multiplier": 0,
+          "segments": 20,
+          "statedChance": 0.5,
+          "chance": 0.5
+        },
+        {
+          "multiplier": 1.5,
+          "segments": 8,
+          "statedChance": 0.2,
+          "chance": 0.20000000018626451
+        },
+        {
+          "multiplier": 1.6,
+          "segments": 1,
+          "statedChance": 0.025,
+          "chance": 0.024999999906867743
+        },
+        {
+          "multiplier": 2,
+          "segments": 7,
+          "statedChance": 0.175,
+          "chance": 0.17499999981373549
+        },
+        {
+          "multiplier": 3,
+          "segments": 4,
+          "statedChance": 0.1,
+          "chance": 0.10000000009313226
+        }
+      ],
+      "maxMultiplier": 3,
+      "rtp": 0.9900000000372529
+    },
+    {
+      "segments": 40,
+      "risk": "high",
+      "multipliers": [
+        {
+          "multiplier": 0,
+          "segments": 39,
+          "statedChance": 0.975,
+          "chance": 0.9750000000931323
+        },
+        {
+          "multiplier": 39.6,
+          "segments": 1,
+          "statedChance": 0.025,
+          "chance": 0.024999999906867743
+        }
+      ],
+      "maxMultiplier": 39.6,
+      "rtp": 0.9899999963119626
+    },
+    {
+      "segments": 50,
+      "risk": "low",
+      "multipliers": [
+        {
+          "multiplier": 0,
+          "segments": 10,
+          "statedChance": 0.2,
+          "chance": 0.19999999972060323
+        },
+        {
+          "multiplier": 1.2,
+          "segments": 35,
+          "statedChance": 0.7,
+          "chance": 0.7000000001862645
+        },
+        {
+          "multiplier": 1.5,
+          "segments": 5,
+          "statedChance": 0.1,
+          "chance": 0.10000000009313226
+        }
+      ],
+      "maxMultiplier": 1.5,
+      "rtp": 0.9900000003632158
+    },
+    {
+      "segments": 50,
+      "risk": "medium",
+      "multipliers": [
+        {
+          "multiplier": 0,
+          "segments": 25,
+          "statedChance": 0.5,
+          "chance": 0.5
+        },
+        {
+          "multiplier": 1.5,
+          "segments": 13,
+          "statedChance": 0.26,
+          "chance": 0.2599999997764826
+        },
+        {
+          "multiplier": 2,
+          "segments": 8,
+          "statedChance": 0.16,
+          "chance": 0.1600000001490116
+        },
+        {
+          "multiplier": 3,
+          "segments": 3,
+          "statedChance": 0.06,
+          "chance": 0.060000000055879354
+        },
+        {
+          "multiplier": 5,
+          "segments": 1,
+          "statedChance": 0.02,
+          "chance": 0.02000000001862645
+        }
+      ],
+      "maxMultiplier": 5,
+      "rtp": 0.9900000002235174
+    },
+    {
+      "segments": 50,
+      "risk": "high",
+      "multipliers": [
+        {
+          "multiplier": 0,
+          "segments": 49,
+          "statedChance": 0.98,
+          "chance": 0.9800000002142042
+        },
+        {
+          "multiplier": 49.5,
+          "segments": 1,
+          "statedChance": 0.02,
+          "chance": 0.019999999785795808
+        }
+      ],
+      "maxMultiplier": 49.5,
+      "rtp": 0.9899999893968925
+    }
+  ]
+}

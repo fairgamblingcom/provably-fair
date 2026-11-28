@@ -1,0 +1,142 @@
+{
+ "statedRtp": {
+  "value": 99,
+  "range": null,
+  "byBet": null,
+  "source": "The description of the game on Stake: RTP 99.00 % and a house edge of 1 % (03-game-logic/01b-description-rtp.png)"
+ },
+ "rule": {
+  "cards": "one deck of 52 cards, shuffled from the seed for every bet; cards 1 to 5 are the first hand, every card that is not held is replaced from left to right by the next card of the deck, starting with card 6",
+  "payout": "bet amount times the multiplier of the line of the pay table the final hand makes, stake included; a hand that makes no line loses the stake"
+ },
+ "limits": {
+  "settings": "none",
+  "evidence": [
+   "03-game-logic/01-default.png",
+   "03-game-logic/01a-pay-table.png"
+  ]
+ },
+ "source": "The pay table is on the game: 03-game-logic/01-default.png, and with the payouts of a bet of 0.1 on 03-game-logic/01a-pay-table.png. Stake states an RTP of 99.00 % and one deck: 03-game-logic/01b-description-rtp.png.",
+ "payTable": [
+  {
+   "line": "royalFlush",
+   "shown": "ROYAL FLUSH",
+   "multiplier": 800,
+   "status": "stated in the pay table, not dealt in the session",
+   "evidence": "03-game-logic/01-default.png",
+   "bets": []
+  },
+  {
+   "line": "straightFlush",
+   "shown": "STRAIGHT FLUSH",
+   "multiplier": 60,
+   "status": "stated in the pay table, not dealt in the session",
+   "evidence": "03-game-logic/01-default.png",
+   "bets": []
+  },
+  {
+   "line": "fourOfAKind",
+   "shown": "4 OF A KIND",
+   "multiplier": 22,
+   "status": "stated in the pay table, not dealt in the session",
+   "evidence": "03-game-logic/01-default.png",
+   "bets": []
+  },
+  {
+   "line": "fullHouse",
+   "shown": "FULL HOUSE",
+   "multiplier": 9,
+   "status": "stated in the pay table, not dealt in the session",
+   "evidence": "03-game-logic/01-default.png",
+   "bets": []
+  },
+  {
+   "line": "flush",
+   "shown": "FLUSH",
+   "multiplier": 6,
+   "status": "stated in the pay table, not dealt in the session",
+   "evidence": "03-game-logic/01-default.png",
+   "bets": []
+  },
+  {
+   "line": "straight",
+   "shown": "STRAIGHT",
+   "multiplier": 4,
+   "status": "stated in the pay table, not dealt in the session",
+   "evidence": "03-game-logic/01-default.png",
+   "bets": []
+  },
+  {
+   "line": "threeOfAKind",
+   "shown": "3 OF A KIND",
+   "multiplier": 3,
+   "status": "paid in the session",
+   "evidence": "02-rng/01c-bet-05-record.png",
+   "bets": [
+    5,
+    17,
+    20
+   ]
+  },
+  {
+   "line": "twoPair",
+   "shown": "2 PAIR",
+   "multiplier": 2,
+   "status": "paid in the session",
+   "evidence": "02-rng/01c-bet-15-record.png",
+   "bets": [
+    15
+   ]
+  },
+  {
+   "line": "jacksOrBetter",
+   "shown": "PAIR OF JACKS OR BETTER",
+   "multiplier": 1,
+   "status": "paid in the session",
+   "evidence": "02-rng/01c-bet-02-record.png",
+   "bets": [
+    2,
+    3,
+    12,
+    18
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "rule": "The first five cards of the shuffled deck are the first hand",
+   "status": "observed in all 20 bets",
+   "evidence": "02-rng/01c-bet-01-record.png, 02-rng/02-verifier-first.png"
+  },
+  {
+   "rule": "A card that is not held is replaced by the next card of the deck, from left to right, starting with the sixth card",
+   "status": "observed in all 19 bets with a draw",
+   "evidence": "02-rng/01c-bet-20-record.png, 02-rng/04-verifier-last.png"
+  },
+  {
+   "rule": "Any number of cards can be held, from none to all five",
+   "status": "observed",
+   "evidence": "02-rng/01e-bet-07-dealt.png, 02-rng/01e-bet-08-dealt.png"
+  },
+  {
+   "rule": "A pair lower than jacks pays nothing",
+   "status": "observed",
+   "evidence": "02-rng/01c-bet-11-record.png"
+  },
+  {
+   "rule": "A pair of jacks, queens, kings or aces returns the stake",
+   "status": "observed",
+   "evidence": "02-rng/01c-bet-02-record.png, 02-rng/01c-bet-03-record.png, 02-rng/01c-bet-18-record.png"
+  },
+  {
+   "rule": "A straight is five ranks in a row, and the ace counts high or low",
+   "status": "not dealt in the session; the usual rule, assumed",
+   "evidence": ""
+  },
+  {
+   "rule": "A royal flush is ten to ace in one suit",
+   "status": "not dealt in the session; the usual rule, assumed",
+   "evidence": ""
+  }
+ ]
+}

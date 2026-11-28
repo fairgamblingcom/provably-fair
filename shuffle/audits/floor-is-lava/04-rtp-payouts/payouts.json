@@ -1,0 +1,37 @@
+{
+  "statedRtp": {
+    "value": 98,
+    "range": null,
+    "byBet": null,
+    "source": "The description under the game states an edge of 2.00 % and a 98% RTP (03-game-logic/04c-description.png)"
+  },
+  "rule": {
+    "boards": "147 floats draw the numbers 0 to 146 without replacement. A number n is tile n mod 49 of level floor(n / 49), and the order in which a level's tiles are drawn is the order in which they fall.",
+    "rounds": "per difficulty, tiles that fall in a round, rounds per level and tiles that survive a level: easy 7, 6 and 7; medium 11, 4 and 5; hard 23, 2 and 3; toxic 48, 1 and 1",
+    "loss": "the round is lost when the tile picked is among the tiles that fall in that round",
+    "multiplier": "0.98 × 49^(levels cleared + 1) / (tiles left on the board × surviving tiles^levels cleared)",
+    "payout": "the stake times the multiplier at the moment of the cash-out. The game shows the multiplier with two decimals, cut off, and pays on the full value."
+  },
+  "source": {
+    "multipliers": "Shuffle's documentation gives the formula without the share of 0.98. Shuffle's server sends the multiplier after every round survived, and the game states the amount to cash out, the current multiplier and the multiplier of the next jump: 02-rng/01e-bet-NN-round-KK.png.",
+    "statedRtp": "The description under the game states an edge of 2.00 % (03-game-logic/04c-description.png) and, further down in the same text, a 98% RTP and top payouts of 336.14x on Easy and 115,296.02x on Toxic."
+  },
+  "settings": [
+    {
+      "screenshot": "03-game-logic/02-lowest.png",
+      "difficulty": "easy"
+    },
+    {
+      "screenshot": "03-game-logic/03-highest.png",
+      "difficulty": "toxic"
+    },
+    {
+      "screenshot": "03-game-logic/04-odd.png",
+      "difficulty": "hard"
+    },
+    {
+      "screenshot": "03-game-logic/04a-medium.png",
+      "difficulty": "medium"
+    }
+  ]
+}

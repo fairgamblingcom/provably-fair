@@ -1,0 +1,8 @@
+{
+  "statedRtp": {
+    "value": 96,
+    "range": null,
+    "byBet": null,
+    "source": "The rules state an RTP of 96.00 % (rainbet/audits/hilo/03-game-logic/01a-rules.png)"
+  }
+}

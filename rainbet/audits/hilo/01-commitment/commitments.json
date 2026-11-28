@@ -1,0 +1,14 @@
+[
+  {
+    "serverSeedHash": "fae0c987f9ae88d5752eabd98944d2feffa4b304a063d2fb0f0f638d9b96e00e",
+    "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+    "clientSeed": "fghilo202611270zsa",
+    "nonces": "0 to 14",
+    "nonceAfterPlay": 15,
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "fd4267dc6886671eec675658b1e23941a2ffe6647898768f9d15a55d4db5f636",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png",
+    "note": "The client seed of this session was set by the rotation at the end of the Chicken Cross session"
+  }
+]

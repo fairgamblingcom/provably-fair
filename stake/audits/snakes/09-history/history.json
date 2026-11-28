@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-11-21",
+    "event": "Audit started",
+    "detail": "The board of the first roll read from the game at all five difficulties, one screenshot each. Algorithm written and checked against Stake's calculation page, exact RTP computed, 10,000,000 games simulated."
+  },
+  {
+    "date": "2026-11-21",
+    "event": "First session",
+    "detail": "30 bets on client seed fgsnakes20261121jqo0, nonces 1 to 30. Seed commitment, rotation and all 30 bets reproduce, with both dice of all five rolls of every bet. The board of the later rolls was read during the bets and from the bet records. 16 standard screenshots and 108 extras taken, including every bet after its last roll and on its bet record, the total after every roll that did not hit a snake, Stake's calculation for the first and the last bet and the precision test."
+  }
+]

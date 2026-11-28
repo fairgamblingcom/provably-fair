@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-STK-SCARAB-SPIN-001",
+  "casino": "stake",
+  "game": "scarab-spin",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-22",
+  "statedRtp": 97.84,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 180,
+  "notApplicable": [],
+  "files": 196,
+  "bundleHash": "d9e1ea791916c96f6bf11c9fb95f803c3044ac995011a761699cf92060cc22cb"
+}

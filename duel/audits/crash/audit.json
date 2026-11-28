@@ -1,0 +1,52 @@
+{
+  "auditId": "FG-PF-2026-11-DUE-CRASH-001",
+  "casino": "duel",
+  "game": "crash",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-25",
+  "statedRtp": 100,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": null,
+  "screenshots": 14,
+  "notApplicable": [
+    {
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "reason": "Crash has no seed pair: every round has its own server seed, shown as a hash during the round and revealed after it. There is nothing to rotate."
+    },
+    {
+      "file": "01-commitment/04-seed-revealed.png",
+      "reason": "Crash has no seed pair: every round has its own server seed, shown as a hash during the round and revealed after it. The revealed seed of each round of the session is in 02-rng/01d-bet-01-round.png to 01d-bet-03-round.png."
+    },
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Duel's verifier shows the result and the code it runs on one screen: 02-verifier-first.png and 04-verifier-last.png."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Duel's verifier shows the result and the code it runs on one screen: 02-verifier-first.png and 04-verifier-last.png."
+    },
+    {
+      "file": "02-rng/06-precision-test.png",
+      "reason": "The 5,013 rounds of Duel's history in history-rounds.json are checked to eight decimals by run.mjs."
+    },
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "The only setting is the cash-out target; its chance and RTP for every target are computed in 04-rtp-payouts/enumeration.json."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "The only setting is the cash-out target; its chance and RTP for every target are computed in 04-rtp-payouts/enumeration.json."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "The only setting is the cash-out target; its chance and RTP for every target are computed in 04-rtp-payouts/enumeration.json."
+    }
+  ],
+  "files": 28,
+  "bundleHash": "4e236d9bf8d9907a2727b3e7f7699eb9a2c0191fea07caa803be02097a1c47de"
+}

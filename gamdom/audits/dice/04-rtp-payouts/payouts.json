@@ -1,0 +1,65 @@
+{
+  "statedRtp": {
+    "value": 99,
+    "range": null,
+    "byBet": null,
+    "source": "The description under the game states \"100% (up to $5,000 in wagers)\" and 99 % after (03-game-logic/04b-description.png); the Zero Edge window says \"Play at 0% house edge\" up to 5,000 USD of wagers a day (03-game-logic/01a-zero-edge.png). This 100 % is Gamdom's Zero Edge offer and counts the 1 % that Gamdom states it returns through rakeback and bonuses. The game itself pays 99 %, the value given here.",
+    "note": "Gamdom presents its originals as zero edge: the game pays 99 %, and Gamdom states the remaining 1 % is returned through rakeback and bonuses."
+  },
+  "rule": {
+    "win": "rollType OVER wins when the roll is above rollOver, UNDER when it is below; a roll equal to rollOver loses",
+    "multiplier": "(1 / chance) × 0.99 in double precision, chance = winning values / 10^9",
+    "payout": "stake in units of 0.000001 times the multiplier, cut to whole units",
+    "fromChance": "a chance typed in percent becomes rollOver = chance × 10^7 (Roll Under) or 10^9 − 1 − chance × 10^7 (Roll Over)"
+  },
+  "source": {
+    "code": "gamdom/docs/provably-fair-2026-11-24.md, Sample Code, Dice: only the roll; the payout rule is not in the code",
+    "game": "the six wins of the session: winInUnit in the server's answers, 02-rng/01c-bet-*-record.png"
+  },
+  "limits": {
+    "minChance": 0.02,
+    "maxChanceUnder": 98,
+    "maxChanceOver": 98.01,
+    "maxMultiplierShown": "4950.00",
+    "minMultiplierShown": "1.01",
+    "evidence": [
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/03-highest.png"
+    ],
+    "tests": [
+      {
+        "direction": "Roll Over",
+        "chanceTyped": "0.001",
+        "shown": {
+          "chance": "0.02",
+          "target": "99.98",
+          "multiplier": "4950.00"
+        }
+      },
+      {
+        "direction": "Roll Over",
+        "chanceTyped": "99.99",
+        "shown": {
+          "chance": "98.01",
+          "target": "1.99",
+          "multiplier": "1.01"
+        }
+      },
+      {
+        "direction": "Roll Under",
+        "chanceTyped": "98.01",
+        "shown": {
+          "chance": "98.00",
+          "target": "98.00",
+          "multiplier": "1.01"
+        },
+        "note": "bet 7"
+      }
+    ]
+  },
+  "zeroEdge": {
+    "game": "03-game-logic/01a-zero-edge.png: 0% house edge on the first 5,000 USD of wagers a day, after that 1%",
+    "blog": "https://gamdom.com/blog/gamdom-originals-100-rtp: 100% RTP on all Originals, instant rakeback on the first $5k wagered daily",
+    "session": "the balance moved by exactly the payout minus the stake after every bet of the session"
+  }
+}

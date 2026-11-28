@@ -1,0 +1,14 @@
+[
+  {
+    "serverSeedHash": "fce2533e49e44f92d3e5d8cf2457df9ae02dc78e5393c72e9f60f27fb2a28013",
+    "serverSeed": "5a8b45fe87ee47fc56d5305acaa0cb3e25daac4d8c08739c9ccced3791852a34",
+    "clientSeed": "fgtower20261127hagi",
+    "nonces": "0 to 14",
+    "nonceAfterPlay": 15,
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "befc372a41ad96e2bec04f9afe6ef4766a522def68b950d964466bb90a603e5b",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png",
+    "note": "The client seed of this session was set by the rotation at the end of the Roulette session"
+  }
+]

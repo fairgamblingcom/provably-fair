@@ -1,0 +1,28 @@
+{
+  "statedRtp": {
+    "value": 99,
+    "range": null,
+    "byBet": null,
+    "source": "The description's table says \"RTP 100%\" and its text \"100% RTP for the first $5,000 in wagers (99% thereafter)\". This 100 % is Gamdom's Zero Edge offer and counts the 1 % that Gamdom states it returns through rakeback and bonuses. The game itself pays 99 %, the value given here.",
+    "note": "Gamdom presents its originals as zero edge: the game pays 99 %, and Gamdom states the remaining 1 % is returned through rakeback and bonuses."
+  },
+  "rule": {
+    "dice": "two dice from 16 bits each, floor(value / 65536 × 6) + 1",
+    "win": "under T wins below T, over T above T; a total equal to T loses",
+    "multiplier": "0.99 × 36 / winning totals on fair dice, rounded to four decimals; the game shows it with two",
+    "payout": "through Gamdom's coins, cut to whole coins"
+  },
+  "source": {
+    "code": "gamdom/docs/provably-fair-2026-11-24.md, Sample Code, Pocket Dice: the dice and the risk rolls",
+    "game": "the server's answers to the 16 bets; bet 5 rolled its target and paid nothing"
+  },
+  "limits": {
+    "minBet": 0.01,
+    "maxBet": 12500,
+    "targets": "under 3 to 12, over 2 to 11"
+  },
+  "description": {
+    "says": "Land exactly on your number, and the round is void, and your stake is returned",
+    "riskMode": "Risk Mode can optionally be activated after any winning round"
+  }
+}

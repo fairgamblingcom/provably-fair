@@ -1,0 +1,83 @@
+[
+  {
+    "id": "documentation-chain",
+    "source": "shuffle/docs/provably-fair-2026-11-22.md, Game Events, section Crash: the hash of game 1323184 is the SHA-256 of the hash of game 1323185",
+    "hash": "2f824ebb9548a4d24d042ecab390acd1dc931048f696dc03c738937852825ac0",
+    "expected": {
+      "previousHash": "20f42ccc46fed8e005767f85eb4bd5d42d3bd2a72b01ae77dcc7071bec280265"
+    }
+  },
+  {
+    "id": "bet-1-game-4210911",
+    "source": "Bet 1 of 2026-11-22, bet ID ChJkZiHUABH2qXRJ8nwDW: 0.01 USDT, cash-out at 2.00. The game after the round: 02-rng/01b-bet-01.png. The record of the round: 02-rng/01c-bet-01-round.png, with the hash and the seed on 01d-bet-01-hash.png. The bet record: 02-rng/01e-bet-01-record.png.",
+    "game": 4210911,
+    "hash": "ed37905e51efb5a7813895ffcf5b54a5856ffd76f516fd2cca7fe742f02b6eef",
+    "seed": "000000000000000000033ab71b5fa7edcafe388e5f49719f1de8e1f8d0670460",
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT",
+      "cashOutAt": 2
+    },
+    "expected": {
+      "multiplier": 2.25,
+      "cashedOutAt": 2,
+      "payout": 0.02,
+      "balanceBefore": "4.80681787",
+      "balanceAfter": "4.81681787"
+    }
+  },
+  {
+    "id": "bet-2-game-4213034",
+    "source": "Bet 2 of 2026-11-23, bet ID ChL2wYEi1jUEmtqGUUR3x: 0.01 USDT at 2.00. The game after the round: 02-rng/01b-bet-02.png. The record of the round: 02-rng/01c-bet-02-round.png, with the hash and the seed on 01d-bet-02-hash.png. The bet record: 02-rng/01e-bet-02-record.png.",
+    "game": 4213034,
+    "hash": "23b999e72bd8a0ed7031ab73bd40ee577b20ef955e7dda6fd3cbdc57f8768799",
+    "seed": "000000000000000000033ab71b5fa7edcafe388e5f49719f1de8e1f8d0670460",
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT",
+      "cashOutAt": 2
+    },
+    "expected": {
+      "multiplier": 1.87,
+      "payout": 0,
+      "balanceBefore": "4.85188009",
+      "balanceAfter": "4.84188009"
+    }
+  },
+  {
+    "id": "bet-3-game-4215651",
+    "source": "Bet 3 of 2026-11-24, 11:48 CET, bet ID ChMcycZvnB4rdMsFmSspW: 0.01 USDT at 2.00. The game after the round: 02-rng/01b-bet-03.png. The record of the round: 02-rng/01c-bet-03-round.png, with the hash and the seed on 01d-bet-03-hash.png. The bet record: 02-rng/01e-bet-03-record.png.",
+    "game": 4215651,
+    "hash": "2311eb2ae2424f53189491b6eaa1c3bfade001ab34812df4b9aa45e16948c989",
+    "seed": "000000000000000000033ab71b5fa7edcafe388e5f49719f1de8e1f8d0670460",
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT",
+      "cashOutAt": 2
+    },
+    "expected": {
+      "multiplier": 1.25,
+      "payout": 0,
+      "balanceBefore": "4.81695392",
+      "balanceAfter": "4.80695392"
+    }
+  },
+  {
+    "id": "bet-4-game-4218755",
+    "source": "Bet 4 of 2026-11-25, 11:43 CET, bet ID ChPWR3SXxxVVPEAd3upJy: 0.01 USDT at 2.00. The game after the round: 02-rng/01b-bet-04.png. The record of the round: 02-rng/01c-bet-04-round.png, with the hash and the seed on 01d-bet-04-hash.png. The bet record: 02-rng/01e-bet-04-record.png.",
+    "game": 4218755,
+    "hash": "5ea56b01b6b2af1e6b4dea2ef88e5913cf358b908b860004b45ea76fd7fb2709",
+    "seed": "000000000000000000033ab71b5fa7edcafe388e5f49719f1de8e1f8d0670460",
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT",
+      "cashOutAt": 2
+    },
+    "expected": {
+      "multiplier": 714.95,
+      "payout": 0.02,
+      "balanceBefore": "4.81695392",
+      "balanceAfter": "4.82695392"
+    }
+  }
+]

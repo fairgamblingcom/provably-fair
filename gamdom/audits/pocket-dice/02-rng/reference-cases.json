@@ -1,0 +1,521 @@
+[
+  {
+    "id": "bet-1",
+    "source": "Bet 1 of the session of 2026-11-24, bet #24524201867: bet record 02-rng/01c-bet-01-record.png, the game after the roll 02-rng/01b-bet-01.png.",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "serverSeedHash": "3c35508d240b059d742b82f6cc7ae3d69a2283f6d830402e16eaff10954ddc9c",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 1,
+    "bet": {
+      "betInUnit": 10000,
+      "direction": "under",
+      "target": 7,
+      "multiplierShown": "2.38"
+    },
+    "expected": {
+      "dice": [
+        4,
+        6
+      ],
+      "multiplier": 0,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4865571
+    }
+  },
+  {
+    "id": "bet-2",
+    "source": "Bet 2 of the session of 2026-11-24, bet #24524210539: bet record 02-rng/01c-bet-02-record.png.",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "serverSeedHash": "3c35508d240b059d742b82f6cc7ae3d69a2283f6d830402e16eaff10954ddc9c",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 2,
+    "bet": {
+      "betInUnit": 10000,
+      "direction": "over",
+      "target": 7,
+      "multiplierShown": "2.38"
+    },
+    "expected": {
+      "dice": [
+        3,
+        1
+      ],
+      "multiplier": 0,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4855571
+    }
+  },
+  {
+    "id": "bet-3",
+    "source": "Bet 3 of the session of 2026-11-24, bet #24524215406: bet record 02-rng/01c-bet-03-record.png.",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "serverSeedHash": "3c35508d240b059d742b82f6cc7ae3d69a2283f6d830402e16eaff10954ddc9c",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 3,
+    "bet": {
+      "betInUnit": 10000,
+      "direction": "under",
+      "target": 7,
+      "multiplierShown": "2.38"
+    },
+    "expected": {
+      "dice": [
+        6,
+        3
+      ],
+      "multiplier": 0,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4845571
+    }
+  },
+  {
+    "id": "bet-4",
+    "source": "Bet 4 of the session of 2026-11-24, bet #24524220187: bet record 02-rng/01c-bet-04-record.png.",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "serverSeedHash": "3c35508d240b059d742b82f6cc7ae3d69a2283f6d830402e16eaff10954ddc9c",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 4,
+    "bet": {
+      "betInUnit": 10000,
+      "direction": "over",
+      "target": 6,
+      "multiplierShown": "1.70"
+    },
+    "expected": {
+      "dice": [
+        1,
+        1
+      ],
+      "multiplier": 0,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4835571
+    }
+  },
+  {
+    "id": "bet-5",
+    "source": "Bet 5 of the session of 2026-11-24, bet #24524225076: bet record 02-rng/01c-bet-05-record.png.",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "serverSeedHash": "3c35508d240b059d742b82f6cc7ae3d69a2283f6d830402e16eaff10954ddc9c",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 5,
+    "bet": {
+      "betInUnit": 10000,
+      "direction": "under",
+      "target": 8,
+      "multiplierShown": "1.70"
+    },
+    "expected": {
+      "dice": [
+        5,
+        3
+      ],
+      "multiplier": 0,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4825571
+    }
+  },
+  {
+    "id": "bet-6",
+    "source": "Bet 6 of the session of 2026-11-24, bet #24524229598: bet record 02-rng/01c-bet-06-record.png.",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "serverSeedHash": "3c35508d240b059d742b82f6cc7ae3d69a2283f6d830402e16eaff10954ddc9c",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 6,
+    "bet": {
+      "betInUnit": 10000,
+      "direction": "under",
+      "target": 3,
+      "multiplierShown": "35.64"
+    },
+    "expected": {
+      "dice": [
+        5,
+        3
+      ],
+      "multiplier": 0,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4815571
+    }
+  },
+  {
+    "id": "bet-7",
+    "source": "Bet 7 of the session of 2026-11-24, bet #24524234365: bet record 02-rng/01c-bet-07-record.png.",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "serverSeedHash": "3c35508d240b059d742b82f6cc7ae3d69a2283f6d830402e16eaff10954ddc9c",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 7,
+    "bet": {
+      "betInUnit": 10000,
+      "direction": "over",
+      "target": 11,
+      "multiplierShown": "35.64"
+    },
+    "expected": {
+      "dice": [
+        4,
+        4
+      ],
+      "multiplier": 0,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4805571
+    }
+  },
+  {
+    "id": "bet-8",
+    "source": "Bet 8 of the session of 2026-11-24, bet #24524238952: bet record 02-rng/01c-bet-08-record.png.",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "serverSeedHash": "3c35508d240b059d742b82f6cc7ae3d69a2283f6d830402e16eaff10954ddc9c",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 8,
+    "bet": {
+      "betInUnit": 10000,
+      "direction": "over",
+      "target": 7,
+      "multiplierShown": "2.38"
+    },
+    "expected": {
+      "dice": [
+        2,
+        3
+      ],
+      "multiplier": 0,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4795571
+    }
+  },
+  {
+    "id": "bet-9",
+    "source": "Bet 9 of the session of 2026-11-24, bet #24524243663: bet record 02-rng/01c-bet-09-record.png.",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "serverSeedHash": "3c35508d240b059d742b82f6cc7ae3d69a2283f6d830402e16eaff10954ddc9c",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 9,
+    "bet": {
+      "betInUnit": 10000,
+      "direction": "under",
+      "target": 7,
+      "multiplierShown": "2.38"
+    },
+    "expected": {
+      "dice": [
+        4,
+        6
+      ],
+      "multiplier": 0,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4785571
+    }
+  },
+  {
+    "id": "bet-10",
+    "source": "Bet 10 of the session of 2026-11-24, bet #24524248375: bet record 02-rng/01c-bet-10-record.png.",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "serverSeedHash": "3c35508d240b059d742b82f6cc7ae3d69a2283f6d830402e16eaff10954ddc9c",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 10,
+    "bet": {
+      "betInUnit": 10000,
+      "direction": "over",
+      "target": 5,
+      "multiplierShown": "1.37"
+    },
+    "expected": {
+      "dice": [
+        2,
+        1
+      ],
+      "multiplier": 0,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4775571
+    }
+  },
+  {
+    "id": "bet-11",
+    "source": "Bet 11 of the session of 2026-11-24, bet #24524253290: bet record 02-rng/01c-bet-11-record.png.",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "serverSeedHash": "3c35508d240b059d742b82f6cc7ae3d69a2283f6d830402e16eaff10954ddc9c",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 11,
+    "bet": {
+      "betInUnit": 10000,
+      "direction": "under",
+      "target": 9,
+      "multiplierShown": "1.37"
+    },
+    "expected": {
+      "dice": [
+        5,
+        6
+      ],
+      "multiplier": 0,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4765571
+    }
+  },
+  {
+    "id": "bet-12",
+    "source": "Bet 12 of the session of 2026-11-24, bet #24524257952: bet record 02-rng/01c-bet-12-record.png.",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "serverSeedHash": "3c35508d240b059d742b82f6cc7ae3d69a2283f6d830402e16eaff10954ddc9c",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 12,
+    "bet": {
+      "betInUnit": 10000,
+      "direction": "over",
+      "target": 7,
+      "multiplierShown": "2.38"
+    },
+    "expected": {
+      "dice": [
+        1,
+        4
+      ],
+      "multiplier": 0,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4755571
+    }
+  },
+  {
+    "id": "bet-13",
+    "source": "Bet 13 of the session of 2026-11-24, bet #24524262641: bet record 02-rng/01c-bet-13-record.png.",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "serverSeedHash": "3c35508d240b059d742b82f6cc7ae3d69a2283f6d830402e16eaff10954ddc9c",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 13,
+    "bet": {
+      "betInUnit": 10000,
+      "direction": "under",
+      "target": 7,
+      "multiplierShown": "2.38"
+    },
+    "expected": {
+      "dice": [
+        4,
+        2
+      ],
+      "multiplier": 2.376,
+      "winCoins": 35,
+      "winInUnit": 23333,
+      "walletAfterInUnits": 4768904
+    }
+  },
+  {
+    "id": "bet-14",
+    "source": "Bet 14 of the session of 2026-11-24, bet #24524267715: bet record 02-rng/01c-bet-14-record.png.",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "serverSeedHash": "3c35508d240b059d742b82f6cc7ae3d69a2283f6d830402e16eaff10954ddc9c",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 14,
+    "bet": {
+      "betInUnit": 10000,
+      "direction": "over",
+      "target": 8,
+      "multiplierShown": "3.56"
+    },
+    "expected": {
+      "dice": [
+        5,
+        5
+      ],
+      "multiplier": 3.564,
+      "winCoins": 53,
+      "winInUnit": 35333,
+      "walletAfterInUnits": 4794237
+    }
+  },
+  {
+    "id": "bet-15",
+    "source": "Bet 15 of the session of 2026-11-24, bet #24524272623: bet record 02-rng/01c-bet-15-record.png, the game after the roll 02-rng/01b-bet-15.png.",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "serverSeedHash": "3c35508d240b059d742b82f6cc7ae3d69a2283f6d830402e16eaff10954ddc9c",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 15,
+    "bet": {
+      "betInUnit": 10000,
+      "direction": "under",
+      "target": 6,
+      "multiplierShown": "3.56"
+    },
+    "expected": {
+      "dice": [
+        4,
+        5
+      ],
+      "multiplier": 0,
+      "winCoins": 0,
+      "winInUnit": 0,
+      "walletAfterInUnits": 4784237
+    }
+  },
+  {
+    "id": "bet-16",
+    "source": "Bet 16 of the session of 2026-11-24, bet #24524280840: bet record 02-rng/01c-bet-16-record.png.",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "serverSeedHash": "3c35508d240b059d742b82f6cc7ae3d69a2283f6d830402e16eaff10954ddc9c",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 16,
+    "bet": {
+      "betInUnit": 10000,
+      "direction": "over",
+      "target": 2,
+      "multiplierShown": "1.02"
+    },
+    "expected": {
+      "dice": [
+        6,
+        5
+      ],
+      "multiplier": 1.0183,
+      "winCoins": 15,
+      "winInUnit": 10000,
+      "walletAfterInUnits": 4784237
+    }
+  },
+  {
+    "id": "verifier-first",
+    "source": "Gamdom's verifier (the sandbox the Verify bet link of a Pocket Dice record opens), 02-rng/02-verifier-first.png: the two dice of the main game and the 30 risk rolls",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 1,
+    "expected": {
+      "dice": [
+        4,
+        6
+      ],
+      "riskRolls": [
+        6,
+        3,
+        5,
+        2,
+        4,
+        2,
+        2,
+        5,
+        4,
+        4,
+        6,
+        1,
+        2,
+        4,
+        4,
+        1,
+        4,
+        5,
+        1,
+        1,
+        4,
+        4,
+        1,
+        4,
+        4,
+        2,
+        6,
+        4,
+        6,
+        5
+      ]
+    }
+  },
+  {
+    "id": "verifier-last",
+    "source": "Gamdom's verifier (the sandbox the Verify bet link of a Pocket Dice record opens), 02-rng/04-verifier-last.png: the two dice of the main game and the 30 risk rolls",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "clientSeed": "fgpocketdice20261124m40m",
+    "nonce": 16,
+    "expected": {
+      "dice": [
+        6,
+        5
+      ],
+      "riskRolls": [
+        5,
+        4,
+        6,
+        2,
+        6,
+        4,
+        6,
+        4,
+        1,
+        6,
+        6,
+        4,
+        4,
+        2,
+        2,
+        2,
+        6,
+        4,
+        4,
+        5,
+        4,
+        2,
+        3,
+        2,
+        6,
+        6,
+        5,
+        2,
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Gamdom's verifier (the sandbox the Verify bet link of a Pocket Dice record opens), 02-rng/06-precision-test.png: the two dice of the main game and the 30 risk rolls",
+    "serverSeed": "3da6c22271c173c4b93b4115f711ba1e9404638954c787512e7e5e509d3f9ec8",
+    "clientSeed": "fairgambling",
+    "nonce": 1,
+    "expected": {
+      "dice": [
+        6,
+        2
+      ],
+      "riskRolls": [
+        1,
+        1,
+        6,
+        6,
+        2,
+        5,
+        5,
+        3,
+        2,
+        1,
+        2,
+        5,
+        2,
+        1,
+        1,
+        3,
+        1,
+        2,
+        5,
+        2,
+        5,
+        6,
+        3,
+        3,
+        4,
+        3,
+        6,
+        4,
+        1,
+        1
+      ]
+    }
+  }
+]

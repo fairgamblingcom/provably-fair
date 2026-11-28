@@ -1,0 +1,342 @@
+[
+  {
+    "id": "bet-1",
+    "source": "Bet 1 of the session of 2026-11-25, bet miioIdJx8BLKa6qCxG: record 02-rng/01c-bet-01-record.png, Verify tab 02-rng/01d-bet-01-nonce.png, the board at the end 02-rng/01b-bet-01.png",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 0,
+    "difficulty": "easy",
+    "expected": {
+      "deathPointStep": 16,
+      "stepsTaken": 3,
+      "cashedOut": true,
+      "multiplierOnRecord": "1.17",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.778396276061894300",
+        "cashoutable_balance": "1.138078618442749896"
+      },
+      "balanceAfterCashout": {
+        "uncashoutable_balance": "3.778396276061894300",
+        "cashoutable_balance": "1.149766738858667964"
+      }
+    },
+    "serverSeedHash": "095dae3feb69b93843ed9a35d343c7a7a8032d16cd2a3b9d3921581e8dbbfb01"
+  },
+  {
+    "id": "bet-2",
+    "source": "Bet 2 of the session of 2026-11-25, bet 2BBE2wPYAiSuTCNmBk: record 02-rng/01c-bet-02-record.png, Verify tab 02-rng/01d-bet-02-nonce.png",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 1,
+    "difficulty": "medium",
+    "expected": {
+      "deathPointStep": 8,
+      "stepsTaken": 2,
+      "cashedOut": true,
+      "multiplierOnRecord": "1.39",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.768381253528093600",
+        "cashoutable_balance": "1.149766738858667964"
+      },
+      "balanceAfterCashout": {
+        "uncashoutable_balance": "3.768381253528093600",
+        "cashoutable_balance": "1.163646381852570659"
+      }
+    }
+  },
+  {
+    "id": "bet-3",
+    "source": "Bet 3 of the session of 2026-11-25, bet EwwBE0mhmLYj1H6mt3: record 02-rng/01c-bet-03-record.png, Verify tab 02-rng/01d-bet-03-nonce.png",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 2,
+    "difficulty": "hard",
+    "expected": {
+      "deathPointStep": 4,
+      "stepsTaken": 1,
+      "cashedOut": true,
+      "multiplierOnRecord": "1.32",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.758366230994292900",
+        "cashoutable_balance": "1.163646381852570659"
+      },
+      "balanceAfterCashout": {
+        "uncashoutable_balance": "3.758366230994292900",
+        "cashoutable_balance": "1.176892918323944385"
+      }
+    }
+  },
+  {
+    "id": "bet-4",
+    "source": "Bet 4 of the session of 2026-11-25, bet aCCryELtLgYO8bnwBXE: record 02-rng/01c-bet-04-record.png, Verify tab 02-rng/01d-bet-04-nonce.png",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 3,
+    "difficulty": "extreme",
+    "expected": {
+      "deathPointStep": 2,
+      "stepsTaken": 1,
+      "cashedOut": true,
+      "multiplierOnRecord": "1.98",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.748351208460492200",
+        "cashoutable_balance": "1.176892918323944385"
+      },
+      "balanceAfterCashout": {
+        "uncashoutable_balance": "3.748351208460492200",
+        "cashoutable_balance": "1.196762723031004974"
+      }
+    }
+  },
+  {
+    "id": "bet-5",
+    "source": "Bet 5 of the session of 2026-11-25, bet n00W3GQqnoG30t5cxQ: record 02-rng/01c-bet-05-record.png, Verify tab 02-rng/01d-bet-05-nonce.png",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 4,
+    "difficulty": "easy",
+    "expected": {
+      "deathPointStep": 5,
+      "stepsTaken": 5,
+      "cashedOut": false,
+      "multiplierOnRecord": "0.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.738336185926691500",
+        "cashoutable_balance": "1.196762723031004974"
+      }
+    }
+  },
+  {
+    "id": "bet-6",
+    "source": "Bet 6 of the session of 2026-11-25, bet 311TTOfWVO9BWZriL1: record 02-rng/01c-bet-06-record.png, Verify tab 02-rng/01d-bet-06-nonce.png",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 5,
+    "difficulty": "medium",
+    "expected": {
+      "deathPointStep": 10,
+      "stepsTaken": 4,
+      "cashedOut": true,
+      "multiplierOnRecord": "2.02",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.728321163392890800",
+        "cashoutable_balance": "1.196762723031004974"
+      },
+      "balanceAfterCashout": {
+        "uncashoutable_balance": "3.728321163392890800",
+        "cashoutable_balance": "1.216987345679263167"
+      }
+    }
+  },
+  {
+    "id": "bet-7",
+    "source": "Bet 7 of the session of 2026-11-25, bet qTT00w43mX7GAAxkAl: record 02-rng/01c-bet-07-record.png, Verify tab 02-rng/01d-bet-07-nonce.png",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 6,
+    "difficulty": "hard",
+    "expected": {
+      "deathPointStep": 1,
+      "stepsTaken": 1,
+      "cashedOut": false,
+      "multiplierOnRecord": "0.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.718306140859090100",
+        "cashoutable_balance": "1.216987345679263167"
+      }
+    }
+  },
+  {
+    "id": "bet-8",
+    "source": "Bet 8 of the session of 2026-11-25, bet B99ffl7jIUtppfqPls: record 02-rng/01c-bet-08-record.png, Verify tab 02-rng/01d-bet-08-nonce.png",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 7,
+    "difficulty": "easy",
+    "expected": {
+      "deathPointStep": 19,
+      "stepsTaken": 1,
+      "cashedOut": true,
+      "multiplierOnRecord": "1.04",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.708291118325289400",
+        "cashoutable_balance": "1.216987345679263167"
+      },
+      "balanceAfterCashout": {
+        "uncashoutable_balance": "3.708291118325289400",
+        "cashoutable_balance": "1.227445137630347687"
+      }
+    }
+  },
+  {
+    "id": "bet-9",
+    "source": "Bet 9 of the session of 2026-11-25, bet L55K5sbpQmK4BWBXUg: record 02-rng/01c-bet-09-record.png, Verify tab 02-rng/01d-bet-09-nonce.png",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 8,
+    "difficulty": "extreme",
+    "expected": {
+      "deathPointStep": 1,
+      "stepsTaken": 1,
+      "cashedOut": false,
+      "multiplierOnRecord": "0.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.698276095791488700",
+        "cashoutable_balance": "1.227445137630347687"
+      }
+    }
+  },
+  {
+    "id": "bet-10",
+    "source": "Bet 10 of the session of 2026-11-25, bet CmmvmwBSn7EBmqweYt: record 02-rng/01c-bet-10-record.png, Verify tab 02-rng/01d-bet-10-nonce.png",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 9,
+    "difficulty": "medium",
+    "expected": {
+      "deathPointStep": 4,
+      "stepsTaken": 1,
+      "cashedOut": true,
+      "multiplierOnRecord": "1.17",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.688261073257688000",
+        "cashoutable_balance": "1.227445137630347687"
+      },
+      "balanceAfterCashout": {
+        "uncashoutable_balance": "3.688261073257688000",
+        "cashoutable_balance": "1.239133258046265680"
+      }
+    }
+  },
+  {
+    "id": "bet-11",
+    "source": "Bet 11 of the session of 2026-11-25, bet EwwjwJ9hZeZ5IQPoX1S: record 02-rng/01c-bet-11-record.png, Verify tab 02-rng/01d-bet-11-nonce.png",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 10,
+    "difficulty": "easy",
+    "expected": {
+      "deathPointStep": 11,
+      "stepsTaken": 5,
+      "cashedOut": true,
+      "multiplierOnRecord": "1.32",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.678246050723887300",
+        "cashoutable_balance": "1.239133258046265680"
+      },
+      "balanceAfterCashout": {
+        "uncashoutable_balance": "3.678246050723887300",
+        "cashoutable_balance": "1.252379794517639424"
+      }
+    }
+  },
+  {
+    "id": "bet-12",
+    "source": "Bet 12 of the session of 2026-11-25, bet Dcczu9cPV2e2uOuNj3: record 02-rng/01c-bet-12-record.png, Verify tab 02-rng/01d-bet-12-nonce.png",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 11,
+    "difficulty": "hard",
+    "expected": {
+      "deathPointStep": 3,
+      "stepsTaken": 3,
+      "cashedOut": false,
+      "multiplierOnRecord": "0.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.668231028190086600",
+        "cashoutable_balance": "1.252379794517639424"
+      }
+    }
+  },
+  {
+    "id": "bet-13",
+    "source": "Bet 13 of the session of 2026-11-25, bet N22uYqHzKCD64RoDt6: record 02-rng/01c-bet-13-record.png, Verify tab 02-rng/01d-bet-13-nonce.png",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 12,
+    "difficulty": "easy",
+    "expected": {
+      "deathPointStep": 12,
+      "stepsTaken": 12,
+      "cashedOut": false,
+      "multiplierOnRecord": "0.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.658216005656285900",
+        "cashoutable_balance": "1.252379794517639424"
+      }
+    }
+  },
+  {
+    "id": "bet-14",
+    "source": "Bet 14 of the session of 2026-11-25, bet uhhEjVF21aQDVPXW18o: record 02-rng/01c-bet-14-record.png, Verify tab 02-rng/01d-bet-14-nonce.png",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 13,
+    "difficulty": "medium",
+    "expected": {
+      "deathPointStep": 4,
+      "stepsTaken": 4,
+      "cashedOut": false,
+      "multiplierOnRecord": "0.00",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.648200983122485200",
+        "cashoutable_balance": "1.252379794517639424"
+      }
+    }
+  },
+  {
+    "id": "bet-15",
+    "source": "Bet 15 of the session of 2026-11-25, bet xDDiNJdoeoyAKDK6lV7: record 02-rng/01c-bet-15-record.png, Verify tab 02-rng/01d-bet-15-nonce.png, the board at the end 02-rng/01b-bet-15.png",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 14,
+    "difficulty": "easy",
+    "expected": {
+      "deathPointStep": 11,
+      "stepsTaken": 4,
+      "cashedOut": true,
+      "multiplierOnRecord": "1.24",
+      "balanceAfterTheStake": {
+        "uncashoutable_balance": "3.638185960588684500",
+        "cashoutable_balance": "1.252379794517639424"
+      },
+      "balanceAfterCashout": {
+        "uncashoutable_balance": "3.638185960588684500",
+        "cashoutable_balance": "1.264798422459552309"
+      }
+    }
+  },
+  {
+    "id": "verifier-nonce-0",
+    "source": "Duel's verifier, 02-rng/02-verifier-first.png: the death point for nonce 0 at Easy",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 0,
+    "difficulty": "easy",
+    "expected": {
+      "deathPointStep": 16
+    }
+  },
+  {
+    "id": "verifier-nonce-14",
+    "source": "Duel's verifier, 02-rng/04-verifier-last.png: the death point for nonce 14 at Easy",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 14,
+    "difficulty": "easy",
+    "expected": {
+      "deathPointStep": 11
+    }
+  },
+  {
+    "id": "verifier-nonce-5",
+    "source": "Duel's verifier, 02-rng/06-precision-test.png: the death point for nonce 5 at Medium",
+    "serverSeed": "4d38d264a2bec305752900fcec52c904cff1425eb4a541af42cb995dbf236ea8",
+    "clientSeed": "fgbeef202611256yef",
+    "nonce": 5,
+    "difficulty": "medium",
+    "expected": {
+      "deathPointStep": 10
+    }
+  }
+]

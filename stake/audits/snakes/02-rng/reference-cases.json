@@ -1,0 +1,1635 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123, nonce 1 and difficulty easy: 02-rng/02a-calculation-page-123.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "expected": {
+      "dice": [
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "multipliers": [
+        1.1,
+        1.2,
+        1.1,
+        1.08,
+        1.08
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Stake's calculation page: 02-rng/06-precision-test.png and 06a-precision-test-result.png. All four bytes make the first die a 2, so the first roll is 2 + 4 = 6 and pays 1.01×. The first three bytes alone would make it a 1, and the roll 1 + 4 = 5 would pay 1.10×.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "snakestest",
+    "nonce": 1411019,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "expected": {
+      "dice": [
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "multipliers": [
+        1.01,
+        1.1,
+        2,
+        1.1,
+        1.2
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-01.png. The dice, the total multiplier and the total profit after the roll that did not hit a snake: 02-rng/01e-bet-01-roll-1.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png. Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 1,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "multipliers": [
+        1.01,
+        1.2,
+        1.3,
+        1.1,
+        1.1
+      ],
+      "cashedOut": true,
+      "totalsShown": [
+        1.01
+      ],
+      "payout": 0.0101,
+      "balanceChange": 0.0001
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-02.png. The dice, the total multiplier and the total profit after the roll that did not hit a snake: 02-rng/01e-bet-02-roll-1.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 2,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "rollsPlayed": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          3,
+          5
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "multipliers": [
+        1.01,
+        0,
+        1.2,
+        1.08,
+        1.08
+      ],
+      "cashedOut": false,
+      "totalsShown": [
+        1.01
+      ],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-03.png. The dice, the total multiplier and the total profit after the roll that did not hit a snake: 02-rng/01e-bet-03-roll-1.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 3,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "rollsPlayed": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "multipliers": [
+        1.01,
+        0,
+        1.3,
+        1.3,
+        1.3
+      ],
+      "cashedOut": false,
+      "totalsShown": [
+        1.01
+      ],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-04.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 4,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "multipliers": [
+        0,
+        1.3,
+        0,
+        1.1,
+        1.2
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-05.png. The dice, the total multiplier and the total profit after every roll that did not hit a snake: 02-rng/01e-bet-05-roll-1.png to 01e-bet-05-roll-3.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 5,
+    "settings": {
+      "difficulty": "easy"
+    },
+    "bet": {
+      "rollsPlayed": 3,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "multipliers": [
+        1.01,
+        1.1,
+        1.08,
+        1.08,
+        1.3
+      ],
+      "cashedOut": true,
+      "totalsShown": [
+        1.01,
+        1.11,
+        1.2
+      ],
+      "payout": 0.0119988,
+      "balanceChange": 0.0019988
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-06.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 6,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "multipliers": [
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-07.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 7,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "multipliers": [
+        0,
+        0,
+        1.2,
+        1.4,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-08.png. The dice, the total multiplier and the total profit after the roll that did not hit a snake: 02-rng/01e-bet-08-roll-1.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 8,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "rollsPlayed": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "multipliers": [
+        2.5,
+        0,
+        0,
+        0,
+        1.4
+      ],
+      "cashedOut": false,
+      "totalsShown": [
+        2.5
+      ],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-09.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 9,
+    "settings": {
+      "difficulty": "hard"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          4,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "multipliers": [
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-10.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 10,
+    "settings": {
+      "difficulty": "hard"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          6,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "multipliers": [
+        0,
+        3,
+        1.5,
+        0,
+        1.5
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-11.png. The dice, the total multiplier and the total profit after the roll that did not hit a snake: 02-rng/01e-bet-11-roll-1.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 11,
+    "settings": {
+      "difficulty": "hard"
+    },
+    "bet": {
+      "rollsPlayed": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "multipliers": [
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [
+        3
+      ],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-12.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 12,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "multipliers": [
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-13.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 13,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "multipliers": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-14.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 14,
+    "settings": {
+      "difficulty": "master"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "multipliers": [
+        0,
+        0,
+        18,
+        0,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-15.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 15,
+    "settings": {
+      "difficulty": "master"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "multipliers": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-16",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-16.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-16-record.png, with the nonce and the seeds on 01d-bet-16-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 16,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "multipliers": [
+        0,
+        0,
+        1.2,
+        0,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-17",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-17.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-17-record.png, with the nonce and the seeds on 01d-bet-17-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 17,
+    "settings": {
+      "difficulty": "hard"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "multipliers": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-18",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-18.png. The dice, the total multiplier and the total profit after the roll that did not hit a snake: 02-rng/01e-bet-18-roll-1.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-18-record.png, with the nonce and the seeds on 01d-bet-18-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 18,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "rollsPlayed": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "multipliers": [
+        3.82,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [
+        3.82
+      ],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-19",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-19.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-19-record.png, with the nonce and the seeds on 01d-bet-19-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 19,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          1,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "multipliers": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-20",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-20.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-20-record.png, with the nonce and the seeds on 01d-bet-20-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 20,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "multipliers": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-21",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-21.png. The dice, the total multiplier and the total profit after the roll that did not hit a snake: 02-rng/01e-bet-21-roll-1.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-21-record.png, with the nonce and the seeds on 01d-bet-21-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 21,
+    "settings": {
+      "difficulty": "expert"
+    },
+    "bet": {
+      "rollsPlayed": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "multipliers": [
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [
+        10
+      ],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-22",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-22.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-22-record.png, with the nonce and the seeds on 01d-bet-22-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 22,
+    "settings": {
+      "difficulty": "master"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "multipliers": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-23",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-23.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-23-record.png, with the nonce and the seeds on 01d-bet-23-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 23,
+    "settings": {
+      "difficulty": "master"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "multipliers": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-24",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-24.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-24-record.png, with the nonce and the seeds on 01d-bet-24-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 24,
+    "settings": {
+      "difficulty": "master"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "multipliers": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-25",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-25.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-25-record.png, with the nonce and the seeds on 01d-bet-25-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 25,
+    "settings": {
+      "difficulty": "master"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "multipliers": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-26",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-26.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-26-record.png, with the nonce and the seeds on 01d-bet-26-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 26,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          6,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "multipliers": [
+        0,
+        0,
+        0,
+        0,
+        1.2
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-27",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-27.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-27-record.png, with the nonce and the seeds on 01d-bet-27-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 27,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          6,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "multipliers": [
+        0,
+        1.2,
+        1.2,
+        1.4,
+        1.4
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-28",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-28.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-28-record.png, with the nonce and the seeds on 01d-bet-28-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 28,
+    "settings": {
+      "difficulty": "hard"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "multipliers": [
+        0,
+        0,
+        1.5,
+        0,
+        0
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-29",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-29.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-29-record.png, with the nonce and the seeds on 01d-bet-29-nonce.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 29,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "rollsPlayed": 1,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          6,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "multipliers": [
+        0,
+        4,
+        0,
+        1.2,
+        1.4
+      ],
+      "cashedOut": false,
+      "totalsShown": [],
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-30",
+    "source": "Session of 2026-11-21. The game after its last roll: 02-rng/01b-bet-30.png. The dice, the total multiplier and the total profit after every roll that did not hit a snake: 02-rng/01e-bet-30-roll-1.png to 01e-bet-30-roll-2.png. Bet record with the dice of all five rolls: 02-rng/01c-bet-30-record.png, with the nonce and the seeds on 01d-bet-30-nonce.png. Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "d061e6ead7441239cf19b3a6550e6c87e8a46c8635f42b0051b3c1c14d01809c",
+    "serverSeed": "8e3f6386691e36ed0075acd40e6c16e950e5761a89610c5058839649ceee031c",
+    "clientSeed": "fgsnakes20261121jqo0",
+    "nonce": 30,
+    "settings": {
+      "difficulty": "medium"
+    },
+    "bet": {
+      "rollsPlayed": 2,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dice": [
+        [
+          1,
+          4
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "multipliers": [
+        1.11,
+        1.2,
+        1.4,
+        1.4,
+        2.5
+      ],
+      "cashedOut": true,
+      "totalsShown": [
+        1.11,
+        1.33
+      ],
+      "payout": 0.01332,
+      "balanceChange": 0.00332
+    }
+  }
+]

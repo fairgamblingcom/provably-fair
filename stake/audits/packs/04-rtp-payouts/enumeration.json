@@ -1,0 +1,10 @@
+{
+  "inputsPerFloat": 4294967296,
+  "cards": 240,
+  "cardsPerPack": 5,
+  "expectedPerCard": 0.19599885515170173,
+  "rtp": 0.9799942757585085,
+  "maxMultiplier": 50000,
+  "inputsOfRarestCard": 429,
+  "chanceOfMultiplierOneOrMorePerCard": 0.019999999785795808
+}

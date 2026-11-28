@@ -1,0 +1,12 @@
+[
+  {
+    "serverSeedHash": "45331f6d96623f9898824c07e93ee60af34fdfe28cb2d4ce06a3bd7971258bd4",
+    "serverSeed": "457ce59de309161c1846e2cdc84d6a8d67571d8e02852da3c99bdafb127d78ea",
+    "clientSeed": "fgbaccarat20261123x5pg",
+    "nonces": "1 to 15",
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "87179b2f20c7a6154007b729685ac58c765f89f730dfc594e8dfbf00baf204cc",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png"
+  }
+]

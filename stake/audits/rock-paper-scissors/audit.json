@@ -1,0 +1,32 @@
+{
+  "auditId": "FG-PF-2026-11-STK-ROCK-PAPER-SCISSORS-001",
+  "casino": "stake",
+  "game": "rock-paper-scissors",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 80,
+  "notApplicable": [
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Rock Paper Scissors has no settings before the bet. The ladder of multipliers is on 03-game-logic/01-default.png, and the multiplier after one, two and three wins is on 02-rng/01e-bet-12-round-3.png to 01e-bet-12-round-5.png."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Rock Paper Scissors has no settings before the bet. The ladder of multipliers is on 03-game-logic/01-default.png, and the multiplier after one, two and three wins is on 02-rng/01e-bet-12-round-3.png to 01e-bet-12-round-5.png."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Rock Paper Scissors has no settings before the bet. The ladder of multipliers is on 03-game-logic/01-default.png, and the multiplier after one, two and three wins is on 02-rng/01e-bet-12-round-3.png to 01e-bet-12-round-5.png."
+    }
+  ],
+  "files": 96,
+  "bundleHash": "b96c34e3224f253c0774c6f771e464f51790f04a9fd6117b2bc5210e94abe975"
+}

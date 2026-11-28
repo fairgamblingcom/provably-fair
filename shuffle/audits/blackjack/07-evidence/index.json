@@ -1,0 +1,832 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:19:59.995Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:16:33.695Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:16:39.895Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:21:51.330Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:26:29.879Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino",
+      "note": "The list shows hands 17 and 16, then three bets of Crash, Slide and Stonks placed between hand 15 and hand 16, then hands 15 down to 10."
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: hands 12 down to 1 of the session, the newest at the top, and below them a bet of another game",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:26:38.551Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round: the cards and the totals of the dealer and the player, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:20:46.201Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the round: the cards and the totals of the dealer and the player, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:21:25.380Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round: the cards and the totals of the dealer and the player, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:22:23.627Z",
+      "pageTitle": "Play Blackjack Casino Game Onli…Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the round: the cards and the totals of the dealer and the player, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:23:30.446Z",
+      "pageTitle": "Play Blackjack Casino Game Onli…Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round: the cards and the totals of the dealer and the player, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:23:50.887Z",
+      "pageTitle": "Play Blackjack Casino Game Onli…Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round: the cards and the totals of the dealer and the player, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:25:08.019Z",
+      "pageTitle": "Play Blackjack Casino Game Onli…Shuffle - VIP Crypto Casino 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round: the cards and the totals of the dealer and the player, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:25:47.228Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round: the cards and the totals of the dealer and the player, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:26:45.349Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round: the cards and the totals of the dealer and the player, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:27:24.691Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round: the cards and the totals of the dealer and the player, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:27:45.051Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round: the cards and the totals of the dealer and the player, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:28:24.558Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round: the cards and the totals of the dealer and the player, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:29:22.856Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round: the cards and the totals of the dealer and the player, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:30:02.174Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round: the cards and the totals of the dealer and the player, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:30:41.409Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: the cards and the totals of the dealer and the player, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T14:31:39.561Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-16.png",
+      "shows": "Bet 16 after the round: the cards and the totals of the dealer and the player, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:15:39.857Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-17.png",
+      "shows": "Bet 17 after the round: the cards and the totals of the dealer and the player, and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:16:19.379Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the cards and the totals of the dealer and the player, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:20:37.040Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the cards and the totals of the dealer and the player, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:20:24.271Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the cards and the totals of the dealer and the player, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:20:12.163Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the cards and the totals of the dealer and the player, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:19:59.385Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the cards and the totals of the dealer and the player, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:19:47.360Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the cards and the totals of the dealer and the player, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:19:35.348Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the cards and the totals of the dealer and the player, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:19:23.083Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the cards and the totals of the dealer and the player, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:19:11.032Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the cards and the totals of the dealer and the player, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:18:59.188Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the cards and the totals of the dealer and the player, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:18:47.325Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the cards and the totals of the dealer and the player, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:18:35.364Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the cards and the totals of the dealer and the player, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:18:22.911Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the cards and the totals of the dealer and the player, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:18:10.872Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the cards and the totals of the dealer and the player, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:17:58.878Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the cards and the totals of the dealer and the player, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:17:47.044Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-16-record.png",
+      "shows": "Bet record of the bet with nonce 16: the cards and the totals of the dealer and the player, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:17:34.473Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-17-record.png",
+      "shows": "Bet record of the bet with nonce 17: the cards and the totals of the dealer and the player, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:17:20.948Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 1 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:20:42.112Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 2 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:20:29.204Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 3 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:20:16.932Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 4 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:20:04.260Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 5 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:19:51.911Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 6 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:19:39.914Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 7 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:19:27.958Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 8 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:19:15.717Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 9 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:19:03.729Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 10 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:18:51.929Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 11 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:18:39.935Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 12 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:18:27.787Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 13 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:18:15.556Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 14 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:18:03.451Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 15 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:17:51.610Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-16-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 16 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:17:39.637Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-17-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 17 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:17:26.098Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:22:05.350Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02a-verifier-123.png",
+      "shows": "Shuffle's verifier for server seed 123, client seed 123 and nonce 1: the result",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:22:14.726Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02b-verifier-first-fields.png",
+      "shows": "Shuffle's verifier for the first bet, scrolled down: the client seed, the revealed server seed and nonce 1",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:22:07.953Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02c-verifier-123-fields.png",
+      "shows": "Shuffle's verifier for server seed 123, client seed 123 and nonce 1, scrolled down to the fields",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:22:17.344Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:21:57.449Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/04a-verifier-last-fields.png",
+      "shows": "Shuffle's verifier for the last bet, scrolled down: the client seed, the revealed server seed and the nonce",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:22:00.162Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:22:24.090Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/06a-precision-test-fields.png",
+      "shows": "Shuffle's verifier for the precision test input, scrolled down: client seed blackjacktest, server seed fairgambling and nonce 193045",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:22:26.687Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:40:15.364Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:25:46.734Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:25:53.327Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:25:55.771Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04c-description.png",
+      "shows": "The description under the game: released Jul 2023, edge 0.52 %, and the start of Shuffle's text about the game",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:22:49.146Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:21:34.090Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:21:41.206Z",
+      "pageTitle": "Play Blackjack Casino Game Online | Shuffle - VIP Crypto Casino"
+    }
+  ]
+}

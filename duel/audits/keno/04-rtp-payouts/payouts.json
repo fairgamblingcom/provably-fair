@@ -1,0 +1,17 @@
+{
+  "statedRtp": {
+    "value": 100,
+    "range": null,
+    "byBet": null,
+    "source": "Duel's Zero Edge statement presents its originals as zero house edge (duel/docs/provably-fair-2026-11-24.md, section \"Zero Edge\"). The game itself takes 0.1 % and pays 99.9 %. Duel returns the 0.1 % as rakeback."
+  },
+  "rule": {
+    "draw": "Fisher-Yates shuffle of the 40 numbers with rejection sampling, the first 10 positions",
+    "payout": "the multiplier for risk, picks and hits from Duel's keno config, not rounded"
+  },
+  "limits": {
+    "picks": "1 to 10",
+    "risk": "Classic, Low, Medium, High",
+    "minBet": 0.01
+  }
+}

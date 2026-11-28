@@ -1,0 +1,7 @@
+[
+  {
+    "date": "2026-11-24",
+    "event": "Audit started",
+    "detail": "27 boards read from the game, the payout tables from Duel's config, session of 15 bets of 0.01, rotation, all 15 buckets reproduced from the revealed seed and every payout the exact table value."
+  }
+]

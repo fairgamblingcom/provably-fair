@@ -1,0 +1,1561 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123 and nonce 1: 02-rng/02a-calculation-page-123.png. The page shows the player with 8 and ace and the dealer with queen and jack.",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "cards": [
+        "♦8",
+        "♥A",
+        "♠Q",
+        "♠J",
+        "♠K",
+        "♣7",
+        "♥2",
+        "♣Q"
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Stake's calculation page: 02-rng/06-precision-test.png, 06a-precision-test-result.png and 06b-precision-test-bytes.png. All four bytes make the player's first card the ♦5. The first three alone would make it the ♣4.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "blackjacktest",
+    "nonce": 1725224,
+    "expected": {
+      "cards": [
+        "♦5",
+        "♥9",
+        "♣J",
+        "♥10",
+        "♠10",
+        "♦10"
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-01.png. The table before the decision: 02-rng/01e-bet-01-step-1.png. Bet record: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png. Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 1,
+    "bet": {
+      "actions": [
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♦4",
+        "♠Q",
+        "♠9"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♦9",
+            "♥6"
+          ],
+          "result": "win"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0.02,
+      "balanceChange": 0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-02.png. The table before the decision: 02-rng/01e-bet-02-step-1.png. Bet record: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 2,
+    "bet": {
+      "actions": [
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♦6",
+        "♦5",
+        "♣10"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♥10",
+            "♦9"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-21. There is no screenshot of the table after this hand. The decision is taken from the bet record: a pair of aces split into two hands, which is the only decision the hand allowed. The table before the decision: 02-rng/01e-bet-03-step-1.png. Bet record: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 3,
+    "bet": {
+      "actions": [
+        "split"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♦K",
+        "♣4",
+        "♦J"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♦A",
+            "♥A"
+          ],
+          "result": "win"
+        },
+        {
+          "cards": [
+            "♦A",
+            "♠8"
+          ],
+          "result": "win"
+        }
+      ],
+      "stake": 0.02,
+      "payout": 0.04
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-04.png. The table before the decision: 02-rng/01e-bet-04-step-1.png. Bet record: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 4,
+    "bet": {
+      "actions": [
+        "double"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♣K"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♠9",
+            "♣4",
+            "♦J"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.02,
+      "payout": 0,
+      "balanceChange": -0.02
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-05.png. The table before the decision: 02-rng/01e-bet-05-step-1.png. Bet record: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 5,
+    "bet": {
+      "actions": [
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♠J",
+        "♥4",
+        "♦4"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♣J",
+            "♣10"
+          ],
+          "result": "win"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0.02,
+      "balanceChange": 0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-06.png. The table before every decision: 02-rng/01e-bet-06-step-1.png to 01e-bet-06-step-2.png. Bet record: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 6,
+    "bet": {
+      "actions": [
+        "hit",
+        "hit"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♠2"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♠5",
+            "♦5",
+            "♠4",
+            "♣8"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-07.png. The table before every decision: 02-rng/01e-bet-07-step-1.png to 01e-bet-07-step-2.png. Bet record: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 7,
+    "bet": {
+      "actions": [
+        "hit",
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♦Q",
+        "♠8"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♠3",
+            "♠5",
+            "♠J"
+          ],
+          "result": "draw"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0.01,
+      "balanceChange": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-08.png. The table before the decision: 02-rng/01e-bet-08-step-1.png. Bet record: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 8,
+    "bet": {
+      "actions": [
+        "hit"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♣9"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♣6",
+            "♠10",
+            "♦10"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-09.png. The table before the decision: 02-rng/01e-bet-09-step-1.png. Bet record: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 9,
+    "bet": {
+      "actions": [
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♥Q",
+        "♠Q"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♠9",
+            "♥J"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-10.png. The table before decision 2: 02-rng/01e-bet-10-step-2.png. Bet record: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 10,
+    "bet": {
+      "actions": [
+        "hit"
+      ],
+      "insurance": true,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♥A",
+        "♥5",
+        "♣K",
+        "♦7"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♥3",
+            "♣J",
+            "♦8"
+          ],
+          "result": "win"
+        }
+      ],
+      "stake": 0.015,
+      "payout": 0.02,
+      "balanceChange": 0.005
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-11.png. The table before the decision: 02-rng/01e-bet-11-step-1.png. Bet record: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 11,
+    "bet": {
+      "actions": [
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♦4",
+        "♦Q",
+        "♠6"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♣A",
+            "♥7"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-12.png. The table before every decision: 02-rng/01e-bet-12-step-1.png to 01e-bet-12-step-2.png. Bet record: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 12,
+    "bet": {
+      "actions": [
+        "hit",
+        "hit"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♥10"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♠2",
+            "♠J",
+            "♠4",
+            "♣9"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-13.png. The table before every decision: 02-rng/01e-bet-13-step-1.png to 01e-bet-13-step-2.png. Bet record: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 13,
+    "bet": {
+      "actions": [
+        "hit",
+        "hit"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♠7"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♥J",
+            "♣2",
+            "♦4",
+            "♥9"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-14.png. The table before every decision: 02-rng/01e-bet-14-step-1.png to 01e-bet-14-step-3.png. Bet record: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 14,
+    "bet": {
+      "actions": [
+        "hit",
+        "hit",
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♣6",
+        "♥10",
+        "♣A"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♣3",
+            "♣2",
+            "♠4",
+            "♠K"
+          ],
+          "result": "win"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0.02,
+      "balanceChange": 0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-15.png. The table before the decision: 02-rng/01e-bet-15-step-1.png. Bet record: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 15,
+    "bet": {
+      "actions": [
+        "hit"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♠J"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♥6",
+            "♣K",
+            "♦9"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-16",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-16.png. The table before the decision: 02-rng/01e-bet-16-step-1.png. Bet record: 02-rng/01c-bet-16-record.png, with the nonce and the seeds on 01d-bet-16-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 16,
+    "bet": {
+      "actions": [
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♥J",
+        "♠4",
+        "♣2",
+        "♠3"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♦A",
+            "♦9"
+          ],
+          "result": "win"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0.02,
+      "balanceChange": 0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-17",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-17.png. The table before decisions 2 and 3: 02-rng/01e-bet-17-step-2.png and 01e-bet-17-step-3.png. Bet record: 02-rng/01c-bet-17-record.png, with the nonce and the seeds on 01d-bet-17-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 17,
+    "bet": {
+      "actions": [
+        "hit",
+        "stand"
+      ],
+      "insurance": true,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♦A",
+        "♥4",
+        "♠8",
+        "♠4"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♠7",
+            "♣4",
+            "♦8"
+          ],
+          "result": "win"
+        }
+      ],
+      "stake": 0.015,
+      "payout": 0.02,
+      "balanceChange": 0.005
+    }
+  },
+  {
+    "id": "session-1-nonce-18",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-18.png. The table before the decision: 02-rng/01e-bet-18-step-1.png. Bet record: 02-rng/01c-bet-18-record.png, with the nonce and the seeds on 01d-bet-18-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 18,
+    "bet": {
+      "actions": [
+        "hit"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♣4",
+        "♦Q",
+        "♥9"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♠4",
+            "♦7",
+            "♥J"
+          ],
+          "result": "win"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0.02,
+      "balanceChange": 0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-19",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-19.png. The table before every decision: 02-rng/01e-bet-19-step-1.png to 01e-bet-19-step-3.png. Bet record: 02-rng/01c-bet-19-record.png, with the nonce and the seeds on 01d-bet-19-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 19,
+    "bet": {
+      "actions": [
+        "hit",
+        "hit",
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♣2",
+        "♣7",
+        "♦10"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♦4",
+            "♣3",
+            "♠8",
+            "♣4"
+          ],
+          "result": "draw"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0.01,
+      "balanceChange": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-20",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-20.png. The table before every decision: 02-rng/01e-bet-20-step-1.png to 01e-bet-20-step-3.png. Bet record: 02-rng/01c-bet-20-record.png, with the nonce and the seeds on 01d-bet-20-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 20,
+    "bet": {
+      "actions": [
+        "hit",
+        "hit",
+        "hit"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♠9"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♠2",
+            "♣8",
+            "♣3",
+            "♣A",
+            "♠K"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-21",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-21.png. Bet record: 02-rng/01c-bet-21-record.png, with the nonce and the seeds on 01d-bet-21-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 21,
+    "bet": {
+      "actions": [],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♠A",
+        "♥10"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♣3",
+            "♣A"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-22",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-22.png. The table before the decision: 02-rng/01e-bet-22-step-1.png. Bet record: 02-rng/01c-bet-22-record.png, with the nonce and the seeds on 01d-bet-22-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 22,
+    "bet": {
+      "actions": [
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♥2",
+        "♥3",
+        "♦J",
+        "♦Q"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♥10",
+            "♠J"
+          ],
+          "result": "win"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0.02,
+      "balanceChange": 0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-23",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-23.png. The table before every decision: 02-rng/01e-bet-23-step-1.png to 01e-bet-23-step-2.png. Bet record: 02-rng/01c-bet-23-record.png, with the nonce and the seeds on 01d-bet-23-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 23,
+    "bet": {
+      "actions": [
+        "hit",
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♥3",
+        "♣9",
+        "♥3",
+        "♣Q"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♦7",
+            "♥2",
+            "♠K"
+          ],
+          "result": "win"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0.02,
+      "balanceChange": 0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-24",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-24.png. The table before every decision: 02-rng/01e-bet-24-step-1.png to 01e-bet-24-step-2.png. Bet record: 02-rng/01c-bet-24-record.png, with the nonce and the seeds on 01d-bet-24-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 24,
+    "bet": {
+      "actions": [
+        "hit",
+        "hit"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♠2"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♦3",
+            "♣K",
+            "♣A",
+            "♥J"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-25",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-25.png. The table before every decision: 02-rng/01e-bet-25-step-1.png to 01e-bet-25-step-3.png. Bet record: 02-rng/01c-bet-25-record.png, with the nonce and the seeds on 01d-bet-25-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 25,
+    "bet": {
+      "actions": [
+        "hit",
+        "hit",
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♦Q",
+        "♥6",
+        "♠J"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♦6",
+            "♥4",
+            "♠4",
+            "♦6"
+          ],
+          "result": "win"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0.02,
+      "balanceChange": 0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-26",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-26.png. The table before every decision: 02-rng/01e-bet-26-step-1.png to 01e-bet-26-step-2.png. Bet record: 02-rng/01c-bet-26-record.png, with the nonce and the seeds on 01d-bet-26-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 26,
+    "bet": {
+      "actions": [
+        "hit",
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♥8",
+        "♣A"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♠9",
+            "♦4",
+            "♥5"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-27",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-27.png. The table before the decision: 02-rng/01e-bet-27-step-1.png. Bet record: 02-rng/01c-bet-27-record.png, with the nonce and the seeds on 01d-bet-27-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 27,
+    "bet": {
+      "actions": [
+        "hit"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♥4"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♥3",
+            "♦J",
+            "♦K"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-28",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-28.png. The table before the decision: 02-rng/01e-bet-28-step-1.png. Bet record: 02-rng/01c-bet-28-record.png, with the nonce and the seeds on 01d-bet-28-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 28,
+    "bet": {
+      "actions": [
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♦9",
+        "♠Q"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♥8",
+            "♦Q"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-29",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-29.png. The table before the decision: 02-rng/01e-bet-29-step-1.png. Bet record: 02-rng/01c-bet-29-record.png, with the nonce and the seeds on 01d-bet-29-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 29,
+    "bet": {
+      "actions": [
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♠7",
+        "♦2",
+        "♦3",
+        "♣7"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♥7",
+            "♣K"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-30",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-30.png. The table before the decision: 02-rng/01e-bet-30-step-1.png. Bet record: 02-rng/01c-bet-30-record.png, with the nonce and the seeds on 01d-bet-30-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 30,
+    "bet": {
+      "actions": [
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♦K",
+        "♦7"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♠K",
+            "♠8"
+          ],
+          "result": "win"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0.02,
+      "balanceChange": 0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-31",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-31.png. The table before the decision: 02-rng/01e-bet-31-step-1.png. Bet record: 02-rng/01c-bet-31-record.png, with the nonce and the seeds on 01d-bet-31-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 31,
+    "bet": {
+      "actions": [
+        "hit"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♠10"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♠9",
+            "♥7",
+            "♦9"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-32",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-32.png. The table before the decision: 02-rng/01e-bet-32-step-1.png. Bet record: 02-rng/01c-bet-32-record.png, with the nonce and the seeds on 01d-bet-32-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 32,
+    "bet": {
+      "actions": [
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♠9",
+        "♣4",
+        "♦6"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♣9",
+            "♠Q"
+          ],
+          "result": "draw"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0.01,
+      "balanceChange": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-33",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-33.png. The table before decision 2: 02-rng/01e-bet-33-step-2.png. Bet record: 02-rng/01c-bet-33-record.png, with the nonce and the seeds on 01d-bet-33-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 33,
+    "bet": {
+      "actions": [
+        "hit"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♦A"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♣10",
+            "♥5",
+            "♥Q"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-34",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-34.png. The table before the decision: 02-rng/01e-bet-34-step-1.png. Bet record: 02-rng/01c-bet-34-record.png, with the nonce and the seeds on 01d-bet-34-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 34,
+    "bet": {
+      "actions": [
+        "hit"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♣8"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♦7",
+            "♦8",
+            "♦K"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-35",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-35.png. The table before every decision: 02-rng/01e-bet-35-step-1.png to 01e-bet-35-step-3.png. Bet record: 02-rng/01c-bet-35-record.png, with the nonce and the seeds on 01d-bet-35-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 35,
+    "bet": {
+      "actions": [
+        "hit",
+        "hit",
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♥5",
+        "♠8",
+        "♣4"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♠4",
+            "♥A",
+            "♦2",
+            "♠10"
+          ],
+          "result": "draw"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0.01,
+      "balanceChange": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-36",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-36.png. The table before every decision: 02-rng/01e-bet-36-step-1.png to 01e-bet-36-step-2.png. Bet record: 02-rng/01c-bet-36-record.png, with the nonce and the seeds on 01d-bet-36-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 36,
+    "bet": {
+      "actions": [
+        "hit",
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♦9",
+        "♦Q"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♣6",
+            "♠J",
+            "♣4"
+          ],
+          "result": "win"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0.02,
+      "balanceChange": 0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-37",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-37.png. The table before the decision: 02-rng/01e-bet-37-step-1.png. Bet record: 02-rng/01c-bet-37-record.png, with the nonce and the seeds on 01d-bet-37-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 37,
+    "bet": {
+      "actions": [
+        "hit"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♠J",
+        "♠Q"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♦6",
+            "♥Q",
+            "♥5"
+          ],
+          "result": "win"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0.02,
+      "balanceChange": 0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-38",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-38.png. The table before every decision: 02-rng/01e-bet-38-step-1.png to 01e-bet-38-step-2.png. Bet record: 02-rng/01c-bet-38-record.png, with the nonce and the seeds on 01d-bet-38-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 38,
+    "bet": {
+      "actions": [
+        "hit",
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♦J",
+        "♦4",
+        "♥6"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♦5",
+            "♠9",
+            "♦3"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-39",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-39.png. The table before decisions 2 to 4: 02-rng/01e-bet-39-step-2.png to 01e-bet-39-step-4.png. Bet record: 02-rng/01c-bet-39-record.png, with the nonce and the seeds on 01d-bet-39-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 39,
+    "bet": {
+      "actions": [
+        "hit",
+        "hit",
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♦A",
+        "♠8"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♠4",
+            "♣J",
+            "♣2",
+            "♦3"
+          ],
+          "result": "draw"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0.01,
+      "balanceChange": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-40",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-40.png. The table before the decision: 02-rng/01e-bet-40-step-1.png. Bet record: 02-rng/01c-bet-40-record.png, with the nonce and the seeds on 01d-bet-40-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 40,
+    "bet": {
+      "actions": [
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♥6",
+        "♥10",
+        "♥10"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♥J",
+            "♦K"
+          ],
+          "result": "win"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0.02,
+      "balanceChange": 0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-41",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-41.png. The table before every decision: 02-rng/01e-bet-41-step-1.png to 01e-bet-41-step-2.png. Bet record: 02-rng/01c-bet-41-record.png, with the nonce and the seeds on 01d-bet-41-nonce.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 41,
+    "bet": {
+      "actions": [
+        "hit",
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♦6",
+        "♠Q",
+        "♠5"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♦J",
+            "♥2",
+            "♣5"
+          ],
+          "result": "lose"
+        }
+      ],
+      "stake": 0.01,
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-42",
+    "source": "Session of 2026-11-21. All cards after the hand and the balance: 02-rng/01b-bet-42.png. The table before every decision: 02-rng/01e-bet-42-step-1.png to 01e-bet-42-step-5.png. Bet record: 02-rng/01c-bet-42-record.png, with the nonce and the seeds on 01d-bet-42-nonce.png. Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "b88ee4c2d3b2e3998c09239cea2f97643d30da7026eb575602c69312a1acef36",
+    "serverSeed": "d40180b73685313e52f3d8278bc8d2d45ae7e6c8fde9f12ee65576f0b2c15c47",
+    "clientSeed": "fgblackjack20261121jbr2",
+    "nonce": 42,
+    "bet": {
+      "actions": [
+        "split",
+        "hit",
+        "hit",
+        "hit",
+        "stand"
+      ],
+      "insurance": false,
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "dealerShown": [
+        "♦6",
+        "♣4",
+        "♣3",
+        "♦10"
+      ],
+      "hands": [
+        {
+          "cards": [
+            "♥2",
+            "♣7",
+            "♠A",
+            "♥K",
+            "♣5"
+          ],
+          "result": "lose"
+        },
+        {
+          "cards": [
+            "♠2",
+            "♦3"
+          ],
+          "result": "win"
+        }
+      ],
+      "stake": 0.02,
+      "payout": 0.02,
+      "balanceChange": 0
+    }
+  }
+]

@@ -1,0 +1,1024 @@
+[
+  {
+    "id": "documentation-example",
+    "source": "shuffle/docs/provably-fair-2026-11-22.md, Game Events, section Blackjack: client seed abc, server seed def, nonce 1 give the floats 0.4305…, 0.6646…, 0.1745…, 0.5730…, 0.8500… and the card numbers 22, 34, 9, 29, 44",
+    "serverSeed": "def",
+    "clientSeed": "abc",
+    "nonce": 1,
+    "expected": {
+      "firstCards": [
+        22,
+        34,
+        9,
+        29,
+        44
+      ]
+    }
+  },
+  {
+    "id": "verifier-123",
+    "source": "Shuffle's verifier with server seed 123, client seed 123 and nonce 1: 02-rng/02a-verifier-123.png and 02c-verifier-123-fields.png. The verifier shows 52 cards in the order of the floats. Their ranks and colours are compared.",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "cardsInVerifier": [
+        "8r",
+        "Ar",
+        "Qb",
+        "Jb",
+        "Kb",
+        "7b",
+        "2r",
+        "Qb",
+        "Qb",
+        "3b",
+        "9r",
+        "Jb",
+        "7b",
+        "Ab",
+        "6r",
+        "5b",
+        "Jb",
+        "7b",
+        "7b",
+        "Jr",
+        "5b",
+        "Jb",
+        "Ar",
+        "Kr",
+        "2b",
+        "5b",
+        "Ab",
+        "7b",
+        "5b",
+        "3b",
+        "Ar",
+        "4r",
+        "Jb",
+        "7r",
+        "6r",
+        "4r",
+        "3b",
+        "Qb",
+        "7b",
+        "7b",
+        "10r",
+        "7r",
+        "8b",
+        "Ab",
+        "10b",
+        "8b",
+        "Kb",
+        "7b",
+        "5b",
+        "2r",
+        "5b",
+        "Ar"
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Shuffle's verifier: 02-rng/06-precision-test.png and 06a-precision-test-fields.png. All four bytes of the third float give a red four. The first three bytes alone would give a black three.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "blackjacktest",
+    "nonce": 193045,
+    "expected": {
+      "cardsInVerifier": [
+        "Kb",
+        "8b",
+        "4r",
+        "6r",
+        "5b",
+        "Kb",
+        "4r",
+        "Jr",
+        "Qr",
+        "7b",
+        "8b",
+        "9b",
+        "Ar",
+        "5b",
+        "2r",
+        "6r",
+        "7b",
+        "2r",
+        "10r",
+        "3b",
+        "Jb",
+        "5b",
+        "Jb",
+        "9r",
+        "2r",
+        "Qb",
+        "Qr",
+        "8b",
+        "2r",
+        "2r",
+        "3b",
+        "Kr",
+        "10r",
+        "10r",
+        "Jr",
+        "5b",
+        "3r",
+        "Qb",
+        "9b",
+        "5r",
+        "3r",
+        "Kr",
+        "7b",
+        "8b",
+        "Jr",
+        "4r",
+        "6b",
+        "3b",
+        "3r",
+        "9r",
+        "Kb",
+        "9r"
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-23. The table after the hand and the balance: 02-rng/01b-bet-01.png. Bet record with the cards: 02-rng/01c-bet-01-record.png, with the seeds and the nonce on 01d-bet-01-nonce.png. Shuffle's verifier for this hand: 02-rng/02-verifier-first.png and 02b-verifier-first-fields.png.",
+    "serverSeedHash": "27324d0c9420dff4f29d9c8de54cbab8bfea82516aecd10b3ff612ec6a4accb4",
+    "serverSeed": "bee2bd47c34ab29ac1f5522d67cc0876543314b5de0aec2c3e2961030428f4f7",
+    "clientSeed": "fgblackjack202611238hiy",
+    "nonce": 1,
+    "bet": {
+      "main": 0.01,
+      "perfectPairs": 0,
+      "twentyOnePlusThree": 0,
+      "actions": []
+    },
+    "currency": "USDT",
+    "expected": {
+      "playerHand": [
+        51,
+        41
+      ],
+      "splitHand": [],
+      "dealerHand": [
+        47,
+        25
+      ],
+      "mainOutcome": "BLACKJACK",
+      "splitOutcome": "NONE",
+      "perfectPairResult": null,
+      "twentyOnePlusThreeResult": "STRAIGHT",
+      "insurance": "INELIGIBLE",
+      "actionsSent": [],
+      "stakeSent": 0.01,
+      "payoutSent": 0.025,
+      "multiplierOnRecord": 2.5,
+      "dealerOnRecord": "18 K 8",
+      "playerOnRecord": "A Q 11/21",
+      "balanceBeforeTheHand": "4.84688009",
+      "balanceAfterTheHand": "4.86188009",
+      "betId": "ChL1LSYKFCJML3jjp9Pi8",
+      "cardsInVerifier": [
+        "Ab",
+        "Kb",
+        "Qr",
+        "8r",
+        "Jb",
+        "Ar",
+        "5r",
+        "Kb",
+        "10b",
+        "Ab",
+        "6b",
+        "5r",
+        "7r",
+        "Kb",
+        "8b",
+        "Qb",
+        "2b",
+        "Ab",
+        "4b",
+        "9b",
+        "9r",
+        "7b",
+        "3b",
+        "Jr",
+        "10r",
+        "8b",
+        "Ab",
+        "7b",
+        "3r",
+        "6r",
+        "10r",
+        "7b",
+        "10b",
+        "9b",
+        "Kr",
+        "9r",
+        "7r",
+        "8b",
+        "Kb",
+        "Kr",
+        "Kr",
+        "8r",
+        "5b",
+        "Kb",
+        "Ar",
+        "10r",
+        "Kb",
+        "6b",
+        "9r",
+        "10b",
+        "3b",
+        "5r"
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-23. The table after the hand and the balance: 02-rng/01b-bet-02.png. Bet record with the cards: 02-rng/01c-bet-02-record.png, with the seeds and the nonce on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "27324d0c9420dff4f29d9c8de54cbab8bfea82516aecd10b3ff612ec6a4accb4",
+    "serverSeed": "bee2bd47c34ab29ac1f5522d67cc0876543314b5de0aec2c3e2961030428f4f7",
+    "clientSeed": "fgblackjack202611238hiy",
+    "nonce": 2,
+    "bet": {
+      "main": 0.01,
+      "perfectPairs": 0,
+      "twentyOnePlusThree": 0,
+      "actions": [
+        "stand"
+      ]
+    },
+    "currency": "USDT",
+    "expected": {
+      "playerHand": [
+        44,
+        13
+      ],
+      "splitHand": [],
+      "dealerHand": [
+        9,
+        18,
+        28
+      ],
+      "mainOutcome": "LOSS",
+      "splitOutcome": "NONE",
+      "perfectPairResult": null,
+      "twentyOnePlusThreeResult": null,
+      "insurance": "INELIGIBLE",
+      "actionsSent": [
+        "STAND"
+      ],
+      "stakeSent": 0.01,
+      "payoutSent": 0,
+      "multiplierOnRecord": 0,
+      "dealerOnRecord": "19 4 6 9",
+      "playerOnRecord": "K 5 15",
+      "balanceBeforeTheHand": "4.86188009",
+      "balanceAfterTheHand": "4.85188009",
+      "betId": "ChL1PnukNigo9aNreTZPV"
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-23. The table after the hand and the balance: 02-rng/01b-bet-03.png. Bet record with the cards: 02-rng/01c-bet-03-record.png, with the seeds and the nonce on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "27324d0c9420dff4f29d9c8de54cbab8bfea82516aecd10b3ff612ec6a4accb4",
+    "serverSeed": "bee2bd47c34ab29ac1f5522d67cc0876543314b5de0aec2c3e2961030428f4f7",
+    "clientSeed": "fgblackjack202611238hiy",
+    "nonce": 3,
+    "bet": {
+      "main": 0.01,
+      "perfectPairs": 0,
+      "twentyOnePlusThree": 0,
+      "actions": [
+        "hit",
+        "stand"
+      ]
+    },
+    "currency": "USDT",
+    "expected": {
+      "playerHand": [
+        10,
+        26,
+        10
+      ],
+      "splitHand": [],
+      "dealerHand": [
+        28,
+        29
+      ],
+      "mainOutcome": "LOSS",
+      "splitOutcome": "NONE",
+      "perfectPairResult": null,
+      "twentyOnePlusThreeResult": null,
+      "insurance": "INELIGIBLE",
+      "actionsSent": [
+        "HIT",
+        "STAND"
+      ],
+      "stakeSent": 0.01,
+      "payoutSent": 0,
+      "multiplierOnRecord": 0,
+      "dealerOnRecord": "18 9 9",
+      "playerOnRecord": "4 8 4 16",
+      "balanceBeforeTheHand": "4.85188009",
+      "balanceAfterTheHand": "4.84188009",
+      "betId": "ChL1SgvfwkAUprmbcEomk"
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-23. The table after the hand and the balance: 02-rng/01b-bet-04.png. Bet record with the cards: 02-rng/01c-bet-04-record.png, with the seeds and the nonce on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "27324d0c9420dff4f29d9c8de54cbab8bfea82516aecd10b3ff612ec6a4accb4",
+    "serverSeed": "bee2bd47c34ab29ac1f5522d67cc0876543314b5de0aec2c3e2961030428f4f7",
+    "clientSeed": "fgblackjack202611238hiy",
+    "nonce": 4,
+    "bet": {
+      "main": 0.01,
+      "perfectPairs": 0,
+      "twentyOnePlusThree": 0,
+      "actions": [
+        "double"
+      ]
+    },
+    "currency": "USDT",
+    "expected": {
+      "playerHand": [
+        15,
+        2,
+        29
+      ],
+      "splitHand": [],
+      "dealerHand": [
+        49,
+        10,
+        35,
+        0
+      ],
+      "mainOutcome": "LOSS",
+      "splitOutcome": "NONE",
+      "perfectPairResult": null,
+      "twentyOnePlusThreeResult": null,
+      "insurance": "REJECTED",
+      "actionsSent": [
+        "REJECT_INSURANCE",
+        "DOUBLE_DOWN"
+      ],
+      "stakeSent": 0.02,
+      "payoutSent": 0,
+      "multiplierOnRecord": 0,
+      "dealerOnRecord": "17 A 4 10 2",
+      "playerOnRecord": "5 2 9 16",
+      "balanceBeforeTheHand": "4.84188009",
+      "balanceAfterTheHand": "4.82188009",
+      "betId": "ChL1XdzhGARZMctStDnzt"
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-23. The table after the hand and the balance: 02-rng/01b-bet-05.png. Bet record with the cards: 02-rng/01c-bet-05-record.png, with the seeds and the nonce on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "27324d0c9420dff4f29d9c8de54cbab8bfea82516aecd10b3ff612ec6a4accb4",
+    "serverSeed": "bee2bd47c34ab29ac1f5522d67cc0876543314b5de0aec2c3e2961030428f4f7",
+    "clientSeed": "fgblackjack202611238hiy",
+    "nonce": 5,
+    "bet": {
+      "main": 0.01,
+      "perfectPairs": 0,
+      "twentyOnePlusThree": 0,
+      "actions": []
+    },
+    "currency": "USDT",
+    "expected": {
+      "playerHand": [
+        45,
+        49
+      ],
+      "splitHand": [],
+      "dealerHand": [
+        10,
+        15
+      ],
+      "mainOutcome": "BLACKJACK",
+      "splitOutcome": "NONE",
+      "perfectPairResult": null,
+      "twentyOnePlusThreeResult": null,
+      "insurance": "INELIGIBLE",
+      "actionsSent": [],
+      "stakeSent": 0.01,
+      "payoutSent": 0.025,
+      "multiplierOnRecord": 2.5,
+      "dealerOnRecord": "9 4 5",
+      "playerOnRecord": "K A 11/21",
+      "balanceBeforeTheHand": "4.82188009",
+      "balanceAfterTheHand": "4.83688009",
+      "betId": "ChL1buhcfUGhv33T2VZMg"
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-23. The table after the hand and the balance: 02-rng/01b-bet-06.png. Bet record with the cards: 02-rng/01c-bet-06-record.png, with the seeds and the nonce on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "27324d0c9420dff4f29d9c8de54cbab8bfea82516aecd10b3ff612ec6a4accb4",
+    "serverSeed": "bee2bd47c34ab29ac1f5522d67cc0876543314b5de0aec2c3e2961030428f4f7",
+    "clientSeed": "fgblackjack202611238hiy",
+    "nonce": 6,
+    "bet": {
+      "main": 0.01,
+      "perfectPairs": 0,
+      "twentyOnePlusThree": 0,
+      "actions": [
+        "split",
+        "stand",
+        "stand"
+      ]
+    },
+    "currency": "USDT",
+    "expected": {
+      "playerHand": [
+        31,
+        26
+      ],
+      "splitHand": [
+        29,
+        32
+      ],
+      "dealerHand": [
+        31,
+        25
+      ],
+      "mainOutcome": "PUSH",
+      "splitOutcome": "WIN",
+      "perfectPairResult": "MIXED_PAIR",
+      "twentyOnePlusThreeResult": "THREE_OF_A_KIND",
+      "insurance": "INELIGIBLE",
+      "actionsSent": [
+        "SPLIT",
+        "STAND",
+        "split hand: STAND"
+      ],
+      "stakeSent": 0.02,
+      "payoutSent": 0.03,
+      "multiplierOnRecord": 1.5,
+      "dealerOnRecord": "17 9 8",
+      "playerOnRecord": "9 10 19 9 8 17",
+      "balanceBeforeTheHand": "4.83688009",
+      "balanceAfterTheHand": "4.84688009",
+      "betId": "ChL1dQhuZcgrY3gaxWkFL"
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-23. The table after the hand and the balance: 02-rng/01b-bet-07.png. Bet record with the cards: 02-rng/01c-bet-07-record.png, with the seeds and the nonce on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "27324d0c9420dff4f29d9c8de54cbab8bfea82516aecd10b3ff612ec6a4accb4",
+    "serverSeed": "bee2bd47c34ab29ac1f5522d67cc0876543314b5de0aec2c3e2961030428f4f7",
+    "clientSeed": "fgblackjack202611238hiy",
+    "nonce": 7,
+    "bet": {
+      "main": 0.01,
+      "perfectPairs": 0,
+      "twentyOnePlusThree": 0,
+      "actions": [
+        "stand"
+      ]
+    },
+    "currency": "USDT",
+    "expected": {
+      "playerHand": [
+        26,
+        28
+      ],
+      "splitHand": [],
+      "dealerHand": [
+        5,
+        9,
+        5,
+        11,
+        37
+      ],
+      "mainOutcome": "WIN",
+      "splitOutcome": "NONE",
+      "perfectPairResult": null,
+      "twentyOnePlusThreeResult": null,
+      "insurance": "INELIGIBLE",
+      "actionsSent": [
+        "STAND"
+      ],
+      "stakeSent": 0.01,
+      "payoutSent": 0.02,
+      "multiplierOnRecord": 2,
+      "dealerOnRecord": "24 3 4 3 4 J",
+      "playerOnRecord": "8 9 17",
+      "balanceBeforeTheHand": "4.84688009",
+      "balanceAfterTheHand": "4.85688009",
+      "betId": "ChL1j6UxLEnKydXMxiT1f"
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-23. The table after the hand and the balance: 02-rng/01b-bet-08.png. Bet record with the cards: 02-rng/01c-bet-08-record.png, with the seeds and the nonce on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "27324d0c9420dff4f29d9c8de54cbab8bfea82516aecd10b3ff612ec6a4accb4",
+    "serverSeed": "bee2bd47c34ab29ac1f5522d67cc0876543314b5de0aec2c3e2961030428f4f7",
+    "clientSeed": "fgblackjack202611238hiy",
+    "nonce": 8,
+    "bet": {
+      "main": 0.01,
+      "perfectPairs": 0,
+      "twentyOnePlusThree": 0,
+      "actions": [
+        "hit",
+        "stand"
+      ]
+    },
+    "currency": "USDT",
+    "expected": {
+      "playerHand": [
+        49,
+        23,
+        50
+      ],
+      "splitHand": [],
+      "dealerHand": [
+        0,
+        25,
+        41
+      ],
+      "mainOutcome": "LOSS",
+      "splitOutcome": "NONE",
+      "perfectPairResult": null,
+      "twentyOnePlusThreeResult": null,
+      "insurance": "INELIGIBLE",
+      "actionsSent": [
+        "HIT",
+        "STAND"
+      ],
+      "stakeSent": 0.01,
+      "payoutSent": 0,
+      "multiplierOnRecord": 0,
+      "dealerOnRecord": "20 2 8 Q",
+      "playerOnRecord": "A 7 A 9/19",
+      "balanceBeforeTheHand": "4.85688009",
+      "balanceAfterTheHand": "4.84688009",
+      "betId": "ChL1mz4LDnfFD3yaZLXzZ"
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-23. The table after the hand and the balance: 02-rng/01b-bet-09.png. Bet record with the cards: 02-rng/01c-bet-09-record.png, with the seeds and the nonce on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "27324d0c9420dff4f29d9c8de54cbab8bfea82516aecd10b3ff612ec6a4accb4",
+    "serverSeed": "bee2bd47c34ab29ac1f5522d67cc0876543314b5de0aec2c3e2961030428f4f7",
+    "clientSeed": "fgblackjack202611238hiy",
+    "nonce": 9,
+    "bet": {
+      "main": 0.01,
+      "perfectPairs": 0,
+      "twentyOnePlusThree": 0,
+      "actions": [
+        "double"
+      ]
+    },
+    "currency": "USDT",
+    "expected": {
+      "playerHand": [
+        34,
+        2,
+        6
+      ],
+      "splitHand": [],
+      "dealerHand": [
+        27,
+        11,
+        0,
+        18
+      ],
+      "mainOutcome": "LOSS",
+      "splitOutcome": "NONE",
+      "perfectPairResult": null,
+      "twentyOnePlusThreeResult": null,
+      "insurance": "INELIGIBLE",
+      "actionsSent": [
+        "DOUBLE_DOWN"
+      ],
+      "stakeSent": 0.02,
+      "payoutSent": 0,
+      "multiplierOnRecord": 0,
+      "dealerOnRecord": "20 8 4 2 6",
+      "playerOnRecord": "10 2 3 15",
+      "balanceBeforeTheHand": "4.84688009",
+      "balanceAfterTheHand": "4.82688009",
+      "betId": "ChL1rH1fWf5A6WcVcvrAc"
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-23. The table after the hand and the balance: 02-rng/01b-bet-10.png. Bet record with the cards: 02-rng/01c-bet-10-record.png, with the seeds and the nonce on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "27324d0c9420dff4f29d9c8de54cbab8bfea82516aecd10b3ff612ec6a4accb4",
+    "serverSeed": "bee2bd47c34ab29ac1f5522d67cc0876543314b5de0aec2c3e2961030428f4f7",
+    "clientSeed": "fgblackjack202611238hiy",
+    "nonce": 10,
+    "bet": {
+      "main": 0.01,
+      "perfectPairs": 0,
+      "twentyOnePlusThree": 0,
+      "actions": []
+    },
+    "currency": "USDT",
+    "expected": {
+      "playerHand": [
+        32,
+        48
+      ],
+      "splitHand": [],
+      "dealerHand": [
+        4,
+        4
+      ],
+      "mainOutcome": "BLACKJACK",
+      "splitOutcome": "NONE",
+      "perfectPairResult": null,
+      "twentyOnePlusThreeResult": "FLUSH",
+      "insurance": "INELIGIBLE",
+      "actionsSent": [],
+      "stakeSent": 0.01,
+      "payoutSent": 0.025,
+      "multiplierOnRecord": 2.5,
+      "dealerOnRecord": "6 3 3",
+      "playerOnRecord": "10 A 11/21",
+      "balanceBeforeTheHand": "4.82688009",
+      "balanceAfterTheHand": "4.84188009",
+      "betId": "ChL1uAwdGofqTHXqgkgLb"
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-23. The table after the hand and the balance: 02-rng/01b-bet-11.png. Bet record with the cards: 02-rng/01c-bet-11-record.png, with the seeds and the nonce on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "27324d0c9420dff4f29d9c8de54cbab8bfea82516aecd10b3ff612ec6a4accb4",
+    "serverSeed": "bee2bd47c34ab29ac1f5522d67cc0876543314b5de0aec2c3e2961030428f4f7",
+    "clientSeed": "fgblackjack202611238hiy",
+    "nonce": 11,
+    "bet": {
+      "main": 0.01,
+      "perfectPairs": 0,
+      "twentyOnePlusThree": 0,
+      "actions": [
+        "stand"
+      ]
+    },
+    "currency": "USDT",
+    "expected": {
+      "playerHand": [
+        43,
+        26
+      ],
+      "splitHand": [],
+      "dealerHand": [
+        37,
+        26
+      ],
+      "mainOutcome": "PUSH",
+      "splitOutcome": "NONE",
+      "perfectPairResult": null,
+      "twentyOnePlusThreeResult": null,
+      "insurance": "INELIGIBLE",
+      "actionsSent": [
+        "STAND"
+      ],
+      "stakeSent": 0.01,
+      "payoutSent": 0.01,
+      "multiplierOnRecord": 1,
+      "dealerOnRecord": "18 J 8",
+      "playerOnRecord": "Q 8 18",
+      "balanceBeforeTheHand": "4.84188009",
+      "balanceAfterTheHand": "4.84188009",
+      "betId": "ChL1vgzRACvzqpVEbXkCs"
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-23. The table after the hand and the balance: 02-rng/01b-bet-12.png. Bet record with the cards: 02-rng/01c-bet-12-record.png, with the seeds and the nonce on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "27324d0c9420dff4f29d9c8de54cbab8bfea82516aecd10b3ff612ec6a4accb4",
+    "serverSeed": "bee2bd47c34ab29ac1f5522d67cc0876543314b5de0aec2c3e2961030428f4f7",
+    "clientSeed": "fgblackjack202611238hiy",
+    "nonce": 12,
+    "bet": {
+      "main": 0.01,
+      "perfectPairs": 0,
+      "twentyOnePlusThree": 0,
+      "actions": [
+        "hit",
+        "hit"
+      ]
+    },
+    "currency": "USDT",
+    "expected": {
+      "playerHand": [
+        10,
+        27,
+        20,
+        31
+      ],
+      "splitHand": [],
+      "dealerHand": [
+        23,
+        34
+      ],
+      "mainOutcome": "LOSS",
+      "splitOutcome": "NONE",
+      "perfectPairResult": null,
+      "twentyOnePlusThreeResult": null,
+      "insurance": "INELIGIBLE",
+      "actionsSent": [
+        "HIT",
+        "HIT"
+      ],
+      "stakeSent": 0.01,
+      "payoutSent": 0,
+      "multiplierOnRecord": 0,
+      "dealerOnRecord": "17 7 10",
+      "playerOnRecord": "4 8 7 9 28",
+      "balanceBeforeTheHand": "4.84188009",
+      "balanceAfterTheHand": "4.83188009",
+      "betId": "ChL1yawsDREJcTuJ8Qata"
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-23. The table after the hand and the balance: 02-rng/01b-bet-13.png. Bet record with the cards: 02-rng/01c-bet-13-record.png, with the seeds and the nonce on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "27324d0c9420dff4f29d9c8de54cbab8bfea82516aecd10b3ff612ec6a4accb4",
+    "serverSeed": "bee2bd47c34ab29ac1f5522d67cc0876543314b5de0aec2c3e2961030428f4f7",
+    "clientSeed": "fgblackjack202611238hiy",
+    "nonce": 13,
+    "bet": {
+      "main": 0.01,
+      "perfectPairs": 0,
+      "twentyOnePlusThree": 0,
+      "actions": [
+        "double"
+      ]
+    },
+    "currency": "USDT",
+    "expected": {
+      "playerHand": [
+        2,
+        0,
+        44
+      ],
+      "splitHand": [],
+      "dealerHand": [
+        26,
+        25,
+        46
+      ],
+      "mainOutcome": "WIN",
+      "splitOutcome": "NONE",
+      "perfectPairResult": "MIXED_PAIR",
+      "twentyOnePlusThreeResult": null,
+      "insurance": "INELIGIBLE",
+      "actionsSent": [
+        "DOUBLE_DOWN"
+      ],
+      "stakeSent": 0.02,
+      "payoutSent": 0.04,
+      "multiplierOnRecord": 2,
+      "dealerOnRecord": "26 8 8 K",
+      "playerOnRecord": "2 2 K 14",
+      "balanceBeforeTheHand": "4.83188009",
+      "balanceAfterTheHand": "4.85188009",
+      "betId": "ChL23tJG4ocznodJJZdwJ"
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-23. The table after the hand and the balance: 02-rng/01b-bet-14.png. Bet record with the cards: 02-rng/01c-bet-14-record.png, with the seeds and the nonce on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "27324d0c9420dff4f29d9c8de54cbab8bfea82516aecd10b3ff612ec6a4accb4",
+    "serverSeed": "bee2bd47c34ab29ac1f5522d67cc0876543314b5de0aec2c3e2961030428f4f7",
+    "clientSeed": "fgblackjack202611238hiy",
+    "nonce": 14,
+    "bet": {
+      "main": 0.01,
+      "perfectPairs": 0,
+      "twentyOnePlusThree": 0,
+      "actions": [
+        "stand"
+      ]
+    },
+    "currency": "USDT",
+    "expected": {
+      "playerHand": [
+        9,
+        19
+      ],
+      "splitHand": [],
+      "dealerHand": [
+        6,
+        12,
+        35
+      ],
+      "mainOutcome": "LOSS",
+      "splitOutcome": "NONE",
+      "perfectPairResult": null,
+      "twentyOnePlusThreeResult": null,
+      "insurance": "INELIGIBLE",
+      "actionsSent": [
+        "STAND"
+      ],
+      "stakeSent": 0.01,
+      "payoutSent": 0,
+      "multiplierOnRecord": 0,
+      "dealerOnRecord": "18 3 5 10",
+      "playerOnRecord": "4 6 10",
+      "balanceBeforeTheHand": "4.85188009",
+      "balanceAfterTheHand": "4.84188009",
+      "betId": "ChL26nBjostvGnNU1ZtWc"
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-23. The table after the hand and the balance: 02-rng/01b-bet-15.png. Bet record with the cards: 02-rng/01c-bet-15-record.png, with the seeds and the nonce on 01d-bet-15-nonce.png.",
+    "serverSeedHash": "27324d0c9420dff4f29d9c8de54cbab8bfea82516aecd10b3ff612ec6a4accb4",
+    "serverSeed": "bee2bd47c34ab29ac1f5522d67cc0876543314b5de0aec2c3e2961030428f4f7",
+    "clientSeed": "fgblackjack202611238hiy",
+    "nonce": 15,
+    "bet": {
+      "main": 0.01,
+      "perfectPairs": 0,
+      "twentyOnePlusThree": 0,
+      "actions": [
+        "hit",
+        "stand"
+      ]
+    },
+    "currency": "USDT",
+    "expected": {
+      "playerHand": [
+        28,
+        41,
+        48
+      ],
+      "splitHand": [],
+      "dealerHand": [
+        30,
+        35
+      ],
+      "mainOutcome": "WIN",
+      "splitOutcome": "NONE",
+      "perfectPairResult": null,
+      "twentyOnePlusThreeResult": null,
+      "insurance": "INELIGIBLE",
+      "actionsSent": [
+        "HIT",
+        "STAND"
+      ],
+      "stakeSent": 0.01,
+      "payoutSent": 0.02,
+      "multiplierOnRecord": 2,
+      "dealerOnRecord": "19 9 10",
+      "playerOnRecord": "9 Q A 20",
+      "balanceBeforeTheHand": "4.84188009",
+      "balanceAfterTheHand": "4.85188009",
+      "betId": "ChL29fsotA126GhCPEFJm"
+    }
+  },
+  {
+    "id": "session-1-nonce-16",
+    "source": "Session of 2026-11-23. The table after the hand and the balance: 02-rng/01b-bet-16.png. Bet record with the cards: 02-rng/01c-bet-16-record.png, with the seeds and the nonce on 01d-bet-16-nonce.png.",
+    "serverSeedHash": "27324d0c9420dff4f29d9c8de54cbab8bfea82516aecd10b3ff612ec6a4accb4",
+    "serverSeed": "bee2bd47c34ab29ac1f5522d67cc0876543314b5de0aec2c3e2961030428f4f7",
+    "clientSeed": "fgblackjack202611238hiy",
+    "nonce": 16,
+    "bet": {
+      "main": 0.005,
+      "perfectPairs": 0.005,
+      "twentyOnePlusThree": 0.005,
+      "actions": [
+        "stand"
+      ]
+    },
+    "currency": "USDT",
+    "expected": {
+      "playerHand": [
+        27,
+        22
+      ],
+      "splitHand": [],
+      "dealerHand": [
+        10,
+        47,
+        46
+      ],
+      "mainOutcome": "WIN",
+      "splitOutcome": "NONE",
+      "perfectPairResult": null,
+      "twentyOnePlusThreeResult": null,
+      "insurance": "INELIGIBLE",
+      "actionsSent": [
+        "STAND"
+      ],
+      "stakeSent": 0.015,
+      "payoutSent": 0.01,
+      "multiplierOnRecord": 0.66,
+      "dealerOnRecord": "24 4 K K",
+      "playerOnRecord": "8 7 15",
+      "balanceBeforeTheHand": "4.83695392",
+      "balanceAfterTheHand": "4.83195392",
+      "betId": "ChL5Xgjs6gjkwXjiyN6ic"
+    }
+  },
+  {
+    "id": "session-1-nonce-17",
+    "source": "Session of 2026-11-23. The table after the hand and the balance: 02-rng/01b-bet-17.png. Bet record with the cards: 02-rng/01c-bet-17-record.png, with the seeds and the nonce on 01d-bet-17-nonce.png. Shuffle's verifier for this hand: 02-rng/04-verifier-last.png and 04a-verifier-last-fields.png.",
+    "serverSeedHash": "27324d0c9420dff4f29d9c8de54cbab8bfea82516aecd10b3ff612ec6a4accb4",
+    "serverSeed": "bee2bd47c34ab29ac1f5522d67cc0876543314b5de0aec2c3e2961030428f4f7",
+    "clientSeed": "fgblackjack202611238hiy",
+    "nonce": 17,
+    "bet": {
+      "main": 0.005,
+      "perfectPairs": 0.005,
+      "twentyOnePlusThree": 0.005,
+      "actions": [
+        "stand"
+      ]
+    },
+    "currency": "USDT",
+    "expected": {
+      "playerHand": [
+        11,
+        4
+      ],
+      "splitHand": [],
+      "dealerHand": [
+        22,
+        40
+      ],
+      "mainOutcome": "LOSS",
+      "splitOutcome": "NONE",
+      "perfectPairResult": null,
+      "twentyOnePlusThreeResult": null,
+      "insurance": "INELIGIBLE",
+      "actionsSent": [
+        "STAND"
+      ],
+      "stakeSent": 0.015,
+      "payoutSent": 0,
+      "multiplierOnRecord": 0,
+      "dealerOnRecord": "17 7 Q",
+      "playerOnRecord": "4 3 7",
+      "balanceBeforeTheHand": "4.83195392",
+      "balanceAfterTheHand": "4.81695392",
+      "betId": "ChL5abG3X8xJECtute2ef",
+      "cardsInVerifier": [
+        "4b",
+        "7b",
+        "3r",
+        "Qr",
+        "Kb",
+        "Kr",
+        "Ar",
+        "10r",
+        "10b",
+        "Kb",
+        "7r",
+        "9b",
+        "Qb",
+        "9r",
+        "3r",
+        "4b",
+        "5r",
+        "7b",
+        "Ar",
+        "3b",
+        "Qr",
+        "4r",
+        "Jr",
+        "Ab",
+        "8b",
+        "4b",
+        "6r",
+        "4b",
+        "4b",
+        "8r",
+        "Jb",
+        "9r",
+        "3r",
+        "Qr",
+        "Jb",
+        "8b",
+        "Ar",
+        "7r",
+        "10r",
+        "9b",
+        "2b",
+        "5r",
+        "5b",
+        "Kb",
+        "4b",
+        "10r",
+        "7r",
+        "5r",
+        "Ab",
+        "Ar",
+        "8r",
+        "7r"
+      ]
+    }
+  }
+]

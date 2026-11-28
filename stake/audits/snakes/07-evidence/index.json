@@ -1,0 +1,1397 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:35:59.681Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:45:48.748Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:45:53.307Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:52:26.962Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:45:14.402Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01a-history-continued-2.png",
+      "shows": "Bet history, continued: bets 10 down to 1 of the session, bet 1 with 1.01× at the bottom. The rows below it are bets of an earlier session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:45:37.444Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 20 down to 7 of the session, the newest at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:45:16.097Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:37:41.888Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:38:02.043Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:38:15.018Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:38:30.430Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:38:51.783Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:40:06.132Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:40:22.639Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:40:35.838Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:40:44.901Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:41:02.435Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:41:15.412Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:41:24.574Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:41:32.677Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:41:41.937Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:41:50.064Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-16.png",
+      "shows": "Bet 16 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:42:10.333Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-17.png",
+      "shows": "Bet 17 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:42:19.404Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-18.png",
+      "shows": "Bet 18 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:42:33.570Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-19.png",
+      "shows": "Bet 19 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:42:41.622Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-20.png",
+      "shows": "Bet 20 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:42:49.631Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-21.png",
+      "shows": "Bet 21 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:43:02.597Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-22.png",
+      "shows": "Bet 22 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:43:11.719Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-23.png",
+      "shows": "Bet 23 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:43:19.719Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-24.png",
+      "shows": "Bet 24 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:43:27.699Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-25.png",
+      "shows": "Bet 25 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:43:35.666Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-26.png",
+      "shows": "Bet 26 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:43:54.125Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-27.png",
+      "shows": "Bet 27 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:44:02.075Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-28.png",
+      "shows": "Bet 28 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:44:11.144Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-29.png",
+      "shows": "Bet 29 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:44:28.124Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-30.png",
+      "shows": "Bet 30 after the game: the last roll, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:44:44.694Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:52:05.298Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:51:55.532Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:51:45.794Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:51:36.030Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:51:26.184Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:51:16.360Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:51:06.522Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:50:56.691Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:50:46.890Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:50:30.051Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:50:20.259Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:50:10.483Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:50:00.690Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:49:50.886Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:49:41.053Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-16-record.png",
+      "shows": "Bet record of the bet with nonce 16: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:49:31.207Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-17-record.png",
+      "shows": "Bet record of the bet with nonce 17: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:49:21.328Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-18-record.png",
+      "shows": "Bet record of the bet with nonce 18: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:49:11.542Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-19-record.png",
+      "shows": "Bet record of the bet with nonce 19: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:49:01.711Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-20-record.png",
+      "shows": "Bet record of the bet with nonce 20: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:48:43.838Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-21-record.png",
+      "shows": "Bet record of the bet with nonce 21: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:48:33.902Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-22-record.png",
+      "shows": "Bet record of the bet with nonce 22: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:48:24.074Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-23-record.png",
+      "shows": "Bet record of the bet with nonce 23: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:48:14.245Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-24-record.png",
+      "shows": "Bet record of the bet with nonce 24: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:48:04.507Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-25-record.png",
+      "shows": "Bet record of the bet with nonce 25: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:47:54.759Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-26-record.png",
+      "shows": "Bet record of the bet with nonce 26: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:47:45.041Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-27-record.png",
+      "shows": "Bet record of the bet with nonce 27: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:47:35.250Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-28-record.png",
+      "shows": "Bet record of the bet with nonce 28: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:47:25.456Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-29-record.png",
+      "shows": "Bet record of the bet with nonce 29: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:47:15.646Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-30-record.png",
+      "shows": "Bet record of the bet with nonce 30: the five rolls with their dice and multipliers, the rolls that were played highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:46:58.258Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 1. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:52:09.198Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 2. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:51:59.435Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 3. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:51:49.694Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 4. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:51:39.932Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 5. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:51:30.114Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 6. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:51:20.296Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 7. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:51:10.452Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 8. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:51:00.631Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 9. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:50:50.810Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 10. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:50:33.996Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 11. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:50:24.162Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 12. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:50:14.397Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 13. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:50:04.630Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 14. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:49:54.803Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 15. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:49:44.972Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-16-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 16. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:49:35.110Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-17-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 17. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:49:25.325Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-18-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 18. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:49:15.468Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-19-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 19. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:49:05.671Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-20-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 20. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:48:47.759Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-21-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 21. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:48:37.846Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-22-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 22. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:48:27.988Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-23-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 23. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:48:18.192Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-24-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 24. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:48:08.385Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-25-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 25. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:47:58.682Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-26-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 26. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:47:48.918Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-27-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 27. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:47:39.160Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-28-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 28. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:47:29.367Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-29-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 29. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:47:19.545Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-30-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 30. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:47:02.154Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-01-roll-1.png",
+      "shows": "Bet 1 during the game, after roll 1: the two dice, the tile, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:37:32.676Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-02-roll-1.png",
+      "shows": "Bet 2 during the game, after roll 1: the two dice, the tile, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:37:56.928Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-03-roll-1.png",
+      "shows": "Bet 3 during the game, after roll 1: the two dice, the tile, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:38:09.861Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-05-roll-1.png",
+      "shows": "Bet 5 during the game, after roll 1: the two dice, the tile, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:38:38.240Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-05-roll-2.png",
+      "shows": "Bet 5 during the game, after roll 2: the two dice, the tile, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:38:43.203Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-05-roll-3.png",
+      "shows": "Bet 5 during the game, after roll 3: the two dice, the tile, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:38:48.150Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-08-roll-1.png",
+      "shows": "Bet 8 during the game, after roll 1: the two dice, the tile, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:40:30.608Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-11-roll-1.png",
+      "shows": "Bet 11 during the game, after roll 1: the two dice, the tile, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:41:10.272Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-18-roll-1.png",
+      "shows": "Bet 18 during the game, after roll 1: the two dice, the tile, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:42:28.419Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-21-roll-1.png",
+      "shows": "Bet 21 during the game, after roll 1: the two dice, the tile, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:42:57.443Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-30-roll-1.png",
+      "shows": "Bet 30 during the game, after roll 1: the two dice, the tile, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:44:36.012Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-30-roll-2.png",
+      "shows": "Bet 30 during the game, after roll 2: the two dice, the tile, the total multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:44:40.982Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:54:04.929Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 1 at Easy: the five rolls and the multiplier of each",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:54:58.231Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:54:31.100Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:54:49.643Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:54:51.159Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:55:05.127Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06a-precision-test-result.png",
+      "shows": "The precision test input on Stake's calculation page, top of the page: the first roll is 2 + 4 and pays 1.01×",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:55:06.656Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:55:22.884Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:36:21.996Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "03-game-logic/02a-board-medium.png",
+      "shows": "The board at Medium with a bet amount of 0.1: eight multipliers and three snakes",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:36:26.854Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "03-game-logic/02b-board-expert.png",
+      "shows": "The board at Expert with a bet amount of 0.1: four multipliers and seven snakes",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:36:28.495Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:36:23.643Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:36:25.216Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "file": "03-game-logic/04d-stated-rtp.png",
+      "shows": "The Description tab under the game: Stake states an RTP of 98.00 %",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-28T00:14:10.828Z",
+      "pageTitle": "Snakes Casino Game - Play Stak…iginal Games Only on Stake 🔇"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:52:32.745Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T18:52:38.515Z",
+      "pageTitle": "Snakes Casino Game - Play Stake Original Games Only on Stake"
+    }
+  ]
+}

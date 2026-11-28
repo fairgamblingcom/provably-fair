@@ -1,0 +1,23 @@
+{
+  "settings": 20,
+  "faceCountsOf65536": [
+    10923,
+    10923,
+    10922,
+    10923,
+    10923,
+    10922
+  ],
+  "rtp": {
+    "min": {
+      "direction": "over",
+      "target": 11,
+      "rtp": 0.9898791540786624
+    },
+    "max": {
+      "direction": "under",
+      "target": 4,
+      "rtp": 0.990060425726697
+    }
+  }
+}

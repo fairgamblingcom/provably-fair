@@ -1,0 +1,1120 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:02:19.417Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:07:15.289Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:07:19.927Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:10:34.041Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:07:07.486Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 5 down to 1 of the session, the newest at the top. The rows below bet 1 are bets of an earlier session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:07:09.283Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round: the multipliers of all 30 bars, the picked bars highlighted, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:04:24.219Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the round: the multipliers of all 30 bars, the picked bars highlighted, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:04:32.561Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round: the multipliers of all 30 bars, the picked bars highlighted, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:04:44.087Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the round: the multipliers of all 30 bars, the picked bars highlighted, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:05:06.102Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round: the multipliers of all 30 bars, the picked bars highlighted, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:05:15.624Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round: the multipliers of all 30 bars, the picked bars highlighted, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:05:23.991Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round: the multipliers of all 30 bars, the picked bars highlighted, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:05:33.089Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round: the multipliers of all 30 bars, the picked bars highlighted, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:05:44.702Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round: the multipliers of all 30 bars, the picked bars highlighted, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:05:54.153Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round: the multipliers of all 30 bars, the picked bars highlighted, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:06:02.432Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round: the multipliers of all 30 bars, the picked bars highlighted, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:06:12.369Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round: the multipliers of all 30 bars, the picked bars highlighted, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:06:23.907Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round: the multipliers of all 30 bars, the picked bars highlighted, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:06:33.418Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round: the multipliers of all 30 bars, the picked bars highlighted, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:06:41.724Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: the multipliers of all 30 bars, the picked bars highlighted, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:06:52.485Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the multipliers of all 30 bars with the picked bars highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:10:18.804Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the multipliers of all 30 bars with the picked bars highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:10:07.811Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the multipliers of all 30 bars with the picked bars highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:09:56.817Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the multipliers of all 30 bars with the picked bars highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:09:45.789Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the multipliers of all 30 bars with the picked bars highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:09:34.783Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the multipliers of all 30 bars with the picked bars highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:09:22.068Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the multipliers of all 30 bars with the picked bars highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:09:11.108Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the multipliers of all 30 bars with the picked bars highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:09:00.098Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the multipliers of all 30 bars with the picked bars highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:08:49.111Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the multipliers of all 30 bars with the picked bars highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:08:38.107Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the multipliers of all 30 bars with the picked bars highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:08:27.090Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the multipliers of all 30 bars with the picked bars highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:08:16.095Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the multipliers of all 30 bars with the picked bars highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:08:05.085Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the multipliers of all 30 bars with the picked bars highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:07:54.026Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the multipliers of all 30 bars with the picked bars highlighted, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:07:43.022Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 1. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:10:23.780Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 2. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:10:12.793Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 3. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:10:01.818Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 4. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:09:50.813Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 5. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:09:39.784Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 6. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:09:27.015Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 7. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:09:16.068Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 8. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:09:05.109Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 9. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:08:54.086Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 10. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:08:43.075Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 11. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:08:32.082Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 12. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:08:21.080Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 13. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:08:10.074Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 14. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:07:59.048Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 15. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:07:48.012Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:11:54.075Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 1 at Easy with one bar: the multipliers of all 30 bars",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:12:11.476Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02b-cumulative-probability-hard.png",
+      "shows": "Stake's calculation page at hard: the cumulative probability table, the ranges of all multipliers of this difficulty",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:12:42.392Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02b-cumulative-probability-medium.png",
+      "shows": "Stake's calculation page at medium: the cumulative probability table, the ranges of all multipliers of this difficulty",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:12:35.524Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:13:04.642Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:12:02.548Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:13:11.516Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:13:18.569Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06a-precision-test-result.png",
+      "shows": "The precision test input on Stake's calculation page, top of the page: the first bar is 1.20×",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:12:20.013Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06b-precision-test-high-result.png",
+      "shows": "A second precision test input in the highest ranges at Expert, top of the page: the first bar is 3,000×",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:12:26.997Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06c-precision-test-high-breakdown.png",
+      "shows": "The second precision test input scrolled down: the last ranges of the table, the bytes and the sum of all four bytes of the first bar",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:13:25.457Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:13:33.089Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:02:56.256Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/02a-easy-payout-1.png",
+      "shows": "The game at Easy with one bar picked and a bet amount of 0.1, pointing at payout 1 of 6: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:02:49.224Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/02a-easy-payout-2.png",
+      "shows": "The game at Easy with one bar picked and a bet amount of 0.1, pointing at payout 2 of 6: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:02:50.639Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/02a-easy-payout-3.png",
+      "shows": "The game at Easy with one bar picked and a bet amount of 0.1, pointing at payout 3 of 6: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:02:52.036Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/02a-easy-payout-4.png",
+      "shows": "The game at Easy with one bar picked and a bet amount of 0.1, pointing at payout 4 of 6: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:02:53.449Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/02a-easy-payout-5.png",
+      "shows": "The game at Easy with one bar picked and a bet amount of 0.1, pointing at payout 5 of 6: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:02:54.854Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/02b-easy-2-bars.png",
+      "shows": "The game at Easy with 2 bars picked and a bet amount of 0.1: the multipliers under the board are the multipliers of one bar divided by 2",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:39.144Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/02b-easy-3-bars.png",
+      "shows": "The game at Easy with 3 bars picked and a bet amount of 0.1: the multipliers under the board are the multipliers of one bar divided by 3",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:40.933Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/02b-easy-4-bars.png",
+      "shows": "The game at Easy with 4 bars picked and a bet amount of 0.1: the multipliers under the board are the multipliers of one bar divided by 4",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:42.714Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/02b-easy-5-bars.png",
+      "shows": "The game at Easy with 5 bars picked and a bet amount of 0.1: the multipliers under the board are the multipliers of one bar divided by 5",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:44.517Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:35.560Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/03a-expert-payout-1.png",
+      "shows": "The game at Expert with one bar picked and a bet amount of 0.1, pointing at payout 1 of 9: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:24.284Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/03a-expert-payout-2.png",
+      "shows": "The game at Expert with one bar picked and a bet amount of 0.1, pointing at payout 2 of 9: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:25.674Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/03a-expert-payout-3.png",
+      "shows": "The game at Expert with one bar picked and a bet amount of 0.1, pointing at payout 3 of 9: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:27.100Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/03a-expert-payout-4.png",
+      "shows": "The game at Expert with one bar picked and a bet amount of 0.1, pointing at payout 4 of 9: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:28.524Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/03a-expert-payout-5.png",
+      "shows": "The game at Expert with one bar picked and a bet amount of 0.1, pointing at payout 5 of 9: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:29.927Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/03a-expert-payout-6.png",
+      "shows": "The game at Expert with one bar picked and a bet amount of 0.1, pointing at payout 6 of 9: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:31.325Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/03a-expert-payout-7.png",
+      "shows": "The game at Expert with one bar picked and a bet amount of 0.1, pointing at payout 7 of 9: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:32.743Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/03a-expert-payout-8.png",
+      "shows": "The game at Expert with one bar picked and a bet amount of 0.1, pointing at payout 8 of 9: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:34.138Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:21.002Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04a-hard-payout-1.png",
+      "shows": "The game at Hard with one bar picked and a bet amount of 0.1, pointing at payout 1 of 8: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:11.221Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04a-hard-payout-2.png",
+      "shows": "The game at Hard with one bar picked and a bet amount of 0.1, pointing at payout 2 of 8: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:12.635Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04a-hard-payout-3.png",
+      "shows": "The game at Hard with one bar picked and a bet amount of 0.1, pointing at payout 3 of 8: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:14.029Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04a-hard-payout-4.png",
+      "shows": "The game at Hard with one bar picked and a bet amount of 0.1, pointing at payout 4 of 8: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:15.417Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04a-hard-payout-5.png",
+      "shows": "The game at Hard with one bar picked and a bet amount of 0.1, pointing at payout 5 of 8: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:16.805Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04a-hard-payout-6.png",
+      "shows": "The game at Hard with one bar picked and a bet amount of 0.1, pointing at payout 6 of 8: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:18.194Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04a-hard-payout-7.png",
+      "shows": "The game at Hard with one bar picked and a bet amount of 0.1, pointing at payout 7 of 8: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:19.599Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04b-medium-payout-1.png",
+      "shows": "The game at Medium with one bar picked and a bet amount of 0.1, pointing at payout 1 of 7: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:02:59.559Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04b-medium-payout-2.png",
+      "shows": "The game at Medium with one bar picked and a bet amount of 0.1, pointing at payout 2 of 7: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:00.960Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04b-medium-payout-3.png",
+      "shows": "The game at Medium with one bar picked and a bet amount of 0.1, pointing at payout 3 of 7: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:02.364Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04b-medium-payout-4.png",
+      "shows": "The game at Medium with one bar picked and a bet amount of 0.1, pointing at payout 4 of 7: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:03.767Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04b-medium-payout-5.png",
+      "shows": "The game at Medium with one bar picked and a bet amount of 0.1, pointing at payout 5 of 7: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:05.181Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04b-medium-payout-6.png",
+      "shows": "The game at Medium with one bar picked and a bet amount of 0.1, pointing at payout 6 of 7: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:06.567Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04b-medium-payout-7.png",
+      "shows": "The game at Medium with one bar picked and a bet amount of 0.1, pointing at payout 7 of 7: the multiplier, its profit on win and its win chance",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:03:07.983Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "file": "03-game-logic/04d-stated-rtp.png",
+      "shows": "The Description tab under the game: Stake states an RTP of 98.00 %",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-28T00:09:43.046Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:10:40.513Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:10:47.032Z",
+      "pageTitle": "Bars Casino Game by Stake Originals - Play Bars on Stake.com"
+    }
+  ]
+}

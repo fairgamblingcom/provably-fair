@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-11-21",
+    "event": "Audit started",
+    "detail": "The limits and the stated win chance read from the game. Algorithm written and checked against Stake's calculation page, exact RTP computed, 10,000,000 rounds simulated."
+  },
+  {
+    "date": "2026-11-21",
+    "event": "First session",
+    "detail": "20 bets on client seed fgdrill2026112155h8, nonces 1 to 20, at five targets and on all three drills. Seed commitment, rotation and all 20 bets reproduce, with the multipliers of all three drills of every bet. 16 standard screenshots and 66 extras taken, including every bet after its round and on its bet record, Stake's calculation for the first and the last bet and two precision tests."
+  }
+]

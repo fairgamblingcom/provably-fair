@@ -1,0 +1,55 @@
+[
+  {
+    "id": "published-chain-end",
+    "source": "gamdom/docs/provably-fair-2026-11-24.md, How it works: \"The SHA256 of the final hash for Crash starting at game 12,152,253 is 965d3f98…0533\". The hash of game 12,210,764 of bet 1 leads to it in 58,512 steps of SHA-256.",
+    "from": "9161138837306a0bee6ff8da3808e8a54c048fbf23b1c1e836ff44f27c0fa6bf",
+    "fromGame": 12210764,
+    "expected": {
+      "publishedValue": "965d3f983cc3616c6e9504c79214d73a20db88b1d8eb04f8dbd02b3b54e50533",
+      "firstGame": 12152253,
+      "steps": 58512
+    }
+  },
+  {
+    "id": "bet-1-game-12210764",
+    "source": "Bet 1 of 2026-11-24, 2026-11-24T13:51:54Z: 0.01 USDT with a cash-out at 2.00x. The game after the round: 02-rng/01b-bet-01.png. The bet record with the hash: 02-rng/01c-bet-01-record.png. The hash and the result were also sent over the WebSocket.",
+    "game": 12210764,
+    "hash": "9161138837306a0bee6ff8da3808e8a54c048fbf23b1c1e836ff44f27c0fa6bf",
+    "bet": {
+      "amount": 0.01,
+      "cashOutAt": 2
+    },
+    "expected": {
+      "multiplier": 1.12,
+      "paidMultiplier": 0
+    }
+  },
+  {
+    "id": "bet-2-game-12210770",
+    "source": "Bet 2 of 2026-11-24, 2026-11-24T13:54:09Z: 0.01 USDT with a cash-out at 2.00x. The game after the round: 02-rng/01b-bet-02.png. The bet record with the hash: 02-rng/01c-bet-02-record.png. The hash and the result were also sent over the WebSocket.",
+    "game": 12210770,
+    "hash": "d8d04c37c7f9426b0d6ff53ee734c459aaae4f7d9bcab930a166f488e9491518",
+    "bet": {
+      "amount": 0.01,
+      "cashOutAt": 2
+    },
+    "expected": {
+      "multiplier": 13.19,
+      "paidMultiplier": 2
+    }
+  },
+  {
+    "id": "bet-3-game-12213326",
+    "source": "Bet 3 of 2026-11-25, placed at 11:49 CET: 0.01 USDT with a cash-out at 2.00x. The bet went into the round after the next one, because the round running when it was placed lasted longer than the wait of the helper. The game after the round: 02-rng/01b-bet-03.png. The bet record with the hash: 02-rng/01c-bet-03-record.png.",
+    "game": 12213326,
+    "hash": "94b4d3f939cb4526940378b07f177f9e1f35c2fd66e6bc8b5d9f15bd1e01e0aa",
+    "bet": {
+      "amount": 0.01,
+      "cashOutAt": 2
+    },
+    "expected": {
+      "multiplier": 28.11,
+      "paidMultiplier": 2
+    }
+  }
+]

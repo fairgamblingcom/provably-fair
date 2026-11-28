@@ -1,0 +1,247 @@
+{
+  "spins": 1000000,
+  "boughtBonuses": 1000000,
+  "seconds": 324.745,
+  "input": "Outcome indices from SHA-256 of a counter (labels groomers-van-base-simulation and groomers-van-bonus-simulation), so every run gives the same numbers. Base game weights for paid spins, bonus weights and multiplier values for free spins, the rules confirmed by the bought bonus of session 2",
+  "chiSquared": {
+    "test": "bonus symbols in the first grid of a paid spin, 0 to 6 or more, against the exact chances from the weights",
+    "statistic": 2.492360430234629,
+    "df": 5,
+    "z": -0.7929852591223279,
+    "pass": true
+  },
+  "baseGame": {
+    "returnWithoutBonus": 0.562633300000538,
+    "returnWithNaturalBonus": 1.0031360245672987,
+    "ci95": 0.013264271589475267,
+    "triggersPerSpin": {
+      "3": 0.004102,
+      "4": 0.000309,
+      "5": 0.000024,
+      "6": 0.000001
+    }
+  },
+  "boughtBonus": {
+    "price": 125,
+    "rtp": 0.9972657416000075,
+    "ci95": 0.0028459575235575277,
+    "meanPayoutInStakes": 124.65821770000093,
+    "sdInStakes": 181.50239308402604,
+    "cappedAt5000": 0.000001
+  },
+  "freeSpin": {
+    "mean": 12.119075356256744,
+    "se": 0.018102062874177195,
+    "endsWith3To6BonusSymbols": [
+      0.0011874126686372537,
+      0.0000542902604368543,
+      0.0000015938425082379245,
+      1.9923031352974056e-7
+    ],
+    "expectedSpins": {
+      "3": 8.030906384690798,
+      "4": 10.038632973977007,
+      "5": 12.046359558739411,
+      "6": 14.05408613789766
+    },
+    "scatterPayUpsidePerFreeSpin": 0.0001907630252047266
+  },
+  "convergence": {
+    "setting": "Bought bonus at 125 times the stake, return per price",
+    "exactRtp": null,
+    "exactRtpNote": "No exact figure: the bonus is too large to enumerate. The simulated return with its 95 % interval is in boughtBonus",
+    "sigma": 1.4520191446722084,
+    "sigmaSource": "simulation",
+    "points": [
+      {
+        "rounds": 1000,
+        "rtp": 1.0118408000000012
+      },
+      {
+        "rounds": 1194,
+        "rtp": 1.004316247906199
+      },
+      {
+        "rounds": 1425,
+        "rtp": 1.0060356491228084
+      },
+      {
+        "rounds": 1701,
+        "rtp": 1.02078965314521
+      },
+      {
+        "rounds": 2031,
+        "rtp": 1.0259911373707553
+      },
+      {
+        "rounds": 2424,
+        "rtp": 1.0248646864686477
+      },
+      {
+        "rounds": 2894,
+        "rtp": 1.0018344160331731
+      },
+      {
+        "rounds": 3455,
+        "rtp": 0.9936615918958047
+      },
+      {
+        "rounds": 4125,
+        "rtp": 1.001857551515152
+      },
+      {
+        "rounds": 4924,
+        "rtp": 1.003978878960195
+      },
+      {
+        "rounds": 5878,
+        "rtp": 1.0007768628785303
+      },
+      {
+        "rounds": 7017,
+        "rtp": 1.003024654410716
+      },
+      {
+        "rounds": 8377,
+        "rtp": 1.0119180613584793
+      },
+      {
+        "rounds": 10000,
+        "rtp": 1.016495759999999
+      },
+      {
+        "rounds": 11938,
+        "rtp": 1.0039787569107033
+      },
+      {
+        "rounds": 14251,
+        "rtp": 1.008231787242999
+      },
+      {
+        "rounds": 17013,
+        "rtp": 1.0016659730794062
+      },
+      {
+        "rounds": 20309,
+        "rtp": 0.9988410261460438
+      },
+      {
+        "rounds": 24245,
+        "rtp": 0.9959595462982032
+      },
+      {
+        "rounds": 28943,
+        "rtp": 0.9936754863006574
+      },
+      {
+        "rounds": 34551,
+        "rtp": 0.9930823651992677
+      },
+      {
+        "rounds": 41246,
+        "rtp": 0.988818949716341
+      },
+      {
+        "rounds": 49239,
+        "rtp": 0.9916057271674923
+      },
+      {
+        "rounds": 58780,
+        "rtp": 0.9908879755018759
+      },
+      {
+        "rounds": 70170,
+        "rtp": 0.9919747470429037
+      },
+      {
+        "rounds": 83768,
+        "rtp": 0.9923488396523804
+      },
+      {
+        "rounds": 100000,
+        "rtp": 0.9924564560000126
+      },
+      {
+        "rounds": 119378,
+        "rtp": 0.990952456901612
+      },
+      {
+        "rounds": 142510,
+        "rtp": 0.9920471601992848
+      },
+      {
+        "rounds": 170125,
+        "rtp": 0.9915997578251291
+      },
+      {
+        "rounds": 203092,
+        "rtp": 0.9917957024402594
+      },
+      {
+        "rounds": 242446,
+        "rtp": 0.9933127838776327
+      },
+      {
+        "rounds": 289427,
+        "rtp": 0.9937195050910711
+      },
+      {
+        "rounds": 345511,
+        "rtp": 0.9944258075719441
+      },
+      {
+        "rounds": 412463,
+        "rtp": 0.9955443916181342
+      },
+      {
+        "rounds": 492388,
+        "rtp": 0.9960615823293536
+      },
+      {
+        "rounds": 587802,
+        "rtp": 0.99654629688226
+      },
+      {
+        "rounds": 701704,
+        "rtp": 0.9977598064140855
+      },
+      {
+        "rounds": 837678,
+        "rtp": 0.9972403582283409
+      },
+      {
+        "rounds": 1000000,
+        "rtp": 0.9972657416000075
+      }
+    ]
+  },
+  "counts": {
+    "outcomes": [
+      "0 bonus symbols in the first grid",
+      "1 bonus symbols in the first grid",
+      "2 bonus symbols in the first grid",
+      "3 bonus symbols in the first grid",
+      "4 bonus symbols in the first grid",
+      "5 bonus symbols in the first grid",
+      "6 or more bonus symbols in the first grid"
+    ],
+    "observed": [
+      758420,
+      210914,
+      28122,
+      2381,
+      154,
+      8,
+      1
+    ],
+    "expected": [
+      758951.4992878431,
+      210363.1879525114,
+      28115.530474203115,
+      2412.9832374007565,
+      149.41034495274556,
+      7.109623236571833,
+      0.27907985209746666
+    ]
+  }
+}

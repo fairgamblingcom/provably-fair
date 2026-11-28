@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-STK-DARTS-001",
+  "casino": "stake",
+  "game": "darts",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 121,
+  "notApplicable": [],
+  "files": 137,
+  "bundleHash": "74a97678d4d99be46e1c8b6ff9709195ea8c3e2c36bdda417754edf2eacbd2e8"
+}

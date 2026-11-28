@@ -1,0 +1,33 @@
+{
+  "statedRtp": {
+    "value": 99,
+    "range": null,
+    "byBet": null,
+    "source": "Gamdom's blog says \"Now running at an outstanding 100% RTP, Gamdom Mines\". This 100 % is Gamdom's Zero Edge offer and counts the 1 % that Gamdom states it returns through rakeback and bonuses. The game itself pays 99 %, the value given here.",
+    "note": "Gamdom presents its originals as zero edge: the game pays 99 %, and Gamdom states the remaining 1 % is returned through rakeback and bonuses."
+  },
+  "rule": {
+    "mines": "one 16-bit float per mine, floor(float × remaining positions), the picked position swapped to the end",
+    "multiplier": "product of (25 − i) / (gems − i) over the picks, times 0.99, rounded to four decimals",
+    "payout": "stake in coins (1,500 to the US dollar) × multiplier, cut to whole coins, back to units of 0.000001 and rounded"
+  },
+  "source": {
+    "code": "gamdom/docs/provably-fair-2026-11-24.md, Sample Code, Mines",
+    "game": "the server's answers: multiplier after every safe pick, winCoins and winInUnit at the end"
+  },
+  "limits": {
+    "minBet": 0.01,
+    "maxBet": 10000,
+    "maxWin": 500000,
+    "mines": "1 to 24",
+    "evidence": [
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/03-highest.png",
+      "03-game-logic/04-odd.png"
+    ]
+  },
+  "olderVersion": {
+    "source": "the verifier links https://codesandbox.io/embed/qqp4c8 for game results before 2025-12-27 21:00 UTC",
+    "difference": "HOUSE_EDGE = 0.001 there, 0.01 now; the rest of the code is the same"
+  }
+}

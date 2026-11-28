@@ -1,0 +1,32 @@
+{
+  "auditId": "FG-PF-2026-11-SHF-COINFLIP-001",
+  "casino": "shuffle",
+  "game": "coinflip",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-22",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 218,
+  "notApplicable": [
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "file": "02-rng/06-precision-test.png",
+      "reason": "A flip only depends on whether the float is below 0.5, which the first byte alone decides. No input can tell a calculation with three bytes from one with four."
+    }
+  ],
+  "files": 234,
+  "bundleHash": "8121edd87d77efb9f1a013a2bb1d60eec308d2f367283a8334e1ebe8eb9f21fb"
+}

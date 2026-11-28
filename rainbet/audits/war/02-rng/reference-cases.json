@@ -1,0 +1,386 @@
+[
+ {
+  "id": "verifier-first",
+  "source": "Rainbet's verifier for the first bet, nonce 0: the first 10 of the cards it draws (02-rng/02-verifier-first.png)",
+  "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+  "clientSeed": "fgwar20261127hb9v",
+  "nonce": 0,
+  "expected": {
+   "firstRanks": [
+    "6",
+    "3",
+    "K",
+    "Q",
+    "3",
+    "2",
+    "K",
+    "8",
+    "8",
+    "J"
+   ]
+  }
+ },
+ {
+  "id": "verifier-last",
+  "source": "Rainbet's verifier for the last bet, nonce 14 (02-rng/04-verifier-last.png)",
+  "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+  "clientSeed": "fgwar20261127hb9v",
+  "nonce": 14,
+  "expected": {
+   "firstRanks": [
+    "A",
+    "A",
+    "7",
+    "T",
+    "5",
+    "K",
+    "3",
+    "3",
+    "6",
+    "8"
+   ]
+  }
+ },
+ {
+  "id": "verifier-123",
+  "source": "Rainbet's verifier, server seed 123, client seed 123, nonce 1 (02-rng/02a-verifier-123.png)",
+  "serverSeed": "123",
+  "clientSeed": "123",
+  "nonce": 1,
+  "expected": {
+   "firstRanks": [
+    "8",
+    "T",
+    "K",
+    "8",
+    "Q",
+    "J",
+    "5",
+    "A",
+    "3",
+    "Q"
+   ]
+  }
+ },
+ {
+  "id": "second-test",
+  "source": "Rainbet's verifier, server seed fairgambling, client seed wartest, nonce 1 (02-rng/06-precision-test.png)",
+  "serverSeed": "fairgambling",
+  "clientSeed": "wartest",
+  "nonce": 1,
+  "expected": {
+   "firstRanks": [
+    "8",
+    "8",
+    "Q",
+    "6",
+    "A",
+    "6",
+    "J",
+    "3",
+    "2",
+    "2"
+   ]
+  }
+ },
+ {
+  "id": "session-1-nonce-0",
+  "source": "Session of 2026-11-27, bet 1: 02-rng/01b-bet-01.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "75d0da9960928fce5aed995d3173ddbcf09db5a13fa348a757cb07f044abc2be",
+  "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+  "clientSeed": "fgwar20261127hb9v",
+  "nonce": 0,
+  "onTie": null,
+  "expected": {
+   "playerCard": "6s",
+   "dealerCard": "3d",
+   "warRounds": [],
+   "status": "player-win",
+   "staked": 0.1,
+   "payout": 0.2,
+   "betId": "7b46da8d-f3e9-4518-a576-3d2d72f27af8"
+  }
+ },
+ {
+  "id": "session-1-nonce-1",
+  "source": "Session of 2026-11-27, bet 2: 02-rng/01b-bet-02.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "75d0da9960928fce5aed995d3173ddbcf09db5a13fa348a757cb07f044abc2be",
+  "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+  "clientSeed": "fgwar20261127hb9v",
+  "nonce": 1,
+  "onTie": null,
+  "expected": {
+   "playerCard": "6d",
+   "dealerCard": "7c",
+   "warRounds": [],
+   "status": "player-lose",
+   "staked": 0.1,
+   "payout": 0,
+   "betId": "8e934cbc-8988-4f39-b297-a73617269dfb"
+  }
+ },
+ {
+  "id": "session-1-nonce-2",
+  "source": "Session of 2026-11-27, bet 3: 02-rng/01b-bet-03.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "75d0da9960928fce5aed995d3173ddbcf09db5a13fa348a757cb07f044abc2be",
+  "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+  "clientSeed": "fgwar20261127hb9v",
+  "nonce": 2,
+  "onTie": null,
+  "expected": {
+   "playerCard": "Ac",
+   "dealerCard": "Tc",
+   "warRounds": [],
+   "status": "player-win",
+   "staked": 0.1,
+   "payout": 0.2,
+   "betId": "379184b5-1437-4828-ab85-47658c275ec1"
+  }
+ },
+ {
+  "id": "session-1-nonce-3",
+  "source": "Session of 2026-11-27, bet 4: 02-rng/01b-bet-04.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "75d0da9960928fce5aed995d3173ddbcf09db5a13fa348a757cb07f044abc2be",
+  "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+  "clientSeed": "fgwar20261127hb9v",
+  "nonce": 3,
+  "onTie": null,
+  "expected": {
+   "playerCard": "4s",
+   "dealerCard": "Qd",
+   "warRounds": [],
+   "status": "player-lose",
+   "staked": 0.1,
+   "payout": 0,
+   "betId": "271d5cc6-18f4-457f-8e78-291ed2155fab"
+  }
+ },
+ {
+  "id": "session-1-nonce-4",
+  "source": "Session of 2026-11-27, bet 5: 02-rng/01b-bet-05.png, 02-rng/01e-bet-05-war.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "75d0da9960928fce5aed995d3173ddbcf09db5a13fa348a757cb07f044abc2be",
+  "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+  "clientSeed": "fgwar20261127hb9v",
+  "nonce": 4,
+  "onTie": "war",
+  "expected": {
+   "playerCard": "5d",
+   "dealerCard": "5c",
+   "warRounds": [
+    {
+     "playerBurned": [
+      "2h",
+      "9h",
+      "7d"
+     ],
+     "playerCard": "7s",
+     "dealerBurned": [
+      "Jh",
+      "4s",
+      "8c"
+     ],
+     "dealerCard": "Qs"
+    }
+   ],
+   "status": "player-war-lose",
+   "staked": 0.2,
+   "payout": 0,
+   "betId": "7c05d652-400b-416a-976c-161514c187b2"
+  }
+ },
+ {
+  "id": "session-1-nonce-5",
+  "source": "Session of 2026-11-27, bet 6: 02-rng/01b-bet-06.png, bet record 02-rng/01c-bet-06-record.png and 01d-bet-06-nonce.png.",
+  "serverSeedHash": "75d0da9960928fce5aed995d3173ddbcf09db5a13fa348a757cb07f044abc2be",
+  "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+  "clientSeed": "fgwar20261127hb9v",
+  "nonce": 5,
+  "onTie": null,
+  "expected": {
+   "playerCard": "8c",
+   "dealerCard": "4s",
+   "warRounds": [],
+   "status": "player-win",
+   "staked": 0.1,
+   "payout": 0.2,
+   "betId": "2fb3fa41-0d95-4217-a011-0b8de56acd0f"
+  }
+ },
+ {
+  "id": "session-1-nonce-6",
+  "source": "Session of 2026-11-27, bet 7: 02-rng/01b-bet-07.png, bet record 02-rng/01c-bet-07-record.png and 01d-bet-07-nonce.png.",
+  "serverSeedHash": "75d0da9960928fce5aed995d3173ddbcf09db5a13fa348a757cb07f044abc2be",
+  "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+  "clientSeed": "fgwar20261127hb9v",
+  "nonce": 6,
+  "onTie": null,
+  "expected": {
+   "playerCard": "6h",
+   "dealerCard": "7d",
+   "warRounds": [],
+   "status": "player-lose",
+   "staked": 0.1,
+   "payout": 0,
+   "betId": "e49c07c8-31ca-4d25-bdbf-83295079476a"
+  }
+ },
+ {
+  "id": "session-1-nonce-7",
+  "source": "Session of 2026-11-27, bet 8: 02-rng/01b-bet-08.png, bet record 02-rng/01c-bet-08-record.png and 01d-bet-08-nonce.png.",
+  "serverSeedHash": "75d0da9960928fce5aed995d3173ddbcf09db5a13fa348a757cb07f044abc2be",
+  "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+  "clientSeed": "fgwar20261127hb9v",
+  "nonce": 7,
+  "onTie": null,
+  "expected": {
+   "playerCard": "Kc",
+   "dealerCard": "3c",
+   "warRounds": [],
+   "status": "player-win",
+   "staked": 0.1,
+   "payout": 0.2,
+   "betId": "f3d47081-160f-4aef-a0f2-8187e568546d"
+  }
+ },
+ {
+  "id": "session-1-nonce-8",
+  "source": "Session of 2026-11-27, bet 9: 02-rng/01b-bet-09.png, bet record 02-rng/01c-bet-09-record.png and 01d-bet-09-nonce.png.",
+  "serverSeedHash": "75d0da9960928fce5aed995d3173ddbcf09db5a13fa348a757cb07f044abc2be",
+  "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+  "clientSeed": "fgwar20261127hb9v",
+  "nonce": 8,
+  "onTie": null,
+  "expected": {
+   "playerCard": "5c",
+   "dealerCard": "4d",
+   "warRounds": [],
+   "status": "player-win",
+   "staked": 0.1,
+   "payout": 0.2,
+   "betId": "cc0a9129-1dcb-4401-9b4f-5018b7b02677"
+  }
+ },
+ {
+  "id": "session-1-nonce-9",
+  "source": "Session of 2026-11-27, bet 10: 02-rng/01b-bet-10.png, bet record 02-rng/01c-bet-10-record.png and 01d-bet-10-nonce.png.",
+  "serverSeedHash": "75d0da9960928fce5aed995d3173ddbcf09db5a13fa348a757cb07f044abc2be",
+  "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+  "clientSeed": "fgwar20261127hb9v",
+  "nonce": 9,
+  "onTie": null,
+  "expected": {
+   "playerCard": "Th",
+   "dealerCard": "3d",
+   "warRounds": [],
+   "status": "player-win",
+   "staked": 0.1,
+   "payout": 0.2,
+   "betId": "71bc7622-246c-4450-bdb8-fb7a54de3b95"
+  }
+ },
+ {
+  "id": "session-1-nonce-10",
+  "source": "Session of 2026-11-27, bet 11: 02-rng/01b-bet-11.png, bet record 02-rng/01c-bet-11-record.png and 01d-bet-11-nonce.png.",
+  "serverSeedHash": "75d0da9960928fce5aed995d3173ddbcf09db5a13fa348a757cb07f044abc2be",
+  "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+  "clientSeed": "fgwar20261127hb9v",
+  "nonce": 10,
+  "onTie": null,
+  "expected": {
+   "playerCard": "8h",
+   "dealerCard": "Tc",
+   "warRounds": [],
+   "status": "player-lose",
+   "staked": 0.1,
+   "payout": 0,
+   "betId": "79d6930e-86b4-49ee-8c1f-5f3ca4062d0d"
+  }
+ },
+ {
+  "id": "session-1-nonce-11",
+  "source": "Session of 2026-11-27, bet 12: 02-rng/01b-bet-12.png, bet record 02-rng/01c-bet-12-record.png and 01d-bet-12-nonce.png.",
+  "serverSeedHash": "75d0da9960928fce5aed995d3173ddbcf09db5a13fa348a757cb07f044abc2be",
+  "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+  "clientSeed": "fgwar20261127hb9v",
+  "nonce": 11,
+  "onTie": null,
+  "expected": {
+   "playerCard": "7s",
+   "dealerCard": "As",
+   "warRounds": [],
+   "status": "player-lose",
+   "staked": 0.1,
+   "payout": 0,
+   "betId": "94a7665c-a04a-4130-ad3e-ca33aa75a706"
+  }
+ },
+ {
+  "id": "session-1-nonce-12",
+  "source": "Session of 2026-11-27, bet 13: 02-rng/01b-bet-13.png, bet record 02-rng/01c-bet-13-record.png and 01d-bet-13-nonce.png.",
+  "serverSeedHash": "75d0da9960928fce5aed995d3173ddbcf09db5a13fa348a757cb07f044abc2be",
+  "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+  "clientSeed": "fgwar20261127hb9v",
+  "nonce": 12,
+  "onTie": null,
+  "expected": {
+   "playerCard": "Qh",
+   "dealerCard": "4d",
+   "warRounds": [],
+   "status": "player-win",
+   "staked": 0.1,
+   "payout": 0.2,
+   "betId": "c2641e43-14cb-4941-8e52-ac9044e42200"
+  }
+ },
+ {
+  "id": "session-1-nonce-13",
+  "source": "Session of 2026-11-27, bet 14: 02-rng/01b-bet-14.png, bet record 02-rng/01c-bet-14-record.png and 01d-bet-14-nonce.png.",
+  "serverSeedHash": "75d0da9960928fce5aed995d3173ddbcf09db5a13fa348a757cb07f044abc2be",
+  "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+  "clientSeed": "fgwar20261127hb9v",
+  "nonce": 13,
+  "onTie": null,
+  "expected": {
+   "playerCard": "Qd",
+   "dealerCard": "6c",
+   "warRounds": [],
+   "status": "player-win",
+   "staked": 0.1,
+   "payout": 0.2,
+   "betId": "21d07a47-8a09-4b56-9b6c-0ff978d8948f"
+  }
+ },
+ {
+  "id": "session-1-nonce-14",
+  "source": "Session of 2026-11-27, bet 15: 02-rng/01b-bet-15.png, bet record 02-rng/01c-bet-15-record.png and 01d-bet-15-nonce.png.",
+  "serverSeedHash": "75d0da9960928fce5aed995d3173ddbcf09db5a13fa348a757cb07f044abc2be",
+  "serverSeed": "28018d2f1af88c55101e9c85504812d74b68b7f1ff2b0f4b47f2d81b44b2c170",
+  "clientSeed": "fgwar20261127hb9v",
+  "nonce": 14,
+  "onTie": "war",
+  "expected": {
+   "playerCard": "Ad",
+   "dealerCard": "Ac",
+   "warRounds": [
+    {
+     "playerBurned": [
+      "7h",
+      "Th",
+      "5c"
+     ],
+     "playerCard": "Kc",
+     "dealerBurned": [
+      "3s",
+      "3h",
+      "6c"
+     ],
+     "dealerCard": "8s"
+    }
+   ],
+   "status": "player-war-win",
+   "staked": 0.2,
+   "payout": 0.3,
+   "betId": "1d05aa32-3f89-4f78-9ad7-ac2acf17dea3"
+  }
+ }
+]

@@ -1,0 +1,40 @@
+{
+  "difficulties": 4,
+  "inputsPerFloat": 4294967296,
+  "minRtp": 0.979999992013909,
+  "maxRtp": 0.9799999990547076,
+  "byDifficulty": {
+    "easy": {
+      "rtp": 0.9799999990547076,
+      "maxMultiplier": 20,
+      "chanceOfMaxMultiplier": 0.0006999999963678419,
+      "chanceOfZero": 0.19000000016763807,
+      "chanceAboveOne": 0.23999999981094153,
+      "finalMultipliers": 43
+    },
+    "medium": {
+      "rtp": 0.9799999977508559,
+      "maxMultiplier": 160,
+      "chanceOfMaxMultiplier": 0.0001469999982919544,
+      "chanceOfZero": 0.34390000028666107,
+      "chanceAboveOne": 0.19354999974381643,
+      "finalMultipliers": 30
+    },
+    "hard": {
+      "rtp": 0.9799999945238232,
+      "maxMultiplier": 1176,
+      "chanceOfMaxMultiplier": 0.000024999999254941943,
+      "chanceOfZero": 0.45240000001378355,
+      "chanceAboveOne": 0.1328799997455068,
+      "finalMultipliers": 51
+    },
+    "expert": {
+      "rtp": 0.979999992013909,
+      "maxMultiplier": 5000,
+      "chanceOfMaxMultiplier": 0.000004499999837949874,
+      "chanceOfZero": 0.7191000002171845,
+      "chanceAboveOne": 0.08629999980395661,
+      "finalMultipliers": 51
+    }
+  }
+}

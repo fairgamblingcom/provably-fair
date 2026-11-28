@@ -1,0 +1,925 @@
+[
+  {
+    "id": "documentation-example",
+    "source": "shuffle/docs/provably-fair-2026-11-22.md, Game Events, section Baccarat: the card numbers 22, 34, 9, 29, 44 for client seed abc, server seed def and nonce 1. The first float of the documentation's example, 0.4035…, has two digits swapped: the float that gives 22 is 0.4305….",
+    "serverSeed": "def",
+    "clientSeed": "abc",
+    "nonce": 1,
+    "expected": {
+      "firstCards": [
+        22,
+        34,
+        9,
+        29,
+        44
+      ]
+    }
+  },
+  {
+    "id": "verifier-123",
+    "source": "Shuffle's verifier with server seed 123, client seed 123 and nonce 1: 02-rng/02a-verifier-123.png and 02c-verifier-123-fields.png. The verifier shows 52 cards in the order of the floats. Their ranks and colours are compared.",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "cardsInVerifier": [
+        "8r",
+        "Ar",
+        "Qb",
+        "Jb",
+        "Kb",
+        "7b",
+        "2r",
+        "Qb",
+        "Qb",
+        "3b",
+        "9r",
+        "Jb",
+        "7b",
+        "Ab",
+        "6r",
+        "5b",
+        "Jb",
+        "7b",
+        "7b",
+        "Jr",
+        "5b",
+        "Jb",
+        "Ar",
+        "Kr",
+        "2b",
+        "5b",
+        "Ab",
+        "7b",
+        "5b",
+        "3b",
+        "Ar",
+        "4r",
+        "Jb",
+        "7r",
+        "6r",
+        "4r",
+        "3b",
+        "Qb",
+        "7b",
+        "7b",
+        "10r",
+        "7r",
+        "8b",
+        "Ab",
+        "10b",
+        "8b",
+        "Kb",
+        "7b",
+        "5b",
+        "2r",
+        "5b",
+        "Ar"
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Shuffle's verifier: 02-rng/06-precision-test.png and 06a-precision-test-fields.png. All four bytes of the fourth float give a red four. The first three bytes alone would give a black three.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "baccarattest",
+    "nonce": 2286216,
+    "expected": {
+      "cardsInVerifier": [
+        "2b",
+        "10r",
+        "Kb",
+        "4r",
+        "6b",
+        "8b",
+        "Ar",
+        "Ab",
+        "Kr",
+        "9b",
+        "5b",
+        "4b",
+        "Qb",
+        "Kb",
+        "Ar",
+        "6r",
+        "6r",
+        "10r",
+        "6r",
+        "Qb",
+        "6b",
+        "8r",
+        "Jb",
+        "Jr",
+        "8b",
+        "10b",
+        "Ab",
+        "3r",
+        "7b",
+        "6r",
+        "Ab",
+        "6b",
+        "9b",
+        "6b",
+        "2r",
+        "9b",
+        "10b",
+        "Ar",
+        "7b",
+        "4b",
+        "5r",
+        "7r",
+        "2b",
+        "5r",
+        "9r",
+        "7b",
+        "Ar",
+        "Kr",
+        "8b",
+        "Kr",
+        "Jr",
+        "Qr"
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-23. The table after the round and the balance: 02-rng/01b-bet-01.png. Bet record with the hands: 02-rng/01c-bet-01-record.png, with the seeds and the nonce on 01d-bet-01-nonce.png. Shuffle's verifier for this round: 02-rng/02-verifier-first.png and 02b-verifier-first-fields.png.",
+    "serverSeedHash": "45331f6d96623f9898824c07e93ee60af34fdfe28cb2d4ce06a3bd7971258bd4",
+    "serverSeed": "457ce59de309161c1846e2cdc84d6a8d67571d8e02852da3c99bdafb127d78ea",
+    "clientSeed": "fgbaccarat20261123x5pg",
+    "nonce": 1,
+    "bets": [
+      {
+        "type": "PLAYER",
+        "amount": 0.01
+      }
+    ],
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "playerCards": [
+        12,
+        50
+      ],
+      "bankerCards": [
+        19,
+        43
+      ],
+      "playerPoints": 6,
+      "bankerPoints": 6,
+      "outcome": "TIE",
+      "pointsShown": [
+        6,
+        6
+      ],
+      "multiplier": 1,
+      "payoutSent": 0.01,
+      "balanceBeforeTheBet": "4.85020453",
+      "balanceAfterTheBet": "4.85020453",
+      "betId": "ChKjKY7XoNAKKCF46DYYU",
+      "handsOnRecord": "PLAYER 5 A 6 BANKER 6 Q 6",
+      "multiplierOnRecord": 1,
+      "stakeOnRecord": 0.01,
+      "payoutOnRecord": 0.01,
+      "cardsInVerifier": [
+        "5r",
+        "6b",
+        "Ab",
+        "Qb",
+        "Kr",
+        "6r",
+        "4r",
+        "2r",
+        "2b",
+        "7b",
+        "8r",
+        "5r",
+        "Qb",
+        "9r",
+        "6b",
+        "6b",
+        "Qr",
+        "2b",
+        "3r",
+        "Jr",
+        "7b",
+        "Qb",
+        "9r",
+        "7b",
+        "Jr",
+        "5r",
+        "Kb",
+        "8r",
+        "8b",
+        "4r",
+        "2r",
+        "Ar",
+        "2b",
+        "2b",
+        "Kb",
+        "7b",
+        "Ar",
+        "3r",
+        "9r",
+        "3b",
+        "8b",
+        "7b",
+        "3r",
+        "4b",
+        "8b",
+        "7b",
+        "4b",
+        "7b",
+        "3b",
+        "4r",
+        "10b",
+        "5b"
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-23. The table after the round and the balance: 02-rng/01b-bet-02.png. Bet record with the hands: 02-rng/01c-bet-02-record.png, with the seeds and the nonce on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "45331f6d96623f9898824c07e93ee60af34fdfe28cb2d4ce06a3bd7971258bd4",
+    "serverSeed": "457ce59de309161c1846e2cdc84d6a8d67571d8e02852da3c99bdafb127d78ea",
+    "clientSeed": "fgbaccarat20261123x5pg",
+    "nonce": 2,
+    "bets": [
+      {
+        "type": "BANKER",
+        "amount": 0.01
+      }
+    ],
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "playerCards": [
+        38,
+        17
+      ],
+      "bankerCards": [
+        23,
+        32
+      ],
+      "playerPoints": 6,
+      "bankerPoints": 7,
+      "outcome": "BANKER_WIN",
+      "pointsShown": [
+        6,
+        7
+      ],
+      "multiplier": 1.95,
+      "payoutSent": 0.0195,
+      "balanceBeforeTheBet": "4.85020453",
+      "balanceAfterTheBet": "4.85970453",
+      "betId": "ChKjQ9i2wDoYMoLHfHywN",
+      "handsOnRecord": "PLAYER J 6 6 BANKER 7 10 7",
+      "multiplierOnRecord": 1.95,
+      "stakeOnRecord": 0.01,
+      "payoutOnRecord": 0.0195
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-23. The table after the round and the balance: 02-rng/01b-bet-03.png. Bet record with the hands: 02-rng/01c-bet-03-record.png, with the seeds and the nonce on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "45331f6d96623f9898824c07e93ee60af34fdfe28cb2d4ce06a3bd7971258bd4",
+    "serverSeed": "457ce59de309161c1846e2cdc84d6a8d67571d8e02852da3c99bdafb127d78ea",
+    "clientSeed": "fgbaccarat20261123x5pg",
+    "nonce": 3,
+    "bets": [
+      {
+        "type": "TIE",
+        "amount": 0.01
+      }
+    ],
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "playerCards": [
+        25,
+        1,
+        39
+      ],
+      "bankerCards": [
+        37,
+        19
+      ],
+      "playerPoints": 0,
+      "bankerPoints": 6,
+      "outcome": "BANKER_WIN",
+      "pointsShown": [
+        0,
+        6
+      ],
+      "multiplier": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.85970453",
+      "balanceAfterTheBet": "4.84970453",
+      "betId": "ChKjSRJCtPSFpwi7nGtu5",
+      "handsOnRecord": "PLAYER 8 2 J 0 BANKER J 6 6",
+      "multiplierOnRecord": 0,
+      "stakeOnRecord": 0.01,
+      "payoutOnRecord": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-23. The table after the round and the balance: 02-rng/01b-bet-04.png. Bet record with the hands: 02-rng/01c-bet-04-record.png, with the seeds and the nonce on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "45331f6d96623f9898824c07e93ee60af34fdfe28cb2d4ce06a3bd7971258bd4",
+    "serverSeed": "457ce59de309161c1846e2cdc84d6a8d67571d8e02852da3c99bdafb127d78ea",
+    "clientSeed": "fgbaccarat20261123x5pg",
+    "nonce": 4,
+    "bets": [
+      {
+        "type": "PLAYER",
+        "amount": 0.01
+      }
+    ],
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "playerCards": [
+        48,
+        15
+      ],
+      "bankerCards": [
+        45,
+        23
+      ],
+      "playerPoints": 6,
+      "bankerPoints": 7,
+      "outcome": "BANKER_WIN",
+      "pointsShown": [
+        6,
+        7
+      ],
+      "multiplier": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.84970453",
+      "balanceAfterTheBet": "4.83970453",
+      "betId": "ChKjUAdTePqGWvDugN4uP",
+      "handsOnRecord": "PLAYER A 5 6 BANKER K 7 7",
+      "multiplierOnRecord": 0,
+      "stakeOnRecord": 0.01,
+      "payoutOnRecord": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-23. The table after the round and the balance: 02-rng/01b-bet-05.png. Bet record with the hands: 02-rng/01c-bet-05-record.png, with the seeds and the nonce on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "45331f6d96623f9898824c07e93ee60af34fdfe28cb2d4ce06a3bd7971258bd4",
+    "serverSeed": "457ce59de309161c1846e2cdc84d6a8d67571d8e02852da3c99bdafb127d78ea",
+    "clientSeed": "fgbaccarat20261123x5pg",
+    "nonce": 5,
+    "bets": [
+      {
+        "type": "BANKER",
+        "amount": 0.01
+      }
+    ],
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "playerCards": [
+        14,
+        45
+      ],
+      "bankerCards": [
+        4,
+        16
+      ],
+      "playerPoints": 5,
+      "bankerPoints": 9,
+      "outcome": "BANKER_WIN",
+      "pointsShown": [
+        5,
+        9
+      ],
+      "multiplier": 1.95,
+      "payoutSent": 0.0195,
+      "balanceBeforeTheBet": "4.83970453",
+      "balanceAfterTheBet": "4.84920453",
+      "betId": "ChKjVurGSiDHiWGEs65X1",
+      "handsOnRecord": "PLAYER 5 K 5 BANKER 3 6 9",
+      "multiplierOnRecord": 1.95,
+      "stakeOnRecord": 0.01,
+      "payoutOnRecord": 0.0195
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-23. The table after the round and the balance: 02-rng/01b-bet-06.png. Bet record with the hands: 02-rng/01c-bet-06-record.png, with the seeds and the nonce on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "45331f6d96623f9898824c07e93ee60af34fdfe28cb2d4ce06a3bd7971258bd4",
+    "serverSeed": "457ce59de309161c1846e2cdc84d6a8d67571d8e02852da3c99bdafb127d78ea",
+    "clientSeed": "fgbaccarat20261123x5pg",
+    "nonce": 6,
+    "bets": [
+      {
+        "type": "TIE",
+        "amount": 0.01
+      }
+    ],
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "playerCards": [
+        1,
+        7,
+        44
+      ],
+      "bankerCards": [
+        28,
+        16
+      ],
+      "playerPoints": 5,
+      "bankerPoints": 5,
+      "outcome": "TIE",
+      "pointsShown": [
+        5,
+        5
+      ],
+      "multiplier": 9,
+      "payoutSent": 0.09,
+      "balanceBeforeTheBet": "4.84920453",
+      "balanceAfterTheBet": "4.92920453",
+      "betId": "ChKjXkitys6UqcFjvaAWj",
+      "handsOnRecord": "PLAYER 2 3 K 5 BANKER 9 6 5",
+      "multiplierOnRecord": 9,
+      "stakeOnRecord": 0.01,
+      "payoutOnRecord": 0.09
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-23. The table after the round and the balance: 02-rng/01b-bet-07.png. Bet record with the hands: 02-rng/01c-bet-07-record.png, with the seeds and the nonce on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "45331f6d96623f9898824c07e93ee60af34fdfe28cb2d4ce06a3bd7971258bd4",
+    "serverSeed": "457ce59de309161c1846e2cdc84d6a8d67571d8e02852da3c99bdafb127d78ea",
+    "clientSeed": "fgbaccarat20261123x5pg",
+    "nonce": 7,
+    "bets": [
+      {
+        "type": "PLAYER",
+        "amount": 0.005
+      },
+      {
+        "type": "PLAYER_PAIR",
+        "amount": 0.005
+      }
+    ],
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "playerCards": [
+        19,
+        28,
+        24
+      ],
+      "bankerCards": [
+        8,
+        24,
+        22
+      ],
+      "playerPoints": 3,
+      "bankerPoints": 9,
+      "outcome": "BANKER_WIN",
+      "pointsShown": [
+        3,
+        9
+      ],
+      "multiplier": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.92920453",
+      "balanceAfterTheBet": "4.91920453",
+      "betId": "ChKjZg8d8R4fpZvgiTjK2",
+      "handsOnRecord": "PLAYER 6 9 8 3 BANKER 4 8 7 9",
+      "multiplierOnRecord": 0,
+      "stakeOnRecord": 0.01,
+      "payoutOnRecord": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-23. The table after the round and the balance: 02-rng/01b-bet-08.png. Bet record with the hands: 02-rng/01c-bet-08-record.png, with the seeds and the nonce on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "45331f6d96623f9898824c07e93ee60af34fdfe28cb2d4ce06a3bd7971258bd4",
+    "serverSeed": "457ce59de309161c1846e2cdc84d6a8d67571d8e02852da3c99bdafb127d78ea",
+    "clientSeed": "fgbaccarat20261123x5pg",
+    "nonce": 8,
+    "bets": [
+      {
+        "type": "BANKER",
+        "amount": 0.005
+      },
+      {
+        "type": "BANKER_PAIR",
+        "amount": 0.005
+      }
+    ],
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "playerCards": [
+        10,
+        33,
+        46
+      ],
+      "bankerCards": [
+        32,
+        34,
+        24
+      ],
+      "playerPoints": 4,
+      "bankerPoints": 8,
+      "outcome": "BANKER_WIN",
+      "pointsShown": [
+        4,
+        8
+      ],
+      "multiplier": 6.975,
+      "payoutSent": 0.06975,
+      "balanceBeforeTheBet": "4.91920453",
+      "balanceAfterTheBet": "4.97895453",
+      "betId": "ChKjbVRzroSJMJQc7JDf9",
+      "handsOnRecord": "PLAYER 4 10 K 4 BANKER 10 10 8 8",
+      "multiplierOnRecord": 6.97,
+      "stakeOnRecord": 0.01,
+      "payoutOnRecord": 0.06975
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-23. The table after the round and the balance: 02-rng/01b-bet-09.png. Bet record with the hands: 02-rng/01c-bet-09-record.png, with the seeds and the nonce on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "45331f6d96623f9898824c07e93ee60af34fdfe28cb2d4ce06a3bd7971258bd4",
+    "serverSeed": "457ce59de309161c1846e2cdc84d6a8d67571d8e02852da3c99bdafb127d78ea",
+    "clientSeed": "fgbaccarat20261123x5pg",
+    "nonce": 9,
+    "bets": [
+      {
+        "type": "PLAYER",
+        "amount": 0.005
+      },
+      {
+        "type": "PERFECT_PAIR",
+        "amount": 0.005
+      }
+    ],
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "playerCards": [
+        0,
+        11
+      ],
+      "bankerCards": [
+        28,
+        5,
+        30
+      ],
+      "playerPoints": 6,
+      "bankerPoints": 1,
+      "outcome": "PLAYER_WIN",
+      "pointsShown": [
+        6,
+        1
+      ],
+      "multiplier": 1,
+      "payoutSent": 0.01,
+      "balanceBeforeTheBet": "4.97895453",
+      "balanceAfterTheBet": "4.97895453",
+      "betId": "ChKjdQh3zQvT8nPNTSc9y",
+      "handsOnRecord": "PLAYER 2 4 6 BANKER 9 3 9 1",
+      "multiplierOnRecord": 1,
+      "stakeOnRecord": 0.01,
+      "payoutOnRecord": 0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-23. The table after the round and the balance: 02-rng/01b-bet-10.png. Bet record with the hands: 02-rng/01c-bet-10-record.png, with the seeds and the nonce on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "45331f6d96623f9898824c07e93ee60af34fdfe28cb2d4ce06a3bd7971258bd4",
+    "serverSeed": "457ce59de309161c1846e2cdc84d6a8d67571d8e02852da3c99bdafb127d78ea",
+    "clientSeed": "fgbaccarat20261123x5pg",
+    "nonce": 10,
+    "bets": [
+      {
+        "type": "BANKER",
+        "amount": 0.005
+      },
+      {
+        "type": "EITHER_PAIR",
+        "amount": 0.005
+      }
+    ],
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "playerCards": [
+        15,
+        7
+      ],
+      "bankerCards": [
+        45,
+        28
+      ],
+      "playerPoints": 8,
+      "bankerPoints": 9,
+      "outcome": "BANKER_WIN",
+      "pointsShown": [
+        8,
+        9
+      ],
+      "multiplier": 0.975,
+      "payoutSent": 0.00975,
+      "balanceBeforeTheBet": "4.97895453",
+      "balanceAfterTheBet": "4.97870453",
+      "betId": "ChKjfkvHDknwBJn6WH8dg",
+      "handsOnRecord": "PLAYER 5 3 8 BANKER K 9 9",
+      "multiplierOnRecord": 0.97,
+      "stakeOnRecord": 0.01,
+      "payoutOnRecord": 0.00975
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-23. The table after the round and the balance: 02-rng/01b-bet-11.png. Bet record with the hands: 02-rng/01c-bet-11-record.png, with the seeds and the nonce on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "45331f6d96623f9898824c07e93ee60af34fdfe28cb2d4ce06a3bd7971258bd4",
+    "serverSeed": "457ce59de309161c1846e2cdc84d6a8d67571d8e02852da3c99bdafb127d78ea",
+    "clientSeed": "fgbaccarat20261123x5pg",
+    "nonce": 11,
+    "bets": [
+      {
+        "type": "PLAYER",
+        "amount": 0.005
+      },
+      {
+        "type": "PLAYER_BONUS",
+        "amount": 0.005
+      }
+    ],
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "playerCards": [
+        45,
+        27
+      ],
+      "bankerCards": [
+        5,
+        5
+      ],
+      "playerPoints": 8,
+      "bankerPoints": 6,
+      "outcome": "PLAYER_WIN",
+      "pointsShown": [
+        8,
+        6
+      ],
+      "multiplier": 2,
+      "payoutSent": 0.02,
+      "balanceBeforeTheBet": "4.97870453",
+      "balanceAfterTheBet": "4.98870453",
+      "betId": "ChKjhgPEAHLphwEv7fpUN",
+      "handsOnRecord": "PLAYER K 8 8 BANKER 3 3 6",
+      "multiplierOnRecord": 2,
+      "stakeOnRecord": 0.01,
+      "payoutOnRecord": 0.02
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-23. The table after the round and the balance: 02-rng/01b-bet-12.png. Bet record with the hands: 02-rng/01c-bet-12-record.png, with the seeds and the nonce on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "45331f6d96623f9898824c07e93ee60af34fdfe28cb2d4ce06a3bd7971258bd4",
+    "serverSeed": "457ce59de309161c1846e2cdc84d6a8d67571d8e02852da3c99bdafb127d78ea",
+    "clientSeed": "fgbaccarat20261123x5pg",
+    "nonce": 12,
+    "bets": [
+      {
+        "type": "BANKER",
+        "amount": 0.005
+      },
+      {
+        "type": "BANKER_BONUS",
+        "amount": 0.005
+      }
+    ],
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "playerCards": [
+        15,
+        46,
+        15
+      ],
+      "bankerCards": [
+        4,
+        7
+      ],
+      "playerPoints": 0,
+      "bankerPoints": 6,
+      "outcome": "BANKER_WIN",
+      "pointsShown": [
+        0,
+        6
+      ],
+      "multiplier": 3.475,
+      "payoutSent": 0.03475,
+      "balanceBeforeTheBet": "4.98870453",
+      "balanceAfterTheBet": "5.01345453",
+      "betId": "ChKjjc55j9QcNAKHxuSA5",
+      "handsOnRecord": "PLAYER 5 K 5 0 BANKER 3 3 6",
+      "multiplierOnRecord": 3.47,
+      "stakeOnRecord": 0.01,
+      "payoutOnRecord": 0.03475
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-23. The table after the round and the balance: 02-rng/01b-bet-13.png. Bet record with the hands: 02-rng/01c-bet-13-record.png, with the seeds and the nonce on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "45331f6d96623f9898824c07e93ee60af34fdfe28cb2d4ce06a3bd7971258bd4",
+    "serverSeed": "457ce59de309161c1846e2cdc84d6a8d67571d8e02852da3c99bdafb127d78ea",
+    "clientSeed": "fgbaccarat20261123x5pg",
+    "nonce": 13,
+    "bets": [
+      {
+        "type": "PLAYER",
+        "amount": 0.01
+      }
+    ],
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "playerCards": [
+        46,
+        36,
+        38
+      ],
+      "bankerCards": [
+        10,
+        29,
+        12
+      ],
+      "playerPoints": 0,
+      "bankerPoints": 8,
+      "outcome": "BANKER_WIN",
+      "pointsShown": [
+        0,
+        8
+      ],
+      "multiplier": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "5.01345453",
+      "balanceAfterTheBet": "5.00345453",
+      "betId": "ChKjmSuUPXyZiS2i4HWnx",
+      "handsOnRecord": "PLAYER K J J 0 BANKER 4 9 5 8",
+      "multiplierOnRecord": 0,
+      "stakeOnRecord": 0.01,
+      "payoutOnRecord": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-23. The table after the round and the balance: 02-rng/01b-bet-14.png. Bet record with the hands: 02-rng/01c-bet-14-record.png, with the seeds and the nonce on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "45331f6d96623f9898824c07e93ee60af34fdfe28cb2d4ce06a3bd7971258bd4",
+    "serverSeed": "457ce59de309161c1846e2cdc84d6a8d67571d8e02852da3c99bdafb127d78ea",
+    "clientSeed": "fgbaccarat20261123x5pg",
+    "nonce": 14,
+    "bets": [
+      {
+        "type": "BANKER",
+        "amount": 0.01
+      }
+    ],
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "playerCards": [
+        8,
+        14
+      ],
+      "bankerCards": [
+        31,
+        32
+      ],
+      "playerPoints": 9,
+      "bankerPoints": 9,
+      "outcome": "TIE",
+      "pointsShown": [
+        9,
+        9
+      ],
+      "multiplier": 1,
+      "payoutSent": 0.01,
+      "balanceBeforeTheBet": "5.00345453",
+      "balanceAfterTheBet": "5.00345453",
+      "betId": "ChKjoC6YbCwhBZ2PCqesH",
+      "handsOnRecord": "PLAYER 4 5 9 BANKER 9 10 9",
+      "multiplierOnRecord": 1,
+      "stakeOnRecord": 0.01,
+      "payoutOnRecord": 0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-23. The table after the round and the balance: 02-rng/01b-bet-15.png. Bet record with the hands: 02-rng/01c-bet-15-record.png, with the seeds and the nonce on 01d-bet-15-nonce.png. Shuffle's verifier for this round: 02-rng/04-verifier-last.png and 04a-verifier-last-fields.png.",
+    "serverSeedHash": "45331f6d96623f9898824c07e93ee60af34fdfe28cb2d4ce06a3bd7971258bd4",
+    "serverSeed": "457ce59de309161c1846e2cdc84d6a8d67571d8e02852da3c99bdafb127d78ea",
+    "clientSeed": "fgbaccarat20261123x5pg",
+    "nonce": 15,
+    "bets": [
+      {
+        "type": "PLAYER",
+        "amount": 0.005
+      },
+      {
+        "type": "BANKER",
+        "amount": 0.005
+      },
+      {
+        "type": "TIE",
+        "amount": 0.005
+      }
+    ],
+    "amount": 0.015,
+    "currency": "USDT",
+    "expected": {
+      "playerCards": [
+        18,
+        27,
+        11
+      ],
+      "bankerCards": [
+        51,
+        12
+      ],
+      "playerPoints": 8,
+      "bankerPoints": 6,
+      "outcome": "PLAYER_WIN",
+      "pointsShown": [
+        8,
+        6
+      ],
+      "multiplier": 0.6666666666666666,
+      "payoutSent": 0.01,
+      "balanceBeforeTheBet": "5.00345453",
+      "balanceAfterTheBet": "4.99845453",
+      "betId": "ChKjqARthUr5aqxHFxzD4",
+      "handsOnRecord": "PLAYER 6 8 4 8 BANKER A 5 6",
+      "multiplierOnRecord": 0.66,
+      "stakeOnRecord": 0.015,
+      "payoutOnRecord": 0.01,
+      "cardsInVerifier": [
+        "6b",
+        "Ab",
+        "8b",
+        "5r",
+        "4b",
+        "10b",
+        "4r",
+        "10r",
+        "Kr",
+        "2b",
+        "4b",
+        "10b",
+        "4r",
+        "Qr",
+        "4b",
+        "Kr",
+        "Jb",
+        "Ab",
+        "Qb",
+        "5r",
+        "2r",
+        "Jr",
+        "9r",
+        "2r",
+        "2b",
+        "5b",
+        "Qb",
+        "9b",
+        "9b",
+        "Qr",
+        "9b",
+        "Kb",
+        "8b",
+        "10r",
+        "9r",
+        "5r",
+        "8b",
+        "3b",
+        "2r",
+        "7r",
+        "2r",
+        "6r",
+        "5b",
+        "6b",
+        "6r",
+        "10b",
+        "10r",
+        "Kr",
+        "Ab",
+        "7b",
+        "7b",
+        "Qb"
+      ]
+    }
+  }
+]

@@ -1,0 +1,473 @@
+[
+ {
+  "id": "verifier-123",
+  "source": "Rainbet's verifier, server seed 123, client seed 123, nonce 1, low, 8 rows: 0.5x (02-rng/02a-verifier-123.png)",
+  "serverSeed": "123",
+  "clientSeed": "123",
+  "nonce": 1,
+  "risk": "low",
+  "rows": 8,
+  "expected": {
+   "multiplier": 0.5
+  }
+ },
+ {
+  "id": "precision-test",
+  "source": "Rainbet's verifier, server seed fairgambling, client seed plinkotest, nonce 1, high, 16 rows: 0.2x (02-rng/06-precision-test.png)",
+  "serverSeed": "fairgambling",
+  "clientSeed": "plinkotest",
+  "nonce": 1,
+  "risk": "high",
+  "rows": 16,
+  "expected": {
+   "multiplier": 0.2
+  }
+ },
+ {
+  "id": "session-1-nonce-0",
+  "source": "Session of 2026-11-27, bet 1: 02-rng/01b-bet-01.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot. Verifier: 02-rng/02-verifier-first.png.",
+  "serverSeedHash": "aa5df9cc424b1aa8d8f0e3b6e4cdd68f15df57bde0c08d60093cbf2f8efc42dc",
+  "serverSeed": "9295cfbb12102020962110fdc9474697ce19d48d3dfaae47859e145482423d9f",
+  "clientSeed": "fgplinko20261127sj0m",
+  "nonce": 0,
+  "risk": "low",
+  "rows": 8,
+  "expected": {
+   "path": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "bucket": 3,
+   "multiplier": 1,
+   "payout": 0.1,
+   "betId": "3b5ab67d-bb27-41ec-a66a-5902f4046850"
+  }
+ },
+ {
+  "id": "session-1-nonce-1",
+  "source": "Session of 2026-11-27, bet 2: 02-rng/01b-bet-02.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "aa5df9cc424b1aa8d8f0e3b6e4cdd68f15df57bde0c08d60093cbf2f8efc42dc",
+  "serverSeed": "9295cfbb12102020962110fdc9474697ce19d48d3dfaae47859e145482423d9f",
+  "clientSeed": "fgplinko20261127sj0m",
+  "nonce": 1,
+  "risk": "low",
+  "rows": 12,
+  "expected": {
+   "path": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "bucket": 8,
+   "multiplier": 1.1,
+   "payout": 0.11,
+   "betId": "82164442-ebd2-425f-9ba7-d00142727a8e"
+  }
+ },
+ {
+  "id": "session-1-nonce-2",
+  "source": "Session of 2026-11-27, bet 3: 02-rng/01b-bet-03.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "aa5df9cc424b1aa8d8f0e3b6e4cdd68f15df57bde0c08d60093cbf2f8efc42dc",
+  "serverSeed": "9295cfbb12102020962110fdc9474697ce19d48d3dfaae47859e145482423d9f",
+  "clientSeed": "fgplinko20261127sj0m",
+  "nonce": 2,
+  "risk": "low",
+  "rows": 16,
+  "expected": {
+   "path": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "bucket": 7,
+   "multiplier": 1,
+   "payout": 0.1,
+   "betId": "485b3593-c26a-4247-9cd7-40885eb78776"
+  }
+ },
+ {
+  "id": "session-1-nonce-3",
+  "source": "Session of 2026-11-27, bet 4: 02-rng/01b-bet-04.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "aa5df9cc424b1aa8d8f0e3b6e4cdd68f15df57bde0c08d60093cbf2f8efc42dc",
+  "serverSeed": "9295cfbb12102020962110fdc9474697ce19d48d3dfaae47859e145482423d9f",
+  "clientSeed": "fgplinko20261127sj0m",
+  "nonce": 3,
+  "risk": "medium",
+  "rows": 8,
+  "expected": {
+   "path": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "bucket": 4,
+   "multiplier": 0.4,
+   "payout": 0.04,
+   "betId": "a41814ff-9f62-4b14-a603-0747b67a13b6"
+  }
+ },
+ {
+  "id": "session-1-nonce-4",
+  "source": "Session of 2026-11-27, bet 5: 02-rng/01b-bet-05.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "aa5df9cc424b1aa8d8f0e3b6e4cdd68f15df57bde0c08d60093cbf2f8efc42dc",
+  "serverSeed": "9295cfbb12102020962110fdc9474697ce19d48d3dfaae47859e145482423d9f",
+  "clientSeed": "fgplinko20261127sj0m",
+  "nonce": 4,
+  "risk": "medium",
+  "rows": 12,
+  "expected": {
+   "path": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "bucket": 5,
+   "multiplier": 0.6,
+   "payout": 0.06,
+   "betId": "5c8846c6-4c3c-4faf-b19e-0388dc0f1062"
+  }
+ },
+ {
+  "id": "session-1-nonce-5",
+  "source": "Session of 2026-11-27, bet 6: 02-rng/01b-bet-06.png. Bet record: 02-rng/01c-bet-06-record.png and 01d-bet-06-nonce.png.",
+  "serverSeedHash": "aa5df9cc424b1aa8d8f0e3b6e4cdd68f15df57bde0c08d60093cbf2f8efc42dc",
+  "serverSeed": "9295cfbb12102020962110fdc9474697ce19d48d3dfaae47859e145482423d9f",
+  "clientSeed": "fgplinko20261127sj0m",
+  "nonce": 5,
+  "risk": "medium",
+  "rows": 16,
+  "expected": {
+   "path": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "bucket": 9,
+   "multiplier": 0.5,
+   "payout": 0.05,
+   "betId": "6a69807d-a5d7-403c-99dc-690476a5604d"
+  }
+ },
+ {
+  "id": "session-1-nonce-6",
+  "source": "Session of 2026-11-27, bet 7: 02-rng/01b-bet-07.png. Bet record: 02-rng/01c-bet-07-record.png and 01d-bet-07-nonce.png.",
+  "serverSeedHash": "aa5df9cc424b1aa8d8f0e3b6e4cdd68f15df57bde0c08d60093cbf2f8efc42dc",
+  "serverSeed": "9295cfbb12102020962110fdc9474697ce19d48d3dfaae47859e145482423d9f",
+  "clientSeed": "fgplinko20261127sj0m",
+  "nonce": 6,
+  "risk": "high",
+  "rows": 8,
+  "expected": {
+   "path": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "bucket": 6,
+   "multiplier": 1.5,
+   "payout": 0.15,
+   "betId": "95a0f39b-8742-47e3-b9b6-dfb5823d337e"
+  }
+ },
+ {
+  "id": "session-1-nonce-7",
+  "source": "Session of 2026-11-27, bet 8: 02-rng/01b-bet-08.png. Bet record: 02-rng/01c-bet-08-record.png and 01d-bet-08-nonce.png.",
+  "serverSeedHash": "aa5df9cc424b1aa8d8f0e3b6e4cdd68f15df57bde0c08d60093cbf2f8efc42dc",
+  "serverSeed": "9295cfbb12102020962110fdc9474697ce19d48d3dfaae47859e145482423d9f",
+  "clientSeed": "fgplinko20261127sj0m",
+  "nonce": 7,
+  "risk": "high",
+  "rows": 12,
+  "expected": {
+   "path": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "bucket": 6,
+   "multiplier": 0.2,
+   "payout": 0.02,
+   "betId": "1fef501b-8e99-441d-a8da-52d49f441df1"
+  }
+ },
+ {
+  "id": "session-1-nonce-8",
+  "source": "Session of 2026-11-27, bet 9: 02-rng/01b-bet-09.png. Bet record: 02-rng/01c-bet-09-record.png and 01d-bet-09-nonce.png.",
+  "serverSeedHash": "aa5df9cc424b1aa8d8f0e3b6e4cdd68f15df57bde0c08d60093cbf2f8efc42dc",
+  "serverSeed": "9295cfbb12102020962110fdc9474697ce19d48d3dfaae47859e145482423d9f",
+  "clientSeed": "fgplinko20261127sj0m",
+  "nonce": 8,
+  "risk": "high",
+  "rows": 16,
+  "expected": {
+   "path": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "bucket": 8,
+   "multiplier": 0.2,
+   "payout": 0.02,
+   "betId": "467a9cd6-79e9-42ce-ac9d-c6f45fa2ba38"
+  }
+ },
+ {
+  "id": "session-1-nonce-9",
+  "source": "Session of 2026-11-27, bet 10: 02-rng/01b-bet-10.png. Bet record: 02-rng/01c-bet-10-record.png and 01d-bet-10-nonce.png.",
+  "serverSeedHash": "aa5df9cc424b1aa8d8f0e3b6e4cdd68f15df57bde0c08d60093cbf2f8efc42dc",
+  "serverSeed": "9295cfbb12102020962110fdc9474697ce19d48d3dfaae47859e145482423d9f",
+  "clientSeed": "fgplinko20261127sj0m",
+  "nonce": 9,
+  "risk": "rain",
+  "rows": 8,
+  "expected": {
+   "path": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "bucket": 5,
+   "multiplier": 0.4,
+   "payout": 0.04,
+   "betId": "b7f7c973-295e-4b8e-b6dc-f08b7217b85e"
+  }
+ },
+ {
+  "id": "session-1-nonce-10",
+  "source": "Session of 2026-11-27, bet 11: 02-rng/01b-bet-11.png. Bet record: 02-rng/01c-bet-11-record.png and 01d-bet-11-nonce.png.",
+  "serverSeedHash": "aa5df9cc424b1aa8d8f0e3b6e4cdd68f15df57bde0c08d60093cbf2f8efc42dc",
+  "serverSeed": "9295cfbb12102020962110fdc9474697ce19d48d3dfaae47859e145482423d9f",
+  "clientSeed": "fgplinko20261127sj0m",
+  "nonce": 10,
+  "risk": "rain",
+  "rows": 12,
+  "expected": {
+   "path": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "bucket": 7,
+   "multiplier": 0.3,
+   "payout": 0.03,
+   "betId": "4a62ba36-f724-4a07-9e21-6cacc64b7230"
+  }
+ },
+ {
+  "id": "session-1-nonce-11",
+  "source": "Session of 2026-11-27, bet 12: 02-rng/01b-bet-12.png. Bet record: 02-rng/01c-bet-12-record.png and 01d-bet-12-nonce.png.",
+  "serverSeedHash": "aa5df9cc424b1aa8d8f0e3b6e4cdd68f15df57bde0c08d60093cbf2f8efc42dc",
+  "serverSeed": "9295cfbb12102020962110fdc9474697ce19d48d3dfaae47859e145482423d9f",
+  "clientSeed": "fgplinko20261127sj0m",
+  "nonce": 11,
+  "risk": "rain",
+  "rows": 16,
+  "expected": {
+   "path": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "bucket": 8,
+   "multiplier": 0.2,
+   "payout": 0.02,
+   "betId": "348cd0d8-8e0c-4e2f-90f2-06f1fb06faf1"
+  }
+ },
+ {
+  "id": "session-1-nonce-12",
+  "source": "Session of 2026-11-27, bet 13: 02-rng/01b-bet-13.png. Bet record: 02-rng/01c-bet-13-record.png and 01d-bet-13-nonce.png.",
+  "serverSeedHash": "aa5df9cc424b1aa8d8f0e3b6e4cdd68f15df57bde0c08d60093cbf2f8efc42dc",
+  "serverSeed": "9295cfbb12102020962110fdc9474697ce19d48d3dfaae47859e145482423d9f",
+  "clientSeed": "fgplinko20261127sj0m",
+  "nonce": 12,
+  "risk": "rain",
+  "rows": 10,
+  "expected": {
+   "path": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "bucket": 8,
+   "multiplier": 3.1,
+   "payout": 0.31,
+   "betId": "0bed9dd6-3ab0-4a4a-9a57-b44a1c28aa6b"
+  }
+ },
+ {
+  "id": "session-1-nonce-13",
+  "source": "Session of 2026-11-27, bet 14: 02-rng/01b-bet-14.png. Bet record: 02-rng/01c-bet-14-record.png and 01d-bet-14-nonce.png.",
+  "serverSeedHash": "aa5df9cc424b1aa8d8f0e3b6e4cdd68f15df57bde0c08d60093cbf2f8efc42dc",
+  "serverSeed": "9295cfbb12102020962110fdc9474697ce19d48d3dfaae47859e145482423d9f",
+  "clientSeed": "fgplinko20261127sj0m",
+  "nonce": 13,
+  "risk": "low",
+  "rows": 9,
+  "expected": {
+   "path": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "bucket": 4,
+   "multiplier": 0.7,
+   "payout": 0.07,
+   "betId": "fb6a8903-58e7-4550-93c4-0c2efd2282e3"
+  }
+ },
+ {
+  "id": "session-1-nonce-14",
+  "source": "Session of 2026-11-27, bet 15: 02-rng/01b-bet-15.png. Bet record: 02-rng/01c-bet-15-record.png and 01d-bet-15-nonce.png. Verifier: 02-rng/04-verifier-last.png.",
+  "serverSeedHash": "aa5df9cc424b1aa8d8f0e3b6e4cdd68f15df57bde0c08d60093cbf2f8efc42dc",
+  "serverSeed": "9295cfbb12102020962110fdc9474697ce19d48d3dfaae47859e145482423d9f",
+  "clientSeed": "fgplinko20261127sj0m",
+  "nonce": 14,
+  "risk": "high",
+  "rows": 14,
+  "expected": {
+   "path": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "bucket": 5,
+   "multiplier": 0.3,
+   "payout": 0.03,
+   "betId": "2e6a101b-77c3-465c-8b58-5e4d027f3b5a"
+  }
+ }
+]

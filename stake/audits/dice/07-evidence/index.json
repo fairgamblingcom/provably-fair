@@ -1,0 +1,429 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:14:57.526Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:27:00.445Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:27:39.900Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:28:42.147Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:22:13.966Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: the older bets of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:23:01.141Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet record of the bet with nonce 1: the roll, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:38:30.256Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet record of the bet with nonce 2: the roll, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:38:50.427Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet record of the bet with nonce 3: the roll, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:38:59.754Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet record of the bet with nonce 4: the roll, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:39:09.107Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet record of the bet with nonce 7: the roll, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:39:18.451Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet record of the bet with nonce 8: the roll, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:39:27.792Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet record of the bet with nonce 9: the roll, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:39:37.111Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet record of the bet with nonce 10: the roll, the target, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:39:46.490Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 1 and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:38:33.933Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 2 and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:38:54.093Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 3 and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:39:03.435Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 4 and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:39:12.791Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 7 and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:39:22.131Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 8 and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:39:31.454Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 9 and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:39:40.819Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 10 and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T14:39:50.191Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:34:29.327Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 1: final result 46.62",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:41:06.270Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:32:44.260Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:34:48.028Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:35:47.751Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:45:21.263Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:36:31.554Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:17:01.395Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "03-game-logic/02a-above-98-rejected.png",
+      "shows": "Win chance 99 entered: above the highest allowed value of 98",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:42:33.213Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:17:50.681Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "03-game-logic/03a-below-0.01-rejected.png",
+      "shows": "Win chance 0.001 entered: below the lowest allowed value of 0.01",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:43:42.577Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:19:11.286Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "file": "03-game-logic/04d-stated-rtp.png",
+      "shows": "The Description tab under the game: Stake states an RTP of 99.00 %",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-28T00:11:03.234Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:23:51.285Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-20",
+      "capturedAt": "2026-11-20T13:24:23.788Z",
+      "pageTitle": "Play Dice Casino Game Online - Dice Betting at Stake Casino"
+    }
+  ]
+}

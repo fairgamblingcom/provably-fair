@@ -1,0 +1,804 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123 and nonce 1: 02-rng/02a-calculation-page-123.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "cards": [
+        "♦8",
+        "♥A",
+        "♠Q",
+        "♠J",
+        "♠K",
+        "♣7"
+      ],
+      "player": [
+        "♦8",
+        "♥A"
+      ],
+      "playerTotal": 9,
+      "banker": [
+        "♠Q",
+        "♠J"
+      ],
+      "bankerTotal": 0
+    }
+  },
+  {
+    "id": "calculation-page-banker-draws-alone",
+    "source": "Stake's calculation page, nonce 5: 02-rng/02b-third-card-banker-only.png. The player stands and the banker takes card 5.",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 5,
+    "expected": {
+      "cards": [
+        "♣4",
+        "♠2",
+        "♦3",
+        "♣10",
+        "♠A",
+        "♣4"
+      ],
+      "player": [
+        "♣4",
+        "♠2"
+      ],
+      "playerTotal": 6,
+      "banker": [
+        "♦3",
+        "♣10",
+        "♠A"
+      ],
+      "bankerTotal": 4
+    }
+  },
+  {
+    "id": "calculation-page-both-draw",
+    "source": "Stake's calculation page, nonce 3: 02-rng/02b-third-card-both.png. The player takes card 5 and the banker card 6.",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 3,
+    "expected": {
+      "cards": [
+        "♠3",
+        "♣8",
+        "♠6",
+        "♦4",
+        "♦7",
+        "♦Q"
+      ],
+      "player": [
+        "♠3",
+        "♣8",
+        "♦7"
+      ],
+      "playerTotal": 8,
+      "banker": [
+        "♠6",
+        "♦4",
+        "♦Q"
+      ],
+      "bankerTotal": 0
+    }
+  },
+  {
+    "id": "calculation-page-player-draws-alone",
+    "source": "Stake's calculation page, nonce 9: 02-rng/02b-third-card-player-only.png. The player takes a 2 and the banker stands on 5.",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 9,
+    "expected": {
+      "cards": [
+        "♦4",
+        "♣8",
+        "♦J",
+        "♠5",
+        "♣2",
+        "♦5"
+      ],
+      "player": [
+        "♦4",
+        "♣8",
+        "♣2"
+      ],
+      "playerTotal": 4,
+      "banker": [
+        "♦J",
+        "♠5"
+      ],
+      "bankerTotal": 5
+    }
+  },
+  {
+    "id": "calculation-page-tie",
+    "source": "Stake's calculation page, nonce 12: 02-rng/02b-tie.png.",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 12,
+    "expected": {
+      "cards": [
+        "♦Q",
+        "♦3",
+        "♦A",
+        "♥10",
+        "♠8",
+        "♦K"
+      ],
+      "player": [
+        "♦Q",
+        "♦3",
+        "♠8"
+      ],
+      "playerTotal": 1,
+      "banker": [
+        "♦A",
+        "♥10",
+        "♦K"
+      ],
+      "bankerTotal": 1
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Stake's calculation page: 02-rng/06-precision-test.png and 06a-precision-test-result.png. All four bytes make the first card the ♦3, so the player has 7 against 6 and wins. The first three alone would make it the ♣2, and the round would be a tie at 6.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "baccarattest",
+    "nonce": 2708463,
+    "expected": {
+      "cards": [
+        "♦3",
+        "♦4",
+        "♦3",
+        "♣2",
+        "♥A",
+        "♥5"
+      ],
+      "player": [
+        "♦3",
+        "♦4"
+      ],
+      "playerTotal": 7,
+      "banker": [
+        "♦3",
+        "♣2",
+        "♥A"
+      ],
+      "bankerTotal": 6
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-01.png. Bet record: 02-rng/01c-bet-01-record.png, with the fields, the nonce and the seeds on 01d-bet-01-nonce.png. Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 1,
+    "bet": {
+      "chips": {
+        "player": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♦7",
+        "♦8",
+        "♦8"
+      ],
+      "playerTotal": 3,
+      "banker": [
+        "♣4",
+        "♥K"
+      ],
+      "bankerTotal": 4,
+      "winner": "banker",
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-02.png. Bet record: 02-rng/01c-bet-02-record.png, with the fields, the nonce and the seeds on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 2,
+    "bet": {
+      "chips": {
+        "player": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♦6",
+        "♥4",
+        "♣10"
+      ],
+      "playerTotal": 0,
+      "banker": [
+        "♦A",
+        "♥4"
+      ],
+      "bankerTotal": 5,
+      "winner": "banker",
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-03.png. Bet record: 02-rng/01c-bet-03-record.png, with the fields, the nonce and the seeds on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 3,
+    "bet": {
+      "chips": {
+        "player": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♥J",
+        "♣K",
+        "♣K"
+      ],
+      "playerTotal": 0,
+      "banker": [
+        "♣J",
+        "♥6"
+      ],
+      "bankerTotal": 6,
+      "winner": "banker",
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-04.png. Bet record: 02-rng/01c-bet-04-record.png, with the fields, the nonce and the seeds on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 4,
+    "bet": {
+      "chips": {
+        "banker": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♦3",
+        "♠10"
+      ],
+      "playerTotal": 3,
+      "banker": [
+        "♠7",
+        "♦A"
+      ],
+      "bankerTotal": 8,
+      "winner": "banker",
+      "payout": 0.0195,
+      "balanceChange": 0.0095
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-05.png. Bet record: 02-rng/01c-bet-05-record.png, with the fields, the nonce and the seeds on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 5,
+    "bet": {
+      "chips": {
+        "banker": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♥Q",
+        "♠8"
+      ],
+      "playerTotal": 8,
+      "banker": [
+        "♠5",
+        "♦6"
+      ],
+      "bankerTotal": 1,
+      "winner": "player",
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-06.png. Bet record: 02-rng/01c-bet-06-record.png, with the fields, the nonce and the seeds on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 6,
+    "bet": {
+      "chips": {
+        "banker": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♦4",
+        "♥3"
+      ],
+      "playerTotal": 7,
+      "banker": [
+        "♦6",
+        "♥9",
+        "♥2"
+      ],
+      "bankerTotal": 7,
+      "winner": "tie",
+      "payout": 0.01,
+      "balanceChange": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-07.png. Bet record: 02-rng/01c-bet-07-record.png, with the fields, the nonce and the seeds on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 7,
+    "bet": {
+      "chips": {
+        "tie": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♣J",
+        "♦8"
+      ],
+      "playerTotal": 8,
+      "banker": [
+        "♥Q",
+        "♣A"
+      ],
+      "bankerTotal": 1,
+      "winner": "player",
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-08.png. Bet record: 02-rng/01c-bet-08-record.png, with the fields, the nonce and the seeds on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 8,
+    "bet": {
+      "chips": {
+        "tie": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♦Q",
+        "♣6"
+      ],
+      "playerTotal": 6,
+      "banker": [
+        "♥K",
+        "♣3",
+        "♣7"
+      ],
+      "bankerTotal": 0,
+      "winner": "player",
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-09.png. Bet record: 02-rng/01c-bet-09-record.png, with the fields, the nonce and the seeds on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 9,
+    "bet": {
+      "chips": {
+        "player": 0.01,
+        "banker": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♦8",
+        "♣10"
+      ],
+      "playerTotal": 8,
+      "banker": [
+        "♥A",
+        "♦9"
+      ],
+      "bankerTotal": 0,
+      "winner": "player",
+      "payout": 0.02,
+      "balanceChange": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-10.png. Bet record: 02-rng/01c-bet-10-record.png, with the fields, the nonce and the seeds on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 10,
+    "bet": {
+      "chips": {
+        "player": 0.01,
+        "tie": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♣A",
+        "♦4",
+        "♣4"
+      ],
+      "playerTotal": 9,
+      "banker": [
+        "♣K",
+        "♥6"
+      ],
+      "bankerTotal": 6,
+      "winner": "player",
+      "payout": 0.02,
+      "balanceChange": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-11.png. Bet record: 02-rng/01c-bet-11-record.png, with the fields, the nonce and the seeds on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 11,
+    "bet": {
+      "chips": {
+        "banker": 0.01,
+        "tie": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♠6",
+        "♣A"
+      ],
+      "playerTotal": 7,
+      "banker": [
+        "♠2",
+        "♣4"
+      ],
+      "bankerTotal": 6,
+      "winner": "player",
+      "payout": 0,
+      "balanceChange": -0.02
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-12.png. Bet record: 02-rng/01c-bet-12-record.png, with the fields, the nonce and the seeds on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 12,
+    "bet": {
+      "chips": {
+        "player": 0.01,
+        "banker": 0.01,
+        "tie": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♣J",
+        "♦A",
+        "♠5"
+      ],
+      "playerTotal": 6,
+      "banker": [
+        "♠8",
+        "♠4",
+        "♥K"
+      ],
+      "bankerTotal": 2,
+      "winner": "player",
+      "payout": 0.02,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-13.png. Bet record: 02-rng/01c-bet-13-record.png, with the fields, the nonce and the seeds on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 13,
+    "bet": {
+      "chips": {
+        "player": 0.02
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♠5",
+        "♥Q",
+        "♦10"
+      ],
+      "playerTotal": 5,
+      "banker": [
+        "♦K",
+        "♦K",
+        "♣10"
+      ],
+      "bankerTotal": 0,
+      "winner": "player",
+      "payout": 0.04,
+      "balanceChange": 0.02
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-14.png. Bet record: 02-rng/01c-bet-14-record.png, with the fields, the nonce and the seeds on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 14,
+    "bet": {
+      "chips": {
+        "banker": 0.02
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♣5",
+        "♣4"
+      ],
+      "playerTotal": 9,
+      "banker": [
+        "♥7",
+        "♥A"
+      ],
+      "bankerTotal": 8,
+      "winner": "player",
+      "payout": 0,
+      "balanceChange": -0.02
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-15.png. Bet record: 02-rng/01c-bet-15-record.png, with the fields, the nonce and the seeds on 01d-bet-15-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 15,
+    "bet": {
+      "chips": {
+        "banker": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♠3",
+        "♦K",
+        "♣10"
+      ],
+      "playerTotal": 3,
+      "banker": [
+        "♥7",
+        "♥3",
+        "♦9"
+      ],
+      "bankerTotal": 9,
+      "winner": "banker",
+      "payout": 0.0195,
+      "balanceChange": 0.0095
+    }
+  },
+  {
+    "id": "session-1-nonce-16",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-16.png. Bet record: 02-rng/01c-bet-16-record.png, with the fields, the nonce and the seeds on 01d-bet-16-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 16,
+    "bet": {
+      "chips": {
+        "tie": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♠J",
+        "♥9"
+      ],
+      "playerTotal": 9,
+      "banker": [
+        "♠J",
+        "♥K"
+      ],
+      "bankerTotal": 0,
+      "winner": "player",
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-17",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-17.png. Bet record: 02-rng/01c-bet-17-record.png, with the fields, the nonce and the seeds on 01d-bet-17-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 17,
+    "bet": {
+      "chips": {
+        "tie": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♦4",
+        "♠4"
+      ],
+      "playerTotal": 8,
+      "banker": [
+        "♥7",
+        "♠2"
+      ],
+      "bankerTotal": 9,
+      "winner": "banker",
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-18",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-18.png. Bet record: 02-rng/01c-bet-18-record.png, with the fields, the nonce and the seeds on 01d-bet-18-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 18,
+    "bet": {
+      "chips": {
+        "tie": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♦7",
+        "♠8",
+        "♦Q"
+      ],
+      "playerTotal": 5,
+      "banker": [
+        "♣5",
+        "♠5",
+        "♦Q"
+      ],
+      "bankerTotal": 0,
+      "winner": "player",
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-19",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-19.png. Bet record: 02-rng/01c-bet-19-record.png, with the fields, the nonce and the seeds on 01d-bet-19-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 19,
+    "bet": {
+      "chips": {
+        "tie": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♦K",
+        "♠J",
+        "♣7"
+      ],
+      "playerTotal": 7,
+      "banker": [
+        "♣Q",
+        "♦Q",
+        "♦K"
+      ],
+      "bankerTotal": 0,
+      "winner": "player",
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-20",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-20.png. Bet record: 02-rng/01c-bet-20-record.png, with the fields, the nonce and the seeds on 01d-bet-20-nonce.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 20,
+    "bet": {
+      "chips": {
+        "tie": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♠K",
+        "♣4",
+        "♣4"
+      ],
+      "playerTotal": 8,
+      "banker": [
+        "♥A",
+        "♥5"
+      ],
+      "bankerTotal": 6,
+      "winner": "player",
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  },
+  {
+    "id": "session-1-nonce-21",
+    "source": "Session of 2026-11-21. The cards, the totals, the chips and the balance: 02-rng/01b-bet-21.png. Bet record: 02-rng/01c-bet-21-record.png, with the fields, the nonce and the seeds on 01d-bet-21-nonce.png. Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "ab2a0569f2c82385c4eca07a9283b9026e1f28f15e842dfd7d120017cdd7cfd1",
+    "serverSeed": "5db4d9a06a08b3edcc5ee33271cf1e9b70a9787880a7adbba0207a0e7a4e392c",
+    "clientSeed": "fgbaccarat20261121mxx1",
+    "nonce": 21,
+    "bet": {
+      "chips": {
+        "tie": 0.01
+      },
+      "currency": "USDT"
+    },
+    "expected": {
+      "player": [
+        "♣8",
+        "♠4",
+        "♥7"
+      ],
+      "playerTotal": 9,
+      "banker": [
+        "♥4",
+        "♠Q",
+        "♥8"
+      ],
+      "bankerTotal": 2,
+      "winner": "player",
+      "payout": 0,
+      "balanceChange": -0.01
+    }
+  }
+]

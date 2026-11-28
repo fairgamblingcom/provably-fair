@@ -1,0 +1,532 @@
+{
+  "statedRtp": {
+    "value": 100,
+    "range": null,
+    "byBet": null,
+    "source": "Duel's Zero Edge statement presents its originals as zero house edge (duel/docs/provably-fair-2026-11-24.md, section \"Zero Edge\"). The game itself takes 0.1 % and pays 99.9 %. Duel returns the 0.1 % as rakeback."
+  },
+  "rule": {
+    "bucket": "one HMAC per row, right when the first 32 bits are odd",
+    "payout": "the multiplier of the bucket in Duel's payout table, 8 decimals, not rounded"
+  },
+  "tablesShownOnTheBoard": [
+    {
+      "risk": "low",
+      "rows": 8,
+      "multipliers": [
+        "5.7x",
+        "2.1x",
+        "1.1x",
+        "1x",
+        "0.5x",
+        "1x",
+        "1.1x",
+        "2.1x",
+        "5.7x"
+      ]
+    },
+    {
+      "risk": "low",
+      "rows": 9,
+      "multipliers": [
+        "5.7x",
+        "2x",
+        "1.6x",
+        "1x",
+        "0.7x",
+        "0.7x",
+        "1x",
+        "1.6x",
+        "2x",
+        "5.7x"
+      ]
+    },
+    {
+      "risk": "low",
+      "rows": 10,
+      "multipliers": [
+        "9x",
+        "3x",
+        "1.4x",
+        "1.1x",
+        "1x",
+        "0.5x",
+        "1x",
+        "1.1x",
+        "1.4x",
+        "3x",
+        "9x"
+      ]
+    },
+    {
+      "risk": "low",
+      "rows": 11,
+      "multipliers": [
+        "8.5x",
+        "3x",
+        "1.9x",
+        "1.3x",
+        "1x",
+        "0.7x",
+        "0.7x",
+        "1x",
+        "1.3x",
+        "1.9x",
+        "3x",
+        "8.5x"
+      ]
+    },
+    {
+      "risk": "low",
+      "rows": 12,
+      "multipliers": [
+        "10x",
+        "3x",
+        "1.6x",
+        "1.4x",
+        "1.1x",
+        "1x",
+        "0.5x",
+        "1x",
+        "1.1x",
+        "1.4x",
+        "1.6x",
+        "3x",
+        "10x"
+      ]
+    },
+    {
+      "risk": "low",
+      "rows": 13,
+      "multipliers": [
+        "8.2x",
+        "4x",
+        "3x",
+        "1.9x",
+        "1.2x",
+        "0.9x",
+        "0.7x",
+        "0.7x",
+        "0.9x",
+        "1.2x",
+        "1.9x",
+        "3x",
+        "4x",
+        "8.2x"
+      ]
+    },
+    {
+      "risk": "low",
+      "rows": 14,
+      "multipliers": [
+        "7.2x",
+        "4x",
+        "1.9x",
+        "1.4x",
+        "1.3x",
+        "1.1x",
+        "1x",
+        "0.5x",
+        "1x",
+        "1.1x",
+        "1.3x",
+        "1.4x",
+        "1.9x",
+        "4x",
+        "7.2x"
+      ]
+    },
+    {
+      "risk": "low",
+      "rows": 15,
+      "multipliers": [
+        "15x",
+        "8.1x",
+        "3x",
+        "2x",
+        "1.5x",
+        "1.1x",
+        "1x",
+        "0.7x",
+        "0.7x",
+        "1x",
+        "1.1x",
+        "1.5x",
+        "2x",
+        "3x",
+        "8.1x",
+        "15x"
+      ]
+    },
+    {
+      "risk": "low",
+      "rows": 16,
+      "multipliers": [
+        "16x",
+        "9.1x",
+        "2x",
+        "1.4x",
+        "1.4x",
+        "1.2x",
+        "1.1x",
+        "1x",
+        "0.5x",
+        "1x",
+        "1.1x",
+        "1.2x",
+        "1.4x",
+        "1.4x",
+        "2x",
+        "9.1x",
+        "16x"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 8,
+      "multipliers": [
+        "13x",
+        "3x",
+        "1.3x",
+        "0.7x",
+        "0.4x",
+        "0.7x",
+        "1.3x",
+        "3x",
+        "13x"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 9,
+      "multipliers": [
+        "18x",
+        "4x",
+        "1.7x",
+        "0.9x",
+        "0.5x",
+        "0.5x",
+        "0.9x",
+        "1.7x",
+        "4x",
+        "18x"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 10,
+      "multipliers": [
+        "22x",
+        "5.1x",
+        "2x",
+        "1.4x",
+        "0.6x",
+        "0.4x",
+        "0.6x",
+        "1.4x",
+        "2x",
+        "5.1x",
+        "22x"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 11,
+      "multipliers": [
+        "24x",
+        "6.1x",
+        "3x",
+        "1.8x",
+        "0.7x",
+        "0.5x",
+        "0.5x",
+        "0.7x",
+        "1.8x",
+        "3x",
+        "6.1x",
+        "24x"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 12,
+      "multipliers": [
+        "33x",
+        "11x",
+        "4x",
+        "2x",
+        "1.1x",
+        "0.6x",
+        "0.3x",
+        "0.6x",
+        "1.1x",
+        "2x",
+        "4x",
+        "11x",
+        "33x"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 13,
+      "multipliers": [
+        "43x",
+        "13x",
+        "6.1x",
+        "3x",
+        "1.3x",
+        "0.7x",
+        "0.4x",
+        "0.4x",
+        "0.7x",
+        "1.3x",
+        "3x",
+        "6.1x",
+        "13x",
+        "43x"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 14,
+      "multipliers": [
+        "59x",
+        "15x",
+        "7.1x",
+        "4x",
+        "1.9x",
+        "1x",
+        "0.5x",
+        "0.2x",
+        "0.5x",
+        "1x",
+        "1.9x",
+        "4x",
+        "7.1x",
+        "15x",
+        "59x"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 15,
+      "multipliers": [
+        "89x",
+        "18x",
+        "11x",
+        "5x",
+        "3x",
+        "1.3x",
+        "0.5x",
+        "0.3x",
+        "0.3x",
+        "0.5x",
+        "1.3x",
+        "3x",
+        "5x",
+        "11x",
+        "18x",
+        "89x"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 16,
+      "multipliers": [
+        "111",
+        "41x",
+        "10x",
+        "5x",
+        "3x",
+        "1.5x",
+        "1x",
+        "0.5x",
+        "0.3x",
+        "0.5x",
+        "1x",
+        "1.5x",
+        "3x",
+        "5x",
+        "10x",
+        "41x",
+        "111"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 8,
+      "multipliers": [
+        "29x",
+        "4x",
+        "1.5x",
+        "0.3x",
+        "0.2x",
+        "0.3x",
+        "1.5x",
+        "4x",
+        "29x"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 9,
+      "multipliers": [
+        "43x",
+        "7.1x",
+        "2x",
+        "0.6x",
+        "0.2x",
+        "0.2x",
+        "0.6x",
+        "2x",
+        "7.1x",
+        "43x"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 10,
+      "multipliers": [
+        "77x",
+        "10x",
+        "3x",
+        "0.9x",
+        "0.3x",
+        "0.2x",
+        "0.3x",
+        "0.9x",
+        "3x",
+        "10x",
+        "77x"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 11,
+      "multipliers": [
+        "121",
+        "14x",
+        "5.2x",
+        "1.4x",
+        "0.4x",
+        "0.2x",
+        "0.2x",
+        "0.4x",
+        "1.4x",
+        "5.2x",
+        "14x",
+        "121"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 12,
+      "multipliers": [
+        "171",
+        "24x",
+        "8.2x",
+        "2x",
+        "0.7x",
+        "0.2x",
+        "0.2x",
+        "0.2x",
+        "0.7x",
+        "2x",
+        "8.2x",
+        "24x",
+        "171"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 13,
+      "multipliers": [
+        "262",
+        "37x",
+        "11x",
+        "4x",
+        "1x",
+        "0.2x",
+        "0.2x",
+        "0.2x",
+        "0.2x",
+        "1x",
+        "4x",
+        "11x",
+        "37x",
+        "262"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 14,
+      "multipliers": [
+        "424",
+        "57x",
+        "18x",
+        "5x",
+        "1.9x",
+        "0.3x",
+        "0.2x",
+        "0.2x",
+        "0.2x",
+        "0.3x",
+        "1.9x",
+        "5x",
+        "18x",
+        "57x",
+        "424"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 15,
+      "multipliers": [
+        "625",
+        "84x",
+        "27x",
+        "8.1x",
+        "3x",
+        "0.5x",
+        "0.2x",
+        "0.2x",
+        "0.2x",
+        "0.2x",
+        "0.5x",
+        "3x",
+        "8.1x",
+        "27x",
+        "84x",
+        "625"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 16,
+      "multipliers": [
+        "1k",
+        "131",
+        "26x",
+        "9.1x",
+        "4x",
+        "2x",
+        "0.2x",
+        "0.2x",
+        "0.2x",
+        "0.2x",
+        "0.2x",
+        "2x",
+        "4x",
+        "9.1x",
+        "26x",
+        "131",
+        "1k"
+      ]
+    }
+  ],
+  "limits": {
+    "rows": "8 to 16",
+    "risk": "Low, Medium, High",
+    "minBet": 0.01
+  }
+}

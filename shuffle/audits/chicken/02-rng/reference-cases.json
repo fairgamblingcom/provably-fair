@@ -1,0 +1,983 @@
+[
+  {
+    "id": "verifier-123",
+    "source": "Shuffle's verifier with server seed 123, client seed 123, nonce 1 and Easy: 02-rng/02a-verifier-123.png and 02c-verifier-123-fields.png. The verifier counts the lanes from 1.",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "bet": {
+      "difficulty": "easy"
+    },
+    "expected": {
+      "verifier": {
+        "difficulty": "easy",
+        "deathLane": 10,
+        "maxWinningLane": 9,
+        "multiplierOfMaxWinningLane": 1.78
+      }
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Shuffle's verifier at Expert: 02-rng/06-precision-test.png and 06a-precision-test-fields.png. With all four bytes of every float the death lane is the third lane. With the first three bytes alone it would be the second.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "chickentest",
+    "nonce": 1087510,
+    "bet": {
+      "difficulty": "expert"
+    },
+    "expected": {
+      "verifier": {
+        "difficulty": "expert",
+        "deathLane": 3,
+        "maxWinningLane": 2,
+        "multiplierOfMaxWinningLane": 4.13
+      }
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-23. The road after the round and the balance: 02-rng/01b-bet-01.png. The game after each of the 2 lanes that were crossed: 02-rng/01e-bet-01-lane-01.png to lane-02.png. Bet record with the difficulty, the lane number and the death lane: 02-rng/01c-bet-01-record.png, with the seeds and the nonce on 01d-bet-01-nonce.png. Shuffle's verifier for this round: 02-rng/02-verifier-first.png and 02b-verifier-first-fields.png.",
+    "serverSeedHash": "a42a078869f9a83f44897ff38ce868065192fb733de8d19c80fca5e66626b64c",
+    "serverSeed": "24875544ed5fd61cb47a2cd5b12bb57ef4e0bf7eb5a4b036a6f3100143924194",
+    "clientSeed": "fgchicken20261123yqqu",
+    "nonce": 1,
+    "bet": {
+      "difficulty": "medium",
+      "lanes": 2
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "blocked": [
+        15,
+        14,
+        3
+      ],
+      "multipliersSent": [
+        "1.15294117647058823529",
+        "1.3691176470588235294"
+      ],
+      "statedAfterEveryLane": [
+        {
+          "lane": 0,
+          "cashout": "0.01152941",
+          "current": "1.15",
+          "next": "1.36"
+        },
+        {
+          "lane": 1,
+          "cashout": "0.01369117",
+          "current": "1.36",
+          "next": "1.64"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.3691176470588236,
+      "multiplierOnRecord": 1.36,
+      "difficultyOnRecord": "medium",
+      "laneNumberOnRecord": 2,
+      "deathLaneOnRecord": 4,
+      "payout": 0.01369117,
+      "payoutSent": 0.01369117,
+      "balanceBeforeTheBet": "4.85655171",
+      "balanceAfterTheRound": "4.86024289",
+      "betId": "ChJoW55MjjGsDrXaiDgvb",
+      "verifier": {
+        "difficulty": "medium",
+        "deathLane": 4,
+        "maxWinningLane": 3,
+        "multiplierOfMaxWinningLane": 1.64
+      }
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-23. The road after the round and the balance: 02-rng/01b-bet-02.png. The game after each of the 5 lanes that were crossed: 02-rng/01e-bet-02-lane-01.png to lane-05.png. Bet record with the difficulty, the lane number and the death lane: 02-rng/01c-bet-02-record.png, with the seeds and the nonce on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "a42a078869f9a83f44897ff38ce868065192fb733de8d19c80fca5e66626b64c",
+    "serverSeed": "24875544ed5fd61cb47a2cd5b12bb57ef4e0bf7eb5a4b036a6f3100143924194",
+    "clientSeed": "fgchicken20261123yqqu",
+    "nonce": 2,
+    "bet": {
+      "difficulty": "easy",
+      "lanes": 5
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "blocked": [
+        17
+      ],
+      "multipliersSent": [
+        "1.03157894736842105263",
+        "1.08888888888888888889",
+        "1.15294117647058823529",
+        "1.225",
+        "1.30666666666666666667"
+      ],
+      "statedAfterEveryLane": [
+        {
+          "lane": 0,
+          "cashout": "0.01031578",
+          "current": "1.03",
+          "next": "1.08"
+        },
+        {
+          "lane": 1,
+          "cashout": "0.01088888",
+          "current": "1.08",
+          "next": "1.15"
+        },
+        {
+          "lane": 2,
+          "cashout": "0.01152941",
+          "current": "1.15",
+          "next": "1.22"
+        },
+        {
+          "lane": 3,
+          "cashout": "0.01225000",
+          "current": "1.22",
+          "next": "1.30"
+        },
+        {
+          "lane": 4,
+          "cashout": "0.01306666",
+          "current": "1.30",
+          "next": "1.40"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.3066666666666666,
+      "multiplierOnRecord": 1.3,
+      "difficultyOnRecord": "easy",
+      "laneNumberOnRecord": 5,
+      "deathLaneOnRecord": 18,
+      "payout": 0.01306666,
+      "payoutSent": 0.01306666,
+      "balanceBeforeTheBet": "4.86024289",
+      "balanceAfterTheRound": "4.86330956",
+      "betId": "ChJodnzwuRWmnKMX7UTrU"
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-23. The road after the round and the balance: 02-rng/01b-bet-03.png. Bet record with the difficulty, the lane number and the death lane: 02-rng/01c-bet-03-record.png, with the seeds and the nonce on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "a42a078869f9a83f44897ff38ce868065192fb733de8d19c80fca5e66626b64c",
+    "serverSeed": "24875544ed5fd61cb47a2cd5b12bb57ef4e0bf7eb5a4b036a6f3100143924194",
+    "clientSeed": "fgchicken20261123yqqu",
+    "nonce": 3,
+    "bet": {
+      "difficulty": "hard",
+      "lanes": 1
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "blocked": [
+        11,
+        3,
+        9,
+        0,
+        15
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryLane": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "hard",
+      "laneNumberOnRecord": 1,
+      "deathLaneOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.86330956",
+      "balanceAfterTheRound": "4.85330956",
+      "betId": "ChJoohqfhoosJUDuu7kzY"
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-23. The road after the round and the balance: 02-rng/01b-bet-04.png. The game after the lane that was crossed: 02-rng/01e-bet-04-lane-01.png. Bet record with the difficulty, the lane number and the death lane: 02-rng/01c-bet-04-record.png, with the seeds and the nonce on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "a42a078869f9a83f44897ff38ce868065192fb733de8d19c80fca5e66626b64c",
+    "serverSeed": "24875544ed5fd61cb47a2cd5b12bb57ef4e0bf7eb5a4b036a6f3100143924194",
+    "clientSeed": "fgchicken20261123yqqu",
+    "nonce": 4,
+    "bet": {
+      "difficulty": "expert",
+      "lanes": 1
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "blocked": [
+        7,
+        2,
+        3,
+        1,
+        13,
+        16,
+        8,
+        12,
+        11,
+        5
+      ],
+      "multipliersSent": [
+        "1.96"
+      ],
+      "statedAfterEveryLane": [
+        {
+          "lane": 0,
+          "cashout": "0.01960000",
+          "current": "1.96",
+          "next": "4.13"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.96,
+      "multiplierOnRecord": 1.96,
+      "difficultyOnRecord": "expert",
+      "laneNumberOnRecord": 1,
+      "deathLaneOnRecord": 2,
+      "payout": 0.0196,
+      "payoutSent": 0.0196,
+      "balanceBeforeTheBet": "4.85330956",
+      "balanceAfterTheRound": "4.86290956",
+      "betId": "ChJorfMvstyTuS7ZNTSuu"
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-23. The road after the round and the balance: 02-rng/01b-bet-05.png. The game after each of the 10 lanes that were crossed: 02-rng/01e-bet-05-lane-01.png to lane-10.png. Bet record with the difficulty, the lane number and the death lane: 02-rng/01c-bet-05-record.png, with the seeds and the nonce on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "a42a078869f9a83f44897ff38ce868065192fb733de8d19c80fca5e66626b64c",
+    "serverSeed": "24875544ed5fd61cb47a2cd5b12bb57ef4e0bf7eb5a4b036a6f3100143924194",
+    "clientSeed": "fgchicken20261123yqqu",
+    "nonce": 5,
+    "bet": {
+      "difficulty": "easy",
+      "lanes": 10
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "blocked": [
+        12
+      ],
+      "multipliersSent": [
+        "1.03157894736842105263",
+        "1.08888888888888888889",
+        "1.15294117647058823529",
+        "1.225",
+        "1.30666666666666666667",
+        "1.4",
+        "1.50769230769230769231",
+        "1.63333333333333333333",
+        "1.78181818181818181818",
+        "1.96"
+      ],
+      "statedAfterEveryLane": [
+        {
+          "lane": 0,
+          "cashout": "0.01031578",
+          "current": "1.03",
+          "next": "1.08"
+        },
+        {
+          "lane": 1,
+          "cashout": "0.01088888",
+          "current": "1.08",
+          "next": "1.15"
+        },
+        {
+          "lane": 2,
+          "cashout": "0.01152941",
+          "current": "1.15",
+          "next": "1.22"
+        },
+        {
+          "lane": 3,
+          "cashout": "0.01225000",
+          "current": "1.22",
+          "next": "1.30"
+        },
+        {
+          "lane": 4,
+          "cashout": "0.01306666",
+          "current": "1.30",
+          "next": "1.40"
+        },
+        {
+          "lane": 5,
+          "cashout": "0.01400000",
+          "current": "1.40",
+          "next": "1.50"
+        },
+        {
+          "lane": 6,
+          "cashout": "0.01507692",
+          "current": "1.50",
+          "next": "1.63"
+        },
+        {
+          "lane": 7,
+          "cashout": "0.01633333",
+          "current": "1.63",
+          "next": "1.78"
+        },
+        {
+          "lane": 8,
+          "cashout": "0.01781818",
+          "current": "1.78",
+          "next": "1.96"
+        },
+        {
+          "lane": 9,
+          "cashout": "0.01960000",
+          "current": "1.96",
+          "next": "2.17"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.96,
+      "multiplierOnRecord": 1.96,
+      "difficultyOnRecord": "easy",
+      "laneNumberOnRecord": 10,
+      "deathLaneOnRecord": 13,
+      "payout": 0.0196,
+      "payoutSent": 0.0196,
+      "balanceBeforeTheBet": "4.86290956",
+      "balanceAfterTheRound": "4.87250956",
+      "betId": "ChJovyFZZ14G5EBnXJJuR"
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-23. The road after the round and the balance: 02-rng/01b-bet-06.png. The game after each of the 4 lanes that were crossed: 02-rng/01e-bet-06-lane-01.png to lane-04.png. Bet record with the difficulty, the lane number and the death lane: 02-rng/01c-bet-06-record.png, with the seeds and the nonce on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "a42a078869f9a83f44897ff38ce868065192fb733de8d19c80fca5e66626b64c",
+    "serverSeed": "24875544ed5fd61cb47a2cd5b12bb57ef4e0bf7eb5a4b036a6f3100143924194",
+    "clientSeed": "fgchicken20261123yqqu",
+    "nonce": 6,
+    "bet": {
+      "difficulty": "medium",
+      "lanes": 4
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "blocked": [
+        4,
+        19,
+        8
+      ],
+      "multipliersSent": [
+        "1.15294117647058823529",
+        "1.3691176470588235294",
+        "1.64294117647058823528",
+        "1.995"
+      ],
+      "statedAfterEveryLane": [
+        {
+          "lane": 0,
+          "cashout": "0.01152941",
+          "current": "1.15",
+          "next": "1.36"
+        },
+        {
+          "lane": 1,
+          "cashout": "0.01369117",
+          "current": "1.36",
+          "next": "1.64"
+        },
+        {
+          "lane": 2,
+          "cashout": "0.01642941",
+          "current": "1.64",
+          "next": "1.99"
+        },
+        {
+          "lane": 3,
+          "cashout": "0.01995000",
+          "current": "1.99",
+          "next": "2.45"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.995,
+      "multiplierOnRecord": 1.99,
+      "difficultyOnRecord": "medium",
+      "laneNumberOnRecord": 4,
+      "deathLaneOnRecord": 5,
+      "payout": 0.01995,
+      "payoutSent": 0.01995,
+      "balanceBeforeTheBet": "4.87250956",
+      "balanceAfterTheRound": "4.88245956",
+      "betId": "ChJpE2dSK22TkipfKYagg"
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-23. The road after the round and the balance: 02-rng/01b-bet-07.png. The game after each of the 3 lanes that were crossed: 02-rng/01e-bet-07-lane-01.png to lane-03.png. Bet record with the difficulty, the lane number and the death lane: 02-rng/01c-bet-07-record.png, with the seeds and the nonce on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "a42a078869f9a83f44897ff38ce868065192fb733de8d19c80fca5e66626b64c",
+    "serverSeed": "24875544ed5fd61cb47a2cd5b12bb57ef4e0bf7eb5a4b036a6f3100143924194",
+    "clientSeed": "fgchicken20261123yqqu",
+    "nonce": 7,
+    "bet": {
+      "difficulty": "hard",
+      "lanes": 3
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "blocked": [
+        13,
+        11,
+        5,
+        17,
+        8
+      ],
+      "multipliersSent": [
+        "1.30666666666666666667",
+        "1.77333333333333333334",
+        "2.45538461538461538461"
+      ],
+      "statedAfterEveryLane": [
+        {
+          "lane": 0,
+          "cashout": "0.01306666",
+          "current": "1.30",
+          "next": "1.77"
+        },
+        {
+          "lane": 1,
+          "cashout": "0.01773333",
+          "current": "1.77",
+          "next": "2.45"
+        },
+        {
+          "lane": 2,
+          "cashout": "0.02455384",
+          "current": "2.45",
+          "next": "3.47"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 2.4553846153846153,
+      "multiplierOnRecord": 2.45,
+      "difficultyOnRecord": "hard",
+      "laneNumberOnRecord": 3,
+      "deathLaneOnRecord": 6,
+      "payout": 0.02455384,
+      "payoutSent": 0.02455384,
+      "balanceBeforeTheBet": "4.88245956",
+      "balanceAfterTheRound": "4.89701340",
+      "betId": "ChKf8J7PyukWi53zp3KQA"
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-23. The road after the round and the balance: 02-rng/01b-bet-08.png. Bet record with the difficulty, the lane number and the death lane: 02-rng/01c-bet-08-record.png, with the seeds and the nonce on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "a42a078869f9a83f44897ff38ce868065192fb733de8d19c80fca5e66626b64c",
+    "serverSeed": "24875544ed5fd61cb47a2cd5b12bb57ef4e0bf7eb5a4b036a6f3100143924194",
+    "clientSeed": "fgchicken20261123yqqu",
+    "nonce": 8,
+    "bet": {
+      "difficulty": "expert",
+      "lanes": 1
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "blocked": [
+        5,
+        9,
+        0,
+        3,
+        2,
+        12,
+        11,
+        8,
+        13,
+        10
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryLane": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "expert",
+      "laneNumberOnRecord": 1,
+      "deathLaneOnRecord": 1,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.89701340",
+      "balanceAfterTheRound": "4.88701340",
+      "betId": "ChKfFMT1MLVMCSo74XbwF"
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-23. The road after the round and the balance: 02-rng/01b-bet-09.png. The game after each of the 14 lanes that were crossed: 02-rng/01e-bet-09-lane-01.png to lane-14.png. Bet record with the difficulty, the lane number and the death lane: 02-rng/01c-bet-09-record.png, with the seeds and the nonce on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "a42a078869f9a83f44897ff38ce868065192fb733de8d19c80fca5e66626b64c",
+    "serverSeed": "24875544ed5fd61cb47a2cd5b12bb57ef4e0bf7eb5a4b036a6f3100143924194",
+    "clientSeed": "fgchicken20261123yqqu",
+    "nonce": 9,
+    "bet": {
+      "difficulty": "easy",
+      "lanes": 15
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "blocked": [
+        14
+      ],
+      "multipliersSent": [
+        "1.03157894736842105263",
+        "1.08888888888888888889",
+        "1.15294117647058823529",
+        "1.225",
+        "1.30666666666666666667",
+        "1.4",
+        "1.50769230769230769231",
+        "1.63333333333333333333",
+        "1.78181818181818181818",
+        "1.96",
+        "2.17777777777777777778",
+        "2.45",
+        "2.8",
+        "3.26666666666666666667",
+        "0"
+      ],
+      "statedAfterEveryLane": [
+        {
+          "lane": 0,
+          "cashout": "0.01031578",
+          "current": "1.03",
+          "next": "1.08"
+        },
+        {
+          "lane": 1,
+          "cashout": "0.01088888",
+          "current": "1.08",
+          "next": "1.15"
+        },
+        {
+          "lane": 2,
+          "cashout": "0.01152941",
+          "current": "1.15",
+          "next": "1.22"
+        },
+        {
+          "lane": 3,
+          "cashout": "0.01225000",
+          "current": "1.22",
+          "next": "1.30"
+        },
+        {
+          "lane": 4,
+          "cashout": "0.01306666",
+          "current": "1.30",
+          "next": "1.40"
+        },
+        {
+          "lane": 5,
+          "cashout": "0.01400000",
+          "current": "1.40",
+          "next": "1.50"
+        },
+        {
+          "lane": 6,
+          "cashout": "0.01507692",
+          "current": "1.50",
+          "next": "1.63"
+        },
+        {
+          "lane": 7,
+          "cashout": "0.01633333",
+          "current": "1.63",
+          "next": "1.78"
+        },
+        {
+          "lane": 8,
+          "cashout": "0.01781818",
+          "current": "1.78",
+          "next": "1.96"
+        },
+        {
+          "lane": 9,
+          "cashout": "0.01960000",
+          "current": "1.96",
+          "next": "2.17"
+        },
+        {
+          "lane": 10,
+          "cashout": "0.02177777",
+          "current": "2.17",
+          "next": "2.45"
+        },
+        {
+          "lane": 11,
+          "cashout": "0.02450000",
+          "current": "2.45",
+          "next": "2.80"
+        },
+        {
+          "lane": 12,
+          "cashout": "0.02800000",
+          "current": "2.80",
+          "next": "3.26"
+        },
+        {
+          "lane": 13,
+          "cashout": "0.03266666",
+          "current": "3.26",
+          "next": "3.92"
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "difficultyOnRecord": "easy",
+      "laneNumberOnRecord": 15,
+      "deathLaneOnRecord": 15,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.88701340",
+      "balanceAfterTheRound": "4.87701340",
+      "betId": "ChKfJJL55ZDK3WtEHR3wA"
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-23. The road after the round and the balance: 02-rng/01b-bet-10.png. The game after the lane that was crossed: 02-rng/01e-bet-10-lane-01.png. Bet record with the difficulty, the lane number and the death lane: 02-rng/01c-bet-10-record.png, with the seeds and the nonce on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "a42a078869f9a83f44897ff38ce868065192fb733de8d19c80fca5e66626b64c",
+    "serverSeed": "24875544ed5fd61cb47a2cd5b12bb57ef4e0bf7eb5a4b036a6f3100143924194",
+    "clientSeed": "fgchicken20261123yqqu",
+    "nonce": 10,
+    "bet": {
+      "difficulty": "medium",
+      "lanes": 1
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "blocked": [
+        12,
+        18,
+        1
+      ],
+      "multipliersSent": [
+        "1.15294117647058823529"
+      ],
+      "statedAfterEveryLane": [
+        {
+          "lane": 0,
+          "cashout": "0.01152941",
+          "current": "1.15",
+          "next": "1.36"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.1529411764705881,
+      "multiplierOnRecord": 1.15,
+      "difficultyOnRecord": "medium",
+      "laneNumberOnRecord": 1,
+      "deathLaneOnRecord": 2,
+      "payout": 0.01152941,
+      "payoutSent": 0.01152941,
+      "balanceBeforeTheBet": "4.87701340",
+      "balanceAfterTheRound": "4.87854281",
+      "betId": "ChKfh7bnna2naaV4Ndc1s"
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-23. The road after the round and the balance: 02-rng/01b-bet-11.png. The game after each of the 2 lanes that were crossed: 02-rng/01e-bet-11-lane-01.png to lane-02.png. Bet record with the difficulty, the lane number and the death lane: 02-rng/01c-bet-11-record.png, with the seeds and the nonce on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "a42a078869f9a83f44897ff38ce868065192fb733de8d19c80fca5e66626b64c",
+    "serverSeed": "24875544ed5fd61cb47a2cd5b12bb57ef4e0bf7eb5a4b036a6f3100143924194",
+    "clientSeed": "fgchicken20261123yqqu",
+    "nonce": 11,
+    "bet": {
+      "difficulty": "hard",
+      "lanes": 2
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "blocked": [
+        8,
+        16,
+        5,
+        13,
+        10
+      ],
+      "multipliersSent": [
+        "1.30666666666666666667",
+        "1.77333333333333333334"
+      ],
+      "statedAfterEveryLane": [
+        {
+          "lane": 0,
+          "cashout": "0.01306666",
+          "current": "1.30",
+          "next": "1.77"
+        },
+        {
+          "lane": 1,
+          "cashout": "0.01773333",
+          "current": "1.77",
+          "next": "2.45"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.7733333333333334,
+      "multiplierOnRecord": 1.77,
+      "difficultyOnRecord": "hard",
+      "laneNumberOnRecord": 2,
+      "deathLaneOnRecord": 6,
+      "payout": 0.01773333,
+      "payoutSent": 0.01773333,
+      "balanceBeforeTheBet": "4.87854281",
+      "balanceAfterTheRound": "4.88627615",
+      "betId": "ChKfmQ5MNFqvcK6FiTovU"
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-23. The road after the round and the balance: 02-rng/01b-bet-12.png. The game after the lane that was crossed: 02-rng/01e-bet-12-lane-01.png. Bet record with the difficulty, the lane number and the death lane: 02-rng/01c-bet-12-record.png, with the seeds and the nonce on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "a42a078869f9a83f44897ff38ce868065192fb733de8d19c80fca5e66626b64c",
+    "serverSeed": "24875544ed5fd61cb47a2cd5b12bb57ef4e0bf7eb5a4b036a6f3100143924194",
+    "clientSeed": "fgchicken20261123yqqu",
+    "nonce": 12,
+    "bet": {
+      "difficulty": "expert",
+      "lanes": 1
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "blocked": [
+        3,
+        7,
+        18,
+        2,
+        16,
+        15,
+        12,
+        11,
+        1,
+        17
+      ],
+      "multipliersSent": [
+        "1.96"
+      ],
+      "statedAfterEveryLane": [
+        {
+          "lane": 0,
+          "cashout": "0.01960000",
+          "current": "1.96",
+          "next": "4.13"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.96,
+      "multiplierOnRecord": 1.96,
+      "difficultyOnRecord": "expert",
+      "laneNumberOnRecord": 1,
+      "deathLaneOnRecord": 2,
+      "payout": 0.0196,
+      "payoutSent": 0.0196,
+      "balanceBeforeTheBet": "4.88627615",
+      "balanceAfterTheRound": "4.89587615",
+      "betId": "ChKfs5RML6zc266yPss2n"
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-23. The road after the round and the balance: 02-rng/01b-bet-13.png. The game after each of the 3 lanes that were crossed: 02-rng/01e-bet-13-lane-01.png to lane-03.png. Bet record with the difficulty, the lane number and the death lane: 02-rng/01c-bet-13-record.png, with the seeds and the nonce on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "a42a078869f9a83f44897ff38ce868065192fb733de8d19c80fca5e66626b64c",
+    "serverSeed": "24875544ed5fd61cb47a2cd5b12bb57ef4e0bf7eb5a4b036a6f3100143924194",
+    "clientSeed": "fgchicken20261123yqqu",
+    "nonce": 13,
+    "bet": {
+      "difficulty": "easy",
+      "lanes": 3
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "blocked": [
+        6
+      ],
+      "multipliersSent": [
+        "1.03157894736842105263",
+        "1.08888888888888888889",
+        "1.15294117647058823529"
+      ],
+      "statedAfterEveryLane": [
+        {
+          "lane": 0,
+          "cashout": "0.01031578",
+          "current": "1.03",
+          "next": "1.08"
+        },
+        {
+          "lane": 1,
+          "cashout": "0.01088888",
+          "current": "1.08",
+          "next": "1.15"
+        },
+        {
+          "lane": 2,
+          "cashout": "0.01152941",
+          "current": "1.15",
+          "next": "1.22"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.1529411764705881,
+      "multiplierOnRecord": 1.15,
+      "difficultyOnRecord": "easy",
+      "laneNumberOnRecord": 3,
+      "deathLaneOnRecord": 7,
+      "payout": 0.01152941,
+      "payoutSent": 0.01152941,
+      "balanceBeforeTheBet": "4.89587615",
+      "balanceAfterTheRound": "4.89740556",
+      "betId": "ChKfwMZpCe9PQ2XquSbTA"
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-23. The road after the round and the balance: 02-rng/01b-bet-14.png. The game after each of the 6 lanes that were crossed: 02-rng/01e-bet-14-lane-01.png to lane-06.png. Bet record with the difficulty, the lane number and the death lane: 02-rng/01c-bet-14-record.png, with the seeds and the nonce on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "a42a078869f9a83f44897ff38ce868065192fb733de8d19c80fca5e66626b64c",
+    "serverSeed": "24875544ed5fd61cb47a2cd5b12bb57ef4e0bf7eb5a4b036a6f3100143924194",
+    "clientSeed": "fgchicken20261123yqqu",
+    "nonce": 14,
+    "bet": {
+      "difficulty": "medium",
+      "lanes": 6
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "blocked": [
+        9,
+        7,
+        12
+      ],
+      "multipliersSent": [
+        "1.15294117647058823529",
+        "1.3691176470588235294",
+        "1.64294117647058823528",
+        "1.995",
+        "2.45538461538461538461",
+        "3.06923076923076923076"
+      ],
+      "statedAfterEveryLane": [
+        {
+          "lane": 0,
+          "cashout": "0.01152941",
+          "current": "1.15",
+          "next": "1.36"
+        },
+        {
+          "lane": 1,
+          "cashout": "0.01369117",
+          "current": "1.36",
+          "next": "1.64"
+        },
+        {
+          "lane": 2,
+          "cashout": "0.01642941",
+          "current": "1.64",
+          "next": "1.99"
+        },
+        {
+          "lane": 3,
+          "cashout": "0.01995000",
+          "current": "1.99",
+          "next": "2.45"
+        },
+        {
+          "lane": 4,
+          "cashout": "0.02455384",
+          "current": "2.45",
+          "next": "3.06"
+        },
+        {
+          "lane": 5,
+          "cashout": "0.03069230",
+          "current": "3.06",
+          "next": "3.90"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 3.0692307692307694,
+      "multiplierOnRecord": 3.06,
+      "difficultyOnRecord": "medium",
+      "laneNumberOnRecord": 6,
+      "deathLaneOnRecord": 8,
+      "payout": 0.0306923,
+      "payoutSent": 0.0306923,
+      "balanceBeforeTheBet": "4.89740556",
+      "balanceAfterTheRound": "4.91809787",
+      "betId": "ChKg4QeYr3BsQGTYodnXp"
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-23. The road after the round and the balance: 02-rng/01b-bet-15.png. The game after the lane that was crossed: 02-rng/01e-bet-15-lane-01.png. Bet record with the difficulty, the lane number and the death lane: 02-rng/01c-bet-15-record.png, with the seeds and the nonce on 01d-bet-15-nonce.png. Shuffle's verifier for this round: 02-rng/04-verifier-last.png and 04a-verifier-last-fields.png.",
+    "serverSeedHash": "a42a078869f9a83f44897ff38ce868065192fb733de8d19c80fca5e66626b64c",
+    "serverSeed": "24875544ed5fd61cb47a2cd5b12bb57ef4e0bf7eb5a4b036a6f3100143924194",
+    "clientSeed": "fgchicken20261123yqqu",
+    "nonce": 15,
+    "bet": {
+      "difficulty": "hard",
+      "lanes": 1
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "blocked": [
+        8,
+        2,
+        18,
+        14,
+        1
+      ],
+      "multipliersSent": [
+        "1.30666666666666666667"
+      ],
+      "statedAfterEveryLane": [
+        {
+          "lane": 0,
+          "cashout": "0.01306666",
+          "current": "1.30",
+          "next": "1.77"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.3066666666666666,
+      "multiplierOnRecord": 1.3,
+      "difficultyOnRecord": "hard",
+      "laneNumberOnRecord": 1,
+      "deathLaneOnRecord": 2,
+      "payout": 0.01306666,
+      "payoutSent": 0.01306666,
+      "balanceBeforeTheBet": "4.91809787",
+      "balanceAfterTheRound": "4.92116453",
+      "betId": "ChKgFcpqssmibTrVezqsa",
+      "verifier": {
+        "difficulty": "hard",
+        "deathLane": 2,
+        "maxWinningLane": 1,
+        "multiplierOfMaxWinningLane": 1.3
+      }
+    }
+  }
+]

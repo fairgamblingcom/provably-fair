@@ -1,0 +1,40 @@
+{
+  "chances": {
+    "player": 0.44624660934317073,
+    "banker": 0.4585974226322891,
+    "tie": 0.09515596802363396,
+    "playerPair": 0.0746987951806918,
+    "bankerPair": 0.07469879518069202,
+    "eitherPair": 0.1438168718665315,
+    "perfectPair": 0.03345023424574579
+  },
+  "rtp": {
+    "player": 0.9876491867099755,
+    "banker": 0.9894209421565976,
+    "tie": 0.8564037122127057,
+    "player_pair": 0.8963855421683016,
+    "banker_pair": 0.8963855421683042,
+    "either_pair": 0.862901231199189,
+    "perfect_pair": 0.8697060903893905,
+    "player_bonus": 0.9734832546795086,
+    "banker_bonus": 0.9062692598746116
+  },
+  "bestBet": 0.9894209421565976,
+  "statedMaxRtpOnGamePage": 0.9896,
+  "largestPayoutOfOneBetAtItsLimit": {
+    "player": 100000,
+    "banker": 97500,
+    "tie": 90000,
+    "player_pair": 36000,
+    "banker_pair": 36000,
+    "either_pair": 18000,
+    "perfect_pair": 78000,
+    "player_bonus": 93000,
+    "banker_bonus": 93000
+  },
+  "anySingleBetAboveMaxPayout": false,
+  "exampleRoundAboveMaxPayout": {
+    "bets": "player 50,000 that wins by 9 without a natural, plus player bonus 3,000",
+    "payout": 193000
+  }
+}

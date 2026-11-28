@@ -1,0 +1,60 @@
+{
+  "configs": 20,
+  "inputsPerFloat": 4294967296,
+  "statedByStake": 0.9784,
+  "rtpByTheRulesOfTheGame": {
+    "min": 0.9782670575796438,
+    "max": 0.9782670601083232,
+    "roundsToStated": false
+  },
+  "rtpIfFiveWildsWereTripledToo": {
+    "min": 0.9784141636234138,
+    "max": 0.9784141661531207,
+    "roundsToStated": true
+  },
+  "twentyLines": {
+    "lines": 20,
+    "rtpLines": 0.520469737976187,
+    "rtpScatters": 0.1955804879959173,
+    "rtpPaidSpin": 0.7160502259721042,
+    "rtpFreeSpins": 0.26221683199247714,
+    "rtp": 0.9782670579645814,
+    "rtpIfFiveWildsWereTripledToo": 0.9784141640085053,
+    "rtpWithoutFreeSpinsDuringFreeSpins": 0.9497269948838637,
+    "chanceOfBonus": 0.007256097570267256,
+    "freeSpinsPerBonus": 16.832021848831808,
+    "expectedPayoutOfABonusInBets": 36.13744570731002,
+    "chanceOfFiveWildsOnALine": 6.022282451356446e-8,
+    "chanceByScatters": [
+      0.6080926827877305,
+      0.31827073178763,
+      0.06638048785437216,
+      0.006892682935470125,
+      0.00035609756160936344,
+      0.000007317073187768096
+    ]
+  },
+  "allCombinationsOfStops": {
+    "combinations": 33210000,
+    "paying": 11909370,
+    "hitFrequency": 0.3586079494128275,
+    "chanceOfAtLeastTheStake": 0.1916064438422162,
+    "chanceOfBonus": 0.00725609756097561,
+    "rtpPaidSpin": 0.7160502258438751,
+    "highest": {
+      "multiplier": 624,
+      "stops": [
+        15,
+        6,
+        7,
+        28,
+        26
+      ]
+    }
+  },
+  "highestMultiplier": {
+    "paidSpinOn20Lines": 624,
+    "fiveWildsOnOneLineInBetsPerLine": 10000,
+    "note": "Five wilds on a line pay 10,000 bets per line. On 20 lines that is 500 total bets, on one line 10,000."
+  }
+}

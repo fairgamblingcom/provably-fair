@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-STK-PRIME-DICE-001",
+  "casino": "stake",
+  "game": "prime-dice",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 67,
+  "notApplicable": [],
+  "files": 83,
+  "bundleHash": "3f90fcb9e92f63f007b432c2e1e92e907703b466dae0c0ee8a2f3e2e74bf360c"
+}

@@ -1,0 +1,28 @@
+{
+  "auditId": "FG-PF-2026-11-SHF-HILO-001",
+  "casino": "shuffle",
+  "game": "hilo",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-23",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 94,
+  "notApplicable": [
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    }
+  ],
+  "files": 110,
+  "bundleHash": "3781341a198eed274ef17c4fbac159a05f86d0bb82dcef508e9ffdd7316b73d6"
+}

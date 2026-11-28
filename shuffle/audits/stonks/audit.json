@@ -1,0 +1,78 @@
+{
+  "auditId": "FG-PF-2026-11-SHF-STONKS-001",
+  "casino": "shuffle",
+  "game": "stonks",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-22",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs"
+  ],
+  "simulationRounds": null,
+  "screenshots": 15,
+  "notApplicable": [
+    {
+      "file": "01-commitment/01-seeds-before.png",
+      "reason": "Not part of this audit."
+    },
+    {
+      "file": "01-commitment/02-seeds-after-play.png",
+      "reason": "Not part of this audit."
+    },
+    {
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "reason": "Not part of this audit."
+    },
+    {
+      "file": "01-commitment/04-seed-revealed.png",
+      "reason": "Not part of this audit."
+    },
+    {
+      "file": "02-rng/01-history.png",
+      "reason": "Not part of this audit."
+    },
+    {
+      "file": "02-rng/02-verifier-first.png",
+      "reason": "Not part of this audit."
+    },
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Not part of this audit."
+    },
+    {
+      "file": "02-rng/04-verifier-last.png",
+      "reason": "Not part of this audit."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Not part of this audit."
+    },
+    {
+      "file": "02-rng/06-precision-test.png",
+      "reason": "Not part of this audit."
+    },
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Not part of this audit."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Not part of this audit."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Not part of this audit."
+    },
+    {
+      "file": "06-production/01-bet-win.png",
+      "reason": "Not part of this audit."
+    },
+    {
+      "file": "06-production/02-bet-loss.png",
+      "reason": "Not part of this audit."
+    }
+  ],
+  "files": 23,
+  "bundleHash": "fa2e15f4276395751df653e6646a2ccb020acae59d9e00e0c87561129a5f49b9"
+}

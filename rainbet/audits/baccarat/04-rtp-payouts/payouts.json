@@ -1,0 +1,17 @@
+{
+  "statedRtp": {
+    "value": 98.96,
+    "range": null,
+    "byBet": {
+      "player": 98.76,
+      "banker": 98.94,
+      "tie": 85.64,
+      "player_pair": 89.64,
+      "banker_pair": 89.64,
+      "either_pair": 86.29,
+      "player_bonus": 97.35,
+      "banker_bonus": 90.63
+    },
+    "source": "The game page states \"Max RTP 98.96%\" (03-game-logic/04c-max-rtp-header.png); the rules state the RTP of every bet except Perfect Pair (03-game-logic/01a-rules.png)"
+  }
+}

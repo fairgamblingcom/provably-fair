@@ -1,0 +1,59 @@
+[
+  {
+    "id": "published-chain-end",
+    "source": "gamdom/docs/provably-fair-2026-11-24.md, How it works: \"The SHA256 of the final hash for Roulette starting at game 12,332,529 is a3259bcf…fb9a\". The hash of game 12,403,514 of bet 1 reaches it in 70,986 steps of SHA-256.",
+    "from": "c2ea07f95939661a5ff6275ddaa89797e650da99d655af5333f770d5a9bc5561",
+    "expected": {
+      "publishedValue": "a3259bcf0897dc8f8da61fb34e61256c4d1d3e7aac996e9268c06d78d306fb9a",
+      "firstGame": 12332529,
+      "steps": 70986
+    }
+  },
+  {
+    "id": "bet-1-game-12403514",
+    "source": "Bet 1 of 2026-11-24, 14:56: 0.01 USDT on red in game 12,403,514. The game after the round: 02-rng/01b-bet-01.png, the bet record with the hash: 02-rng/01c-bet-01-record.png. The hash was sent over the WebSocket with announceGameResult.",
+    "game": 12403514,
+    "hash": "c2ea07f95939661a5ff6275ddaa89797e650da99d655af5333f770d5a9bc5561",
+    "bet": {
+      "amount": 0.01,
+      "color": "red"
+    },
+    "expected": {
+      "color": "black",
+      "payout": 0
+    }
+  },
+  {
+    "id": "game-12403515",
+    "source": "The round after bet 1; its hash was sent over the WebSocket with announceGameResult. The colours of games 12,403,507 to 12,403,515 are the colours of the list of last rolls on 02-rng/01b-bet-01.png.",
+    "game": 12403515,
+    "hash": "01050d85fe8de5dd003233fb05edb8ab93aa60b5dacf8ab184eaa11bf0d43371",
+    "expected": {
+      "colorsBackToGame12403507": [
+        "black",
+        "black",
+        "red",
+        "red",
+        "black",
+        "red",
+        "black",
+        "red",
+        "black"
+      ]
+    }
+  },
+  {
+    "id": "bet-2-game-12406614",
+    "source": "Bet 2 of 2026-11-25, 11:52: 0.01 USDT on black in game 12,406,614. The game after the round: 02-rng/01b-bet-02.png, the bet record with the hash: 02-rng/01c-bet-02-record.png. The hash was sent over the WebSocket with announceGameResult.",
+    "game": 12406614,
+    "hash": "f9af30560eee6dcb370f5b3aa6f18d684f5a251b0c4752fda5018d8888f883d1",
+    "bet": {
+      "amount": 0.01,
+      "color": "black"
+    },
+    "expected": {
+      "color": "red",
+      "payout": 0
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-RBT-BACCARAT-001",
+  "casino": "rainbet",
+  "game": "baccarat",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-27",
+  "statedRtp": 98.96,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 1000000,
+  "screenshots": 56,
+  "notApplicable": [],
+  "files": 72,
+  "bundleHash": "c73a934b578a46bcbb769fd9b0988a0695b737c3e63ed086c0c39f08bf6780da"
+}

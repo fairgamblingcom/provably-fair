@@ -1,0 +1,32 @@
+{
+  "statedRtp": {
+    "value": 99,
+    "range": null,
+    "byBet": null,
+    "source": "The description under the game says \"Blackjack runs at a flat 100% RTP, so there's no built-in house margin on the base game\". This 100 % is Gamdom's Zero Edge offer and counts the 1 % that Gamdom states it returns through rakeback and bonuses. The audits measure every Gamdom original against the 99 % before that, the value given here.",
+    "note": "Gamdom presents its originals as zero edge: the game pays 99 %, and Gamdom states the remaining 1 % is returned through rakeback and bonuses."
+  },
+  "rules": {
+    "deal": "player, dealer open, player, dealer hidden; then in the order of play, both split hands get their second card at once, the dealer draws last",
+    "dealer": "draws to 17, stands on soft 17, plays out also when the player is bust (hands 7, 11, 13)",
+    "blackjack": "3 to 2, as the table says",
+    "double": "on two cards, also after a split (hand 4)",
+    "split": "a pair once; split aces get one card each (hand 14)",
+    "insurance": "offered with an ace open (hands 5 and 10), pays 2 to 1, not taken",
+    "payout": "in coins, a win 2 times the stake, a push the stake"
+  },
+  "open": {
+    "peek": "no dealer blackjack came up with a ten or an ace open",
+    "splitTens": "whether two different ten-value cards may be split",
+    "blackjackAtLowStakes": "3 to 2 on 15 coins is 37.5 coins; with the cut to whole coins it would pay 37"
+  },
+  "statedByGamdom": {
+    "rtp": "Like every other Gamdom Original, Blackjack runs at a flat 100% RTP, so there's no built-in house margin on the base game.",
+    "deck": "Gameplay-wise, this is familiar territory for anyone who's played single-deck Blackjack before."
+  },
+  "limits": {
+    "minBet": 0.01,
+    "maxBet": 50000,
+    "maxWin": 400000
+  }
+}

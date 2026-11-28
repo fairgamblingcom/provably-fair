@@ -1,0 +1,68 @@
+{
+  "statedRtp": {
+    "value": 99.0,
+    "range": null,
+    "byBet": null,
+    "source": "The Description tab under the game on stake.com: \"RTP: 99.00%\", read on 2026-11-28 (03-game-logic/04d-stated-rtp.png)"
+  },
+  "rule": {
+    "cards": "the start card is set by the player with the bet; every guess and every skip draws the next card of the seed, from an unlimited number of decks",
+    "guesses": "on an ace: higher (12 ranks) or same (1 rank); on a king: same (1 rank) or lower (12 ranks); on every other card: higher or same, lower or same",
+    "multiplier": "0.99 \u00d7 the product of 13 / winning ranks over the guesses won; a skip changes nothing; a wrong guess loses the bet",
+    "payout": "bet amount times the multiplier, rounded to 8 decimals"
+  },
+  "limits": {
+    "minMultiplierOfAGuess": 1.0725,
+    "maxMultiplierOfAGuess": 12.87,
+    "evidence": [
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/03-highest.png",
+      "03-game-logic/04-odd.png"
+    ]
+  },
+  "source": "Stake's documentation gives the cards and not the multipliers. The chance and the multiplier of both guesses are shown by the game for every card. Read on 2026-11-21: on a king same 7.69 % at 12.87\u00d7 and lower 92.31 % at 1.07\u00d7, on an ace higher 92.31 % at 1.07\u00d7 and same 7.69 % at 12.87\u00d7, on a 5 higher or same 69.23 % at 1.43\u00d7 and lower or same 38.46 % at 2.57\u00d7, and during the session the options of 2, 7, 8, 10 and queen. All of them are 0.99 \u00d7 13 / winning ranks.",
+  "shown": [
+    {
+      "card": "K",
+      "higher": {
+        "label": "Same",
+        "chancePercent": 7.69,
+        "multiplier": 12.87
+      },
+      "lower": {
+        "label": "Lower",
+        "chancePercent": 92.31,
+        "multiplier": 1.07
+      },
+      "evidence": "03-game-logic/02-lowest.png"
+    },
+    {
+      "card": "A",
+      "higher": {
+        "label": "Higher",
+        "chancePercent": 92.31,
+        "multiplier": 1.07
+      },
+      "lower": {
+        "label": "Same",
+        "chancePercent": 7.69,
+        "multiplier": 12.87
+      },
+      "evidence": "03-game-logic/03-highest.png"
+    },
+    {
+      "card": "5",
+      "higher": {
+        "label": "Higher or Same",
+        "chancePercent": 69.23,
+        "multiplier": 1.43
+      },
+      "lower": {
+        "label": "Lower or Same",
+        "chancePercent": 38.46,
+        "multiplier": 2.57
+      },
+      "evidence": "03-game-logic/04-odd.png"
+    }
+  ]
+}

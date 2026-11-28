@@ -1,0 +1,112 @@
+{
+  "statedRtp": {
+    "value": 98.0,
+    "range": null,
+    "byBet": null,
+    "source": "The Description tab under the game on stake.com: \"RTP: 98.00%\", read on 2026-11-28 (03-game-logic/04d-stated-rtp.png)"
+  },
+  "rule": {
+    "round": "the chicken takes one step at a time and the player can cash out after any step; the step on the death point ends the round and pays nothing",
+    "multiplier": "0.98 \u00d7 C(20, steps) / C(20 \u2212 deaths, steps)",
+    "shown": "the multiplier with two decimals",
+    "payout": "bet amount times the multiplier, not rounded"
+  },
+  "limits": {
+    "difficulties": {
+      "easy": "1 death position, up to 19 steps",
+      "medium": "3 death positions, up to 17 steps",
+      "hard": "5 death positions, up to 15 steps",
+      "expert": "10 death positions, up to 10 steps"
+    },
+    "minMultiplier": "1.03",
+    "maxMultiplier": "181060.88",
+    "evidence": [
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/03-highest.png"
+    ]
+  },
+  "source": "The ladders were read from the game on 2026-11-21, all 61 steps. A screenshot shows the part of a ladder that fits on the screen. Stake's documentation does not give the multipliers.",
+  "ladders": {
+    "easy": {
+      "multipliers": [
+        "1.03",
+        "1.09",
+        "1.15",
+        "1.23",
+        "1.31",
+        "1.40",
+        "1.51",
+        "1.63",
+        "1.78",
+        "1.96",
+        "2.18",
+        "2.45",
+        "2.80",
+        "3.27",
+        "3.92",
+        "4.90",
+        "6.53",
+        "9.80",
+        "19.60"
+      ],
+      "evidence": "03-game-logic/04b-ladder-easy.png"
+    },
+    "medium": {
+      "multipliers": [
+        "1.15",
+        "1.37",
+        "1.64",
+        "2.00",
+        "2.46",
+        "3.07",
+        "3.91",
+        "5.08",
+        "6.77",
+        "9.31",
+        "13.30",
+        "19.95",
+        "31.92",
+        "55.86",
+        "111.72",
+        "279.30",
+        "1117.20"
+      ],
+      "evidence": "03-game-logic/04b-ladder-medium.png"
+    },
+    "hard": {
+      "multipliers": [
+        "1.31",
+        "1.77",
+        "2.46",
+        "3.48",
+        "5.06",
+        "7.59",
+        "11.81",
+        "19.18",
+        "32.89",
+        "60.29",
+        "120.59",
+        "271.32",
+        "723.52",
+        "2532.32",
+        "15193.92"
+      ],
+      "evidence": "03-game-logic/04b-ladder-hard.png"
+    },
+    "expert": {
+      "multipliers": [
+        "1.96",
+        "4.14",
+        "9.31",
+        "22.61",
+        "60.29",
+        "180.88",
+        "633.08",
+        "2743.35",
+        "16460.08",
+        "181060.88"
+      ],
+      "evidence": "03-game-logic/04b-ladder-expert.png"
+    }
+  }
+}

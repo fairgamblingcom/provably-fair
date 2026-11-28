@@ -1,0 +1,368 @@
+{
+  "inputs": 4294967296,
+  "targets": 99999900,
+  "minRtp": 0.9797672302415594,
+  "lowest": 999778.62,
+  "maxRtp": 0.9800000000000001,
+  "highest": 1.12,
+  "lowestIfDoublePrecision": {
+    "target": 999778.62,
+    "rtp": 0.9797672302415594
+  },
+  "doublePrecisionDiffers": [
+    {
+      "target": 1.12,
+      "winningInputsExact": 3758096384,
+      "winningInputsDouble": 3758096383,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.9799999997392298
+    },
+    {
+      "target": 1.28,
+      "winningInputsExact": 3288334336,
+      "winningInputsDouble": 3288334335,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.9799999997019768
+    },
+    {
+      "target": 2.24,
+      "winningInputsExact": 1879048192,
+      "winningInputsDouble": 1879048191,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.9799999994784595
+    },
+    {
+      "target": 2.56,
+      "winningInputsExact": 1644167168,
+      "winningInputsDouble": 1644167167,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.9799999994039535
+    },
+    {
+      "target": 4.48,
+      "winningInputsExact": 939524096,
+      "winningInputsDouble": 939524095,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.9799999989569188
+    },
+    {
+      "target": 5.12,
+      "winningInputsExact": 822083584,
+      "winningInputsDouble": 822083583,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.9799999988079071
+    },
+    {
+      "target": 8.96,
+      "winningInputsExact": 469762048,
+      "winningInputsDouble": 469762047,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.9799999979138375
+    },
+    {
+      "target": 10.24,
+      "winningInputsExact": 411041792,
+      "winningInputsDouble": 411041791,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.9799999976158142
+    },
+    {
+      "target": 17.92,
+      "winningInputsExact": 234881024,
+      "winningInputsDouble": 234881023,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.9799999958276749
+    },
+    {
+      "target": 20.48,
+      "winningInputsExact": 205520896,
+      "winningInputsDouble": 205520895,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.9799999952316284
+    },
+    {
+      "target": 35.84,
+      "winningInputsExact": 117440512,
+      "winningInputsDouble": 117440511,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.9799999916553498
+    },
+    {
+      "target": 40.96,
+      "winningInputsExact": 102760448,
+      "winningInputsDouble": 102760447,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.9799999904632568
+    },
+    {
+      "target": 71.68,
+      "winningInputsExact": 58720256,
+      "winningInputsDouble": 58720255,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.9799999833106996
+    },
+    {
+      "target": 81.92,
+      "winningInputsExact": 51380224,
+      "winningInputsDouble": 51380223,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.9799999809265137
+    },
+    {
+      "target": 143.36,
+      "winningInputsExact": 29360128,
+      "winningInputsDouble": 29360127,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.979999966621399
+    },
+    {
+      "target": 163.84,
+      "winningInputsExact": 25690112,
+      "winningInputsDouble": 25690111,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.9799999618530274
+    },
+    {
+      "target": 286.72,
+      "winningInputsExact": 14680064,
+      "winningInputsDouble": 14680063,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.979999933242798
+    },
+    {
+      "target": 327.68,
+      "winningInputsExact": 12845056,
+      "winningInputsDouble": 12845055,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.9799999237060547
+    },
+    {
+      "target": 573.44,
+      "winningInputsExact": 7340032,
+      "winningInputsDouble": 7340031,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.9799998664855958
+    },
+    {
+      "target": 655.36,
+      "winningInputsExact": 6422528,
+      "winningInputsDouble": 6422527,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.9799998474121094
+    },
+    {
+      "target": 1146.88,
+      "winningInputsExact": 3670016,
+      "winningInputsDouble": 3670015,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.9799997329711915
+    },
+    {
+      "target": 1310.72,
+      "winningInputsExact": 3211264,
+      "winningInputsDouble": 3211263,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.9799996948242188
+    },
+    {
+      "target": 2293.76,
+      "winningInputsExact": 1835008,
+      "winningInputsDouble": 1835007,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.9799994659423829
+    },
+    {
+      "target": 2621.44,
+      "winningInputsExact": 1605632,
+      "winningInputsDouble": 1605631,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.9799993896484375
+    },
+    {
+      "target": 4587.52,
+      "winningInputsExact": 917504,
+      "winningInputsDouble": 917503,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.9799989318847657
+    },
+    {
+      "target": 5242.88,
+      "winningInputsExact": 802816,
+      "winningInputsDouble": 802815,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.9799987792968751
+    },
+    {
+      "target": 9175.04,
+      "winningInputsExact": 458752,
+      "winningInputsDouble": 458751,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.9799978637695314
+    },
+    {
+      "target": 10485.76,
+      "winningInputsExact": 401408,
+      "winningInputsDouble": 401407,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.97999755859375
+    },
+    {
+      "target": 18350.08,
+      "winningInputsExact": 229376,
+      "winningInputsDouble": 229375,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.9799957275390626
+    },
+    {
+      "target": 20971.52,
+      "winningInputsExact": 200704,
+      "winningInputsDouble": 200703,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.9799951171875
+    },
+    {
+      "target": 36700.16,
+      "winningInputsExact": 114688,
+      "winningInputsDouble": 114687,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.9799914550781251
+    },
+    {
+      "target": 41943.04,
+      "winningInputsExact": 100352,
+      "winningInputsDouble": 100351,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.979990234375
+    },
+    {
+      "target": 73400.32,
+      "winningInputsExact": 57344,
+      "winningInputsDouble": 57343,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.97998291015625
+    },
+    {
+      "target": 83886.08,
+      "winningInputsExact": 50176,
+      "winningInputsDouble": 50175,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.97998046875
+    },
+    {
+      "target": 146800.64,
+      "winningInputsExact": 28672,
+      "winningInputsDouble": 28671,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.9799658203125001
+    },
+    {
+      "target": 167772.16,
+      "winningInputsExact": 25088,
+      "winningInputsDouble": 25087,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.9799609375
+    },
+    {
+      "target": 293601.28,
+      "winningInputsExact": 14336,
+      "winningInputsDouble": 14335,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.979931640625
+    },
+    {
+      "target": 335544.32,
+      "winningInputsExact": 12544,
+      "winningInputsDouble": 12543,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.979921875
+    },
+    {
+      "target": 587202.56,
+      "winningInputsExact": 7168,
+      "winningInputsDouble": 7167,
+      "rtpExact": 0.9800000000000001,
+      "rtpDouble": 0.9798632812500001
+    },
+    {
+      "target": 671088.64,
+      "winningInputsExact": 6272,
+      "winningInputsDouble": 6271,
+      "rtpExact": 0.98,
+      "rtpDouble": 0.97984375
+    }
+  ],
+  "listed": [
+    {
+      "target": 1.01,
+      "winningInputs": 4167394009,
+      "chance": 0.9702970294747502,
+      "rtp": 0.9799999997694977
+    },
+    {
+      "target": 1.1,
+      "winningInputs": 3826425409,
+      "chance": 0.8909090908709913,
+      "rtp": 0.9799999999580906
+    },
+    {
+      "target": 1.5,
+      "winningInputs": 2806045300,
+      "chance": 0.6533333333209157,
+      "rtp": 0.9799999999813735
+    },
+    {
+      "target": 2,
+      "winningInputs": 2104533975,
+      "chance": 0.4899999999906868,
+      "rtp": 0.9799999999813735
+    },
+    {
+      "target": 3,
+      "winningInputs": 1403022650,
+      "chance": 0.32666666666045785,
+      "rtp": 0.9799999999813735
+    },
+    {
+      "target": 5,
+      "winningInputs": 841813590,
+      "chance": 0.1959999999962747,
+      "rtp": 0.9799999999813735
+    },
+    {
+      "target": 10,
+      "winningInputs": 420906795,
+      "chance": 0.09799999999813735,
+      "rtp": 0.9799999999813735
+    },
+    {
+      "target": 100,
+      "winningInputs": 42090679,
+      "chance": 0.009799999883398414,
+      "rtp": 0.9799999883398414
+    },
+    {
+      "target": 1000,
+      "winningInputs": 4209067,
+      "chance": 0.000979999778792262,
+      "rtp": 0.9799997787922621
+    },
+    {
+      "target": 10000,
+      "winningInputs": 420906,
+      "chance": 0.00009799981489777565,
+      "rtp": 0.9799981489777565
+    },
+    {
+      "target": 100000,
+      "winningInputs": 42090,
+      "chance": 0.000009799841791391373,
+      "rtp": 0.9799841791391373
+    },
+    {
+      "target": 1000000,
+      "winningInputs": 4209,
+      "chance": 9.799841791391373e-7,
+      "rtp": 0.9799841791391373
+    }
+  ]
+}

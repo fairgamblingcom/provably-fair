@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-STK-TAROT-001",
+  "casino": "stake",
+  "game": "tarot",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 82,
+  "notApplicable": [],
+  "files": 98,
+  "bundleHash": "d45a7b25cd79cfa11021428d070c4150785517c48c2c3c69076a7e229f2a2c07"
+}

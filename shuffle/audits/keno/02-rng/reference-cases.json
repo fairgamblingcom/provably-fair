@@ -1,0 +1,1112 @@
+[
+  {
+    "id": "documentation-example",
+    "source": "shuffle/docs/provably-fair-2026-11-22.md, Game Events, section Keno: client seed abc, server seed def, nonce 1 give the values 18 26 7 22 31 10 23 8 24 13 and the numbers 18 27 7 24 35 11 28 9 31 16",
+    "serverSeed": "def",
+    "clientSeed": "abc",
+    "nonce": 1,
+    "expected": {
+      "values": [
+        18,
+        26,
+        7,
+        22,
+        31,
+        10,
+        23,
+        8,
+        24,
+        13
+      ],
+      "drawn": [
+        18,
+        27,
+        7,
+        24,
+        35,
+        11,
+        28,
+        9,
+        31,
+        16
+      ]
+    }
+  },
+  {
+    "id": "verifier-123",
+    "source": "Shuffle's verifier with server seed 123, client seed 123 and nonce 1: 02-rng/02a-verifier-123.png and 02c-verifier-123-fields.png. The verifier marks the ten numbers and does not show their order.",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "drawnSorted": [
+        2,
+        6,
+        16,
+        19,
+        29,
+        30,
+        32,
+        33,
+        36,
+        39
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Shuffle's verifier: 02-rng/06-precision-test.png and 06a-precision-test-fields.png. All four bytes of the first float give the number 31. The first three alone would give 30.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "kenotest",
+    "nonce": 19479,
+    "expected": {
+      "drawnSorted": [
+        2,
+        7,
+        8,
+        17,
+        20,
+        31,
+        34,
+        37,
+        38,
+        39
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-22. The board after the draw and the balance: 02-rng/01b-bet-01.png. Bet record with the board and the risk: 02-rng/01c-bet-01-record.png, with the seeds and the nonce on 01d-bet-01-nonce.png. Shuffle's verifier for this bet: 02-rng/02-verifier-first.png and 02b-verifier-first-fields.png.",
+    "serverSeedHash": "93a1cad5a48c75a2b3c32693ffa32de247f47e9195044a1aafd1106f37739851",
+    "serverSeed": "ffa65e296be2e66a21a5b7558d319bce3b440571e1e3413544b01e002d923972",
+    "clientSeed": "fgkeno202611229kny",
+    "nonce": 1,
+    "bet": {
+      "risk": "classic",
+      "picks": [
+        7
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "drawn": [
+        34,
+        18,
+        8,
+        26,
+        10,
+        5,
+        32,
+        7,
+        15,
+        25
+      ],
+      "multiplier": 3.96,
+      "multiplierInAction": 3.96,
+      "multiplierOnRecord": 3.96,
+      "riskOnRecord": "classic",
+      "pickedOnRecord": [
+        7
+      ],
+      "drawnOnRecord": [
+        5,
+        7,
+        8,
+        10,
+        15,
+        18,
+        25,
+        26,
+        32,
+        34
+      ],
+      "hitsOnRecord": [
+        7
+      ],
+      "payout": 0.0396,
+      "payoutSent": 0.0396,
+      "jackpotSent": 0,
+      "balanceChange": 0.0296,
+      "betId": "ChJdVXqjvueeFDaEQJfDc",
+      "drawnInVerifier": [
+        5,
+        7,
+        8,
+        10,
+        15,
+        18,
+        25,
+        26,
+        32,
+        34
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-22. The board after the draw and the balance: 02-rng/01b-bet-02.png. Bet record with the board and the risk: 02-rng/01c-bet-02-record.png, with the seeds and the nonce on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "93a1cad5a48c75a2b3c32693ffa32de247f47e9195044a1aafd1106f37739851",
+    "serverSeed": "ffa65e296be2e66a21a5b7558d319bce3b440571e1e3413544b01e002d923972",
+    "clientSeed": "fgkeno202611229kny",
+    "nonce": 2,
+    "bet": {
+      "risk": "low",
+      "picks": [
+        3,
+        18
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "drawn": [
+        1,
+        33,
+        20,
+        35,
+        13,
+        14,
+        39,
+        23,
+        15,
+        26
+      ],
+      "multiplier": 0,
+      "multiplierInAction": 0,
+      "multiplierOnRecord": 0,
+      "riskOnRecord": "low",
+      "pickedOnRecord": [
+        3,
+        18
+      ],
+      "drawnOnRecord": [
+        1,
+        13,
+        14,
+        15,
+        20,
+        23,
+        26,
+        33,
+        35,
+        39
+      ],
+      "hitsOnRecord": [],
+      "payout": 0,
+      "payoutSent": 0,
+      "jackpotSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJdXkTZscRsQ7N2dRQLo"
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-22. The board after the draw and the balance: 02-rng/01b-bet-03.png. Bet record with the board and the risk: 02-rng/01c-bet-03-record.png, with the seeds and the nonce on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "93a1cad5a48c75a2b3c32693ffa32de247f47e9195044a1aafd1106f37739851",
+    "serverSeed": "ffa65e296be2e66a21a5b7558d319bce3b440571e1e3413544b01e002d923972",
+    "clientSeed": "fgkeno202611229kny",
+    "nonce": 3,
+    "bet": {
+      "risk": "medium",
+      "picks": [
+        5,
+        20,
+        33
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "drawn": [
+        37,
+        20,
+        11,
+        21,
+        39,
+        8,
+        4,
+        38,
+        13,
+        27
+      ],
+      "multiplier": 0,
+      "multiplierInAction": 0,
+      "multiplierOnRecord": 0,
+      "riskOnRecord": "medium",
+      "pickedOnRecord": [
+        5,
+        20,
+        33
+      ],
+      "drawnOnRecord": [
+        4,
+        8,
+        11,
+        13,
+        20,
+        21,
+        27,
+        37,
+        38,
+        39
+      ],
+      "hitsOnRecord": [
+        20
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "jackpotSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJdZZUL627BCjXcV8Gyg"
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-22. The board after the draw and the balance: 02-rng/01b-bet-04.png. Bet record with the board and the risk: 02-rng/01c-bet-04-record.png, with the seeds and the nonce on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "93a1cad5a48c75a2b3c32693ffa32de247f47e9195044a1aafd1106f37739851",
+    "serverSeed": "ffa65e296be2e66a21a5b7558d319bce3b440571e1e3413544b01e002d923972",
+    "clientSeed": "fgkeno202611229kny",
+    "nonce": 4,
+    "bet": {
+      "risk": "high",
+      "picks": [
+        1,
+        2,
+        39,
+        40
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "drawn": [
+        34,
+        4,
+        36,
+        21,
+        27,
+        22,
+        5,
+        2,
+        30,
+        37
+      ],
+      "multiplier": 0,
+      "multiplierInAction": 0,
+      "multiplierOnRecord": 0,
+      "riskOnRecord": "high",
+      "pickedOnRecord": [
+        1,
+        2,
+        39,
+        40
+      ],
+      "drawnOnRecord": [
+        2,
+        4,
+        5,
+        21,
+        22,
+        27,
+        30,
+        34,
+        36,
+        37
+      ],
+      "hitsOnRecord": [
+        2
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "jackpotSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJdbRNyAErmqxr4G55xF"
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-22. The board after the draw and the balance: 02-rng/01b-bet-05.png. Bet record with the board and the risk: 02-rng/01c-bet-05-record.png, with the seeds and the nonce on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "93a1cad5a48c75a2b3c32693ffa32de247f47e9195044a1aafd1106f37739851",
+    "serverSeed": "ffa65e296be2e66a21a5b7558d319bce3b440571e1e3413544b01e002d923972",
+    "clientSeed": "fgkeno202611229kny",
+    "nonce": 5,
+    "bet": {
+      "risk": "classic",
+      "picks": [
+        4,
+        11,
+        19,
+        26,
+        37
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "drawn": [
+        28,
+        13,
+        11,
+        38,
+        27,
+        34,
+        21,
+        17,
+        19,
+        18
+      ],
+      "multiplier": 1.4,
+      "multiplierInAction": 1.4,
+      "multiplierOnRecord": 1.4,
+      "riskOnRecord": "classic",
+      "pickedOnRecord": [
+        4,
+        11,
+        19,
+        26,
+        37
+      ],
+      "drawnOnRecord": [
+        11,
+        13,
+        17,
+        18,
+        19,
+        21,
+        27,
+        28,
+        34,
+        38
+      ],
+      "hitsOnRecord": [
+        11,
+        19
+      ],
+      "payout": 0.014,
+      "payoutSent": 0.014,
+      "jackpotSent": 0,
+      "balanceChange": 0.004,
+      "betId": "ChJddLSN49NKdwK3mBGvy"
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-22. The board after the draw and the balance: 02-rng/01b-bet-06.png. Bet record with the board and the risk: 02-rng/01c-bet-06-record.png, with the seeds and the nonce on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "93a1cad5a48c75a2b3c32693ffa32de247f47e9195044a1aafd1106f37739851",
+    "serverSeed": "ffa65e296be2e66a21a5b7558d319bce3b440571e1e3413544b01e002d923972",
+    "clientSeed": "fgkeno202611229kny",
+    "nonce": 6,
+    "bet": {
+      "risk": "low",
+      "picks": [
+        2,
+        9,
+        16,
+        23,
+        30,
+        38
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "drawn": [
+        5,
+        25,
+        16,
+        39,
+        8,
+        36,
+        38,
+        19,
+        14,
+        3
+      ],
+      "multiplier": 1.1,
+      "multiplierInAction": 1.1,
+      "multiplierOnRecord": 1.1,
+      "riskOnRecord": "low",
+      "pickedOnRecord": [
+        2,
+        9,
+        16,
+        23,
+        30,
+        38
+      ],
+      "drawnOnRecord": [
+        3,
+        5,
+        8,
+        14,
+        16,
+        19,
+        25,
+        36,
+        38,
+        39
+      ],
+      "hitsOnRecord": [
+        16,
+        38
+      ],
+      "payout": 0.011,
+      "payoutSent": 0.011,
+      "jackpotSent": 0,
+      "balanceChange": 0.001,
+      "betId": "ChJdfLxg1t98Wzq9FPCL7"
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-22. The board after the draw and the balance: 02-rng/01b-bet-07.png. Bet record with the board and the risk: 02-rng/01c-bet-07-record.png, with the seeds and the nonce on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "93a1cad5a48c75a2b3c32693ffa32de247f47e9195044a1aafd1106f37739851",
+    "serverSeed": "ffa65e296be2e66a21a5b7558d319bce3b440571e1e3413544b01e002d923972",
+    "clientSeed": "fgkeno202611229kny",
+    "nonce": 7,
+    "bet": {
+      "risk": "medium",
+      "picks": [
+        6,
+        12,
+        13,
+        21,
+        28,
+        34,
+        35
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "drawn": [
+        38,
+        26,
+        28,
+        4,
+        37,
+        29,
+        30,
+        25,
+        34,
+        7
+      ],
+      "multiplier": 0,
+      "multiplierInAction": 0,
+      "multiplierOnRecord": 0,
+      "riskOnRecord": "medium",
+      "pickedOnRecord": [
+        6,
+        12,
+        13,
+        21,
+        28,
+        34,
+        35
+      ],
+      "drawnOnRecord": [
+        4,
+        7,
+        25,
+        26,
+        28,
+        29,
+        30,
+        34,
+        37,
+        38
+      ],
+      "hitsOnRecord": [
+        28,
+        34
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "jackpotSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJdhMRWHRuDkhbKpYm87"
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-22. The board after the draw and the balance: 02-rng/01b-bet-08.png. Bet record with the board and the risk: 02-rng/01c-bet-08-record.png, with the seeds and the nonce on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "93a1cad5a48c75a2b3c32693ffa32de247f47e9195044a1aafd1106f37739851",
+    "serverSeed": "ffa65e296be2e66a21a5b7558d319bce3b440571e1e3413544b01e002d923972",
+    "clientSeed": "fgkeno202611229kny",
+    "nonce": 8,
+    "bet": {
+      "risk": "high",
+      "picks": [
+        1,
+        8,
+        10,
+        15,
+        22,
+        29,
+        36,
+        40
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "drawn": [
+        24,
+        9,
+        17,
+        32,
+        28,
+        38,
+        33,
+        20,
+        4,
+        11
+      ],
+      "multiplier": 0,
+      "multiplierInAction": 0,
+      "multiplierOnRecord": 0,
+      "riskOnRecord": "high",
+      "pickedOnRecord": [
+        1,
+        8,
+        10,
+        15,
+        22,
+        29,
+        36,
+        40
+      ],
+      "drawnOnRecord": [
+        4,
+        9,
+        11,
+        17,
+        20,
+        24,
+        28,
+        32,
+        33,
+        38
+      ],
+      "hitsOnRecord": [],
+      "payout": 0,
+      "payoutSent": 0,
+      "jackpotSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJdjRoF8cHYDLDv62tYJ"
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-22. The board after the draw and the balance: 02-rng/01b-bet-09.png. Bet record with the board and the risk: 02-rng/01c-bet-09-record.png, with the seeds and the nonce on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "93a1cad5a48c75a2b3c32693ffa32de247f47e9195044a1aafd1106f37739851",
+    "serverSeed": "ffa65e296be2e66a21a5b7558d319bce3b440571e1e3413544b01e002d923972",
+    "clientSeed": "fgkeno202611229kny",
+    "nonce": 9,
+    "bet": {
+      "risk": "classic",
+      "picks": [
+        3,
+        7,
+        14,
+        17,
+        24,
+        25,
+        31,
+        32,
+        39
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "drawn": [
+        9,
+        10,
+        22,
+        5,
+        12,
+        1,
+        25,
+        30,
+        31,
+        17
+      ],
+      "multiplier": 1.55,
+      "multiplierInAction": 1.55,
+      "multiplierOnRecord": 1.55,
+      "riskOnRecord": "classic",
+      "pickedOnRecord": [
+        3,
+        7,
+        14,
+        17,
+        24,
+        25,
+        31,
+        32,
+        39
+      ],
+      "drawnOnRecord": [
+        1,
+        5,
+        9,
+        10,
+        12,
+        17,
+        22,
+        25,
+        30,
+        31
+      ],
+      "hitsOnRecord": [
+        17,
+        25,
+        31
+      ],
+      "payout": 0.0155,
+      "payoutSent": 0.0155,
+      "jackpotSent": 0,
+      "balanceChange": 0.0055,
+      "betId": "ChJdmZzfg65oRzaqm9YBF"
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-22. The board after the draw and the balance: 02-rng/01b-bet-10.png. Bet record with the board and the risk: 02-rng/01c-bet-10-record.png, with the seeds and the nonce on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "93a1cad5a48c75a2b3c32693ffa32de247f47e9195044a1aafd1106f37739851",
+    "serverSeed": "ffa65e296be2e66a21a5b7558d319bce3b440571e1e3413544b01e002d923972",
+    "clientSeed": "fgkeno202611229kny",
+    "nonce": 10,
+    "bet": {
+      "risk": "low",
+      "picks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "drawn": [
+        16,
+        40,
+        36,
+        29,
+        25,
+        30,
+        26,
+        19,
+        34,
+        6
+      ],
+      "multiplier": 0,
+      "multiplierInAction": 0,
+      "multiplierOnRecord": 0,
+      "riskOnRecord": "low",
+      "pickedOnRecord": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "drawnOnRecord": [
+        6,
+        16,
+        19,
+        25,
+        26,
+        29,
+        30,
+        34,
+        36,
+        40
+      ],
+      "hitsOnRecord": [
+        6
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "jackpotSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJdonpeYg5dXe6aQMQrj"
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-22. The board after the draw and the balance: 02-rng/01b-bet-11.png. Bet record with the board and the risk: 02-rng/01c-bet-11-record.png, with the seeds and the nonce on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "93a1cad5a48c75a2b3c32693ffa32de247f47e9195044a1aafd1106f37739851",
+    "serverSeed": "ffa65e296be2e66a21a5b7558d319bce3b440571e1e3413544b01e002d923972",
+    "clientSeed": "fgkeno202611229kny",
+    "nonce": 11,
+    "bet": {
+      "risk": "medium",
+      "picks": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "drawn": [
+        1,
+        6,
+        2,
+        36,
+        38,
+        9,
+        39,
+        32,
+        7,
+        20
+      ],
+      "multiplier": 2,
+      "multiplierInAction": 2,
+      "multiplierOnRecord": 2,
+      "riskOnRecord": "medium",
+      "pickedOnRecord": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "drawnOnRecord": [
+        1,
+        2,
+        6,
+        7,
+        9,
+        20,
+        32,
+        36,
+        38,
+        39
+      ],
+      "hitsOnRecord": [
+        32,
+        36,
+        38,
+        39
+      ],
+      "payout": 0.02,
+      "payoutSent": 0.02,
+      "jackpotSent": 0,
+      "balanceChange": 0.01,
+      "betId": "ChJdqzaP68ttk5yG9Bsmt"
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-22. The board after the draw and the balance: 02-rng/01b-bet-12.png. Bet record with the board and the risk: 02-rng/01c-bet-12-record.png, with the seeds and the nonce on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "93a1cad5a48c75a2b3c32693ffa32de247f47e9195044a1aafd1106f37739851",
+    "serverSeed": "ffa65e296be2e66a21a5b7558d319bce3b440571e1e3413544b01e002d923972",
+    "clientSeed": "fgkeno202611229kny",
+    "nonce": 12,
+    "bet": {
+      "risk": "high",
+      "picks": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "drawn": [
+        25,
+        18,
+        11,
+        21,
+        7,
+        1,
+        34,
+        16,
+        35,
+        37
+      ],
+      "multiplier": 0,
+      "multiplierInAction": 0,
+      "multiplierOnRecord": 0,
+      "riskOnRecord": "high",
+      "pickedOnRecord": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20
+      ],
+      "drawnOnRecord": [
+        1,
+        7,
+        11,
+        16,
+        18,
+        21,
+        25,
+        34,
+        35,
+        37
+      ],
+      "hitsOnRecord": [
+        16,
+        18
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "jackpotSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJdtAraBpRYFvA5SwGLF"
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-22. The board after the draw and the balance: 02-rng/01b-bet-13.png. Bet record with the board and the risk: 02-rng/01c-bet-13-record.png, with the seeds and the nonce on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "93a1cad5a48c75a2b3c32693ffa32de247f47e9195044a1aafd1106f37739851",
+    "serverSeed": "ffa65e296be2e66a21a5b7558d319bce3b440571e1e3413544b01e002d923972",
+    "clientSeed": "fgkeno202611229kny",
+    "nonce": 13,
+    "bet": {
+      "risk": "classic",
+      "picks": [
+        1,
+        5,
+        9,
+        13,
+        17,
+        21,
+        25,
+        29,
+        33,
+        37
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "drawn": [
+        35,
+        12,
+        14,
+        17,
+        26,
+        10,
+        2,
+        27,
+        11,
+        37
+      ],
+      "multiplier": 0,
+      "multiplierInAction": 0,
+      "multiplierOnRecord": 0,
+      "riskOnRecord": "classic",
+      "pickedOnRecord": [
+        1,
+        5,
+        9,
+        13,
+        17,
+        21,
+        25,
+        29,
+        33,
+        37
+      ],
+      "drawnOnRecord": [
+        2,
+        10,
+        11,
+        12,
+        14,
+        17,
+        26,
+        27,
+        35,
+        37
+      ],
+      "hitsOnRecord": [
+        17,
+        37
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "jackpotSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJdvNQuVkkcQm6Q3oDnj"
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-22. The board after the draw and the balance: 02-rng/01b-bet-14.png. Bet record with the board and the risk: 02-rng/01c-bet-14-record.png, with the seeds and the nonce on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "93a1cad5a48c75a2b3c32693ffa32de247f47e9195044a1aafd1106f37739851",
+    "serverSeed": "ffa65e296be2e66a21a5b7558d319bce3b440571e1e3413544b01e002d923972",
+    "clientSeed": "fgkeno202611229kny",
+    "nonce": 14,
+    "bet": {
+      "risk": "low",
+      "picks": [
+        40
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "drawn": [
+        5,
+        2,
+        6,
+        1,
+        37,
+        27,
+        25,
+        29,
+        12,
+        22
+      ],
+      "multiplier": 0.7,
+      "multiplierInAction": 0.7,
+      "multiplierOnRecord": 0.7,
+      "riskOnRecord": "low",
+      "pickedOnRecord": [
+        40
+      ],
+      "drawnOnRecord": [
+        1,
+        2,
+        5,
+        6,
+        12,
+        22,
+        25,
+        27,
+        29,
+        37
+      ],
+      "hitsOnRecord": [],
+      "payout": 0.007,
+      "payoutSent": 0.007,
+      "jackpotSent": 0,
+      "balanceChange": -0.003,
+      "betId": "ChJdx6E857ARzKCiaJvEP"
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-22. The board after the draw and the balance: 02-rng/01b-bet-15.png. Bet record with the board and the risk: 02-rng/01c-bet-15-record.png, with the seeds and the nonce on 01d-bet-15-nonce.png. Shuffle's verifier for this bet: 02-rng/04-verifier-last.png and 04a-verifier-last-fields.png.",
+    "serverSeedHash": "93a1cad5a48c75a2b3c32693ffa32de247f47e9195044a1aafd1106f37739851",
+    "serverSeed": "ffa65e296be2e66a21a5b7558d319bce3b440571e1e3413544b01e002d923972",
+    "clientSeed": "fgkeno202611229kny",
+    "nonce": 15,
+    "bet": {
+      "risk": "medium",
+      "picks": [
+        1,
+        10,
+        20,
+        30,
+        40
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "drawn": [
+        1,
+        8,
+        3,
+        7,
+        23,
+        9,
+        32,
+        26,
+        5,
+        19
+      ],
+      "multiplier": 0,
+      "multiplierInAction": 0,
+      "multiplierOnRecord": 0,
+      "riskOnRecord": "medium",
+      "pickedOnRecord": [
+        1,
+        10,
+        20,
+        30,
+        40
+      ],
+      "drawnOnRecord": [
+        1,
+        3,
+        5,
+        7,
+        8,
+        9,
+        19,
+        23,
+        26,
+        32
+      ],
+      "hitsOnRecord": [
+        1
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "jackpotSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJdz129HyYg1257ynwVm",
+      "drawnInVerifier": [
+        1,
+        3,
+        5,
+        7,
+        8,
+        9,
+        19,
+        23,
+        26,
+        32
+      ]
+    }
+  }
+]

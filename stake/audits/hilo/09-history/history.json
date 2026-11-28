@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-11-21",
+    "event": "Audit started",
+    "detail": "The two guesses with their chance and multiplier read from the game on a king, an ace and a 5, one screenshot each. Algorithm written and checked against Stake's calculation page, exact RTP computed, 10,000,000 games simulated."
+  },
+  {
+    "date": "2026-11-21",
+    "event": "First session",
+    "detail": "16 bets on client seed fghilo20261121jprc, nonces 1 to 16, with 29 guesses and 3 skips. Seed commitment, rotation and all 16 bets reproduce, with every card of every game. 16 standard screenshots and 80 extras taken, including every bet after its game and on its bet record, the total after every step, Stake's calculation for the first and the last bet and the precision test."
+  }
+]

@@ -1,0 +1,539 @@
+{
+  "statedRtp": {
+    "value": 99,
+    "range": null,
+    "byBet": null,
+    "source": "Gamdom's blog post on Zero Edge says \"Now boosted to a massive 100% RTP, Gamdom Plinko\". This 100 % is Gamdom's Zero Edge offer and counts the 1 % that Gamdom states it returns through rakeback and bonuses. The game itself pays 99 %, the value given here.",
+    "note": "Gamdom presents its originals as zero edge: the game pays 99 %, and Gamdom states the remaining 1 % is returned through rakeback and bonuses."
+  },
+  "rule": {
+    "bucket": "the value up to 10^12 modulo 10^6, then the first bucket whose cumulative bound in the table of the row count is not below it",
+    "payout": "stake in units of 0.000001 times the multiplier, in double precision, rounded up"
+  },
+  "source": {
+    "code": "gamdom/docs/provably-fair-2026-11-24.md, Sample Code, Plinko: the bounds and the multipliers",
+    "game": "one screenshot per table in 03-game-logic; the tables read from the game are below and equal the code (the game writes 1000 as 1k)"
+  },
+  "tablesReadFromTheGame": [
+    {
+      "risk": "low",
+      "rows": 8,
+      "multipliers": [
+        "5.6",
+        "2.1",
+        "1.1",
+        "1",
+        "0.5",
+        "1",
+        "1.1",
+        "2.1",
+        "5.6"
+      ]
+    },
+    {
+      "risk": "low",
+      "rows": 9,
+      "multipliers": [
+        "5.6",
+        "2",
+        "1.6",
+        "1",
+        "0.7",
+        "0.7",
+        "1",
+        "1.6",
+        "2",
+        "5.6"
+      ]
+    },
+    {
+      "risk": "low",
+      "rows": 10,
+      "multipliers": [
+        "8.9",
+        "3",
+        "1.4",
+        "1.1",
+        "1",
+        "0.5",
+        "1",
+        "1.1",
+        "1.4",
+        "3",
+        "8.9"
+      ]
+    },
+    {
+      "risk": "low",
+      "rows": 11,
+      "multipliers": [
+        "8.4",
+        "3",
+        "1.9",
+        "1.3",
+        "1",
+        "0.7",
+        "0.7",
+        "1",
+        "1.3",
+        "1.9",
+        "3",
+        "8.4"
+      ]
+    },
+    {
+      "risk": "low",
+      "rows": 12,
+      "multipliers": [
+        "10",
+        "3",
+        "1.6",
+        "1.4",
+        "1.1",
+        "1",
+        "0.5",
+        "1",
+        "1.1",
+        "1.4",
+        "1.6",
+        "3",
+        "10"
+      ]
+    },
+    {
+      "risk": "low",
+      "rows": 13,
+      "multipliers": [
+        "8.1",
+        "4",
+        "3",
+        "1.9",
+        "1.2",
+        "0.9",
+        "0.7",
+        "0.7",
+        "0.9",
+        "1.2",
+        "1.9",
+        "3",
+        "4",
+        "8.1"
+      ]
+    },
+    {
+      "risk": "low",
+      "rows": 14,
+      "multipliers": [
+        "7.1",
+        "4",
+        "1.9",
+        "1.4",
+        "1.3",
+        "1.1",
+        "1",
+        "0.5",
+        "1",
+        "1.1",
+        "1.3",
+        "1.4",
+        "1.9",
+        "4",
+        "7.1"
+      ]
+    },
+    {
+      "risk": "low",
+      "rows": 15,
+      "multipliers": [
+        "15",
+        "8",
+        "3",
+        "2",
+        "1.5",
+        "1.1",
+        "1",
+        "0.7",
+        "0.7",
+        "1",
+        "1.1",
+        "1.5",
+        "2",
+        "3",
+        "8",
+        "15"
+      ]
+    },
+    {
+      "risk": "low",
+      "rows": 16,
+      "multipliers": [
+        "16",
+        "9",
+        "2",
+        "1.4",
+        "1.4",
+        "1.2",
+        "1.1",
+        "1",
+        "0.5",
+        "1",
+        "1.1",
+        "1.2",
+        "1.4",
+        "1.4",
+        "2",
+        "9",
+        "16"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 8,
+      "multipliers": [
+        "13",
+        "3",
+        "1.3",
+        "0.7",
+        "0.4",
+        "0.7",
+        "1.3",
+        "3",
+        "13"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 9,
+      "multipliers": [
+        "18",
+        "4",
+        "1.7",
+        "0.9",
+        "0.5",
+        "0.5",
+        "0.9",
+        "1.7",
+        "4",
+        "18"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 10,
+      "multipliers": [
+        "22",
+        "5",
+        "2",
+        "1.4",
+        "0.6",
+        "0.4",
+        "0.6",
+        "1.4",
+        "2",
+        "5",
+        "22"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 11,
+      "multipliers": [
+        "24",
+        "6",
+        "3",
+        "1.8",
+        "0.7",
+        "0.5",
+        "0.5",
+        "0.7",
+        "1.8",
+        "3",
+        "6",
+        "24"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 12,
+      "multipliers": [
+        "33",
+        "11",
+        "4",
+        "2",
+        "1.1",
+        "0.6",
+        "0.3",
+        "0.6",
+        "1.1",
+        "2",
+        "4",
+        "11",
+        "33"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 13,
+      "multipliers": [
+        "43",
+        "13",
+        "6",
+        "3",
+        "1.3",
+        "0.7",
+        "0.4",
+        "0.4",
+        "0.7",
+        "1.3",
+        "3",
+        "6",
+        "13",
+        "43"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 14,
+      "multipliers": [
+        "58",
+        "15",
+        "7",
+        "4",
+        "1.9",
+        "1",
+        "0.5",
+        "0.2",
+        "0.5",
+        "1",
+        "1.9",
+        "4",
+        "7",
+        "15",
+        "58"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 15,
+      "multipliers": [
+        "88",
+        "18",
+        "11",
+        "5",
+        "3",
+        "1.3",
+        "0.5",
+        "0.3",
+        "0.3",
+        "0.5",
+        "1.3",
+        "3",
+        "5",
+        "11",
+        "18",
+        "88"
+      ]
+    },
+    {
+      "risk": "medium",
+      "rows": 16,
+      "multipliers": [
+        "110",
+        "41",
+        "10",
+        "5",
+        "3",
+        "1.5",
+        "1",
+        "0.5",
+        "0.3",
+        "0.5",
+        "1",
+        "1.5",
+        "3",
+        "5",
+        "10",
+        "41",
+        "110"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 8,
+      "multipliers": [
+        "29",
+        "4",
+        "1.5",
+        "0.3",
+        "0.2",
+        "0.3",
+        "1.5",
+        "4",
+        "29"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 9,
+      "multipliers": [
+        "43",
+        "7",
+        "2",
+        "0.6",
+        "0.2",
+        "0.2",
+        "0.6",
+        "2",
+        "7",
+        "43"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 10,
+      "multipliers": [
+        "76",
+        "10",
+        "3",
+        "0.9",
+        "0.3",
+        "0.2",
+        "0.3",
+        "0.9",
+        "3",
+        "10",
+        "76"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 11,
+      "multipliers": [
+        "120",
+        "14",
+        "5.2",
+        "1.4",
+        "0.4",
+        "0.2",
+        "0.2",
+        "0.4",
+        "1.4",
+        "5.2",
+        "14",
+        "120"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 12,
+      "multipliers": [
+        "170",
+        "24",
+        "8.1",
+        "2",
+        "0.7",
+        "0.2",
+        "0.2",
+        "0.2",
+        "0.7",
+        "2",
+        "8.1",
+        "24",
+        "170"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 13,
+      "multipliers": [
+        "260",
+        "37",
+        "11",
+        "4",
+        "1",
+        "0.2",
+        "0.2",
+        "0.2",
+        "0.2",
+        "1",
+        "4",
+        "11",
+        "37",
+        "260"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 14,
+      "multipliers": [
+        "420",
+        "56",
+        "18",
+        "5",
+        "1.9",
+        "0.3",
+        "0.2",
+        "0.2",
+        "0.2",
+        "0.3",
+        "1.9",
+        "5",
+        "18",
+        "56",
+        "420"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 15,
+      "multipliers": [
+        "620",
+        "83",
+        "27",
+        "8",
+        "3",
+        "0.5",
+        "0.2",
+        "0.2",
+        "0.2",
+        "0.2",
+        "0.5",
+        "3",
+        "8",
+        "27",
+        "83",
+        "620"
+      ]
+    },
+    {
+      "risk": "high",
+      "rows": 16,
+      "multipliers": [
+        "1k",
+        "130",
+        "26",
+        "9",
+        "4",
+        "2",
+        "0.2",
+        "0.2",
+        "0.2",
+        "0.2",
+        "0.2",
+        "2",
+        "4",
+        "9",
+        "26",
+        "130",
+        "1k"
+      ]
+    }
+  ],
+  "limits": {
+    "minBet": 0.1
+  },
+  "olderTables": {
+    "source": "the verifier of today links https://codesandbox.io/embed/762pz5 for game results before 2025-12-27 21:00 UTC; its math.js is quoted in the README",
+    "rtp": "99.86 % to 99.92 %"
+  }
+}

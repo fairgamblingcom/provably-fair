@@ -1,0 +1,1084 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:15:20.217Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:21:14.496Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:21:21.135Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:25:54.632Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:21:29.404Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 7 down to 1 of the session, the newest at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:21:30.986Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round: the cards drawn on the board, the number of unique cards set, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:15:43.044Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the round: the cards drawn on the board, the number of unique cards set, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:16:12.644Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round: the cards drawn on the board, the number of unique cards set, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:16:34.420Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the round: the cards drawn on the board, the number of unique cards set, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:16:56.268Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round: the cards drawn on the board, the number of unique cards set, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:17:18.084Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round: the cards drawn on the board, the number of unique cards set, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:17:40.146Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round: the cards drawn on the board, the number of unique cards set, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:18:02.512Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round: the cards drawn on the board, the number of unique cards set, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:18:24.479Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round: the cards drawn on the board, the number of unique cards set, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:18:46.454Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round: the cards drawn on the board, the number of unique cards set, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:19:08.610Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round: the cards drawn on the board, the number of unique cards set, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:19:30.649Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round: the cards drawn on the board, the number of unique cards set, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:19:52.626Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round: the cards drawn on the board, the number of unique cards set, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:20:14.285Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round: the cards drawn on the board, the number of unique cards set, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:20:35.951Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: the cards drawn on the board, the number of unique cards set, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:20:58.070Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the board with the cards drawn, the number of unique cards set and the cards before the first duplicate, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:24:37.449Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the board with the cards drawn, the number of unique cards set and the cards before the first duplicate, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:24:25.487Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the board with the cards drawn, the number of unique cards set and the cards before the first duplicate, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:24:13.460Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the board with the cards drawn, the number of unique cards set and the cards before the first duplicate, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:24:01.503Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the board with the cards drawn, the number of unique cards set and the cards before the first duplicate, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:23:49.694Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the board with the cards drawn, the number of unique cards set and the cards before the first duplicate, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:23:37.743Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the board with the cards drawn, the number of unique cards set and the cards before the first duplicate, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:23:25.915Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the board with the cards drawn, the number of unique cards set and the cards before the first duplicate, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:23:14.100Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the board with the cards drawn, the number of unique cards set and the cards before the first duplicate, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:23:02.262Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the board with the cards drawn, the number of unique cards set and the cards before the first duplicate, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:22:50.420Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the board with the cards drawn, the number of unique cards set and the cards before the first duplicate, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:22:38.158Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the board with the cards drawn, the number of unique cards set and the cards before the first duplicate, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:22:25.940Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the board with the cards drawn, the number of unique cards set and the cards before the first duplicate, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:22:14.028Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the board with the cards drawn, the number of unique cards set and the cards before the first duplicate, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:22:02.011Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the board with the cards drawn, the number of unique cards set and the cards before the first duplicate, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:21:50.143Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 1 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:24:42.157Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 2 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:24:30.038Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 3 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:24:18.218Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 4 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:24:06.037Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 5 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:23:54.228Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 6 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:23:42.429Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 7 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:23:30.450Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 8 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:23:18.629Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 9 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:23:06.836Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 10 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:22:54.970Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 11 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:22:42.766Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 12 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:22:30.663Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 13 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:22:18.648Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 14 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:22:06.573Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 15 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:21:54.696Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:26:08.423Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02a-verifier-123.png",
+      "shows": "Shuffle's verifier for server seed 123, client seed 123 and nonce 1: the result",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:26:17.826Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02b-verifier-first-fields.png",
+      "shows": "Shuffle's verifier for the first bet, scrolled down: the client seed, the revealed server seed and nonce 1",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:26:11.063Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02c-verifier-123-fields.png",
+      "shows": "Shuffle's verifier for server seed 123, client seed 123 and nonce 1, scrolled down to the fields",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:26:20.440Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:26:00.576Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/04a-verifier-last-fields.png",
+      "shows": "Shuffle's verifier for the last bet, scrolled down: the client seed, the revealed server seed and the nonce",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:26:03.211Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:26:27.128Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/06a-precision-test-fields.png",
+      "shows": "Shuffle's verifier for the precision test input, scrolled down: client seed blitztest, server seed fairgambling and nonce 527119",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:26:29.712Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:39:49.975Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:13:27.400Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:50.750Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:13:48.446Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-06.png",
+      "shows": "The game with 6 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:13:29.958Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-07.png",
+      "shows": "The game with 7 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:13:32.764Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-08.png",
+      "shows": "The game with 8 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:13:35.480Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-09.png",
+      "shows": "The game with 9 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:13:38.124Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-10.png",
+      "shows": "The game with 10 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:13:40.726Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-11.png",
+      "shows": "The game with 11 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:13:43.309Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-12.png",
+      "shows": "The game with 12 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:13:45.885Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-14.png",
+      "shows": "The game with 14 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:13:51.017Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-15.png",
+      "shows": "The game with 15 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:13:53.631Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-16.png",
+      "shows": "The game with 16 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:13:56.165Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-17.png",
+      "shows": "The game with 17 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:13:58.687Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-18.png",
+      "shows": "The game with 18 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:01.242Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-19.png",
+      "shows": "The game with 19 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:03.842Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-20.png",
+      "shows": "The game with 20 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:06.410Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-21.png",
+      "shows": "The game with 21 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:08.967Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-22.png",
+      "shows": "The game with 22 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:11.489Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-23.png",
+      "shows": "The game with 23 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:14.018Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-24.png",
+      "shows": "The game with 24 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:16.565Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-25.png",
+      "shows": "The game with 25 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:19.216Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-26.png",
+      "shows": "The game with 26 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:22.100Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-27.png",
+      "shows": "The game with 27 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:25.053Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-28.png",
+      "shows": "The game with 28 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:28.003Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-29.png",
+      "shows": "The game with 29 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:30.724Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-30.png",
+      "shows": "The game with 30 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:33.694Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-31.png",
+      "shows": "The game with 31 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:36.567Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-32.png",
+      "shows": "The game with 32 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:39.822Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-33.png",
+      "shows": "The game with 33 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:42.875Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-34.png",
+      "shows": "The game with 34 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:45.466Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-cards-35.png",
+      "shows": "The game with 35 unique cards and a bet amount of 0.1: the multiplier and the profit on win",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:14:48.094Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04c-description.png",
+      "shows": "The description under the game: released Apr 2026, edge 2.00 %, and the start of Shuffle's text about the game",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:26:41.995Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:25:37.074Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T13:25:44.280Z",
+      "pageTitle": "Play Blitz Casino Game Online | Shuffle - VIP Crypto Casino"
+    }
+  ]
+}

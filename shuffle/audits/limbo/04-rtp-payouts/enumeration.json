@@ -1,0 +1,28 @@
+{
+  "inputs": 4294967296,
+  "targets": 99999900,
+  "minRtp": 0.9304091271338985,
+  "maxRtp": 0.9899999398807995,
+  "lowest": {
+    "target": 999769.02,
+    "rtp": 0.9304091271338985
+  },
+  "highest": {
+    "target": 1.01,
+    "rtp": 0.9899999398807995
+  },
+  "meanRtp": 0.9602558593306809,
+  "firstTargetWithRtpBelow": {
+    "0.9899": 1678.26,
+    "0.989": 16778.21,
+    "0.98": 167778.79,
+    "0.95": 671194.58
+  },
+  "highestResult": 16609443.84,
+  "lowestResult": 0.98,
+  "inputsWithResultBelowOne": {
+    "0.98": 255,
+    "0.99": 42949673
+  },
+  "shareOfResultsBelowOne": 0.010000059381127357
+}

@@ -1,0 +1,17 @@
+{
+  "plans": 300,
+  "minRtp": 0.99,
+  "maxRtp": 0.99,
+  "maxMultiplier": 5148297,
+  "maxMultiplierAt": [
+    {
+      "mines": 12,
+      "safeTiles": 13
+    },
+    {
+      "mines": 13,
+      "safeTiles": 12
+    }
+  ],
+  "maxRelativeDeviation": 7.543713165247823e-8
+}

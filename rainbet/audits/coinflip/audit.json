@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-RBT-COINFLIP-001",
+  "casino": "rainbet",
+  "game": "coinflip",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-27",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 1000000,
+  "screenshots": 54,
+  "notApplicable": [],
+  "files": 70,
+  "bundleHash": "92a313754488a89102526b871562f288818fbb310ce5f416692c1043ef4da04e"
+}

@@ -1,0 +1,17 @@
+{
+  "tiles": 25,
+  "settings": 300,
+  "inputsPerFloat": 4294967296,
+  "inputsPerIndexFirstMine": {
+    "171798691": 4,
+    "171798692": 21
+  },
+  "mineChanceByTileWithOneMine": {
+    "lowest": 0.03999999980442225,
+    "highest": 0.0400000000372529
+  },
+  "minMultiplier": 1.03125,
+  "maxMultiplier": 5148297.000000001,
+  "minRtp": 0.9899999837495855,
+  "maxRtp": 0.9900000215442856
+}

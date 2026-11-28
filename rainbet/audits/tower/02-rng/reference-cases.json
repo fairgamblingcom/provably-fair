@@ -1,0 +1,1108 @@
+[
+ {
+  "id": "verifier-123",
+  "source": "Rainbet's verifier, server seed 123, client seed 123, nonce 1, Master (02-rng/02a-verifier-123.png). Rows from the bottom up, true = safe tile",
+  "serverSeed": "123",
+  "clientSeed": "123",
+  "nonce": 1,
+  "risk": "master",
+  "expected": {
+   "rows": [
+    [
+     false,
+     false,
+     true,
+     false
+    ],
+    [
+     false,
+     false,
+     false,
+     true
+    ],
+    [
+     false,
+     false,
+     false,
+     true
+    ],
+    [
+     true,
+     false,
+     false,
+     false
+    ],
+    [
+     true,
+     false,
+     false,
+     false
+    ],
+    [
+     true,
+     false,
+     false,
+     false
+    ],
+    [
+     false,
+     false,
+     true,
+     false
+    ],
+    [
+     false,
+     true,
+     false,
+     false
+    ]
+   ]
+  }
+ },
+ {
+  "id": "second-test",
+  "source": "Rainbet's verifier, server seed fairgambling, client seed towertest, nonce 1, Expert (02-rng/06-precision-test.png)",
+  "serverSeed": "fairgambling",
+  "clientSeed": "towertest",
+  "nonce": 1,
+  "risk": "expert",
+  "expected": {
+   "rows": [
+    [
+     false,
+     true,
+     false
+    ],
+    [
+     false,
+     false,
+     true
+    ],
+    [
+     false,
+     false,
+     true
+    ],
+    [
+     false,
+     false,
+     true
+    ],
+    [
+     true,
+     false,
+     false
+    ],
+    [
+     false,
+     false,
+     true
+    ],
+    [
+     false,
+     true,
+     false
+    ],
+    [
+     false,
+     false,
+     true
+    ]
+   ]
+  }
+ },
+ {
+  "id": "session-1-nonce-0",
+  "source": "Session of 2026-11-27, bet 1: 02-rng/01b-bet-01.png. Verifier: 02-rng/02-verifier-first.png.",
+  "serverSeedHash": "fce2533e49e44f92d3e5d8cf2457df9ae02dc78e5393c72e9f60f27fb2a28013",
+  "serverSeed": "5a8b45fe87ee47fc56d5305acaa0cb3e25daac4d8c08739c9ccced3791852a34",
+  "clientSeed": "fgtower20261127hagi",
+  "nonce": 0,
+  "risk": "easy",
+  "picks": [
+   0
+  ],
+  "expected": {
+   "rows": [
+    [
+     true,
+     true,
+     false,
+     true
+    ],
+    [
+     true,
+     true,
+     true,
+     false
+    ],
+    [
+     true,
+     true,
+     false,
+     true
+    ],
+    [
+     true,
+     true,
+     false,
+     true
+    ],
+    [
+     true,
+     true,
+     false,
+     true
+    ],
+    [
+     false,
+     true,
+     true,
+     true
+    ],
+    [
+     true,
+     true,
+     true,
+     false
+    ],
+    [
+     false,
+     true,
+     true,
+     true
+    ]
+   ],
+   "stepMultipliers": [
+    1.28
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.28,
+   "payout": 0.128,
+   "betId": "00309a55-5753-461c-886d-e3b033a658cd"
+  }
+ },
+ {
+  "id": "session-1-nonce-1",
+  "source": "Session of 2026-11-27, bet 2: bet record 02-rng/01c-bet-02-record.png and 01d-bet-02-nonce.png. The screenshot after the round was not repainted (the window was covered) and was deleted; the bet record shows the round.",
+  "serverSeedHash": "fce2533e49e44f92d3e5d8cf2457df9ae02dc78e5393c72e9f60f27fb2a28013",
+  "serverSeed": "5a8b45fe87ee47fc56d5305acaa0cb3e25daac4d8c08739c9ccced3791852a34",
+  "clientSeed": "fgtower20261127hagi",
+  "nonce": 1,
+  "risk": "easy",
+  "picks": [
+   1,
+   2,
+   3
+  ],
+  "expected": {
+   "rows": [
+    [
+     true,
+     true,
+     false,
+     true
+    ],
+    [
+     true,
+     false,
+     true,
+     true
+    ],
+    [
+     false,
+     true,
+     true,
+     true
+    ],
+    [
+     true,
+     true,
+     false,
+     true
+    ],
+    [
+     true,
+     true,
+     true,
+     false
+    ],
+    [
+     true,
+     true,
+     true,
+     false
+    ],
+    [
+     true,
+     false,
+     true,
+     true
+    ],
+    [
+     false,
+     true,
+     true,
+     true
+    ]
+   ],
+   "stepMultipliers": [
+    1.28,
+    1.7,
+    2.27
+   ],
+   "ended": "cashed out",
+   "multiplier": 2.27,
+   "payout": 0.227,
+   "betId": "c3258b97-4e95-4a60-8236-f4f20c7fe344"
+  }
+ },
+ {
+  "id": "session-1-nonce-2",
+  "source": "Session of 2026-11-27, bet 3: 02-rng/01b-bet-03.png. The first two tile clicks did not register while the window was covered; both tiles were picked again by hand on the visible window, then cashed out.",
+  "serverSeedHash": "fce2533e49e44f92d3e5d8cf2457df9ae02dc78e5393c72e9f60f27fb2a28013",
+  "serverSeed": "5a8b45fe87ee47fc56d5305acaa0cb3e25daac4d8c08739c9ccced3791852a34",
+  "clientSeed": "fgtower20261127hagi",
+  "nonce": 2,
+  "risk": "medium",
+  "picks": [
+   0,
+   1
+  ],
+  "expected": {
+   "rows": [
+    [
+     true,
+     true,
+     false
+    ],
+    [
+     false,
+     true,
+     true
+    ],
+    [
+     false,
+     true,
+     true
+    ],
+    [
+     false,
+     true,
+     true
+    ],
+    [
+     true,
+     true,
+     false
+    ],
+    [
+     true,
+     true,
+     false
+    ],
+    [
+     true,
+     false,
+     true
+    ],
+    [
+     false,
+     true,
+     true
+    ]
+   ],
+   "stepMultipliers": [
+    1.44,
+    2.16
+   ],
+   "ended": "cashed out",
+   "multiplier": 2.16,
+   "payout": 0.216,
+   "betId": "d1576ddd-faa8-4890-9335-1d025c0bf7ce"
+  }
+ },
+ {
+  "id": "session-1-nonce-3",
+  "source": "Session of 2026-11-27, bet 4: bet record 02-rng/01c-bet-04-record.png and 01d-bet-04-nonce.png.",
+  "serverSeedHash": "fce2533e49e44f92d3e5d8cf2457df9ae02dc78e5393c72e9f60f27fb2a28013",
+  "serverSeed": "5a8b45fe87ee47fc56d5305acaa0cb3e25daac4d8c08739c9ccced3791852a34",
+  "clientSeed": "fgtower20261127hagi",
+  "nonce": 3,
+  "risk": "medium",
+  "picks": [
+   2
+  ],
+  "expected": {
+   "rows": [
+    [
+     false,
+     true,
+     true
+    ],
+    [
+     false,
+     true,
+     true
+    ],
+    [
+     true,
+     true,
+     false
+    ],
+    [
+     true,
+     true,
+     false
+    ],
+    [
+     true,
+     false,
+     true
+    ],
+    [
+     true,
+     true,
+     false
+    ],
+    [
+     true,
+     true,
+     false
+    ],
+    [
+     true,
+     true,
+     false
+    ]
+   ],
+   "stepMultipliers": [
+    1.44
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.44,
+   "payout": 0.144,
+   "betId": "de97896d-3494-4030-a673-dff7fef808c4"
+  }
+ },
+ {
+  "id": "session-1-nonce-4",
+  "source": "Session of 2026-11-27, bet 5: 02-rng/01b-bet-05.png.",
+  "serverSeedHash": "fce2533e49e44f92d3e5d8cf2457df9ae02dc78e5393c72e9f60f27fb2a28013",
+  "serverSeed": "5a8b45fe87ee47fc56d5305acaa0cb3e25daac4d8c08739c9ccced3791852a34",
+  "clientSeed": "fgtower20261127hagi",
+  "nonce": 4,
+  "risk": "hard",
+  "picks": [
+   0
+  ],
+  "expected": {
+   "rows": [
+    [
+     true,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ],
+   "stepMultipliers": [
+    1.92
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.92,
+   "payout": 0.192,
+   "betId": "63351e34-93c2-4841-9d59-b9824d3c4ee6"
+  }
+ },
+ {
+  "id": "session-1-nonce-5",
+  "source": "Session of 2026-11-27, bet 6: 02-rng/01b-bet-06.png, bet record 02-rng/01c-bet-06-record.png and 01d-bet-06-nonce.png.",
+  "serverSeedHash": "fce2533e49e44f92d3e5d8cf2457df9ae02dc78e5393c72e9f60f27fb2a28013",
+  "serverSeed": "5a8b45fe87ee47fc56d5305acaa0cb3e25daac4d8c08739c9ccced3791852a34",
+  "clientSeed": "fgtower20261127hagi",
+  "nonce": 5,
+  "risk": "hard",
+  "picks": [
+   1,
+   0
+  ],
+  "expected": {
+   "rows": [
+    [
+     false,
+     true
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     true
+    ],
+    [
+     true,
+     false
+    ]
+   ],
+   "stepMultipliers": [
+    1.92,
+    3.84
+   ],
+   "ended": "cashed out",
+   "multiplier": 3.84,
+   "payout": 0.384,
+   "betId": "5aea7fa8-7019-467e-8564-453aa86b1926"
+  }
+ },
+ {
+  "id": "session-1-nonce-6",
+  "source": "Session of 2026-11-27, bet 7: 02-rng/01b-bet-07.png, bet record 02-rng/01c-bet-07-record.png and 01d-bet-07-nonce.png.",
+  "serverSeedHash": "fce2533e49e44f92d3e5d8cf2457df9ae02dc78e5393c72e9f60f27fb2a28013",
+  "serverSeed": "5a8b45fe87ee47fc56d5305acaa0cb3e25daac4d8c08739c9ccced3791852a34",
+  "clientSeed": "fgtower20261127hagi",
+  "nonce": 6,
+  "risk": "expert",
+  "picks": [
+   0
+  ],
+  "expected": {
+   "rows": [
+    [
+     false,
+     false,
+     true
+    ],
+    [
+     true,
+     false,
+     false
+    ],
+    [
+     false,
+     false,
+     true
+    ],
+    [
+     false,
+     true,
+     false
+    ],
+    [
+     false,
+     true,
+     false
+    ],
+    [
+     true,
+     false,
+     false
+    ],
+    [
+     true,
+     false,
+     false
+    ],
+    [
+     false,
+     false,
+     true
+    ]
+   ],
+   "stepMultipliers": [
+    0
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "6b07be1f-1cb7-40e5-b7f9-b9afe40fd2a9"
+  }
+ },
+ {
+  "id": "session-1-nonce-7",
+  "source": "Session of 2026-11-27, bet 8: 02-rng/01b-bet-08.png, bet record 02-rng/01c-bet-08-record.png and 01d-bet-08-nonce.png.",
+  "serverSeedHash": "fce2533e49e44f92d3e5d8cf2457df9ae02dc78e5393c72e9f60f27fb2a28013",
+  "serverSeed": "5a8b45fe87ee47fc56d5305acaa0cb3e25daac4d8c08739c9ccced3791852a34",
+  "clientSeed": "fgtower20261127hagi",
+  "nonce": 7,
+  "risk": "expert",
+  "picks": [
+   2
+  ],
+  "expected": {
+   "rows": [
+    [
+     false,
+     true,
+     false
+    ],
+    [
+     false,
+     true,
+     false
+    ],
+    [
+     false,
+     false,
+     true
+    ],
+    [
+     false,
+     true,
+     false
+    ],
+    [
+     true,
+     false,
+     false
+    ],
+    [
+     false,
+     false,
+     true
+    ],
+    [
+     true,
+     false,
+     false
+    ],
+    [
+     false,
+     false,
+     true
+    ]
+   ],
+   "stepMultipliers": [
+    0
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "f3ea6cd6-8113-4da8-a356-69c95b0b0219"
+  }
+ },
+ {
+  "id": "session-1-nonce-8",
+  "source": "Session of 2026-11-27, bet 9: 02-rng/01b-bet-09.png, bet record 02-rng/01c-bet-09-record.png and 01d-bet-09-nonce.png.",
+  "serverSeedHash": "fce2533e49e44f92d3e5d8cf2457df9ae02dc78e5393c72e9f60f27fb2a28013",
+  "serverSeed": "5a8b45fe87ee47fc56d5305acaa0cb3e25daac4d8c08739c9ccced3791852a34",
+  "clientSeed": "fgtower20261127hagi",
+  "nonce": 8,
+  "risk": "master",
+  "picks": [
+   3
+  ],
+  "expected": {
+   "rows": [
+    [
+     false,
+     false,
+     true,
+     false
+    ],
+    [
+     false,
+     true,
+     false,
+     false
+    ],
+    [
+     false,
+     false,
+     false,
+     true
+    ],
+    [
+     false,
+     true,
+     false,
+     false
+    ],
+    [
+     false,
+     false,
+     false,
+     true
+    ],
+    [
+     false,
+     false,
+     false,
+     true
+    ],
+    [
+     true,
+     false,
+     false,
+     false
+    ],
+    [
+     true,
+     false,
+     false,
+     false
+    ]
+   ],
+   "stepMultipliers": [
+    0
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "f5e9f004-99da-447b-9585-ff23df27be30"
+  }
+ },
+ {
+  "id": "session-1-nonce-9",
+  "source": "Session of 2026-11-27, bet 10: 02-rng/01b-bet-10.png, bet record 02-rng/01c-bet-10-record.png and 01d-bet-10-nonce.png.",
+  "serverSeedHash": "fce2533e49e44f92d3e5d8cf2457df9ae02dc78e5393c72e9f60f27fb2a28013",
+  "serverSeed": "5a8b45fe87ee47fc56d5305acaa0cb3e25daac4d8c08739c9ccced3791852a34",
+  "clientSeed": "fgtower20261127hagi",
+  "nonce": 9,
+  "risk": "easy",
+  "picks": [
+   0,
+   1,
+   2,
+   3,
+   0
+  ],
+  "expected": {
+   "rows": [
+    [
+     true,
+     true,
+     true,
+     false
+    ],
+    [
+     true,
+     true,
+     false,
+     true
+    ],
+    [
+     false,
+     true,
+     true,
+     true
+    ],
+    [
+     true,
+     true,
+     false,
+     true
+    ],
+    [
+     true,
+     true,
+     true,
+     false
+    ],
+    [
+     true,
+     false,
+     true,
+     true
+    ],
+    [
+     true,
+     true,
+     true,
+     false
+    ],
+    [
+     true,
+     false,
+     true,
+     true
+    ]
+   ],
+   "stepMultipliers": [
+    1.28,
+    1.7,
+    2.27,
+    3.03,
+    4.04
+   ],
+   "ended": "cashed out",
+   "multiplier": 4.04,
+   "payout": 0.404,
+   "betId": "d0d18c80-98f1-457d-9876-f67876b5621d"
+  }
+ },
+ {
+  "id": "session-1-nonce-10",
+  "source": "Session of 2026-11-27, bet 11: 02-rng/01b-bet-11.png, bet record 02-rng/01c-bet-11-record.png and 01d-bet-11-nonce.png.",
+  "serverSeedHash": "fce2533e49e44f92d3e5d8cf2457df9ae02dc78e5393c72e9f60f27fb2a28013",
+  "serverSeed": "5a8b45fe87ee47fc56d5305acaa0cb3e25daac4d8c08739c9ccced3791852a34",
+  "clientSeed": "fgtower20261127hagi",
+  "nonce": 10,
+  "risk": "medium",
+  "picks": [
+   1,
+   1,
+   1
+  ],
+  "expected": {
+   "rows": [
+    [
+     true,
+     false,
+     true
+    ],
+    [
+     true,
+     true,
+     false
+    ],
+    [
+     false,
+     true,
+     true
+    ],
+    [
+     false,
+     true,
+     true
+    ],
+    [
+     false,
+     true,
+     true
+    ],
+    [
+     true,
+     false,
+     true
+    ],
+    [
+     true,
+     false,
+     true
+    ],
+    [
+     true,
+     false,
+     true
+    ]
+   ],
+   "stepMultipliers": [
+    0
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "11589950-10aa-409e-9962-c65f1a423f51"
+  }
+ },
+ {
+  "id": "session-1-nonce-11",
+  "source": "Session of 2026-11-27, bet 12: 02-rng/01b-bet-12.png, bet record 02-rng/01c-bet-12-record.png and 01d-bet-12-nonce.png.",
+  "serverSeedHash": "fce2533e49e44f92d3e5d8cf2457df9ae02dc78e5393c72e9f60f27fb2a28013",
+  "serverSeed": "5a8b45fe87ee47fc56d5305acaa0cb3e25daac4d8c08739c9ccced3791852a34",
+  "clientSeed": "fgtower20261127hagi",
+  "nonce": 11,
+  "risk": "hard",
+  "picks": [
+   0,
+   1,
+   0
+  ],
+  "expected": {
+   "rows": [
+    [
+     true,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     true
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     true,
+     false
+    ]
+   ],
+   "stepMultipliers": [
+    1.92,
+    0
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "a08a7651-e9d4-4cbb-8974-bfbf81095692"
+  }
+ },
+ {
+  "id": "session-1-nonce-12",
+  "source": "Session of 2026-11-27, bet 13: 02-rng/01b-bet-13.png, bet record 02-rng/01c-bet-13-record.png and 01d-bet-13-nonce.png.",
+  "serverSeedHash": "fce2533e49e44f92d3e5d8cf2457df9ae02dc78e5393c72e9f60f27fb2a28013",
+  "serverSeed": "5a8b45fe87ee47fc56d5305acaa0cb3e25daac4d8c08739c9ccced3791852a34",
+  "clientSeed": "fgtower20261127hagi",
+  "nonce": 12,
+  "risk": "easy",
+  "picks": [
+   3,
+   3
+  ],
+  "expected": {
+   "rows": [
+    [
+     true,
+     false,
+     true,
+     true
+    ],
+    [
+     true,
+     false,
+     true,
+     true
+    ],
+    [
+     true,
+     false,
+     true,
+     true
+    ],
+    [
+     true,
+     true,
+     true,
+     false
+    ],
+    [
+     true,
+     false,
+     true,
+     true
+    ],
+    [
+     false,
+     true,
+     true,
+     true
+    ],
+    [
+     true,
+     true,
+     true,
+     false
+    ],
+    [
+     false,
+     true,
+     true,
+     true
+    ]
+   ],
+   "stepMultipliers": [
+    1.28,
+    1.7
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.7,
+   "payout": 0.17,
+   "betId": "787a52ed-f856-42e2-8a24-1fd2d5082f02"
+  }
+ },
+ {
+  "id": "session-1-nonce-13",
+  "source": "Session of 2026-11-27, bet 14: 02-rng/01b-bet-14.png, bet record 02-rng/01c-bet-14-record.png and 01d-bet-14-nonce.png.",
+  "serverSeedHash": "fce2533e49e44f92d3e5d8cf2457df9ae02dc78e5393c72e9f60f27fb2a28013",
+  "serverSeed": "5a8b45fe87ee47fc56d5305acaa0cb3e25daac4d8c08739c9ccced3791852a34",
+  "clientSeed": "fgtower20261127hagi",
+  "nonce": 13,
+  "risk": "master",
+  "picks": [
+   0
+  ],
+  "expected": {
+   "rows": [
+    [
+     false,
+     false,
+     true,
+     false
+    ],
+    [
+     true,
+     false,
+     false,
+     false
+    ],
+    [
+     false,
+     false,
+     false,
+     true
+    ],
+    [
+     false,
+     false,
+     false,
+     true
+    ],
+    [
+     false,
+     true,
+     false,
+     false
+    ],
+    [
+     true,
+     false,
+     false,
+     false
+    ],
+    [
+     false,
+     true,
+     false,
+     false
+    ],
+    [
+     false,
+     true,
+     false,
+     false
+    ]
+   ],
+   "stepMultipliers": [
+    0
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "240c4049-4d5e-45cb-866b-42e44ff30c38"
+  }
+ },
+ {
+  "id": "session-1-nonce-14",
+  "source": "Session of 2026-11-27, bet 15: 02-rng/01b-bet-15.png, bet record 02-rng/01c-bet-15-record.png and 01d-bet-15-nonce.png. Verifier: 02-rng/04-verifier-last.png.",
+  "serverSeedHash": "fce2533e49e44f92d3e5d8cf2457df9ae02dc78e5393c72e9f60f27fb2a28013",
+  "serverSeed": "5a8b45fe87ee47fc56d5305acaa0cb3e25daac4d8c08739c9ccced3791852a34",
+  "clientSeed": "fgtower20261127hagi",
+  "nonce": 14,
+  "risk": "medium",
+  "picks": [
+   0,
+   2
+  ],
+  "expected": {
+   "rows": [
+    [
+     true,
+     false,
+     true
+    ],
+    [
+     false,
+     true,
+     true
+    ],
+    [
+     true,
+     true,
+     false
+    ],
+    [
+     true,
+     false,
+     true
+    ],
+    [
+     false,
+     true,
+     true
+    ],
+    [
+     true,
+     false,
+     true
+    ],
+    [
+     false,
+     true,
+     true
+    ],
+    [
+     true,
+     false,
+     true
+    ]
+   ],
+   "stepMultipliers": [
+    1.44,
+    2.16
+   ],
+   "ended": "cashed out",
+   "multiplier": 2.16,
+   "payout": 0.216,
+   "betId": "cff379a4-c132-4140-9681-dee0fed41663"
+  }
+ }
+]

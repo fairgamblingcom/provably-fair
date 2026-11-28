@@ -1,0 +1,347 @@
+[
+  {
+    "id": "bet-1",
+    "source": "Bet 1 of the session of 2026-11-24, bet lNPlDyKifWxFKb2IIh: record 02-rng/01c-bet-01-record.png, Verify tab 02-rng/01d-bet-01-nonce.png, the game after the round 02-rng/01b-bet-01.png",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "serverSeedHash": "9205595ed7d02cf2295937e32ea3b04986d3584f49b165375324c9a5078e3916",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonce": 0,
+    "bet": {
+      "target": 2.0,
+      "chanceShown": "49.95"
+    },
+    "expected": {
+      "resultShown": "1.40",
+      "resultOnRecord": "1.40",
+      "win": false,
+      "balanceAfter": {
+        "uncashoutable_balance": "4.839806766714098200",
+        "cashoutable_balance": "0.106592008562345533"
+      }
+    }
+  },
+  {
+    "id": "bet-2",
+    "source": "Bet 2 of the session of 2026-11-24, bet eVHeHW56k4Qarm3L3e: record 02-rng/01c-bet-02-record.png, Verify tab 02-rng/01d-bet-02-nonce.png",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "serverSeedHash": "9205595ed7d02cf2295937e32ea3b04986d3584f49b165375324c9a5078e3916",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonce": 1,
+    "bet": {
+      "target": 1.01,
+      "chanceShown": "98.9109"
+    },
+    "expected": {
+      "resultShown": "2.13",
+      "resultOnRecord": "2.13",
+      "win": true,
+      "balanceAfter": {
+        "uncashoutable_balance": "4.829793348734004900",
+        "cashoutable_balance": "0.116705560722239766"
+      }
+    }
+  },
+  {
+    "id": "bet-3",
+    "source": "Bet 3 of the session of 2026-11-24, bet wGFwFVJfpklfiZ77ryc: record 02-rng/01c-bet-03-record.png, Verify tab 02-rng/01d-bet-03-nonce.png",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "serverSeedHash": "9205595ed7d02cf2295937e32ea3b04986d3584f49b165375324c9a5078e3916",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonce": 2,
+    "bet": {
+      "target": 3.0,
+      "chanceShown": "33.30"
+    },
+    "expected": {
+      "resultShown": "3.67",
+      "resultOnRecord": "3.67",
+      "win": true,
+      "balanceAfter": {
+        "uncashoutable_balance": "4.819779930753911600",
+        "cashoutable_balance": "0.146745814662519666"
+      }
+    }
+  },
+  {
+    "id": "bet-4",
+    "source": "Bet 4 of the session of 2026-11-24, bet kAQkQOiKMf9BQExFjNx: record 02-rng/01c-bet-04-record.png, Verify tab 02-rng/01d-bet-04-nonce.png",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "serverSeedHash": "9205595ed7d02cf2295937e32ea3b04986d3584f49b165375324c9a5078e3916",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonce": 3,
+    "bet": {
+      "target": 1.2,
+      "chanceShown": "83.25"
+    },
+    "expected": {
+      "resultShown": "1.65",
+      "resultOnRecord": "1.65",
+      "win": true,
+      "balanceAfter": {
+        "uncashoutable_balance": "4.809766512773818300",
+        "cashoutable_balance": "0.158761916238631626"
+      }
+    }
+  },
+  {
+    "id": "bet-5",
+    "source": "Bet 5 of the session of 2026-11-24, bet izNiNX1DjcFs7xxuzYr: record 02-rng/01c-bet-05-record.png, Verify tab 02-rng/01d-bet-05-nonce.png",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "serverSeedHash": "9205595ed7d02cf2295937e32ea3b04986d3584f49b165375324c9a5078e3916",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonce": 4,
+    "bet": {
+      "target": 10.0,
+      "chanceShown": "9.99"
+    },
+    "expected": {
+      "resultShown": "2.16",
+      "resultOnRecord": "2.16",
+      "win": false,
+      "balanceAfter": {
+        "uncashoutable_balance": "4.799753094793725000",
+        "cashoutable_balance": "0.158761916238631626"
+      }
+    }
+  },
+  {
+    "id": "bet-6",
+    "source": "Bet 6 of the session of 2026-11-24, bet milmlMgxO1ew5gKDkRv: record 02-rng/01c-bet-06-record.png, Verify tab 02-rng/01d-bet-06-nonce.png",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "serverSeedHash": "9205595ed7d02cf2295937e32ea3b04986d3584f49b165375324c9a5078e3916",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonce": 5,
+    "bet": {
+      "target": 1.1,
+      "chanceShown": "90.8182"
+    },
+    "expected": {
+      "resultShown": "1.90",
+      "resultOnRecord": "1.90",
+      "win": true,
+      "balanceAfter": {
+        "uncashoutable_balance": "4.789739676813631700",
+        "cashoutable_balance": "0.169776676016734256"
+      }
+    }
+  },
+  {
+    "id": "bet-7",
+    "source": "Bet 7 of the session of 2026-11-24, bet B9fBfoLj31RjcdAzlCO: record 02-rng/01c-bet-07-record.png, Verify tab 02-rng/01d-bet-07-nonce.png",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "serverSeedHash": "9205595ed7d02cf2295937e32ea3b04986d3584f49b165375324c9a5078e3916",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonce": 6,
+    "bet": {
+      "target": 2.5,
+      "chanceShown": "39.96"
+    },
+    "expected": {
+      "resultShown": "3.23",
+      "resultOnRecord": "3.23",
+      "win": true,
+      "balanceAfter": {
+        "uncashoutable_balance": "4.779726258833538400",
+        "cashoutable_balance": "0.194810220966967506"
+      }
+    }
+  },
+  {
+    "id": "bet-8",
+    "source": "Bet 8 of the session of 2026-11-24, bet eVHeH5P6wpJ7iSysEsS: record 02-rng/01c-bet-08-record.png, Verify tab 02-rng/01d-bet-08-nonce.png",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "serverSeedHash": "9205595ed7d02cf2295937e32ea3b04986d3584f49b165375324c9a5078e3916",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonce": 7,
+    "bet": {
+      "target": 1.05,
+      "chanceShown": "95.1429"
+    },
+    "expected": {
+      "resultShown": "1.71",
+      "resultOnRecord": "1.71",
+      "win": true,
+      "balanceAfter": {
+        "uncashoutable_balance": "4.769712840853445100",
+        "cashoutable_balance": "0.205324309846065471"
+      }
+    }
+  },
+  {
+    "id": "bet-9",
+    "source": "Bet 9 of the session of 2026-11-24, bet eVHeVHW6wO5oOjHneJt: record 02-rng/01c-bet-09-record.png, Verify tab 02-rng/01d-bet-09-nonce.png",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "serverSeedHash": "9205595ed7d02cf2295937e32ea3b04986d3584f49b165375324c9a5078e3916",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonce": 8,
+    "bet": {
+      "target": 100.0,
+      "chanceShown": "0.999"
+    },
+    "expected": {
+      "resultShown": "3.29",
+      "resultOnRecord": "3.29",
+      "win": false,
+      "balanceAfter": {
+        "uncashoutable_balance": "4.759699422873351800",
+        "cashoutable_balance": "0.205324309846065471"
+      }
+    }
+  },
+  {
+    "id": "bet-10",
+    "source": "Bet 10 of the session of 2026-11-24, bet oPDoPY9l2tqpls5xeW: record 02-rng/01c-bet-10-record.png, Verify tab 02-rng/01d-bet-10-nonce.png",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "serverSeedHash": "9205595ed7d02cf2295937e32ea3b04986d3584f49b165375324c9a5078e3916",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonce": 9,
+    "bet": {
+      "target": 1.33,
+      "chanceShown": "75.1128"
+    },
+    "expected": {
+      "resultShown": "7.19",
+      "resultOnRecord": "7.19",
+      "win": true,
+      "balanceAfter": {
+        "uncashoutable_balance": "4.749686004893258500",
+        "cashoutable_balance": "0.218642155759589560"
+      }
+    }
+  },
+  {
+    "id": "bet-11",
+    "source": "Bet 11 of the session of 2026-11-24, bet yISyI2fr2YklqNCx6i: record 02-rng/01c-bet-11-record.png, Verify tab 02-rng/01d-bet-11-nonce.png",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "serverSeedHash": "9205595ed7d02cf2295937e32ea3b04986d3584f49b165375324c9a5078e3916",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonce": 10,
+    "bet": {
+      "target": 5.0,
+      "chanceShown": "19.98"
+    },
+    "expected": {
+      "resultShown": "1.35",
+      "resultOnRecord": "1.35",
+      "win": false,
+      "balanceAfter": {
+        "uncashoutable_balance": "4.739672586913165200",
+        "cashoutable_balance": "0.218642155759589560"
+      }
+    }
+  },
+  {
+    "id": "bet-12",
+    "source": "Bet 12 of the session of 2026-11-24, bet xDixDk1oeU5BfXKnzR9: record 02-rng/01c-bet-12-record.png, Verify tab 02-rng/01d-bet-12-nonce.png",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "serverSeedHash": "9205595ed7d02cf2295937e32ea3b04986d3584f49b165375324c9a5078e3916",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonce": 11,
+    "bet": {
+      "target": 1.19,
+      "chanceShown": "83.9496"
+    },
+    "expected": {
+      "resultShown": "53.59",
+      "resultOnRecord": "53.59",
+      "win": true,
+      "balanceAfter": {
+        "uncashoutable_balance": "4.729659168933071900",
+        "cashoutable_balance": "0.230558123155900587"
+      }
+    }
+  },
+  {
+    "id": "bet-13",
+    "source": "Bet 13 of the session of 2026-11-24, bet wGFwG1ofQassC4yKuC: record 02-rng/01c-bet-13-record.png, Verify tab 02-rng/01d-bet-13-nonce.png",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "serverSeedHash": "9205595ed7d02cf2295937e32ea3b04986d3584f49b165375324c9a5078e3916",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonce": 12,
+    "bet": {
+      "target": 1000.0,
+      "chanceShown": "0.0999"
+    },
+    "expected": {
+      "resultShown": "5.34",
+      "resultOnRecord": "5.34",
+      "win": false,
+      "balanceAfter": {
+        "uncashoutable_balance": "4.719645750952978600",
+        "cashoutable_balance": "0.230558123155900587"
+      }
+    }
+  },
+  {
+    "id": "bet-14",
+    "source": "Bet 14 of the session of 2026-11-24, bet GkpGkSjUzKWnTD83LZ: record 02-rng/01c-bet-14-record.png, Verify tab 02-rng/01d-bet-14-nonce.png",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "serverSeedHash": "9205595ed7d02cf2295937e32ea3b04986d3584f49b165375324c9a5078e3916",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonce": 13,
+    "bet": {
+      "target": 1.5,
+      "chanceShown": "66.60"
+    },
+    "expected": {
+      "resultShown": "1.29",
+      "resultOnRecord": "1.29",
+      "win": false,
+      "balanceAfter": {
+        "uncashoutable_balance": "4.709632332972885300",
+        "cashoutable_balance": "0.230558123155900587"
+      }
+    }
+  },
+  {
+    "id": "bet-15",
+    "source": "Bet 15 of the session of 2026-11-24, bet izNiz7SDdoI6zUpx7e: record 02-rng/01c-bet-15-record.png, Verify tab 02-rng/01d-bet-15-nonce.png, the game after the round 02-rng/01b-bet-15.png",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "serverSeedHash": "9205595ed7d02cf2295937e32ea3b04986d3584f49b165375324c9a5078e3916",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonce": 14,
+    "bet": {
+      "target": 1.5,
+      "chanceShown": "66.60"
+    },
+    "expected": {
+      "resultShown": "2.41",
+      "resultOnRecord": "2.41",
+      "win": true,
+      "balanceAfter": {
+        "uncashoutable_balance": "4.699618914992792000",
+        "cashoutable_balance": "0.245578250126040537"
+      }
+    }
+  },
+  {
+    "id": "verifier-first",
+    "source": "Duel's verifier, 02-rng/02-verifier-first.png: the roll before the edge, with the note that the result is subject to the size of the bet and the scaling edge",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonce": 0,
+    "expected": {
+      "roll": 1.403682
+    }
+  },
+  {
+    "id": "verifier-last",
+    "source": "Duel's verifier, 02-rng/04-verifier-last.png",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "clientSeed": "fglimbo20261124nilu",
+    "nonce": 14,
+    "expected": {
+      "roll": 2.417221
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Duel's verifier, 02-rng/06-precision-test.png: client seed fairgambling, nonce 0",
+    "serverSeed": "7ac192cb04c0e2733fb7fb0896bac0219fc37c733b1a0806385a8d4e27e9a80c",
+    "clientSeed": "fairgambling",
+    "nonce": 0,
+    "expected": {
+      "roll": 1.002142
+    }
+  }
+]

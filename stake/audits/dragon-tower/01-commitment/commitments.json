@@ -1,0 +1,12 @@
+[
+  {
+    "serverSeedHash": "49c9fa57679c3f278e914b31441fa1d34c89d2deaa53cd11e1e76bbf29ac5d09",
+    "serverSeed": "43488c3975f7324b190f11b1def0cbd5d027d4e777158c69d51c12bdc2ea0b5d",
+    "clientSeed": "fgdragontower20261121q7dp",
+    "nonces": "1 to 21",
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "05bf029ede25f70eb12a16a2338f00c44de05164d17da9a4098ac63aaa4e6d27",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png"
+  }
+]

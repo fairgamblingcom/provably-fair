@@ -1,0 +1,108 @@
+{
+  "valueChances": {
+    "2": 0.07696533203125,
+    "3": 0.076904296875,
+    "4": 0.076904296875,
+    "5": 0.07696533203125,
+    "6": 0.076904296875,
+    "7": 0.076904296875,
+    "8": 0.07696533203125,
+    "9": 0.076904296875,
+    "10": 0.30767822265625,
+    "11": 0.076904296875
+  },
+  "observedRules": [
+    {
+      "peek": true,
+      "splitAcesOneCard": true,
+      "doubleAfterSplit": true,
+      "rtp": 0.9942781668136771
+    },
+    {
+      "peek": "ace",
+      "splitAcesOneCard": true,
+      "doubleAfterSplit": true,
+      "rtp": 0.9933305970255495
+    },
+    {
+      "peek": false,
+      "splitAcesOneCard": true,
+      "doubleAfterSplit": true,
+      "rtp": 0.9932510422718345
+    }
+  ],
+  "allVariants": [
+    {
+      "peek": true,
+      "splitAcesOneCard": true,
+      "doubleAfterSplit": true,
+      "rtp": 0.9942781668136771
+    },
+    {
+      "peek": true,
+      "splitAcesOneCard": true,
+      "doubleAfterSplit": false,
+      "rtp": 0.993079848429867
+    },
+    {
+      "peek": true,
+      "splitAcesOneCard": false,
+      "doubleAfterSplit": true,
+      "rtp": 0.9962508059738008
+    },
+    {
+      "peek": true,
+      "splitAcesOneCard": false,
+      "doubleAfterSplit": false,
+      "rtp": 0.9949888969599243
+    },
+    {
+      "peek": "ace",
+      "splitAcesOneCard": true,
+      "doubleAfterSplit": true,
+      "rtp": 0.9933305970255495
+    },
+    {
+      "peek": "ace",
+      "splitAcesOneCard": true,
+      "doubleAfterSplit": false,
+      "rtp": 0.9921478505231733
+    },
+    {
+      "peek": "ace",
+      "splitAcesOneCard": false,
+      "doubleAfterSplit": true,
+      "rtp": 0.9953032361856732
+    },
+    {
+      "peek": "ace",
+      "splitAcesOneCard": false,
+      "doubleAfterSplit": false,
+      "rtp": 0.9940568990532307
+    },
+    {
+      "peek": false,
+      "splitAcesOneCard": true,
+      "doubleAfterSplit": true,
+      "rtp": 0.9932510422718345
+    },
+    {
+      "peek": false,
+      "splitAcesOneCard": true,
+      "doubleAfterSplit": false,
+      "rtp": 0.9920682957694583
+    },
+    {
+      "peek": false,
+      "splitAcesOneCard": false,
+      "doubleAfterSplit": true,
+      "rtp": 0.9952106212692134
+    },
+    {
+      "peek": false,
+      "splitAcesOneCard": false,
+      "doubleAfterSplit": false,
+      "rtp": 0.993964284136771
+    }
+  ]
+}

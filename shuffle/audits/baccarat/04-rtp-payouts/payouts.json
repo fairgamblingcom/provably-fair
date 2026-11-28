@@ -1,0 +1,55 @@
+{
+  "statedRtp": {
+    "value": 98.94,
+    "range": null,
+    "byBet": null,
+    "source": "The description under the game states an edge of 1.06 % (03-game-logic/04c-description.png)"
+  },
+  "rule": {
+    "cards": "an unlimited deck: every card is floor(float × 52). The cards go to the player, the banker, the player, the banker, then the player's third card if it is drawn, then the banker's",
+    "points": "ace 1, two to nine their number, ten and the pictures 0. A hand counts the last digit of its sum.",
+    "thirdCard": "the usual rules of baccarat: no card after a natural 8 or 9, the player draws on 0 to 5, the banker by its total and the player's third card",
+    "mainBets": "Player pays 1:1, Banker 0.95:1, Tie 8:1. A tie returns the stake of a bet on Player or Banker.",
+    "sideBets": "Player Pair and Banker Pair pay 11:1 when the first two cards of that hand have the same rank, Either Pair 5:1 when either hand has such a pair, Perfect Pair 25:1 when the first two cards of either hand are the same card. Player Bonus and Banker Bonus pay 1:1 for a win of that side with a natural and by the margin for a win without one."
+  },
+  "bonusTable": {
+    "observed": {
+      "win with a natural": "1:1 (bet 11)",
+      "win without a natural by 6 points": "4:1 (bet 12)"
+    },
+    "assumed": {
+      "by 4 points": "1:1",
+      "by 5 points": "2:1",
+      "by 7 points": "6:1",
+      "by 8 points": "10:1",
+      "by 9 points": "30:1",
+      "tie of two naturals": "stake returned",
+      "everything else": "lost"
+    },
+    "note": "The game names the bonus bets with 1-30:1 and shows no table. The assumed rows are the usual table of this side bet. Only the 30:1 for 9 points is named in the description under the game."
+  },
+  "source": {
+    "payouts": "The table shows the payout of every bet: 03-game-logic/02-lowest.png, 03-highest.png and 04-odd.png. The description under the game has a table of all bets: 03-game-logic/04d-description-payouts.png.",
+    "statedRtp": "The description under the game states an edge of 1.06 % (03-game-logic/04c-description.png)."
+  },
+  "settings": [
+    {
+      "screenshot": "03-game-logic/02-lowest.png",
+      "chip": "0.10000000",
+      "total": "0.10000000",
+      "area": "Banker 0.95:1 10M"
+    },
+    {
+      "screenshot": "03-game-logic/03-highest.png",
+      "chip": "0.10000000",
+      "total": "0.10000000",
+      "area": "Player Bonus 1-30:1 10M"
+    },
+    {
+      "screenshot": "03-game-logic/04-odd.png",
+      "chip": "0.10000000",
+      "total": "0.10000000",
+      "area": "Tie 8:1 10M"
+    }
+  ]
+}

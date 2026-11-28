@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-RBT-LIMBO-001",
+  "casino": "rainbet",
+  "game": "limbo",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-27",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 56,
+  "notApplicable": [],
+  "files": 71,
+  "bundleHash": "3b628a50a14a970c298546574d6f220772a9ff3755989284fb701460fb2bd47d"
+}

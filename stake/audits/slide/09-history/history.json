@@ -1,0 +1,27 @@
+[
+  {
+    "date": "2026-11-22",
+    "event": "Audit started",
+    "detail": "First bet placed. The round reproduces from its hash and the salt."
+  },
+  {
+    "date": "2026-11-23",
+    "event": "Second bet",
+    "detail": "Second bet placed. Its round reproduces, and its hash leads back to the hash of the first round in 3,703 steps."
+  },
+  {
+    "date": "2026-11-24",
+    "event": "Third bet",
+    "detail": "Third bet placed. Its round reproduces (3.00×), and its hash leads back to the hash of the round of bet 2 in 3,310 steps."
+  },
+  {
+    "date": "2026-11-25",
+    "event": "Fourth bet",
+    "detail": "Fourth bet placed. Its round reproduces (2.63×), and its hash leads back to the hash of the round of bet 3 in 3,981 steps."
+  },
+  {
+    "date": "2026-11-27",
+    "event": "Exact RTP and simulation",
+    "detail": "Exact RTP of every target from 1.01× to 1,000,000× over all 2³² values: 97.9767 % to 98.0000 %. Double precision checked at every target: at 40 targets it would drop one of the 2³² values. 10,000,000 rounds simulated."
+  }
+]

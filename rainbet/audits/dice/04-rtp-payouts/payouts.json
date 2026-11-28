@@ -1,0 +1,27 @@
+{
+ "statedRtp": {
+  "value": 99,
+  "range": null,
+  "byBet": null,
+  "source": "The rules state an RTP of 99.00 % (rainbet/audits/dice/03-game-logic/01a-rules.png)"
+ },
+ "rule": {
+  "roll": "an unbiased integer from 0 to 9,999 (rejection sampling) divided by 100",
+  "win": "Roll Over: the roll is at least the target. Roll Under: the roll is below the target",
+  "multiplier": "99 divided by the win chance in percent, rounded to four decimals",
+  "payout": "at a bet of 0.10 every payout of the session was 0.10 times the multiplier cut off after the fourth decimal of the payout (the same as the multiplier cut off after three decimals)"
+ },
+ "limits": {
+  "minChance": 0.01,
+  "maxChance": 98,
+  "minBet": 0.1,
+  "maxBet": 12500,
+  "maxPayout": 300000,
+  "evidence": [
+   "03-game-logic/02-lowest.png",
+   "03-game-logic/03-highest.png",
+   "03-game-logic/01a-rules.png"
+  ]
+ },
+ "source": "The roll is in Rainbet's verifier code. The rule for the multiplier and the payout is read from the game and from the server's answers, see the README."
+}

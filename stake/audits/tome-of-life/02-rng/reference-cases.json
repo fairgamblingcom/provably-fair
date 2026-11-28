@@ -1,0 +1,2387 @@
+[
+ {
+  "id": "calculation-page-123",
+  "source": "Stake's calculation page with server seed 123, client seed 123, nonce 1 and round 0: 02-rng/02a-calculation-page-123.png. Under the reel stops the page shows the symbol in the middle row of every reel.",
+  "serverSeed": "123",
+  "clientSeed": "123",
+  "nonce": 1,
+  "round": 0,
+  "expected": {
+   "stops": [
+    13,
+    28,
+    24,
+    22,
+    37
+   ],
+   "middleRow": [
+    "queen",
+    "jack",
+    "nine",
+    "jack",
+    "nine"
+   ]
+  }
+ },
+ {
+  "id": "precision-test",
+  "source": "Stake's calculation page: 02-rng/06-precision-test.png, 06a-precision-test-result.png and 06b-precision-test-bytes.png. All four bytes stop the first reel at position 6. The first three alone would stop it at position 5.",
+  "serverSeed": "fairgambling",
+  "clientSeed": "tomeoflifetest",
+  "nonce": 1885363,
+  "round": 0,
+  "expected": {
+   "stops": [
+    6,
+    21,
+    1,
+    28,
+    26
+   ]
+  }
+ },
+ {
+  "id": "calculation-page-nonce-1-round-0",
+  "source": "Stake's calculation page with the revealed server seed, the client seed of the session, nonce 1 and round 0: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 1,
+  "round": 0,
+  "expected": {
+   "stops": [
+    6,
+    17,
+    18,
+    25,
+    23
+   ],
+   "middleRow": [
+    "four",
+    "one",
+    "king",
+    "ace",
+    "queen"
+   ]
+  }
+ },
+ {
+  "id": "calculation-page-nonce-33-round-0",
+  "source": "Stake's calculation page with the revealed server seed, the client seed of the session, nonce 33 and round 0: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 33,
+  "round": 0,
+  "expected": {
+   "stops": [
+    23,
+    19,
+    18,
+    12,
+    2
+   ],
+   "middleRow": [
+    "king",
+    "scatter",
+    "king",
+    "five",
+    "jack"
+   ]
+  }
+ },
+ {
+  "id": "calculation-page-nonce-28-round-0",
+  "source": "Stake's calculation page with the revealed server seed, the client seed of the session, nonce 28 and round 0: 02-rng/05a-verifier-nonce-28-round-00.png.",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 28,
+  "round": 0,
+  "expected": {
+   "stops": [
+    12,
+    18,
+    19,
+    18,
+    0
+   ],
+   "middleRow": [
+    "scatter",
+    "nine",
+    "one",
+    "scatter",
+    "three"
+   ]
+  }
+ },
+ {
+  "id": "calculation-page-nonce-28-round-14",
+  "source": "Stake's calculation page with the revealed server seed, the client seed of the session, nonce 28 and round 14: 02-rng/05a-verifier-nonce-28-round-14.png.",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 28,
+  "round": 14,
+  "expected": {
+   "stops": [
+    14,
+    7,
+    8,
+    21,
+    22
+   ],
+   "middleRow": [
+    "jack",
+    "jack",
+    "queen",
+    "three",
+    "five"
+   ]
+  }
+ },
+ {
+  "id": "calculation-page-nonce-33-round-11",
+  "source": "Stake's calculation page with the revealed server seed, the client seed of the session, nonce 33 and round 11: 02-rng/05a-verifier-nonce-33-round-11.png.",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 33,
+  "round": 11,
+  "expected": {
+   "stops": [
+    21,
+    19,
+    0,
+    19,
+    32
+   ],
+   "middleRow": [
+    "queen",
+    "scatter",
+    "king",
+    "ten",
+    "jack"
+   ]
+  }
+ },
+ {
+  "id": "calculation-page-nonce-33-round-29",
+  "source": "Stake's calculation page with the revealed server seed, the client seed of the session, nonce 33 and round 29: 02-rng/05a-verifier-nonce-33-round-29.png.",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 33,
+  "round": 29,
+  "expected": {
+   "stops": [
+    19,
+    13,
+    12,
+    21,
+    32
+   ],
+   "middleRow": [
+    "king",
+    "one",
+    "jack",
+    "three",
+    "jack"
+   ]
+  }
+ },
+ {
+  "id": "session-1-nonce-1",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-01.png. Bet record: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 1,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      6,
+      17,
+      18,
+      25,
+      23
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-2",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-02.png. Bet record: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 2,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      17,
+      26,
+      27,
+      28,
+      32
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-3",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-03.png. Bet record: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 3,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      6,
+      13,
+      10,
+      10,
+      40
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-4",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-04.png. Bet record: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 4,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      14,
+      12,
+      20,
+      20,
+      31
+     ],
+     "paylines": [
+      {
+       "line": 3,
+       "symbol": "one",
+       "hits": 2,
+       "multiplier": 0.2
+      },
+      {
+       "line": 7,
+       "symbol": "one",
+       "hits": 2,
+       "multiplier": 0.2
+      },
+      {
+       "line": 17,
+       "symbol": "one",
+       "hits": 2,
+       "multiplier": 0.2
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0.6000000000000001,
+     "totalMultiplier": 0.6000000000000001,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0.6,
+   "multiplierOnRecord": 0.6,
+   "payout": 0.006,
+   "balanceChange": -0.004,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-5",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-05.png. Bet record: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 5,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      23,
+      19,
+      19,
+      8,
+      14
+     ],
+     "paylines": [],
+     "scatterMultiplier": 2,
+     "roundMultiplier": 2,
+     "totalMultiplier": 2,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 2,
+   "multiplierOnRecord": 2,
+   "payout": 0.02,
+   "balanceChange": 0.01,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-6",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-06.png. Bet record: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 6,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      8,
+      19,
+      25,
+      8,
+      38
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-7",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-07.png. Bet record: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 7,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      8,
+      18,
+      24,
+      5,
+      18
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-8",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-08.png. Bet record: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 8,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      18,
+      16,
+      25,
+      13,
+      35
+     ],
+     "paylines": [
+      {
+       "line": 8,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.1
+      },
+      {
+       "line": 12,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.1
+      },
+      {
+       "line": 18,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.1
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0.30000000000000004,
+     "totalMultiplier": 0.30000000000000004,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0.3,
+   "multiplierOnRecord": 0.3,
+   "payout": 0.003,
+   "balanceChange": -0.007,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-9",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-09.png. Bet record: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 9,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      9,
+      10,
+      21,
+      15,
+      25
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-10",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-10.png. Bet record: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 10,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      7,
+      29,
+      27,
+      14,
+      38
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-11",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-11.png. Bet record: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 11,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      27,
+      17,
+      4,
+      27,
+      28
+     ],
+     "paylines": [
+      {
+       "line": 4,
+       "symbol": "one",
+       "hits": 2,
+       "multiplier": 0.1
+      },
+      {
+       "line": 9,
+       "symbol": "nine",
+       "hits": 2,
+       "multiplier": 0.1
+      },
+      {
+       "line": 10,
+       "symbol": "one",
+       "hits": 2,
+       "multiplier": 0.1
+      },
+      {
+       "line": 13,
+       "symbol": "nine",
+       "hits": 2,
+       "multiplier": 0.1
+      },
+      {
+       "line": 19,
+       "symbol": "nine",
+       "hits": 2,
+       "multiplier": 0.1
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0.5,
+     "totalMultiplier": 0.5,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0.5,
+   "multiplierOnRecord": 0.5,
+   "payout": 0.005,
+   "balanceChange": -0.005,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-12",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-12.png. Bet record: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 12,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      9,
+      29,
+      25,
+      28,
+      24
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-13",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-13.png. Bet record: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 13,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      9,
+      24,
+      3,
+      12,
+      28
+     ],
+     "paylines": [
+      {
+       "line": 1,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.1
+      },
+      {
+       "line": 14,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.1
+      },
+      {
+       "line": 15,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.1
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0.30000000000000004,
+     "totalMultiplier": 0.30000000000000004,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0.3,
+   "multiplierOnRecord": 0.3,
+   "payout": 0.003,
+   "balanceChange": -0.007,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-14",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-14.png. Bet record: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 14,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      4,
+      8,
+      19,
+      0,
+      31
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-15",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-15.png. Bet record: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 15,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      7,
+      23,
+      20,
+      10,
+      27
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-16",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-16.png. Bet record: 02-rng/01c-bet-16-record.png, with the nonce and the seeds on 01d-bet-16-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 16,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      24,
+      21,
+      3,
+      16,
+      14
+     ],
+     "paylines": [
+      {
+       "line": 7,
+       "symbol": "ten",
+       "hits": 3,
+       "multiplier": 0.25
+      },
+      {
+       "line": 17,
+       "symbol": "ten",
+       "hits": 3,
+       "multiplier": 0.25
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0.5,
+     "totalMultiplier": 0.5,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0.5,
+   "multiplierOnRecord": 0.5,
+   "payout": 0.005,
+   "balanceChange": -0.005,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-17",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-17.png. Bet record: 02-rng/01c-bet-17-record.png, with the nonce and the seeds on 01d-bet-17-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 17,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      6,
+      5,
+      6,
+      9,
+      13
+     ],
+     "paylines": [
+      {
+       "line": 4,
+       "symbol": "ace",
+       "hits": 3,
+       "multiplier": 1
+      },
+      {
+       "line": 15,
+       "symbol": "four",
+       "hits": 3,
+       "multiplier": 1
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 2,
+     "totalMultiplier": 2,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 2,
+   "multiplierOnRecord": 2,
+   "payout": 0.02,
+   "balanceChange": 0.01,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-18",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-18.png. Bet record: 02-rng/01c-bet-18-record.png, with the nonce and the seeds on 01d-bet-18-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 18,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      7,
+      2,
+      27,
+      5,
+      7
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-19",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-19.png. Bet record: 02-rng/01c-bet-19-record.png, with the nonce and the seeds on 01d-bet-19-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 19,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      4,
+      18,
+      23,
+      1,
+      36
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-20",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-20.png. Bet record: 02-rng/01c-bet-20-record.png, with the nonce and the seeds on 01d-bet-20-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 20,
+  "bet": {
+   "lines": 20,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      7,
+      29,
+      0,
+      10,
+      2
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 20
+  }
+ },
+ {
+  "id": "session-1-nonce-21",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-21.png. Bet record: 02-rng/01c-bet-21-record.png, with the nonce and the seeds on 01d-bet-21-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 21,
+  "bet": {
+   "lines": 1,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      28,
+      6,
+      28,
+      16,
+      20
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 1
+  }
+ },
+ {
+  "id": "session-1-nonce-22",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-22.png. Bet record: 02-rng/01c-bet-22-record.png, with the nonce and the seeds on 01d-bet-22-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 22,
+  "bet": {
+   "lines": 1,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      11,
+      26,
+      14,
+      13,
+      31
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 1
+  }
+ },
+ {
+  "id": "session-1-nonce-23",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-23.png. Bet record: 02-rng/01c-bet-23-record.png, with the nonce and the seeds on 01d-bet-23-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 23,
+  "bet": {
+   "lines": 1,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      15,
+      4,
+      21,
+      23,
+      17
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 1
+  }
+ },
+ {
+  "id": "session-1-nonce-24",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-24.png. Bet record: 02-rng/01c-bet-24-record.png, with the nonce and the seeds on 01d-bet-24-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 24,
+  "bet": {
+   "lines": 1,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      17,
+      16,
+      25,
+      27,
+      9
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 1
+  }
+ },
+ {
+  "id": "session-1-nonce-25",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-25.png. Bet record: 02-rng/01c-bet-25-record.png, with the nonce and the seeds on 01d-bet-25-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 25,
+  "bet": {
+   "lines": 7,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      7,
+      15,
+      20,
+      2,
+      1
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 7
+  }
+ },
+ {
+  "id": "session-1-nonce-26",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-26.png. Bet record: 02-rng/01c-bet-26-record.png, with the nonce and the seeds on 01d-bet-26-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 26,
+  "bet": {
+   "lines": 7,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      25,
+      8,
+      0,
+      12,
+      17
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 7
+  }
+ },
+ {
+  "id": "session-1-nonce-27",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-27.png. Bet record: 02-rng/01c-bet-27-record.png, with the nonce and the seeds on 01d-bet-27-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 27,
+  "bet": {
+   "lines": 7,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      17,
+      17,
+      17,
+      9,
+      0
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 7
+  }
+ },
+ {
+  "id": "session-1-nonce-28",
+  "source": "Session of 2026-11-22. The reels after the last round and the balance: 02-rng/01b-bet-28.png. Bet record: 02-rng/01c-bet-28-record.png, with the nonce and the seeds on 01d-bet-28-nonce.png. The bet record shows every round: round 0 on the record itself, the others on 02-rng/01f-bet-28-round-01.png to 01f-bet-28-round-15.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 28,
+  "bet": {
+   "lines": 7,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      12,
+      18,
+      19,
+      18,
+      0
+     ],
+     "paylines": [],
+     "scatterMultiplier": 6,
+     "roundMultiplier": 6,
+     "totalMultiplier": 6,
+     "bonusRemaining": 15
+    },
+    {
+     "stops": [
+      17,
+      9,
+      10,
+      1,
+      24
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 6,
+     "bonusRemaining": 14
+    },
+    {
+     "stops": [
+      27,
+      1,
+      11,
+      28,
+      29
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 6,
+     "bonusRemaining": 13
+    },
+    {
+     "stops": [
+      21,
+      19,
+      22,
+      27,
+      7
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 6,
+     "bonusRemaining": 12
+    },
+    {
+     "stops": [
+      9,
+      23,
+      16,
+      22,
+      10
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 6,
+     "bonusRemaining": 11
+    },
+    {
+     "stops": [
+      13,
+      5,
+      12,
+      16,
+      17
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 6,
+     "bonusRemaining": 10
+    },
+    {
+     "stops": [
+      24,
+      0,
+      27,
+      17,
+      22
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 6,
+     "bonusRemaining": 9
+    },
+    {
+     "stops": [
+      7,
+      25,
+      17,
+      20,
+      2
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 6,
+     "bonusRemaining": 8
+    },
+    {
+     "stops": [
+      2,
+      27,
+      7,
+      2,
+      2
+     ],
+     "paylines": [
+      {
+       "line": 6,
+       "symbol": "queen",
+       "hits": 3,
+       "multiplier": 4.285714285714286
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 4.285714285714286,
+     "totalMultiplier": 10.285714285714285,
+     "bonusRemaining": 7
+    },
+    {
+     "stops": [
+      0,
+      21,
+      8,
+      21,
+      18
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 10.285714285714285,
+     "bonusRemaining": 6
+    },
+    {
+     "stops": [
+      5,
+      15,
+      21,
+      14,
+      35
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 10.285714285714285,
+     "bonusRemaining": 5
+    },
+    {
+     "stops": [
+      2,
+      14,
+      14,
+      0,
+      14
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 10.285714285714285,
+     "bonusRemaining": 4
+    },
+    {
+     "stops": [
+      9,
+      3,
+      0,
+      2,
+      34
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 10.285714285714285,
+     "bonusRemaining": 3
+    },
+    {
+     "stops": [
+      19,
+      10,
+      1,
+      12,
+      31
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 10.285714285714285,
+     "bonusRemaining": 2
+    },
+    {
+     "stops": [
+      14,
+      7,
+      8,
+      21,
+      22
+     ],
+     "paylines": [
+      {
+       "line": 2,
+       "symbol": "queen",
+       "hits": 3,
+       "multiplier": 4.285714285714286
+      },
+      {
+       "line": 5,
+       "symbol": "jack",
+       "hits": 3,
+       "multiplier": 4.285714285714286
+      },
+      {
+       "line": 6,
+       "symbol": "queen",
+       "hits": 3,
+       "multiplier": 2.142857142857143
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 10.714285714285714,
+     "totalMultiplier": 21,
+     "bonusRemaining": 1
+    },
+    {
+     "stops": [
+      24,
+      9,
+      22,
+      19,
+      20
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 21,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 21,
+   "multiplierOnRecord": 21,
+   "payout": 0.21,
+   "balanceChange": 0.2,
+   "roundMultipliersOnRecord": [
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4.29,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10.71,
+    0
+   ],
+   "linesOnRecord": 7
+  }
+ },
+ {
+  "id": "session-1-nonce-29",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-29.png. Bet record: 02-rng/01c-bet-29-record.png, with the nonce and the seeds on 01d-bet-29-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 29,
+  "bet": {
+   "lines": 13,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      28,
+      8,
+      29,
+      21,
+      21
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 13
+  }
+ },
+ {
+  "id": "session-1-nonce-30",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-30.png. Bet record: 02-rng/01c-bet-30-record.png, with the nonce and the seeds on 01d-bet-30-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 30,
+  "bet": {
+   "lines": 13,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      1,
+      6,
+      1,
+      5,
+      23
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 13
+  }
+ },
+ {
+  "id": "session-1-nonce-31",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-31.png. Bet record: 02-rng/01c-bet-31-record.png, with the nonce and the seeds on 01d-bet-31-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 31,
+  "bet": {
+   "lines": 13,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      13,
+      7,
+      12,
+      5,
+      39
+     ],
+     "paylines": [
+      {
+       "line": 11,
+       "symbol": "jack",
+       "hits": 4,
+       "multiplier": 1.9230769230769231
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 1.9230769230769231,
+     "totalMultiplier": 1.9230769230769231,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 1.9230769,
+   "multiplierOnRecord": 1.92,
+   "payout": 0.01923077,
+   "balanceChange": 0.00923077,
+   "linesOnRecord": 13
+  }
+ },
+ {
+  "id": "session-1-nonce-32",
+  "source": "Session of 2026-11-22. The reels after the spin and the balance: 02-rng/01b-bet-32.png. Bet record: 02-rng/01c-bet-32-record.png, with the nonce and the seeds on 01d-bet-32-nonce.png.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 32,
+  "bet": {
+   "lines": 13,
+   "amount": 0.01,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      29,
+      12,
+      13,
+      14,
+      22
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 0,
+   "multiplierOnRecord": 0,
+   "payout": 0,
+   "balanceChange": -0.01,
+   "linesOnRecord": 13
+  }
+ },
+ {
+  "id": "session-1-nonce-33",
+  "source": "Session of 2026-11-22. The reels after the last round and the balance: 02-rng/01b-bet-33.png. Bet record: 02-rng/01c-bet-33-record.png, with the nonce and the seeds on 01d-bet-33-nonce.png. The bet record shows every round: round 0 on the record itself, the others on 02-rng/01f-bet-33-round-01.png to 01f-bet-33-round-29.png. The bonus of this bet was bought: 02-rng/01g-bet-33-buy-bonus-price.png shows the price before the purchase.",
+  "serverSeedHash": "1b6efe70063aaccce14bc4fb3e8cbaa6a30239812c8d78bb028afaa73e87770b",
+  "serverSeed": "67558e1d6716b79d47442b9b861592c504ea8330668d84aed8f7f087895cf857",
+  "clientSeed": "fgtomeoflife20261122ah1r",
+  "nonce": 33,
+  "bet": {
+   "lines": 20,
+   "bought": true,
+   "amount": 0.0002,
+   "price": 0.0074,
+   "currency": "USDT"
+  },
+  "expected": {
+   "rounds": [
+    {
+     "stops": [
+      23,
+      19,
+      18,
+      12,
+      2
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 14
+    },
+    {
+     "stops": [
+      23,
+      27,
+      14,
+      9,
+      10
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 13
+    },
+    {
+     "stops": [
+      6,
+      7,
+      7,
+      7,
+      7
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 0,
+     "bonusRemaining": 12
+    },
+    {
+     "stops": [
+      7,
+      18,
+      3,
+      18,
+      21
+     ],
+     "paylines": [],
+     "scatterMultiplier": 6,
+     "roundMultiplier": 6,
+     "totalMultiplier": 6,
+     "bonusRemaining": 11
+    },
+    {
+     "stops": [
+      27,
+      7,
+      15,
+      7,
+      32
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 6,
+     "bonusRemaining": 10
+    },
+    {
+     "stops": [
+      6,
+      23,
+      20,
+      7,
+      23
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 6,
+     "bonusRemaining": 9
+    },
+    {
+     "stops": [
+      18,
+      4,
+      29,
+      17,
+      28
+     ],
+     "paylines": [
+      {
+       "line": 3,
+       "symbol": "king",
+       "hits": 3,
+       "multiplier": 1.5
+      },
+      {
+       "line": 9,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.6000000000000001
+      },
+      {
+       "line": 13,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.6000000000000001
+      },
+      {
+       "line": 19,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.6000000000000001
+      }
+     ],
+     "scatterMultiplier": 6,
+     "roundMultiplier": 9.3,
+     "totalMultiplier": 15.3,
+     "bonusRemaining": 8
+    },
+    {
+     "stops": [
+      27,
+      1,
+      11,
+      3,
+      19
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 15.3,
+     "bonusRemaining": 7
+    },
+    {
+     "stops": [
+      5,
+      22,
+      11,
+      8,
+      13
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 15.3,
+     "bonusRemaining": 6
+    },
+    {
+     "stops": [
+      12,
+      10,
+      10,
+      4,
+      34
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 15.3,
+     "bonusRemaining": 5
+    },
+    {
+     "stops": [
+      19,
+      14,
+      27,
+      22,
+      19
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 15.3,
+     "bonusRemaining": 4
+    },
+    {
+     "stops": [
+      21,
+      19,
+      0,
+      19,
+      32
+     ],
+     "paylines": [],
+     "scatterMultiplier": 18,
+     "roundMultiplier": 18,
+     "totalMultiplier": 33.3,
+     "bonusRemaining": 18
+    },
+    {
+     "stops": [
+      18,
+      7,
+      16,
+      0,
+      37
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 33.3,
+     "bonusRemaining": 17
+    },
+    {
+     "stops": [
+      21,
+      7,
+      6,
+      7,
+      23
+     ],
+     "paylines": [
+      {
+       "line": 3,
+       "symbol": "five",
+       "hits": 3,
+       "multiplier": 3
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 3,
+     "totalMultiplier": 36.3,
+     "bonusRemaining": 16
+    },
+    {
+     "stops": [
+      20,
+      25,
+      14,
+      20,
+      11
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 36.3,
+     "bonusRemaining": 15
+    },
+    {
+     "stops": [
+      4,
+      5,
+      10,
+      2,
+      17
+     ],
+     "paylines": [
+      {
+       "line": 10,
+       "symbol": "three",
+       "hits": 3,
+       "multiplier": 4.5
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 4.5,
+     "totalMultiplier": 40.8,
+     "bonusRemaining": 14
+    },
+    {
+     "stops": [
+      26,
+      22,
+      25,
+      12,
+      23
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 40.8,
+     "bonusRemaining": 13
+    },
+    {
+     "stops": [
+      8,
+      4,
+      8,
+      8,
+      12
+     ],
+     "paylines": [
+      {
+       "line": 3,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.6000000000000001
+      },
+      {
+       "line": 7,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.6000000000000001
+      },
+      {
+       "line": 8,
+       "symbol": "queen",
+       "hits": 3,
+       "multiplier": 0.75
+      },
+      {
+       "line": 9,
+       "symbol": "queen",
+       "hits": 3,
+       "multiplier": 1.5
+      },
+      {
+       "line": 12,
+       "symbol": "queen",
+       "hits": 3,
+       "multiplier": 1.5
+      },
+      {
+       "line": 17,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.6000000000000001
+      },
+      {
+       "line": 18,
+       "symbol": "queen",
+       "hits": 3,
+       "multiplier": 0.75
+      },
+      {
+       "line": 19,
+       "symbol": "queen",
+       "hits": 3,
+       "multiplier": 1.5
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 7.800000000000001,
+     "totalMultiplier": 48.599999999999994,
+     "bonusRemaining": 12
+    },
+    {
+     "stops": [
+      1,
+      6,
+      23,
+      22,
+      38
+     ],
+     "paylines": [
+      {
+       "line": 1,
+       "symbol": "queen",
+       "hits": 3,
+       "multiplier": 0.75
+      },
+      {
+       "line": 8,
+       "symbol": "queen",
+       "hits": 3,
+       "multiplier": 1.5
+      },
+      {
+       "line": 18,
+       "symbol": "queen",
+       "hits": 3,
+       "multiplier": 1.5
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 3.75,
+     "totalMultiplier": 52.349999999999994,
+     "bonusRemaining": 11
+    },
+    {
+     "stops": [
+      11,
+      4,
+      16,
+      23,
+      11
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 52.349999999999994,
+     "bonusRemaining": 10
+    },
+    {
+     "stops": [
+      2,
+      15,
+      16,
+      0,
+      21
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 52.349999999999994,
+     "bonusRemaining": 9
+    },
+    {
+     "stops": [
+      16,
+      25,
+      3,
+      20,
+      0
+     ],
+     "paylines": [
+      {
+       "line": 2,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.6000000000000001
+      },
+      {
+       "line": 6,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.6000000000000001
+      },
+      {
+       "line": 16,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.6000000000000001
+      },
+      {
+       "line": 20,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.6000000000000001
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 2.4000000000000004,
+     "totalMultiplier": 54.74999999999999,
+     "bonusRemaining": 8
+    },
+    {
+     "stops": [
+      14,
+      9,
+      29,
+      27,
+      15
+     ],
+     "paylines": [
+      {
+       "line": 5,
+       "symbol": "nine",
+       "hits": 4,
+       "multiplier": 7.5
+      },
+      {
+       "line": 11,
+       "symbol": "nine",
+       "hits": 2,
+       "multiplier": 0.6000000000000001
+      }
+     ],
+     "scatterMultiplier": 6,
+     "roundMultiplier": 14.1,
+     "totalMultiplier": 68.85,
+     "bonusRemaining": 7
+    },
+    {
+     "stops": [
+      29,
+      23,
+      10,
+      7,
+      31
+     ],
+     "paylines": [
+      {
+       "line": 12,
+       "symbol": "ten",
+       "hits": 4,
+       "multiplier": 3.75
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 3.75,
+     "totalMultiplier": 72.6,
+     "bonusRemaining": 6
+    },
+    {
+     "stops": [
+      25,
+      4,
+      16,
+      15,
+      16
+     ],
+     "paylines": [
+      {
+       "line": 3,
+       "symbol": "one",
+       "hits": 2,
+       "multiplier": 0.6000000000000001
+      },
+      {
+       "line": 7,
+       "symbol": "one",
+       "hits": 2,
+       "multiplier": 0.6000000000000001
+      },
+      {
+       "line": 17,
+       "symbol": "one",
+       "hits": 2,
+       "multiplier": 0.6000000000000001
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 1.8000000000000003,
+     "totalMultiplier": 74.39999999999999,
+     "bonusRemaining": 5
+    },
+    {
+     "stops": [
+      23,
+      11,
+      8,
+      9,
+      27
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 74.39999999999999,
+     "bonusRemaining": 4
+    },
+    {
+     "stops": [
+      18,
+      19,
+      15,
+      10,
+      31
+     ],
+     "paylines": [],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0,
+     "totalMultiplier": 74.39999999999999,
+     "bonusRemaining": 3
+    },
+    {
+     "stops": [
+      11,
+      8,
+      13,
+      17,
+      21
+     ],
+     "paylines": [],
+     "scatterMultiplier": 6,
+     "roundMultiplier": 6,
+     "totalMultiplier": 80.39999999999999,
+     "bonusRemaining": 2
+    },
+    {
+     "stops": [
+      8,
+      15,
+      15,
+      7,
+      23
+     ],
+     "paylines": [
+      {
+       "line": 5,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.30000000000000004
+      },
+      {
+       "line": 11,
+       "symbol": "two",
+       "hits": 2,
+       "multiplier": 0.30000000000000004
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0.6000000000000001,
+     "totalMultiplier": 80.99999999999999,
+     "bonusRemaining": 1
+    },
+    {
+     "stops": [
+      19,
+      13,
+      12,
+      21,
+      32
+     ],
+     "paylines": [
+      {
+       "line": 5,
+       "symbol": "one",
+       "hits": 2,
+       "multiplier": 0.30000000000000004
+      },
+      {
+       "line": 11,
+       "symbol": "one",
+       "hits": 2,
+       "multiplier": 0.30000000000000004
+      }
+     ],
+     "scatterMultiplier": 0,
+     "roundMultiplier": 0.6000000000000001,
+     "totalMultiplier": 81.59999999999998,
+     "bonusRemaining": 0
+    }
+   ],
+   "multiplier": 2.2054055,
+   "multiplierOnRecord": 2.21,
+   "payout": 0.01632,
+   "balanceChange": 0.00892,
+   "roundMultipliersOnRecord": [
+    0,
+    0,
+    0,
+    6,
+    0,
+    0,
+    9.3,
+    0,
+    0,
+    0,
+    0,
+    18,
+    0,
+    3,
+    0,
+    4.5,
+    0,
+    7.8,
+    3.75,
+    0,
+    0,
+    2.4,
+    14.1,
+    3.75,
+    1.8,
+    0,
+    0,
+    6,
+    0.6,
+    0.6
+   ],
+   "linesOnRecord": 20
+  }
+ }
+]

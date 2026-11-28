@@ -1,0 +1,280 @@
+{
+  "statedRtp": {
+    "value": 98,
+    "range": null,
+    "byBet": null,
+    "source": "The description under the game states an edge of 2.00 % and a 98% RTP (03-game-logic/04c-description.png)"
+  },
+  "rule": {
+    "cards": "an unlimited deck: every card is floor(float × 52). The player sets a number of cards from 5 to 36.",
+    "win": "the bet wins when all cards drawn are different cards",
+    "multiplier": "0.98 divided by the chance, 0.98 × 52^n / (52 × 51 × … × (52 − n + 1)). The game states it with two decimals, cut off, and pays on the full value."
+  },
+  "source": {
+    "multipliers": "The game at a bet amount of 0.1 on 2026-11-23: the multiplier and the profit it states for every number of cards, one screenshot each (the list below).",
+    "statedRtp": "The description under the game states an edge of 2.00 % (03-game-logic/04c-description.png) and, further down in the same text, a 98% RTP and a maximum multiplier of 15,181,603.62x."
+  },
+  "limits": {
+    "minCards": 5,
+    "maxCards": 36,
+    "maxBetAt36Cards": "The maximum bet amount is 0.07245611 USDT"
+  },
+  "settings": [
+    {
+      "cards": 5,
+      "multiplier": "1.19",
+      "profitAtBet01": "0.01900000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/02-lowest.png"
+    },
+    {
+      "cards": 6,
+      "multiplier": "1.32",
+      "profitAtBet01": "0.03200000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-06.png"
+    },
+    {
+      "cards": 7,
+      "multiplier": "1.49",
+      "profitAtBet01": "0.04900000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-07.png"
+    },
+    {
+      "cards": 8,
+      "multiplier": "1.72",
+      "profitAtBet01": "0.07200000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-08.png"
+    },
+    {
+      "cards": 9,
+      "multiplier": "2.04",
+      "profitAtBet01": "0.10400000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-09.png"
+    },
+    {
+      "cards": 10,
+      "multiplier": "2.46",
+      "profitAtBet01": "0.14600000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-10.png"
+    },
+    {
+      "cards": 11,
+      "multiplier": "3.05",
+      "profitAtBet01": "0.20500000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-11.png"
+    },
+    {
+      "cards": 12,
+      "multiplier": "3.87",
+      "profitAtBet01": "0.28700000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-12.png"
+    },
+    {
+      "cards": 13,
+      "multiplier": "5.03",
+      "profitAtBet01": "0.40300000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04-odd.png"
+    },
+    {
+      "cards": 14,
+      "multiplier": "6.71",
+      "profitAtBet01": "0.57100000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-14.png"
+    },
+    {
+      "cards": 15,
+      "multiplier": "9.19",
+      "profitAtBet01": "0.81900000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-15.png"
+    },
+    {
+      "cards": 16,
+      "multiplier": "12.91",
+      "profitAtBet01": "1.19100000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-16.png"
+    },
+    {
+      "cards": 17,
+      "multiplier": "18.65",
+      "profitAtBet01": "1.76500000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-17.png"
+    },
+    {
+      "cards": 18,
+      "multiplier": "27.72",
+      "profitAtBet01": "2.67200000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-18.png"
+    },
+    {
+      "cards": 19,
+      "multiplier": "42.39",
+      "profitAtBet01": "4.13900000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-19.png"
+    },
+    {
+      "cards": 20,
+      "multiplier": "66.80",
+      "profitAtBet01": "6.58000000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-20.png"
+    },
+    {
+      "cards": 21,
+      "multiplier": "108.55",
+      "profitAtBet01": "10.75500000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-21.png"
+    },
+    {
+      "cards": 22,
+      "multiplier": "182.10",
+      "profitAtBet01": "18.11000000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-22.png"
+    },
+    {
+      "cards": 23,
+      "multiplier": "315.64",
+      "profitAtBet01": "31.46400000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-23.png"
+    },
+    {
+      "cards": 24,
+      "multiplier": "565.97",
+      "profitAtBet01": "56.49700000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-24.png"
+    },
+    {
+      "cards": 25,
+      "multiplier": "1051.10",
+      "profitAtBet01": "105.01000000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-25.png"
+    },
+    {
+      "cards": 26,
+      "multiplier": "2024.34",
+      "profitAtBet01": "202.33400000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-26.png"
+    },
+    {
+      "cards": 27,
+      "multiplier": "4048.68",
+      "profitAtBet01": "404.76800000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-27.png"
+    },
+    {
+      "cards": 28,
+      "multiplier": "8421.25",
+      "profitAtBet01": "842.02500000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-28.png"
+    },
+    {
+      "cards": 29,
+      "multiplier": "18246.05",
+      "profitAtBet01": "1824.50500000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-29.png"
+    },
+    {
+      "cards": 30,
+      "multiplier": "41251.95",
+      "profitAtBet01": "4125.09500000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-30.png"
+    },
+    {
+      "cards": 31,
+      "multiplier": "97504.63",
+      "profitAtBet01": "9750.36300000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-31.png"
+    },
+    {
+      "cards": 32,
+      "multiplier": "241440.04",
+      "profitAtBet01": "24143.90400000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-32.png"
+    },
+    {
+      "cards": 33,
+      "multiplier": "627744.10",
+      "profitAtBet01": "62774.31000000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-33.png"
+    },
+    {
+      "cards": 34,
+      "multiplier": "1718036.50",
+      "profitAtBet01": "171803.55000000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-34.png"
+    },
+    {
+      "cards": 35,
+      "multiplier": "4963216.56",
+      "profitAtBet01": "496321.55600000",
+      "betLocked": false,
+      "message": null,
+      "screenshot": "03-game-logic/04b-cards-35.png"
+    },
+    {
+      "cards": 36,
+      "multiplier": "15181603.61",
+      "profitAtBet01": "1518160.26100000",
+      "betLocked": true,
+      "message": "The maximum bet amount is 0.07245611 USDT",
+      "screenshot": "03-game-logic/03-highest.png"
+    }
+  ]
+}

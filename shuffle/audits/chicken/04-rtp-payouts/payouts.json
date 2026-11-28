@@ -1,0 +1,105 @@
+{
+  "statedRtp": {
+    "value": 98,
+    "range": null,
+    "byBet": null,
+    "source": "The description under the game states an edge of 2.00 % and a 98% RTP (03-game-logic/04c-description.png)"
+  },
+  "rule": {
+    "lanes": "the road has 20 lanes, and the chicken can cross 19 of them at easy, 17 at medium, 15 at hard and 10 at expert",
+    "dangerLane": "20 minus that number of floats: value = floor(float × (20 − index)). The danger lane is the smallest value, lanes counted from 0.",
+    "multiplier": "after n lanes: 0.98 divided by the chance that the first n lanes are safe",
+    "payout": "the stake times the multiplier at the moment of the cash-out, nothing after the danger lane. The game shows the multiplier with two decimals, cut off, and pays on the full value."
+  },
+  "source": {
+    "multipliers": "The game lists the multiplier of every lane on the road. The lists below were read from the game on 2026-11-23 at a bet amount of 0.1. A screenshot shows the first five lanes of a list. Shuffle's server sends the multiplier after every lane that was crossed.",
+    "statedRtp": "The description under the game states an edge of 2.00 % (03-game-logic/04c-description.png) and, further down in the same text, a 98% RTP and a maximum multiplier of 181,060.88x."
+  },
+  "laneMultipliersShown": [
+    {
+      "difficulty": "easy",
+      "screenshot": "03-game-logic/02-lowest.png",
+      "multipliers": [
+        "1.03",
+        "1.08",
+        "1.15",
+        "1.22",
+        "1.30",
+        "1.40",
+        "1.50",
+        "1.63",
+        "1.78",
+        "1.96",
+        "2.17",
+        "2.45",
+        "2.80",
+        "3.26",
+        "3.92",
+        "4.90",
+        "6.53",
+        "9.80",
+        "19.60"
+      ]
+    },
+    {
+      "difficulty": "expert",
+      "screenshot": "03-game-logic/03-highest.png",
+      "multipliers": [
+        "1.96",
+        "4.13",
+        "9.30",
+        "22.60",
+        "60.29",
+        "180.87",
+        "633.07",
+        "2743.34",
+        "16460.08",
+        "181060.88"
+      ]
+    },
+    {
+      "difficulty": "hard",
+      "screenshot": "03-game-logic/04-odd.png",
+      "multipliers": [
+        "1.30",
+        "1.77",
+        "2.45",
+        "3.47",
+        "5.05",
+        "7.58",
+        "11.80",
+        "19.18",
+        "32.88",
+        "60.29",
+        "120.58",
+        "271.32",
+        "723.51",
+        "2532.32",
+        "15193.91"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "screenshot": "03-game-logic/04a-medium.png",
+      "multipliers": [
+        "1.15",
+        "1.36",
+        "1.64",
+        "1.99",
+        "2.45",
+        "3.06",
+        "3.90",
+        "5.07",
+        "6.77",
+        "9.30",
+        "13.30",
+        "19.94",
+        "31.92",
+        "55.85",
+        "111.71",
+        "279.30",
+        "1117.20"
+      ]
+    }
+  ]
+}

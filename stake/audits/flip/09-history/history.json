@@ -1,0 +1,7 @@
+[
+  {
+    "date": "2026-11-21",
+    "event": "First session",
+    "detail": "22 bets on client seed fgflip20261121i4zy, nonces 1 to 22. Seed commitment, rotation and every flip of all 22 rounds reproduce. Algorithm written and checked against Stake's calculation page, exact RTP computed, 10,000,000 rounds simulated. 13 standard screenshots and 75 extras taken, including the multiplier after every correct pick, the bet record of every bet, Stake's calculation for the first and the last bet and the precision test."
+  }
+]

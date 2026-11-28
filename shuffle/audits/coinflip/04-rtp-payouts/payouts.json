@@ -1,0 +1,1117 @@
+{
+  "statedRtp": {
+    "value": 98,
+    "range": null,
+    "byBet": null,
+    "source": "The description under the game states an edge of 2.00 % and a 98% RTP (03-game-logic/04c-description.png)"
+  },
+  "rule": {
+    "flip": "one float per flip: floor(float × 2), 0 is heads and 1 is tails",
+    "classic": "one flip, a correct call pays 1.96 times the stake",
+    "continuous": "Classic mode with Continuous switched on: after every correct call the player can cash out or call again, the multiplier is 0.98 × 2^n after n correct calls, a wrong call loses the stake",
+    "target": "1 to 20 coins and a minimum number of them that must show the side bet on: the bet pays 0.98 divided by the chance. The game states this multiplier with four decimals and pays on the full value."
+  },
+  "source": {
+    "target": "The game at a bet amount of 0.1 on 2026-11-22: the multiplier and the chance it states for every number of coins and every minimum it takes, one screenshot each (the list below).",
+    "classic": "The winning bets of the session: 1.96 for one flip, 1.96 and 3.92 at the cash-out with Continuous switched on.",
+    "statedRtp": "The description under the game states an edge of 2.00 % (03-game-logic/04c-description.png) and, further down in the same text, a 98% RTP, 1.96x for a winning flip, a multiplier that doubles with every successful flip and a highest multiplier of 1,027,604.48x."
+  },
+  "targetSettings": [
+    {
+      "coins": 1,
+      "min": 1,
+      "multiplier": "1.9600",
+      "chancePercent": "50.00",
+      "lowestMinTheGameTakes": 1,
+      "screenshot": "03-game-logic/02-lowest.png"
+    },
+    {
+      "coins": 2,
+      "min": 1,
+      "multiplier": "1.3067",
+      "chancePercent": "75.00",
+      "lowestMinTheGameTakes": 1,
+      "screenshot": "03-game-logic/04b-target-02-coins-01-heads.png"
+    },
+    {
+      "coins": 2,
+      "min": 2,
+      "multiplier": "3.9200",
+      "chancePercent": "25.00",
+      "lowestMinTheGameTakes": 1,
+      "screenshot": "03-game-logic/04b-target-02-coins-02-heads.png"
+    },
+    {
+      "coins": 3,
+      "min": 2,
+      "multiplier": "1.9600",
+      "chancePercent": "50.00",
+      "lowestMinTheGameTakes": 2,
+      "screenshot": "03-game-logic/04b-target-03-coins-02-heads.png"
+    },
+    {
+      "coins": 3,
+      "min": 3,
+      "multiplier": "7.8400",
+      "chancePercent": "12.50",
+      "lowestMinTheGameTakes": 2,
+      "screenshot": "03-game-logic/04b-target-03-coins-03-heads.png"
+    },
+    {
+      "coins": 4,
+      "min": 2,
+      "multiplier": "1.4255",
+      "chancePercent": "68.75",
+      "lowestMinTheGameTakes": 2,
+      "screenshot": "03-game-logic/04b-target-04-coins-02-heads.png"
+    },
+    {
+      "coins": 4,
+      "min": 3,
+      "multiplier": "3.1360",
+      "chancePercent": "31.25",
+      "lowestMinTheGameTakes": 2,
+      "screenshot": "03-game-logic/04b-target-04-coins-03-heads.png"
+    },
+    {
+      "coins": 4,
+      "min": 4,
+      "multiplier": "15.6800",
+      "chancePercent": "6.25",
+      "lowestMinTheGameTakes": 2,
+      "screenshot": "03-game-logic/04b-target-04-coins-04-heads.png"
+    },
+    {
+      "coins": 5,
+      "min": 2,
+      "multiplier": "1.2062",
+      "chancePercent": "81.25",
+      "lowestMinTheGameTakes": 2,
+      "screenshot": "03-game-logic/04b-target-05-coins-02-heads.png"
+    },
+    {
+      "coins": 5,
+      "min": 3,
+      "multiplier": "1.9600",
+      "chancePercent": "50.00",
+      "lowestMinTheGameTakes": 2,
+      "screenshot": "03-game-logic/04b-target-05-coins-03-heads.png"
+    },
+    {
+      "coins": 5,
+      "min": 4,
+      "multiplier": "5.2267",
+      "chancePercent": "18.75",
+      "lowestMinTheGameTakes": 2,
+      "screenshot": "03-game-logic/04b-target-05-coins-04-heads.png"
+    },
+    {
+      "coins": 5,
+      "min": 5,
+      "multiplier": "31.3600",
+      "chancePercent": "3.13",
+      "lowestMinTheGameTakes": 2,
+      "screenshot": "03-game-logic/04b-target-05-coins-05-heads.png"
+    },
+    {
+      "coins": 6,
+      "min": 3,
+      "multiplier": "1.4933",
+      "chancePercent": "65.63",
+      "lowestMinTheGameTakes": 3,
+      "screenshot": "03-game-logic/04b-target-06-coins-03-heads.png"
+    },
+    {
+      "coins": 6,
+      "min": 4,
+      "multiplier": "2.8509",
+      "chancePercent": "34.38",
+      "lowestMinTheGameTakes": 3,
+      "screenshot": "03-game-logic/04b-target-06-coins-04-heads.png"
+    },
+    {
+      "coins": 6,
+      "min": 5,
+      "multiplier": "8.9600",
+      "chancePercent": "10.94",
+      "lowestMinTheGameTakes": 3,
+      "screenshot": "03-game-logic/04b-target-06-coins-05-heads.png"
+    },
+    {
+      "coins": 6,
+      "min": 6,
+      "multiplier": "62.7200",
+      "chancePercent": "1.56",
+      "lowestMinTheGameTakes": 3,
+      "screenshot": "03-game-logic/04b-target-06-coins-06-heads.png"
+    },
+    {
+      "coins": 7,
+      "min": 3,
+      "multiplier": "1.2671",
+      "chancePercent": "77.34",
+      "lowestMinTheGameTakes": 3,
+      "screenshot": "03-game-logic/04b-target-07-coins-03-heads.png"
+    },
+    {
+      "coins": 7,
+      "min": 4,
+      "multiplier": "1.9600",
+      "chancePercent": "50.00",
+      "lowestMinTheGameTakes": 3,
+      "screenshot": "03-game-logic/04b-target-07-coins-04-heads.png"
+    },
+    {
+      "coins": 7,
+      "min": 5,
+      "multiplier": "4.3255",
+      "chancePercent": "22.66",
+      "lowestMinTheGameTakes": 3,
+      "screenshot": "03-game-logic/04-odd.png"
+    },
+    {
+      "coins": 7,
+      "min": 6,
+      "multiplier": "15.6800",
+      "chancePercent": "6.25",
+      "lowestMinTheGameTakes": 3,
+      "screenshot": "03-game-logic/04b-target-07-coins-06-heads.png"
+    },
+    {
+      "coins": 7,
+      "min": 7,
+      "multiplier": "125.4400",
+      "chancePercent": "0.78",
+      "lowestMinTheGameTakes": 3,
+      "screenshot": "03-game-logic/04b-target-07-coins-07-heads.png"
+    },
+    {
+      "coins": 8,
+      "min": 4,
+      "multiplier": "1.5391",
+      "chancePercent": "63.67",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-08-coins-04-heads.png"
+    },
+    {
+      "coins": 8,
+      "min": 5,
+      "multiplier": "2.6976",
+      "chancePercent": "36.33",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-08-coins-05-heads.png"
+    },
+    {
+      "coins": 8,
+      "min": 6,
+      "multiplier": "6.7805",
+      "chancePercent": "14.45",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-08-coins-06-heads.png"
+    },
+    {
+      "coins": 8,
+      "min": 7,
+      "multiplier": "27.8756",
+      "chancePercent": "3.52",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-08-coins-07-heads.png"
+    },
+    {
+      "coins": 8,
+      "min": 8,
+      "multiplier": "250.8800",
+      "chancePercent": "0.39",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-08-coins-08-heads.png"
+    },
+    {
+      "coins": 9,
+      "min": 4,
+      "multiplier": "1.3135",
+      "chancePercent": "74.61",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-09-coins-04-heads.png"
+    },
+    {
+      "coins": 9,
+      "min": 5,
+      "multiplier": "1.9600",
+      "chancePercent": "50.00",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-09-coins-05-heads.png"
+    },
+    {
+      "coins": 9,
+      "min": 6,
+      "multiplier": "3.8597",
+      "chancePercent": "25.39",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-09-coins-06-heads.png"
+    },
+    {
+      "coins": 9,
+      "min": 7,
+      "multiplier": "10.9078",
+      "chancePercent": "8.98",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-09-coins-07-heads.png"
+    },
+    {
+      "coins": 9,
+      "min": 8,
+      "multiplier": "50.1760",
+      "chancePercent": "1.95",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-09-coins-08-heads.png"
+    },
+    {
+      "coins": 9,
+      "min": 9,
+      "multiplier": "501.7600",
+      "chancePercent": "0.20",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-09-coins-09-heads.png"
+    },
+    {
+      "coins": 10,
+      "min": 4,
+      "multiplier": "1.1834",
+      "chancePercent": "82.81",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-10-coins-04-heads.png"
+    },
+    {
+      "coins": 10,
+      "min": 5,
+      "multiplier": "1.5729",
+      "chancePercent": "62.30",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-10-coins-05-heads.png"
+    },
+    {
+      "coins": 10,
+      "min": 6,
+      "multiplier": "2.5998",
+      "chancePercent": "37.70",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-10-coins-06-heads.png"
+    },
+    {
+      "coins": 10,
+      "min": 7,
+      "multiplier": "5.7018",
+      "chancePercent": "17.19",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-10-coins-07-heads.png"
+    },
+    {
+      "coins": 10,
+      "min": 8,
+      "multiplier": "17.9200",
+      "chancePercent": "5.47",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-10-coins-08-heads.png"
+    },
+    {
+      "coins": 10,
+      "min": 9,
+      "multiplier": "91.2291",
+      "chancePercent": "1.07",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-10-coins-09-heads.png"
+    },
+    {
+      "coins": 10,
+      "min": 10,
+      "multiplier": "1003.5200",
+      "chancePercent": "0.098",
+      "lowestMinTheGameTakes": 4,
+      "screenshot": "03-game-logic/04b-target-10-coins-10-heads.png"
+    },
+    {
+      "coins": 11,
+      "min": 5,
+      "multiplier": "1.3506",
+      "chancePercent": "72.56",
+      "lowestMinTheGameTakes": 5,
+      "screenshot": "03-game-logic/04b-target-11-coins-05-heads.png"
+    },
+    {
+      "coins": 11,
+      "min": 6,
+      "multiplier": "1.9600",
+      "chancePercent": "50.00",
+      "lowestMinTheGameTakes": 5,
+      "screenshot": "03-game-logic/04b-target-11-coins-06-heads.png"
+    },
+    {
+      "coins": 11,
+      "min": 7,
+      "multiplier": "3.5712",
+      "chancePercent": "27.44",
+      "lowestMinTheGameTakes": 5,
+      "screenshot": "03-game-logic/04b-target-11-coins-07-heads.png"
+    },
+    {
+      "coins": 11,
+      "min": 8,
+      "multiplier": "8.6510",
+      "chancePercent": "11.33",
+      "lowestMinTheGameTakes": 5,
+      "screenshot": "03-game-logic/04b-target-11-coins-08-heads.png"
+    },
+    {
+      "coins": 11,
+      "min": 9,
+      "multiplier": "29.9558",
+      "chancePercent": "3.27",
+      "lowestMinTheGameTakes": 5,
+      "screenshot": "03-game-logic/04b-target-11-coins-09-heads.png"
+    },
+    {
+      "coins": 11,
+      "min": 10,
+      "multiplier": "167.2533",
+      "chancePercent": "0.59",
+      "lowestMinTheGameTakes": 5,
+      "screenshot": "03-game-logic/04b-target-11-coins-10-heads.png"
+    },
+    {
+      "coins": 11,
+      "min": 11,
+      "multiplier": "2007.0400",
+      "chancePercent": "0.049",
+      "lowestMinTheGameTakes": 5,
+      "screenshot": "03-game-logic/04b-target-11-coins-11-heads.png"
+    },
+    {
+      "coins": 12,
+      "min": 5,
+      "multiplier": "1.2157",
+      "chancePercent": "80.62",
+      "lowestMinTheGameTakes": 5,
+      "screenshot": "03-game-logic/04b-target-12-coins-05-heads.png"
+    },
+    {
+      "coins": 12,
+      "min": 6,
+      "multiplier": "1.5992",
+      "chancePercent": "61.28",
+      "lowestMinTheGameTakes": 5,
+      "screenshot": "03-game-logic/04b-target-12-coins-06-heads.png"
+    },
+    {
+      "coins": 12,
+      "min": 7,
+      "multiplier": "2.5309",
+      "chancePercent": "38.72",
+      "lowestMinTheGameTakes": 5,
+      "screenshot": "03-game-logic/04b-target-12-coins-07-heads.png"
+    },
+    {
+      "coins": 12,
+      "min": 8,
+      "multiplier": "5.0555",
+      "chancePercent": "19.38",
+      "lowestMinTheGameTakes": 5,
+      "screenshot": "03-game-logic/04b-target-12-coins-08-heads.png"
+    },
+    {
+      "coins": 12,
+      "min": 9,
+      "multiplier": "13.4250",
+      "chancePercent": "7.30",
+      "lowestMinTheGameTakes": 5,
+      "screenshot": "03-game-logic/04b-target-12-coins-09-heads.png"
+    },
+    {
+      "coins": 12,
+      "min": 10,
+      "multiplier": "50.8111",
+      "chancePercent": "1.93",
+      "lowestMinTheGameTakes": 5,
+      "screenshot": "03-game-logic/04b-target-12-coins-10-heads.png"
+    },
+    {
+      "coins": 12,
+      "min": 11,
+      "multiplier": "308.7754",
+      "chancePercent": "0.32",
+      "lowestMinTheGameTakes": 5,
+      "screenshot": "03-game-logic/04b-target-12-coins-11-heads.png"
+    },
+    {
+      "coins": 12,
+      "min": 12,
+      "multiplier": "4014.0800",
+      "chancePercent": "0.024",
+      "lowestMinTheGameTakes": 5,
+      "screenshot": "03-game-logic/04b-target-12-coins-12-heads.png"
+    },
+    {
+      "coins": 13,
+      "min": 6,
+      "multiplier": "1.3813",
+      "chancePercent": "70.95",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-13-coins-06-heads.png"
+    },
+    {
+      "coins": 13,
+      "min": 7,
+      "multiplier": "1.9600",
+      "chancePercent": "50.00",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-13-coins-07-heads.png"
+    },
+    {
+      "coins": 13,
+      "min": 8,
+      "multiplier": "3.3732",
+      "chancePercent": "29.05",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-13-coins-08-heads.png"
+    },
+    {
+      "coins": 13,
+      "min": 9,
+      "multiplier": "7.3451",
+      "chancePercent": "13.34",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-13-coins-09-heads.png"
+    },
+    {
+      "coins": 13,
+      "min": 10,
+      "multiplier": "21.2385",
+      "chancePercent": "4.61",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-13-coins-10-heads.png"
+    },
+    {
+      "coins": 13,
+      "min": 11,
+      "multiplier": "87.2626",
+      "chancePercent": "1.12",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-13-coins-11-heads.png"
+    },
+    {
+      "coins": 13,
+      "min": 12,
+      "multiplier": "573.4400",
+      "chancePercent": "0.17",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-13-coins-12-heads.png"
+    },
+    {
+      "coins": 13,
+      "min": 13,
+      "multiplier": "8028.1600",
+      "chancePercent": "0.012",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-13-coins-13-heads.png"
+    },
+    {
+      "coins": 14,
+      "min": 6,
+      "multiplier": "1.2436",
+      "chancePercent": "78.80",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-14-coins-06-heads.png"
+    },
+    {
+      "coins": 14,
+      "min": 7,
+      "multiplier": "1.6205",
+      "chancePercent": "60.47",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-14-coins-07-heads.png"
+    },
+    {
+      "coins": 14,
+      "min": 8,
+      "multiplier": "2.4794",
+      "chancePercent": "39.53",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-14-coins-08-heads.png"
+    },
+    {
+      "coins": 14,
+      "min": 9,
+      "multiplier": "4.6232",
+      "chancePercent": "21.20",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-14-coins-09-heads.png"
+    },
+    {
+      "coins": 14,
+      "min": 10,
+      "multiplier": "10.9152",
+      "chancePercent": "8.98",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-14-coins-10-heads.png"
+    },
+    {
+      "coins": 14,
+      "min": 11,
+      "multiplier": "34.1624",
+      "chancePercent": "2.87",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-14-coins-11-heads.png"
+    },
+    {
+      "coins": 14,
+      "min": 12,
+      "multiplier": "151.4747",
+      "chancePercent": "0.65",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-14-coins-12-heads.png"
+    },
+    {
+      "coins": 14,
+      "min": 13,
+      "multiplier": "1070.4213",
+      "chancePercent": "0.092",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-14-coins-13-heads.png"
+    },
+    {
+      "coins": 14,
+      "min": 14,
+      "multiplier": "16056.3200",
+      "chancePercent": "0.0061",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-14-coins-14-heads.png"
+    },
+    {
+      "coins": 15,
+      "min": 6,
+      "multiplier": "1.1541",
+      "chancePercent": "84.91",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-15-coins-06-heads.png"
+    },
+    {
+      "coins": 15,
+      "min": 7,
+      "multiplier": "1.4073",
+      "chancePercent": "69.64",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-15-coins-07-heads.png"
+    },
+    {
+      "coins": 15,
+      "min": 8,
+      "multiplier": "1.9600",
+      "chancePercent": "50.00",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-15-coins-08-heads.png"
+    },
+    {
+      "coins": 15,
+      "min": 9,
+      "multiplier": "3.2277",
+      "chancePercent": "30.36",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-15-coins-09-heads.png"
+    },
+    {
+      "coins": 15,
+      "min": 10,
+      "multiplier": "6.4953",
+      "chancePercent": "15.09",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-15-coins-10-heads.png"
+    },
+    {
+      "coins": 15,
+      "min": 11,
+      "multiplier": "16.5444",
+      "chancePercent": "5.92",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-15-coins-11-heads.png"
+    },
+    {
+      "coins": 15,
+      "min": 12,
+      "multiplier": "55.7511",
+      "chancePercent": "1.76",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-15-coins-12-heads.png"
+    },
+    {
+      "coins": 15,
+      "min": 13,
+      "multiplier": "265.3937",
+      "chancePercent": "0.37",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-15-coins-13-heads.png"
+    },
+    {
+      "coins": 15,
+      "min": 14,
+      "multiplier": "2007.0400",
+      "chancePercent": "0.049",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-15-coins-14-heads.png"
+    },
+    {
+      "coins": 15,
+      "min": 15,
+      "multiplier": "32112.6400",
+      "chancePercent": "0.0031",
+      "lowestMinTheGameTakes": 6,
+      "screenshot": "03-game-logic/04b-target-15-coins-15-heads.png"
+    },
+    {
+      "coins": 16,
+      "min": 7,
+      "multiplier": "1.2682",
+      "chancePercent": "77.28",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-16-coins-07-heads.png"
+    },
+    {
+      "coins": 16,
+      "min": 8,
+      "multiplier": "1.6383",
+      "chancePercent": "59.82",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-16-coins-08-heads.png"
+    },
+    {
+      "coins": 16,
+      "min": 9,
+      "multiplier": "2.4390",
+      "chancePercent": "40.18",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-16-coins-09-heads.png"
+    },
+    {
+      "coins": 16,
+      "min": 10,
+      "multiplier": "4.3124",
+      "chancePercent": "22.72",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-16-coins-10-heads.png"
+    },
+    {
+      "coins": 16,
+      "min": 11,
+      "multiplier": "9.3283",
+      "chancePercent": "10.51",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-16-coins-11-heads.png"
+    },
+    {
+      "coins": 16,
+      "min": 12,
+      "multiplier": "25.5166",
+      "chancePercent": "3.84",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-16-coins-12-heads.png"
+    },
+    {
+      "coins": 16,
+      "min": 13,
+      "multiplier": "92.1453",
+      "chancePercent": "1.06",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-16-coins-13-heads.png"
+    },
+    {
+      "coins": 16,
+      "min": 14,
+      "multiplier": "468.7977",
+      "chancePercent": "0.21",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-16-coins-14-heads.png"
+    },
+    {
+      "coins": 16,
+      "min": 15,
+      "multiplier": "3777.9576",
+      "chancePercent": "0.026",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-16-coins-15-heads.png"
+    },
+    {
+      "coins": 16,
+      "min": 16,
+      "multiplier": "64225.2800",
+      "chancePercent": "0.0015",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-16-coins-16-heads.png"
+    },
+    {
+      "coins": 17,
+      "min": 7,
+      "multiplier": "1.1753",
+      "chancePercent": "83.38",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-17-coins-07-heads.png"
+    },
+    {
+      "coins": 17,
+      "min": 8,
+      "multiplier": "1.4297",
+      "chancePercent": "68.55",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-17-coins-08-heads.png"
+    },
+    {
+      "coins": 17,
+      "min": 9,
+      "multiplier": "1.9600",
+      "chancePercent": "50.00",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-17-coins-09-heads.png"
+    },
+    {
+      "coins": 17,
+      "min": 10,
+      "multiplier": "3.1158",
+      "chancePercent": "31.45",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-17-coins-10-heads.png"
+    },
+    {
+      "coins": 17,
+      "min": 11,
+      "multiplier": "5.8982",
+      "chancePercent": "16.62",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-17-coins-11-heads.png"
+    },
+    {
+      "coins": 17,
+      "min": 12,
+      "multiplier": "13.6620",
+      "chancePercent": "7.17",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-17-coins-12-heads.png"
+    },
+    {
+      "coins": 17,
+      "min": 13,
+      "multiplier": "39.9659",
+      "chancePercent": "2.45",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-17-coins-13-heads.png"
+    },
+    {
+      "coins": 17,
+      "min": 14,
+      "multiplier": "154.0175",
+      "chancePercent": "0.64",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-17-coins-14-heads.png"
+    },
+    {
+      "coins": 17,
+      "min": 15,
+      "multiplier": "834.0945",
+      "chancePercent": "0.12",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-17-coins-15-heads.png"
+    },
+    {
+      "coins": 17,
+      "min": 16,
+      "multiplier": "7136.1422",
+      "chancePercent": "0.014",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-17-coins-16-heads.png"
+    },
+    {
+      "coins": 17,
+      "min": 17,
+      "multiplier": "128450.5600",
+      "chancePercent": "0.00076",
+      "lowestMinTheGameTakes": 7,
+      "screenshot": "03-game-logic/04b-target-17-coins-17-heads.png"
+    },
+    {
+      "coins": 18,
+      "min": 8,
+      "multiplier": "1.2901",
+      "chancePercent": "75.97",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-18-coins-08-heads.png"
+    },
+    {
+      "coins": 18,
+      "min": 9,
+      "multiplier": "1.6534",
+      "chancePercent": "59.27",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-18-coins-09-heads.png"
+    },
+    {
+      "coins": 18,
+      "min": 10,
+      "multiplier": "2.4063",
+      "chancePercent": "40.73",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-18-coins-10-heads.png"
+    },
+    {
+      "coins": 18,
+      "min": 11,
+      "multiplier": "4.0775",
+      "chancePercent": "24.03",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-18-coins-11-heads.png"
+    },
+    {
+      "coins": 18,
+      "min": 12,
+      "multiplier": "8.2393",
+      "chancePercent": "11.89",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-18-coins-12-heads.png"
+    },
+    {
+      "coins": 18,
+      "min": 13,
+      "multiplier": "20.3631",
+      "chancePercent": "4.81",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-18-coins-13-heads.png"
+    },
+    {
+      "coins": 18,
+      "min": 14,
+      "multiplier": "63.4637",
+      "chancePercent": "1.54",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-18-coins-14-heads.png"
+    },
+    {
+      "coins": 18,
+      "min": 15,
+      "multiplier": "260.0214",
+      "chancePercent": "0.38",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-18-coins-15-heads.png"
+    },
+    {
+      "coins": 18,
+      "min": 16,
+      "multiplier": "1493.6112",
+      "chancePercent": "0.066",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-18-coins-16-heads.png"
+    },
+    {
+      "coins": 18,
+      "min": 17,
+      "multiplier": "13521.1116",
+      "chancePercent": "0.0072",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-18-coins-17-heads.png"
+    },
+    {
+      "coins": 18,
+      "min": 18,
+      "multiplier": "256901.1200",
+      "chancePercent": "0.00038",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-18-coins-18-heads.png"
+    },
+    {
+      "coins": 19,
+      "min": 8,
+      "multiplier": "1.1946",
+      "chancePercent": "82.04",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-19-coins-08-heads.png"
+    },
+    {
+      "coins": 19,
+      "min": 9,
+      "multiplier": "1.4493",
+      "chancePercent": "67.62",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-19-coins-09-heads.png"
+    },
+    {
+      "coins": 19,
+      "min": 10,
+      "multiplier": "1.9600",
+      "chancePercent": "50.00",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-19-coins-10-heads.png"
+    },
+    {
+      "coins": 19,
+      "min": 11,
+      "multiplier": "3.0265",
+      "chancePercent": "32.38",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-19-coins-11-heads.png"
+    },
+    {
+      "coins": 19,
+      "min": 12,
+      "multiplier": "5.4553",
+      "chancePercent": "17.96",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-19-coins-12-heads.png"
+    },
+    {
+      "coins": 19,
+      "min": 13,
+      "multiplier": "11.7317",
+      "chancePercent": "8.35",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-19-coins-13-heads.png"
+    },
+    {
+      "coins": 19,
+      "min": 14,
+      "multiplier": "30.8331",
+      "chancePercent": "3.18",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-19-coins-14-heads.png"
+    },
+    {
+      "coins": 19,
+      "min": 15,
+      "multiplier": "102.0259",
+      "chancePercent": "0.96",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-19-coins-15-heads.png"
+    },
+    {
+      "coins": 19,
+      "min": 16,
+      "multiplier": "442.9330",
+      "chancePercent": "0.22",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-19-coins-16-heads.png"
+    },
+    {
+      "coins": 19,
+      "min": 17,
+      "multiplier": "2690.0641",
+      "chancePercent": "0.036",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-19-coins-17-heads.png"
+    },
+    {
+      "coins": 19,
+      "min": 18,
+      "multiplier": "25690.1120",
+      "chancePercent": "0.0038",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-19-coins-18-heads.png"
+    },
+    {
+      "coins": 19,
+      "min": 19,
+      "multiplier": "513802.2400",
+      "chancePercent": "0.00019",
+      "lowestMinTheGameTakes": 8,
+      "screenshot": "03-game-logic/04b-target-19-coins-19-heads.png"
+    },
+    {
+      "coins": 20,
+      "min": 9,
+      "multiplier": "1.3097",
+      "chancePercent": "74.83",
+      "lowestMinTheGameTakes": 9,
+      "screenshot": "03-game-logic/04b-target-20-coins-09-heads.png"
+    },
+    {
+      "coins": 20,
+      "min": 10,
+      "multiplier": "1.6664",
+      "chancePercent": "58.81",
+      "lowestMinTheGameTakes": 9,
+      "screenshot": "03-game-logic/04b-target-20-coins-10-heads.png"
+    },
+    {
+      "coins": 20,
+      "min": 11,
+      "multiplier": "2.3792",
+      "chancePercent": "41.19",
+      "lowestMinTheGameTakes": 9,
+      "screenshot": "03-game-logic/04b-target-20-coins-11-heads.png"
+    },
+    {
+      "coins": 20,
+      "min": 12,
+      "multiplier": "3.8932",
+      "chancePercent": "25.17",
+      "lowestMinTheGameTakes": 9,
+      "screenshot": "03-game-logic/04b-target-20-coins-12-heads.png"
+    },
+    {
+      "coins": 20,
+      "min": 13,
+      "multiplier": "7.4475",
+      "chancePercent": "13.16",
+      "lowestMinTheGameTakes": 9,
+      "screenshot": "03-game-logic/04b-target-20-coins-13-heads.png"
+    },
+    {
+      "coins": 20,
+      "min": 14,
+      "multiplier": "16.9964",
+      "chancePercent": "5.77",
+      "lowestMinTheGameTakes": 9,
+      "screenshot": "03-game-logic/04b-target-20-coins-14-heads.png"
+    },
+    {
+      "coins": 20,
+      "min": 15,
+      "multiplier": "47.3550",
+      "chancePercent": "2.07",
+      "lowestMinTheGameTakes": 9,
+      "screenshot": "03-game-logic/04b-target-20-coins-15-heads.png"
+    },
+    {
+      "coins": 20,
+      "min": 16,
+      "multiplier": "165.8497",
+      "chancePercent": "0.59",
+      "lowestMinTheGameTakes": 9,
+      "screenshot": "03-game-logic/04b-target-20-coins-16-heads.png"
+    },
+    {
+      "coins": 20,
+      "min": 17,
+      "multiplier": "760.6251",
+      "chancePercent": "0.13",
+      "lowestMinTheGameTakes": 9,
+      "screenshot": "03-game-logic/04b-target-20-coins-17-heads.png"
+    },
+    {
+      "coins": 20,
+      "min": 18,
+      "multiplier": "4870.1634",
+      "chancePercent": "0.020",
+      "lowestMinTheGameTakes": 9,
+      "screenshot": "03-game-logic/04b-target-20-coins-18-heads.png"
+    },
+    {
+      "coins": 20,
+      "min": 19,
+      "multiplier": "48933.5467",
+      "chancePercent": "0.0020",
+      "lowestMinTheGameTakes": 9,
+      "screenshot": "03-game-logic/04b-target-20-coins-19-heads.png"
+    },
+    {
+      "coins": 20,
+      "min": 20,
+      "multiplier": "1027604.4800",
+      "chancePercent": "0.000095",
+      "lowestMinTheGameTakes": 9,
+      "screenshot": "03-game-logic/03-highest.png"
+    }
+  ]
+}

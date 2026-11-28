@@ -1,0 +1,476 @@
+[
+  {
+    "id": "documentation-example",
+    "source": "shuffle/docs/provably-fair-2026-11-22.md, Game Events, section Limbo: client seed abc, server seed def, nonce 1 give the float 0.43053962965495884 and the result 2.29",
+    "serverSeed": "def",
+    "clientSeed": "abc",
+    "nonce": 1,
+    "expected": {
+      "float": 0.43053962965495884,
+      "multiplier": 2.29
+    }
+  },
+  {
+    "id": "verifier-123",
+    "source": "Shuffle's verifier with server seed 123, client seed 123 and nonce 1: 02-rng/02a-verifier-123.png and 02c-verifier-123-fields.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "multiplier": 2.12
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Shuffle's verifier: 02-rng/06-precision-test.png and 06a-precision-test-fields.png. All four bytes give 54.32. The first three alone would give 54.33.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "limbotest",
+    "nonce": 445,
+    "expected": {
+      "multiplier": 54.32
+    }
+  },
+  {
+    "id": "result-below-one",
+    "source": "Shuffle's verifier: 02-rng/06b-verifier-below-one.png and 06c-verifier-below-one-fields.png. The float is above 0.99, and the result is below 1.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "limbotest",
+    "nonce": 42,
+    "expected": {
+      "multiplier": 0.99
+    }
+  },
+  {
+    "id": "high-result",
+    "source": "Shuffle's verifier: 02-rng/06d-verifier-high-result.png and 06e-verifier-high-result-fields.png. The float is 4067 / 2^32 = 0.00000094692. The game states a chance of 0.000099 % for a target of 1,000,000, which would be every float below 0.00000099. The result of this float is below 1,000,000.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "limbotest",
+    "nonce": 69109824,
+    "expected": {
+      "float": 9.469222277402878e-7,
+      "multiplier": 983580.29
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-22. The game after the round and the balance: 02-rng/01b-bet-01.png. Bet record with the result and the target: 02-rng/01c-bet-01-record.png, with the seeds and the nonce on 01d-bet-01-nonce.png. Shuffle's verifier for this bet: 02-rng/02-verifier-first.png and 02b-verifier-first-fields.png.",
+    "serverSeedHash": "5ead58406a7c5de65b18ca5440ac883df37055851cd26b25e1b71165b35ed31f",
+    "serverSeed": "31cddc905f4c7683b3545e60797db23aa26217faa3645a280ba8341658f11e9d",
+    "clientSeed": "fglimbo20261122onxd",
+    "nonce": 1,
+    "bet": {
+      "target": 2
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "digest": "91195c6de7860de4971e78afd8c17c2e4f5c42884c4108909568a4f4f08411c0",
+      "raw": "1.74666853043477833295",
+      "multiplier": 1.74,
+      "resultOnRecord": 1.74,
+      "targetOnRecord": 2,
+      "chanceShown": "49.50000000",
+      "win": false,
+      "multiplierPaid": 0,
+      "multiplierOnRecord": 0,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJaLvPTguRErCBck5wfZ",
+      "resultInVerifier": 1.74
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-22. The game after the round and the balance: 02-rng/01b-bet-02.png. Bet record with the result and the target: 02-rng/01c-bet-02-record.png, with the seeds and the nonce on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "5ead58406a7c5de65b18ca5440ac883df37055851cd26b25e1b71165b35ed31f",
+    "serverSeed": "31cddc905f4c7683b3545e60797db23aa26217faa3645a280ba8341658f11e9d",
+    "clientSeed": "fglimbo20261122onxd",
+    "nonce": 2,
+    "bet": {
+      "target": 1.01
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "digest": "dbb0d6b87b2bbf6d71d7270faf9263922fe73949651f0f357d8d47877a3aaf5e",
+      "raw": "1.15362140646060862735",
+      "multiplier": 1.15,
+      "resultOnRecord": 1.15,
+      "targetOnRecord": 1.01,
+      "chanceShown": "98.01980198",
+      "win": true,
+      "multiplierPaid": 1.01,
+      "multiplierOnRecord": 1.01,
+      "payout": 0.0101,
+      "payoutSent": 0.0101,
+      "balanceChange": 0.0001,
+      "betId": "ChJaP13ojtuBu4NQGjQUB"
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-22. The game after the round and the balance: 02-rng/01b-bet-03.png. Bet record with the result and the target: 02-rng/01c-bet-03-record.png, with the seeds and the nonce on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "5ead58406a7c5de65b18ca5440ac883df37055851cd26b25e1b71165b35ed31f",
+    "serverSeed": "31cddc905f4c7683b3545e60797db23aa26217faa3645a280ba8341658f11e9d",
+    "clientSeed": "fglimbo20261122onxd",
+    "nonce": 3,
+    "bet": {
+      "target": 1.1
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "digest": "66285b6edc7a380ee43ac36919ca5c85c77b2b72f4d80bfe37b1b50e29cda858",
+      "raw": "2.48087122487165736759",
+      "multiplier": 2.48,
+      "resultOnRecord": 2.48,
+      "targetOnRecord": 1.1,
+      "chanceShown": "90.00000000",
+      "win": true,
+      "multiplierPaid": 1.1,
+      "multiplierOnRecord": 1.1,
+      "payout": 0.011,
+      "payoutSent": 0.011,
+      "balanceChange": 0.001,
+      "betId": "ChJaQaFMs3k1zxzhAwHZg"
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-22. The game after the round and the balance: 02-rng/01b-bet-04.png. Bet record with the result and the target: 02-rng/01c-bet-04-record.png, with the seeds and the nonce on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "5ead58406a7c5de65b18ca5440ac883df37055851cd26b25e1b71165b35ed31f",
+    "serverSeed": "31cddc905f4c7683b3545e60797db23aa26217faa3645a280ba8341658f11e9d",
+    "clientSeed": "fglimbo20261122onxd",
+    "nonce": 4,
+    "bet": {
+      "target": 1.5
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "digest": "ec3da9d7d85a1969716f0015c55197910cea4f58be85e473c0c0e0bcd297a426",
+      "raw": "1.07280328177802657381",
+      "multiplier": 1.07,
+      "resultOnRecord": 1.07,
+      "targetOnRecord": 1.5,
+      "chanceShown": "66.00000000",
+      "win": false,
+      "multiplierPaid": 0,
+      "multiplierOnRecord": 0,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJaSANyKqZtxPbEePeuy"
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-22. The game after the round and the balance: 02-rng/01b-bet-05.png. Bet record with the result and the target: 02-rng/01c-bet-05-record.png, with the seeds and the nonce on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "5ead58406a7c5de65b18ca5440ac883df37055851cd26b25e1b71165b35ed31f",
+    "serverSeed": "31cddc905f4c7683b3545e60797db23aa26217faa3645a280ba8341658f11e9d",
+    "clientSeed": "fglimbo20261122onxd",
+    "nonce": 5,
+    "bet": {
+      "target": 3.33
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "digest": "5cefb8b0bc595b07fee38987072cbc8d3225d456babd009fe5deeae8d72a85fb",
+      "raw": "2.72702542871150496318",
+      "multiplier": 2.72,
+      "resultOnRecord": 2.72,
+      "targetOnRecord": 3.33,
+      "chanceShown": "29.72972973",
+      "win": false,
+      "multiplierPaid": 0,
+      "multiplierOnRecord": 0,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJaThaisvaiGWkrVBrSY"
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-22. The game after the round and the balance: 02-rng/01b-bet-06.png. Bet record with the result and the target: 02-rng/01c-bet-06-record.png, with the seeds and the nonce on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "5ead58406a7c5de65b18ca5440ac883df37055851cd26b25e1b71165b35ed31f",
+    "serverSeed": "31cddc905f4c7683b3545e60797db23aa26217faa3645a280ba8341658f11e9d",
+    "clientSeed": "fglimbo20261122onxd",
+    "nonce": 6,
+    "bet": {
+      "target": 5
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "digest": "a0fbfa34b976fc22d2259806bf2fe23563f8891f88c2fb0133dfc1b527f415df",
+      "raw": "1.57431499318616931771",
+      "multiplier": 1.57,
+      "resultOnRecord": 1.57,
+      "targetOnRecord": 5,
+      "chanceShown": "19.80000000",
+      "win": false,
+      "multiplierPaid": 0,
+      "multiplierOnRecord": 0,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJaVFGk1K2hAM39mZAP5"
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-22. The game after the round and the balance: 02-rng/01b-bet-07.png. Bet record with the result and the target: 02-rng/01c-bet-07-record.png, with the seeds and the nonce on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "5ead58406a7c5de65b18ca5440ac883df37055851cd26b25e1b71165b35ed31f",
+    "serverSeed": "31cddc905f4c7683b3545e60797db23aa26217faa3645a280ba8341658f11e9d",
+    "clientSeed": "fglimbo20261122onxd",
+    "nonce": 7,
+    "bet": {
+      "target": 10
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "digest": "ddc8af055d29644a43b149804d49151ace068dda42763f2e05c978791ade0b1c",
+      "raw": "1.14273380096040879248",
+      "multiplier": 1.14,
+      "resultOnRecord": 1.14,
+      "targetOnRecord": 10,
+      "chanceShown": "9.90000000",
+      "win": false,
+      "multiplierPaid": 0,
+      "multiplierOnRecord": 0,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJaWnVyVgiW3Gkqcbx2L"
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-22. The game after the round and the balance: 02-rng/01b-bet-08.png. Bet record with the result and the target: 02-rng/01c-bet-08-record.png, with the seeds and the nonce on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "5ead58406a7c5de65b18ca5440ac883df37055851cd26b25e1b71165b35ed31f",
+    "serverSeed": "31cddc905f4c7683b3545e60797db23aa26217faa3645a280ba8341658f11e9d",
+    "clientSeed": "fglimbo20261122onxd",
+    "nonce": 8,
+    "bet": {
+      "target": 25
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "digest": "5d6a64390eb33c8636600ec0b1a8bbf7e4ab645e074a60a0f9dd95bcc78c4306",
+      "raw": "2.71303701858522894256",
+      "multiplier": 2.71,
+      "resultOnRecord": 2.71,
+      "targetOnRecord": 25,
+      "chanceShown": "3.96000000",
+      "win": false,
+      "multiplierPaid": 0,
+      "multiplierOnRecord": 0,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJaYKwcFEMMisMb19d3g"
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-22. The game after the round and the balance: 02-rng/01b-bet-09.png. Bet record with the result and the target: 02-rng/01c-bet-09-record.png, with the seeds and the nonce on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "5ead58406a7c5de65b18ca5440ac883df37055851cd26b25e1b71165b35ed31f",
+    "serverSeed": "31cddc905f4c7683b3545e60797db23aa26217faa3645a280ba8341658f11e9d",
+    "clientSeed": "fglimbo20261122onxd",
+    "nonce": 9,
+    "bet": {
+      "target": 100
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "digest": "9adbecde0bf8c6a3ede0af39e3cb9894e51ea587acfd35efd0571a51debbd3b2",
+      "raw": "1.63658450008590916815",
+      "multiplier": 1.63,
+      "resultOnRecord": 1.63,
+      "targetOnRecord": 100,
+      "chanceShown": "0.99000000",
+      "win": false,
+      "multiplierPaid": 0,
+      "multiplierOnRecord": 0,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJaZsAMRVXgdfEADxs58"
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-22. The game after the round and the balance: 02-rng/01b-bet-10.png. Bet record with the result and the target: 02-rng/01c-bet-10-record.png, with the seeds and the nonce on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "5ead58406a7c5de65b18ca5440ac883df37055851cd26b25e1b71165b35ed31f",
+    "serverSeed": "31cddc905f4c7683b3545e60797db23aa26217faa3645a280ba8341658f11e9d",
+    "clientSeed": "fglimbo20261122onxd",
+    "nonce": 10,
+    "bet": {
+      "target": 1000
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "digest": "a3e9df29b1255675f1f8c8004afcec858beda0e98cfa42eb09cf266435cb9d31",
+      "raw": "1.54618064690134513562",
+      "multiplier": 1.54,
+      "resultOnRecord": 1.54,
+      "targetOnRecord": 1000,
+      "chanceShown": "0.09900000",
+      "win": false,
+      "multiplierPaid": 0,
+      "multiplierOnRecord": 0,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJabQEAFiAwGkugXnQEu"
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-22. The game after the round and the balance: 02-rng/01b-bet-11.png. Bet record with the result and the target: 02-rng/01c-bet-11-record.png, with the seeds and the nonce on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "5ead58406a7c5de65b18ca5440ac883df37055851cd26b25e1b71165b35ed31f",
+    "serverSeed": "31cddc905f4c7683b3545e60797db23aa26217faa3645a280ba8341658f11e9d",
+    "clientSeed": "fglimbo20261122onxd",
+    "nonce": 11,
+    "bet": {
+      "target": 1000000
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "digest": "e4310d606fff4864172f18b8343a708f4662697b1f74796cc570f38ad4507e6a",
+      "raw": "1.11064549077584637293",
+      "multiplier": 1.11,
+      "resultOnRecord": 1.11,
+      "targetOnRecord": 1000000,
+      "chanceShown": "0.00009900",
+      "win": false,
+      "multiplierPaid": 0,
+      "multiplierOnRecord": 0,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJacwa6JLjcY5K8LY8gi"
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-22. The game after the round and the balance: 02-rng/01b-bet-12.png. Bet record with the result and the target: 02-rng/01c-bet-12-record.png, with the seeds and the nonce on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "5ead58406a7c5de65b18ca5440ac883df37055851cd26b25e1b71165b35ed31f",
+    "serverSeed": "31cddc905f4c7683b3545e60797db23aa26217faa3645a280ba8341658f11e9d",
+    "clientSeed": "fglimbo20261122onxd",
+    "nonce": 12,
+    "bet": {
+      "target": 1.02
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "digest": "3f335e2112c55d9fb3bb2c4d8cbd46c1d2508b1f82c24ef8e5190f587e307c47",
+      "raw": "4.01008405115481562546",
+      "multiplier": 4.01,
+      "resultOnRecord": 4.01,
+      "targetOnRecord": 1.02,
+      "chanceShown": "97.05882353",
+      "win": true,
+      "multiplierPaid": 1.02,
+      "multiplierOnRecord": 1.02,
+      "payout": 0.0102,
+      "payoutSent": 0.0102,
+      "balanceChange": 0.0002,
+      "betId": "ChJaeUcftKNJJs3JQqCip"
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-22. The game after the round and the balance: 02-rng/01b-bet-13.png. Bet record with the result and the target: 02-rng/01c-bet-13-record.png, with the seeds and the nonce on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "5ead58406a7c5de65b18ca5440ac883df37055851cd26b25e1b71165b35ed31f",
+    "serverSeed": "31cddc905f4c7683b3545e60797db23aa26217faa3645a280ba8341658f11e9d",
+    "clientSeed": "fglimbo20261122onxd",
+    "nonce": 13,
+    "bet": {
+      "target": 1.25
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "digest": "1e9381062d8eecbace5c24f4789ec9a91fe3ef451736022c9c3a1a8786f53a55",
+      "raw": "8.28879903990996920049",
+      "multiplier": 8.28,
+      "resultOnRecord": 8.28,
+      "targetOnRecord": 1.25,
+      "chanceShown": "79.20000000",
+      "win": true,
+      "multiplierPaid": 1.25,
+      "multiplierOnRecord": 1.25,
+      "payout": 0.0125,
+      "payoutSent": 0.0125,
+      "balanceChange": 0.0025,
+      "betId": "ChJag2iF4xAojfcyS8Czm"
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-22. The game after the round and the balance: 02-rng/01b-bet-14.png. Bet record with the result and the target: 02-rng/01c-bet-14-record.png, with the seeds and the nonce on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "5ead58406a7c5de65b18ca5440ac883df37055851cd26b25e1b71165b35ed31f",
+    "serverSeed": "31cddc905f4c7683b3545e60797db23aa26217faa3645a280ba8341658f11e9d",
+    "clientSeed": "fglimbo20261122onxd",
+    "nonce": 14,
+    "bet": {
+      "target": 4
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "digest": "5b0ce85f541cfba37585ea5e71d40a5ed77f4d73ee4ff0e791e5348e8c3268de",
+      "raw": "2.78351220756949951273",
+      "multiplier": 2.78,
+      "resultOnRecord": 2.78,
+      "targetOnRecord": 4,
+      "chanceShown": "24.75000000",
+      "win": false,
+      "multiplierPaid": 0,
+      "multiplierOnRecord": 0,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJahaJoZqbVwG1HPNJwG"
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-22. The game after the round and the balance: 02-rng/01b-bet-15.png. Bet record with the result and the target: 02-rng/01c-bet-15-record.png, with the seeds and the nonce on 01d-bet-15-nonce.png. Shuffle's verifier for this bet: 02-rng/04-verifier-last.png and 04a-verifier-last-fields.png.",
+    "serverSeedHash": "5ead58406a7c5de65b18ca5440ac883df37055851cd26b25e1b71165b35ed31f",
+    "serverSeed": "31cddc905f4c7683b3545e60797db23aa26217faa3645a280ba8341658f11e9d",
+    "clientSeed": "fglimbo20261122onxd",
+    "nonce": 15,
+    "bet": {
+      "target": 50
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "digest": "5a383b41a594e6ebbbe03bf0b150655fbdb2ce0e61f38025fe2be2d2309171b8",
+      "raw": "2.80914352358929286592",
+      "multiplier": 2.8,
+      "resultOnRecord": 2.8,
+      "targetOnRecord": 50,
+      "chanceShown": "1.98000000",
+      "win": false,
+      "multiplierPaid": 0,
+      "multiplierOnRecord": 0,
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceChange": -0.01,
+      "betId": "ChJaj7ezHqYnEQryT3sLz",
+      "resultInVerifier": 2.8
+    }
+  }
+]

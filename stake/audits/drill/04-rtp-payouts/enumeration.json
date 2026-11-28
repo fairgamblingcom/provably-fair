@@ -1,0 +1,17 @@
+{
+  "inputsPerFloat": 4294967296,
+  "configurations": 16,
+  "minRtp": 0.9797513484954834,
+  "maxRtp": 0.98,
+  "lowest": [
+    2000000
+  ],
+  "highest": [
+    1.96
+  ],
+  "allTargets": {
+    "targets": 199999900,
+    "minRtp": 0.9795344462431967,
+    "lowest": 1999557.23
+  }
+}

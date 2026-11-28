@@ -1,0 +1,1716 @@
+{
+  "settings": 40,
+  "maxRelativeDeviation": 8.265488138370358e-8,
+  "minRtp": 0.9865384615384616,
+  "maxRtp": 0.9906886394502493,
+  "lowest": [
+    "medium 2",
+    "high 2"
+  ],
+  "highest": [
+    "low 9"
+  ],
+  "meanRtp": 0.9892841240320205,
+  "byHits": [
+    {
+      "risk": "classic",
+      "picks": 1,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.75
+        },
+        {
+          "hits": 1,
+          "multiplier": 3.96,
+          "chance": 0.25
+        }
+      ],
+      "maxMultiplier": 3.96,
+      "rtp": 0.99,
+      "minRtp": 0.9899999181716674,
+      "maxRtp": 0.9900000818283325
+    },
+    {
+      "risk": "classic",
+      "picks": 2,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.5576923076923077
+        },
+        {
+          "hits": 1,
+          "multiplier": 1.9,
+          "chance": 0.38461538461538464
+        },
+        {
+          "hits": 2,
+          "multiplier": 4.5,
+          "chance": 0.057692307692307696
+        }
+      ],
+      "maxMultiplier": 4.5,
+      "rtp": 0.9903846153846154,
+      "minRtp": 0.9903845335244925,
+      "maxRtp": 0.9903846972447383
+    },
+    {
+      "risk": "classic",
+      "picks": 3,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.4109311740890688
+        },
+        {
+          "hits": 1,
+          "multiplier": 1,
+          "chance": 0.4402834008097166
+        },
+        {
+          "hits": 2,
+          "multiplier": 3.1,
+          "chance": 0.13663967611336034
+        },
+        {
+          "hits": 3,
+          "multiplier": 10.4,
+          "chance": 0.012145748987854251
+        }
+      ],
+      "maxMultiplier": 10.4,
+      "rtp": 0.9901821862348178,
+      "minRtp": 0.9901821043914266,
+      "maxRtp": 0.990182268078209
+    },
+    {
+      "risk": "classic",
+      "picks": 4,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.2998686946055367
+        },
+        {
+          "hits": 1,
+          "multiplier": 0.8,
+          "chance": 0.44424991793412844
+        },
+        {
+          "hits": 2,
+          "multiplier": 1.8,
+          "chance": 0.2141919247182405
+        },
+        {
+          "hits": 3,
+          "multiplier": 5,
+          "chance": 0.03939161833898676
+        },
+        {
+          "hits": 4,
+          "multiplier": 22.5,
+          "chance": 0.002297844403107561
+        }
+      ],
+      "maxMultiplier": 22.5,
+      "rtp": 0.9896049896049897,
+      "minRtp": 0.9896049078093067,
+      "maxRtp": 0.9896050714006727
+    },
+    {
+      "risk": "classic",
+      "picks": 5,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.21657183499288762
+        },
+        {
+          "hits": 1,
+          "multiplier": 0.25,
+          "chance": 0.41648429806324544
+        },
+        {
+          "hits": 2,
+          "multiplier": 1.4,
+          "chance": 0.2776561987088303
+        },
+        {
+          "hits": 3,
+          "multiplier": 4.1,
+          "chance": 0.07933034248823723
+        },
+        {
+          "hits": 4,
+          "multiplier": 16.5,
+          "chance": 0.009574351679614837
+        },
+        {
+          "hits": 5,
+          "multiplier": 36,
+          "chance": 0.0003829740671845935
+        }
+      ],
+      "maxMultiplier": 36,
+      "rtp": 0.9898580260422366,
+      "minRtp": 0.9898579442256389,
+      "maxRtp": 0.9898581078588343
+    },
+    {
+      "risk": "classic",
+      "picks": 6,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.15469416785206258
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.3712660028449502
+        },
+        {
+          "hits": 2,
+          "multiplier": 1,
+          "chance": 0.3212878870773608
+        },
+        {
+          "hits": 3,
+          "multiplier": 3.68,
+          "chance": 0.12692854798117956
+        },
+        {
+          "hits": 4,
+          "multiplier": 7,
+          "chance": 0.02379910274647117
+        },
+        {
+          "hits": 5,
+          "multiplier": 16.5,
+          "chance": 0.001969580916949338
+        },
+        {
+          "hits": 6,
+          "multiplier": 40,
+          "chance": 0.0000547105810263705
+        }
+      ],
+      "maxMultiplier": 40,
+      "rtp": 0.9896651712441186,
+      "minRtp": 0.9896650894434612,
+      "maxRtp": 0.9896652530447759
+    },
+    {
+      "risk": "classic",
+      "picks": 7,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.10919588318969124
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.31848799263659944
+        },
+        {
+          "hits": 2,
+          "multiplier": 0.47,
+          "chance": 0.3439670320475274
+        },
+        {
+          "hits": 3,
+          "multiplier": 3,
+          "chance": 0.17639334976796278
+        },
+        {
+          "hits": 4,
+          "multiplier": 4.5,
+          "chance": 0.04573160919910146
+        },
+        {
+          "hits": 5,
+          "multiplier": 14,
+          "chance": 0.005879778325598759
+        },
+        {
+          "hits": 6,
+          "multiplier": 31,
+          "chance": 0.0003379182945746413
+        },
+        {
+          "hits": 7,
+          "multiplier": 60,
+          "chance": 0.000006436538944278882
+        }
+      ],
+      "maxMultiplier": 60,
+      "rtp": 0.989815351789036,
+      "minRtp": 0.9898152699759655,
+      "maxRtp": 0.9898154336021066
+    },
+    {
+      "risk": "classic",
+      "picks": 8,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.07610622161705753
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.2647172925810697
+        },
+        {
+          "hits": 2,
+          "multiplier": 0,
+          "chance": 0.34744144651265396
+        },
+        {
+          "hits": 3,
+          "multiplier": 2.2,
+          "chance": 0.22236252576809853
+        },
+        {
+          "hits": 4,
+          "multiplier": 4,
+          "chance": 0.07483354232580239
+        },
+        {
+          "hits": 5,
+          "multiplier": 13,
+          "chance": 0.013303740857920425
+        },
+        {
+          "hits": 6,
+          "multiplier": 22,
+          "chance": 0.0011878340051714666
+        },
+        {
+          "hits": 7,
+          "multiplier": 55,
+          "chance": 0.00004681119232202823
+        },
+        {
+          "hits": 8,
+          "multiplier": 70,
+          "chance": 5.851399040253529e-7
+        }
+      ],
+      "maxMultiplier": 70,
+      "rtp": 0.9902282806307574,
+      "minRtp": 0.9902281987835563,
+      "maxRtp": 0.9902283624779585
+    },
+    {
+      "risk": "classic",
+      "picks": 9,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.05232302736172705
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.2140487482979743
+        },
+        {
+          "hits": 2,
+          "multiplier": 0,
+          "chance": 0.3350328234229163
+        },
+        {
+          "hits": 3,
+          "multiplier": 1.55,
+          "chance": 0.26058108488449044
+        },
+        {
+          "hits": 4,
+          "multiplier": 3,
+          "chance": 0.10944405565148599
+        },
+        {
+          "hits": 5,
+          "multiplier": 8,
+          "chance": 0.025256320534958306
+        },
+        {
+          "hits": 6,
+          "multiplier": 15,
+          "chance": 0.0031180642635750995
+        },
+        {
+          "hits": 7,
+          "multiplier": 44,
+          "chance": 0.0001909018936882714
+        },
+        {
+          "hits": 8,
+          "multiplier": 60,
+          "chance": 0.000004937117940213916
+        },
+        {
+          "hits": 9,
+          "multiplier": 85,
+          "chance": 3.6571244001584556e-8
+        }
+      ],
+      "maxMultiplier": 85,
+      "rtp": 0.989753395713148,
+      "minRtp": 0.9897533139051985,
+      "maxRtp": 0.9897534775210975
+    },
+    {
+      "risk": "classic",
+      "picks": 10,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.035444631438589294
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.1687839592313776
+        },
+        {
+          "hits": 2,
+          "multiplier": 0,
+          "chance": 0.3107159249486724
+        },
+        {
+          "hits": 3,
+          "multiplier": 1.4,
+          "chance": 0.28820027821326133
+        },
+        {
+          "hits": 4,
+          "multiplier": 2.25,
+          "chance": 0.1471022253380188
+        },
+        {
+          "hits": 5,
+          "multiplier": 4.5,
+          "chance": 0.042365440897349414
+        },
+        {
+          "hits": 6,
+          "multiplier": 8,
+          "chance": 0.00678933347713933
+        },
+        {
+          "hits": 7,
+          "multiplier": 17,
+          "chance": 0.0005747583895990967
+        },
+        {
+          "hits": 8,
+          "multiplier": 50,
+          "chance": 0.00002309297101067799
+        },
+        {
+          "hits": 9,
+          "multiplier": 80,
+          "chance": 3.5391526453146347e-7
+        },
+        {
+          "hits": 10,
+          "multiplier": 100,
+          "chance": 1.1797175484382116e-9
+        }
+      ],
+      "maxMultiplier": 100,
+      "rtp": 0.9903735207309311,
+      "minRtp": 0.9903734388717252,
+      "maxRtp": 0.990373602590137
+    },
+    {
+      "risk": "low",
+      "picks": 1,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0.7,
+          "chance": 0.75
+        },
+        {
+          "hits": 1,
+          "multiplier": 1.85,
+          "chance": 0.25
+        }
+      ],
+      "maxMultiplier": 1.85,
+      "rtp": 0.9875,
+      "minRtp": 0.9874999183783046,
+      "maxRtp": 0.9875000816216954
+    },
+    {
+      "risk": "low",
+      "picks": 2,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.5576923076923077
+        },
+        {
+          "hits": 1,
+          "multiplier": 2,
+          "chance": 0.38461538461538464
+        },
+        {
+          "hits": 2,
+          "multiplier": 3.8,
+          "chance": 0.057692307692307696
+        }
+      ],
+      "maxMultiplier": 3.8,
+      "rtp": 0.9884615384615385,
+      "minRtp": 0.9884614567603673,
+      "maxRtp": 0.9884616201627097
+    },
+    {
+      "risk": "low",
+      "picks": 3,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.4109311740890688
+        },
+        {
+          "hits": 1,
+          "multiplier": 1.1,
+          "chance": 0.4402834008097166
+        },
+        {
+          "hits": 2,
+          "multiplier": 1.38,
+          "chance": 0.13663967611336034
+        },
+        {
+          "hits": 3,
+          "multiplier": 26,
+          "chance": 0.012145748987854251
+        }
+      ],
+      "maxMultiplier": 26,
+      "rtp": 0.988663967611336,
+      "minRtp": 0.988663885893433,
+      "maxRtp": 0.988664049329239
+    },
+    {
+      "risk": "low",
+      "picks": 4,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.2998686946055367
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.44424991793412844
+        },
+        {
+          "hits": 2,
+          "multiplier": 2.2,
+          "chance": 0.2141919247182405
+        },
+        {
+          "hits": 3,
+          "multiplier": 7.9,
+          "chance": 0.03939161833898676
+        },
+        {
+          "hits": 4,
+          "multiplier": 90,
+          "chance": 0.002297844403107561
+        }
+      ],
+      "maxMultiplier": 90,
+      "rtp": 0.989222015537805,
+      "minRtp": 0.9892219337737767,
+      "maxRtp": 0.9892220973018333
+    },
+    {
+      "risk": "low",
+      "picks": 5,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.21657183499288762
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.41648429806324544
+        },
+        {
+          "hits": 2,
+          "multiplier": 1.5,
+          "chance": 0.2776561987088303
+        },
+        {
+          "hits": 3,
+          "multiplier": 4.2,
+          "chance": 0.07933034248823723
+        },
+        {
+          "hits": 4,
+          "multiplier": 13,
+          "chance": 0.009574351679614837
+        },
+        {
+          "hits": 5,
+          "multiplier": 300,
+          "chance": 0.0003829740671845935
+        }
+      ],
+      "maxMultiplier": 300,
+      "rtp": 0.9890305285042127,
+      "minRtp": 0.9890304467560117,
+      "maxRtp": 0.9890306102524137
+    },
+    {
+      "risk": "low",
+      "picks": 6,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.15469416785206258
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.3712660028449502
+        },
+        {
+          "hits": 2,
+          "multiplier": 1.1,
+          "chance": 0.3212878870773608
+        },
+        {
+          "hits": 3,
+          "multiplier": 2,
+          "chance": 0.12692854798117956
+        },
+        {
+          "hits": 4,
+          "multiplier": 6.2,
+          "chance": 0.02379910274647117
+        },
+        {
+          "hits": 5,
+          "multiplier": 100,
+          "chance": 0.001969580916949338
+        },
+        {
+          "hits": 6,
+          "multiplier": 700,
+          "chance": 0.0000547105810263705
+        }
+      ],
+      "maxMultiplier": 700,
+      "rtp": 0.9900837071889703,
+      "minRtp": 0.990083625353719,
+      "maxRtp": 0.9900837890242217
+    },
+    {
+      "risk": "low",
+      "picks": 7,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.10919588318969124
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.31848799263659944
+        },
+        {
+          "hits": 2,
+          "multiplier": 1.1,
+          "chance": 0.3439670320475274
+        },
+        {
+          "hits": 3,
+          "multiplier": 1.6,
+          "chance": 0.17639334976796278
+        },
+        {
+          "hits": 4,
+          "multiplier": 3.5,
+          "chance": 0.04573160919910146
+        },
+        {
+          "hits": 5,
+          "multiplier": 15,
+          "chance": 0.005879778325598759
+        },
+        {
+          "hits": 6,
+          "multiplier": 225,
+          "chance": 0.0003379182945746413
+        },
+        {
+          "hits": 7,
+          "multiplier": 700,
+          "chance": 0.000006436538944278882
+        }
+      ],
+      "maxMultiplier": 700,
+      "rtp": 0.9893875955021466,
+      "minRtp": 0.9893875137244322,
+      "maxRtp": 0.989387677279861
+    },
+    {
+      "risk": "low",
+      "picks": 8,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.07610622161705753
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.2647172925810697
+        },
+        {
+          "hits": 2,
+          "multiplier": 1.1,
+          "chance": 0.34744144651265396
+        },
+        {
+          "hits": 3,
+          "multiplier": 1.5,
+          "chance": 0.22236252576809853
+        },
+        {
+          "hits": 4,
+          "multiplier": 2,
+          "chance": 0.07483354232580239
+        },
+        {
+          "hits": 5,
+          "multiplier": 5.5,
+          "chance": 0.013303740857920425
+        },
+        {
+          "hits": 6,
+          "multiplier": 39,
+          "chance": 0.0011878340051714666
+        },
+        {
+          "hits": 7,
+          "multiplier": 100,
+          "chance": 0.00004681119232202823
+        },
+        {
+          "hits": 8,
+          "multiplier": 800,
+          "chance": 5.851399040253529e-7
+        }
+      ],
+      "maxMultiplier": 800,
+      "rtp": 0.9900417965433446,
+      "minRtp": 0.9900417147115573,
+      "maxRtp": 0.9900418783751318
+    },
+    {
+      "risk": "low",
+      "picks": 9,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.05232302736172705
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.2140487482979743
+        },
+        {
+          "hits": 2,
+          "multiplier": 1.1,
+          "chance": 0.3350328234229163
+        },
+        {
+          "hits": 3,
+          "multiplier": 1.3,
+          "chance": 0.26058108488449044
+        },
+        {
+          "hits": 4,
+          "multiplier": 1.7,
+          "chance": 0.10944405565148599
+        },
+        {
+          "hits": 5,
+          "multiplier": 2.5,
+          "chance": 0.025256320534958306
+        },
+        {
+          "hits": 6,
+          "multiplier": 7.5,
+          "chance": 0.0031180642635750995
+        },
+        {
+          "hits": 7,
+          "multiplier": 50,
+          "chance": 0.0001909018936882714
+        },
+        {
+          "hits": 8,
+          "multiplier": 250,
+          "chance": 0.000004937117940213916
+        },
+        {
+          "hits": 9,
+          "multiplier": 1000,
+          "chance": 3.6571244001584556e-8
+        }
+      ],
+      "maxMultiplier": 1000,
+      "rtp": 0.9906886394502493,
+      "minRtp": 0.9906885575649973,
+      "maxRtp": 0.9906887213355013
+    },
+    {
+      "risk": "low",
+      "picks": 10,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.035444631438589294
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.1687839592313776
+        },
+        {
+          "hits": 2,
+          "multiplier": 1.1,
+          "chance": 0.3107159249486724
+        },
+        {
+          "hits": 3,
+          "multiplier": 1.2,
+          "chance": 0.28820027821326133
+        },
+        {
+          "hits": 4,
+          "multiplier": 1.3,
+          "chance": 0.1471022253380188
+        },
+        {
+          "hits": 5,
+          "multiplier": 1.8,
+          "chance": 0.042365440897349414
+        },
+        {
+          "hits": 6,
+          "multiplier": 3.5,
+          "chance": 0.00678933347713933
+        },
+        {
+          "hits": 7,
+          "multiplier": 13,
+          "chance": 0.0005747583895990967
+        },
+        {
+          "hits": 8,
+          "multiplier": 50,
+          "chance": 0.00002309297101067799
+        },
+        {
+          "hits": 9,
+          "multiplier": 250,
+          "chance": 3.5391526453146347e-7
+        },
+        {
+          "hits": 10,
+          "multiplier": 1000,
+          "chance": 1.1797175484382116e-9
+        }
+      ],
+      "maxMultiplier": 1000,
+      "rtp": 0.9875973711730978,
+      "minRtp": 0.9875972895433542,
+      "maxRtp": 0.9875974528028413
+    },
+    {
+      "risk": "medium",
+      "picks": 1,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0.4,
+          "chance": 0.75
+        },
+        {
+          "hits": 1,
+          "multiplier": 2.75,
+          "chance": 0.25
+        }
+      ],
+      "maxMultiplier": 2.75,
+      "rtp": 0.9875,
+      "minRtp": 0.9874999183783046,
+      "maxRtp": 0.9875000816216954
+    },
+    {
+      "risk": "medium",
+      "picks": 2,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.5576923076923077
+        },
+        {
+          "hits": 1,
+          "multiplier": 1.8,
+          "chance": 0.38461538461538464
+        },
+        {
+          "hits": 2,
+          "multiplier": 5.1,
+          "chance": 0.057692307692307696
+        }
+      ],
+      "maxMultiplier": 5.1,
+      "rtp": 0.9865384615384616,
+      "minRtp": 0.986538379996242,
+      "maxRtp": 0.9865385430806811
+    },
+    {
+      "risk": "medium",
+      "picks": 3,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.4109311740890688
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.4402834008097166
+        },
+        {
+          "hits": 2,
+          "multiplier": 2.8,
+          "chance": 0.13663967611336034
+        },
+        {
+          "hits": 3,
+          "multiplier": 50,
+          "chance": 0.012145748987854251
+        }
+      ],
+      "maxMultiplier": 50,
+      "rtp": 0.9898785425101214,
+      "minRtp": 0.9898784606918279,
+      "maxRtp": 0.9898786243284149
+    },
+    {
+      "risk": "medium",
+      "picks": 4,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.2998686946055367
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.44424991793412844
+        },
+        {
+          "hits": 2,
+          "multiplier": 1.7,
+          "chance": 0.2141919247182405
+        },
+        {
+          "hits": 3,
+          "multiplier": 10,
+          "chance": 0.03939161833898676
+        },
+        {
+          "hits": 4,
+          "multiplier": 100,
+          "chance": 0.002297844403107561
+        }
+      ],
+      "maxMultiplier": 100,
+      "rtp": 0.9878268957216325,
+      "minRtp": 0.9878268140729176,
+      "maxRtp": 0.9878269773703474
+    },
+    {
+      "risk": "medium",
+      "picks": 5,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.21657183499288762
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.41648429806324544
+        },
+        {
+          "hits": 2,
+          "multiplier": 1.4,
+          "chance": 0.2776561987088303
+        },
+        {
+          "hits": 3,
+          "multiplier": 4,
+          "chance": 0.07933034248823723
+        },
+        {
+          "hits": 4,
+          "multiplier": 14,
+          "chance": 0.009574351679614837
+        },
+        {
+          "hits": 5,
+          "multiplier": 390,
+          "chance": 0.0003829740671845935
+        }
+      ],
+      "maxMultiplier": 390,
+      "rtp": 0.9894408578619105,
+      "minRtp": 0.9894407760797937,
+      "maxRtp": 0.9894409396440272
+    },
+    {
+      "risk": "medium",
+      "picks": 6,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.15469416785206258
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.3712660028449502
+        },
+        {
+          "hits": 2,
+          "multiplier": 0,
+          "chance": 0.3212878870773608
+        },
+        {
+          "hits": 3,
+          "multiplier": 3,
+          "chance": 0.12692854798117956
+        },
+        {
+          "hits": 4,
+          "multiplier": 9,
+          "chance": 0.02379910274647117
+        },
+        {
+          "hits": 5,
+          "multiplier": 180,
+          "chance": 0.001969580916949338
+        },
+        {
+          "hits": 6,
+          "multiplier": 710,
+          "chance": 0.0000547105810263705
+        }
+      ],
+      "maxMultiplier": 710,
+      "rtp": 0.9883466462413831,
+      "minRtp": 0.9883465645497084,
+      "maxRtp": 0.9883467279330579
+    },
+    {
+      "risk": "medium",
+      "picks": 7,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.10919588318969124
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.31848799263659944
+        },
+        {
+          "hits": 2,
+          "multiplier": 0,
+          "chance": 0.3439670320475274
+        },
+        {
+          "hits": 3,
+          "multiplier": 2,
+          "chance": 0.17639334976796278
+        },
+        {
+          "hits": 4,
+          "multiplier": 7,
+          "chance": 0.04573160919910146
+        },
+        {
+          "hits": 5,
+          "multiplier": 30,
+          "chance": 0.005879778325598759
+        },
+        {
+          "hits": 6,
+          "multiplier": 400,
+          "chance": 0.0003379182945746413
+        },
+        {
+          "hits": 7,
+          "multiplier": 800,
+          "chance": 0.000006436538944278882
+        }
+      ],
+      "maxMultiplier": 800,
+      "rtp": 0.9896178626828782,
+      "minRtp": 0.9896177808861312,
+      "maxRtp": 0.9896179444796253
+    },
+    {
+      "risk": "medium",
+      "picks": 8,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.07610622161705753
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.2647172925810697
+        },
+        {
+          "hits": 2,
+          "multiplier": 0,
+          "chance": 0.34744144651265396
+        },
+        {
+          "hits": 3,
+          "multiplier": 2,
+          "chance": 0.22236252576809853
+        },
+        {
+          "hits": 4,
+          "multiplier": 4,
+          "chance": 0.07483354232580239
+        },
+        {
+          "hits": 5,
+          "multiplier": 11,
+          "chance": 0.013303740857920425
+        },
+        {
+          "hits": 6,
+          "multiplier": 67,
+          "chance": 0.0011878340051714666
+        },
+        {
+          "hits": 7,
+          "multiplier": 400,
+          "chance": 0.00004681119232202823
+        },
+        {
+          "hits": 8,
+          "multiplier": 900,
+          "chance": 5.851399040253529e-7
+        }
+      ],
+      "maxMultiplier": 900,
+      "rtp": 0.9892363514654536,
+      "minRtp": 0.9892362697002404,
+      "maxRtp": 0.9892364332306669
+    },
+    {
+      "risk": "medium",
+      "picks": 9,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.05232302736172705
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.2140487482979743
+        },
+        {
+          "hits": 2,
+          "multiplier": 0,
+          "chance": 0.3350328234229163
+        },
+        {
+          "hits": 3,
+          "multiplier": 2,
+          "chance": 0.26058108488449044
+        },
+        {
+          "hits": 4,
+          "multiplier": 2.5,
+          "chance": 0.10944405565148599
+        },
+        {
+          "hits": 5,
+          "multiplier": 5,
+          "chance": 0.025256320534958306
+        },
+        {
+          "hits": 6,
+          "multiplier": 15,
+          "chance": 0.0031180642635750995
+        },
+        {
+          "hits": 7,
+          "multiplier": 100,
+          "chance": 0.0001909018936882714
+        },
+        {
+          "hits": 8,
+          "multiplier": 500,
+          "chance": 0.000004937117940213916
+        },
+        {
+          "hits": 9,
+          "multiplier": 1000,
+          "chance": 3.6571244001584556e-8
+        }
+      ],
+      "maxMultiplier": 1000,
+      "rtp": 0.9894201951090495,
+      "minRtp": 0.9894201133286407,
+      "maxRtp": 0.9894202768894584
+    },
+    {
+      "risk": "medium",
+      "picks": 10,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.035444631438589294
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.1687839592313776
+        },
+        {
+          "hits": 2,
+          "multiplier": 0,
+          "chance": 0.3107159249486724
+        },
+        {
+          "hits": 3,
+          "multiplier": 1.6,
+          "chance": 0.28820027821326133
+        },
+        {
+          "hits": 4,
+          "multiplier": 2,
+          "chance": 0.1471022253380188
+        },
+        {
+          "hits": 5,
+          "multiplier": 4,
+          "chance": 0.042365440897349414
+        },
+        {
+          "hits": 6,
+          "multiplier": 7,
+          "chance": 0.00678933347713933
+        },
+        {
+          "hits": 7,
+          "multiplier": 26,
+          "chance": 0.0005747583895990967
+        },
+        {
+          "hits": 8,
+          "multiplier": 100,
+          "chance": 0.00002309297101067799
+        },
+        {
+          "hits": 9,
+          "multiplier": 500,
+          "chance": 3.5391526453146347e-7
+        },
+        {
+          "hits": 10,
+          "multiplier": 1000,
+          "chance": 1.1797175484382116e-9
+        }
+      ],
+      "maxMultiplier": 1000,
+      "rtp": 0.9897431463270872,
+      "minRtp": 0.9897430645199848,
+      "maxRtp": 0.9897432281341895
+    },
+    {
+      "risk": "high",
+      "picks": 1,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.75
+        },
+        {
+          "hits": 1,
+          "multiplier": 3.96,
+          "chance": 0.25
+        }
+      ],
+      "maxMultiplier": 3.96,
+      "rtp": 0.99,
+      "minRtp": 0.9899999181716674,
+      "maxRtp": 0.9900000818283325
+    },
+    {
+      "risk": "high",
+      "picks": 2,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.5576923076923077
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.38461538461538464
+        },
+        {
+          "hits": 2,
+          "multiplier": 17.1,
+          "chance": 0.057692307692307696
+        }
+      ],
+      "maxMultiplier": 17.1,
+      "rtp": 0.9865384615384616,
+      "minRtp": 0.986538379996242,
+      "maxRtp": 0.9865385430806811
+    },
+    {
+      "risk": "high",
+      "picks": 3,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.4109311740890688
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.4402834008097166
+        },
+        {
+          "hits": 2,
+          "multiplier": 0,
+          "chance": 0.13663967611336034
+        },
+        {
+          "hits": 3,
+          "multiplier": 81.5,
+          "chance": 0.012145748987854251
+        }
+      ],
+      "maxMultiplier": 81.5,
+      "rtp": 0.9898785425101214,
+      "minRtp": 0.9898784606918279,
+      "maxRtp": 0.9898786243284149
+    },
+    {
+      "risk": "high",
+      "picks": 4,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.2998686946055367
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.44424991793412844
+        },
+        {
+          "hits": 2,
+          "multiplier": 0,
+          "chance": 0.2141919247182405
+        },
+        {
+          "hits": 3,
+          "multiplier": 10,
+          "chance": 0.03939161833898676
+        },
+        {
+          "hits": 4,
+          "multiplier": 259,
+          "chance": 0.002297844403107561
+        }
+      ],
+      "maxMultiplier": 259,
+      "rtp": 0.9890578837947259,
+      "minRtp": 0.9890578020442639,
+      "maxRtp": 0.989057965545188
+    },
+    {
+      "risk": "high",
+      "picks": 5,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.21657183499288762
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.41648429806324544
+        },
+        {
+          "hits": 2,
+          "multiplier": 0,
+          "chance": 0.2776561987088303
+        },
+        {
+          "hits": 3,
+          "multiplier": 4.5,
+          "chance": 0.07933034248823723
+        },
+        {
+          "hits": 4,
+          "multiplier": 48,
+          "chance": 0.009574351679614837
+        },
+        {
+          "hits": 5,
+          "multiplier": 450,
+          "chance": 0.0003829740671845935
+        }
+      ],
+      "maxMultiplier": 450,
+      "rtp": 0.9888937520516468,
+      "minRtp": 0.988893670314751,
+      "maxRtp": 0.9888938337885426
+    },
+    {
+      "risk": "high",
+      "picks": 6,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.15469416785206258
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.3712660028449502
+        },
+        {
+          "hits": 2,
+          "multiplier": 0,
+          "chance": 0.3212878870773608
+        },
+        {
+          "hits": 3,
+          "multiplier": 0,
+          "chance": 0.12692854798117956
+        },
+        {
+          "hits": 4,
+          "multiplier": 11,
+          "chance": 0.02379910274647117
+        },
+        {
+          "hits": 5,
+          "multiplier": 350,
+          "chance": 0.001969580916949338
+        },
+        {
+          "hits": 6,
+          "multiplier": 710,
+          "chance": 0.0000547105810263705
+        }
+      ],
+      "maxMultiplier": 710,
+      "rtp": 0.9899879636721742,
+      "minRtp": 0.9899878818448365,
+      "maxRtp": 0.9899880454995119
+    },
+    {
+      "risk": "high",
+      "picks": 7,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.10919588318969124
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.31848799263659944
+        },
+        {
+          "hits": 2,
+          "multiplier": 0,
+          "chance": 0.3439670320475274
+        },
+        {
+          "hits": 3,
+          "multiplier": 0,
+          "chance": 0.17639334976796278
+        },
+        {
+          "hits": 4,
+          "multiplier": 7,
+          "chance": 0.04573160919910146
+        },
+        {
+          "hits": 5,
+          "multiplier": 90,
+          "chance": 0.005879778325598759
+        },
+        {
+          "hits": 6,
+          "multiplier": 400,
+          "chance": 0.0003379182945746413
+        },
+        {
+          "hits": 7,
+          "multiplier": 800,
+          "chance": 0.000006436538944278882
+        }
+      ],
+      "maxMultiplier": 800,
+      "rtp": 0.9896178626828782,
+      "minRtp": 0.9896177808861312,
+      "maxRtp": 0.9896179444796253
+    },
+    {
+      "risk": "high",
+      "picks": 8,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.07610622161705753
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.2647172925810697
+        },
+        {
+          "hits": 2,
+          "multiplier": 0,
+          "chance": 0.34744144651265396
+        },
+        {
+          "hits": 3,
+          "multiplier": 0,
+          "chance": 0.22236252576809853
+        },
+        {
+          "hits": 4,
+          "multiplier": 5,
+          "chance": 0.07483354232580239
+        },
+        {
+          "hits": 5,
+          "multiplier": 20,
+          "chance": 0.013303740857920425
+        },
+        {
+          "hits": 6,
+          "multiplier": 270,
+          "chance": 0.0011878340051714666
+        },
+        {
+          "hits": 7,
+          "multiplier": 600,
+          "chance": 0.00004681119232202823
+        },
+        {
+          "hits": 8,
+          "multiplier": 900,
+          "chance": 5.851399040253529e-7
+        }
+      ],
+      "maxMultiplier": 900,
+      "rtp": 0.9895710514905561,
+      "minRtp": 0.9895709696976782,
+      "maxRtp": 0.989571133283434
+    },
+    {
+      "risk": "high",
+      "picks": 9,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.05232302736172705
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.2140487482979743
+        },
+        {
+          "hits": 2,
+          "multiplier": 0,
+          "chance": 0.3350328234229163
+        },
+        {
+          "hits": 3,
+          "multiplier": 0,
+          "chance": 0.26058108488449044
+        },
+        {
+          "hits": 4,
+          "multiplier": 4,
+          "chance": 0.10944405565148599
+        },
+        {
+          "hits": 5,
+          "multiplier": 11,
+          "chance": 0.025256320534958306
+        },
+        {
+          "hits": 6,
+          "multiplier": 56,
+          "chance": 0.0031180642635750995
+        },
+        {
+          "hits": 7,
+          "multiplier": 500,
+          "chance": 0.0001909018936882714
+        },
+        {
+          "hits": 8,
+          "multiplier": 800,
+          "chance": 0.000004937117940213916
+        },
+        {
+          "hits": 9,
+          "multiplier": 1000,
+          "chance": 3.6571244001584556e-8
+        }
+      ],
+      "maxMultiplier": 1000,
+      "rtp": 0.9896445596909993,
+      "minRtp": 0.9896444778920456,
+      "maxRtp": 0.989644641489953
+    },
+    {
+      "risk": "high",
+      "picks": 10,
+      "byHits": [
+        {
+          "hits": 0,
+          "multiplier": 0,
+          "chance": 0.035444631438589294
+        },
+        {
+          "hits": 1,
+          "multiplier": 0,
+          "chance": 0.1687839592313776
+        },
+        {
+          "hits": 2,
+          "multiplier": 0,
+          "chance": 0.3107159249486724
+        },
+        {
+          "hits": 3,
+          "multiplier": 0,
+          "chance": 0.28820027821326133
+        },
+        {
+          "hits": 4,
+          "multiplier": 3.5,
+          "chance": 0.1471022253380188
+        },
+        {
+          "hits": 5,
+          "multiplier": 8,
+          "chance": 0.042365440897349414
+        },
+        {
+          "hits": 6,
+          "multiplier": 13,
+          "chance": 0.00678933347713933
+        },
+        {
+          "hits": 7,
+          "multiplier": 63,
+          "chance": 0.0005747583895990967
+        },
+        {
+          "hits": 8,
+          "multiplier": 500,
+          "chance": 0.00002309297101067799
+        },
+        {
+          "hits": 9,
+          "multiplier": 800,
+          "chance": 3.5391526453146347e-7
+        },
+        {
+          "hits": 10,
+          "multiplier": 1000,
+          "chance": 1.1797175484382116e-9
+        }
+      ],
+      "maxMultiplier": 1000,
+      "rtp": 0.9900832270439281,
+      "minRtp": 0.9900831452087164,
+      "maxRtp": 0.9900833088791399
+    }
+  ]
+}

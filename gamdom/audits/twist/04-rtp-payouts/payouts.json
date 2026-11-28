@@ -1,0 +1,28 @@
+{
+  "statedRtp": {
+    "value": 99,
+    "range": null,
+    "byBet": null,
+    "source": "The description says \"The Twist game runs at 100% RTP\". This 100 % is Gamdom's Zero Edge offer and counts the 1 % that Gamdom states it returns through rakeback and bonuses. The game itself pays 99 %, the value given here.",
+    "note": "Gamdom presents its originals as zero edge: the game pays 99 %, and Gamdom states the remaining 1 % is returned through rakeback and bonuses."
+  },
+  "rules": {
+    "spin": "every spin is a bet; the first 8 hex characters modulo 10^6 pick the symbol by the weights of the state (planet, sun, moon, skull, star)",
+    "bank": "the potential multiplier of the state: the active segment of every circle, summed",
+    "star": "the spin's stake is lost, the circles stay; with empty circles the session ends",
+    "skull": "one segment off every circle; with empty circles the session ends",
+    "bounce": "a full planet or moon circle pays its last multiplier and stays one segment back",
+    "bonus": "a full sun circle pays 100 to 500 times the stake, chosen by characters 9 to 16 modulo 5, and takes the 205 of the sun from the bank",
+    "cashOutAll": "pays the bank times the stake, in coins, rounded: 10.5 × 15 = 157.5 coins was paid as 158",
+    "cashOutLatest": "pays the multiplier of the last scoring spin times the stake"
+  },
+  "source": {
+    "code": "gamdom/docs/provably-fair-2026-11-24.md, Sample Code, Twist",
+    "game": "the server's answers to the 16 spins and 3 cash outs of the session; the description under the game for the bonus"
+  },
+  "limits": {
+    "minBet": 0.01,
+    "maxBet": 5000,
+    "maxWin": 250000
+  }
+}

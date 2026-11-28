@@ -1,0 +1,417 @@
+{
+  "source": "The game at a bet amount of 0.1 on 2026-11-22: pointing at a multiplier under the wheel shows its profit on win and its chance. One screenshot per multiplier.",
+  "statedEdge": {
+    "text": "Edge: 1.00%",
+    "screenshot": "03-game-logic/04b-description.png"
+  },
+  "multipliers": [
+    {
+      "risk": "low",
+      "segments": 10,
+      "multiplier": 0,
+      "chancePercent": "20.0000",
+      "profitAtBet01": "0.00000000",
+      "screenshot": "03-game-logic/02a-low-10-payout-1.png"
+    },
+    {
+      "risk": "low",
+      "segments": 10,
+      "multiplier": 1.2,
+      "chancePercent": "70.0000",
+      "profitAtBet01": "0.02000000",
+      "screenshot": "03-game-logic/02a-low-10-payout-2.png"
+    },
+    {
+      "risk": "low",
+      "segments": 10,
+      "multiplier": 1.5,
+      "chancePercent": "10.0000",
+      "profitAtBet01": "0.05000000",
+      "screenshot": "03-game-logic/02-lowest.png"
+    },
+    {
+      "risk": "low",
+      "segments": 20,
+      "multiplier": 0,
+      "chancePercent": "20.0000",
+      "profitAtBet01": "0.00000000",
+      "screenshot": "03-game-logic/02a-low-20-payout-1.png"
+    },
+    {
+      "risk": "low",
+      "segments": 20,
+      "multiplier": 1.2,
+      "chancePercent": "70.0000",
+      "profitAtBet01": "0.02000000",
+      "screenshot": "03-game-logic/02a-low-20-payout-2.png"
+    },
+    {
+      "risk": "low",
+      "segments": 20,
+      "multiplier": 1.5,
+      "chancePercent": "10.0000",
+      "profitAtBet01": "0.05000000",
+      "screenshot": "03-game-logic/02a-low-20-payout-3.png"
+    },
+    {
+      "risk": "low",
+      "segments": 30,
+      "multiplier": 0,
+      "chancePercent": "20.0000",
+      "profitAtBet01": "0.00000000",
+      "screenshot": "03-game-logic/02a-low-30-payout-1.png"
+    },
+    {
+      "risk": "low",
+      "segments": 30,
+      "multiplier": 1.2,
+      "chancePercent": "70.0000",
+      "profitAtBet01": "0.02000000",
+      "screenshot": "03-game-logic/02a-low-30-payout-2.png"
+    },
+    {
+      "risk": "low",
+      "segments": 30,
+      "multiplier": 1.5,
+      "chancePercent": "10.0000",
+      "profitAtBet01": "0.05000000",
+      "screenshot": "03-game-logic/02a-low-30-payout-3.png"
+    },
+    {
+      "risk": "low",
+      "segments": 40,
+      "multiplier": 0,
+      "chancePercent": "20.0000",
+      "profitAtBet01": "0.00000000",
+      "screenshot": "03-game-logic/02a-low-40-payout-1.png"
+    },
+    {
+      "risk": "low",
+      "segments": 40,
+      "multiplier": 1.2,
+      "chancePercent": "70.0000",
+      "profitAtBet01": "0.02000000",
+      "screenshot": "03-game-logic/02a-low-40-payout-2.png"
+    },
+    {
+      "risk": "low",
+      "segments": 40,
+      "multiplier": 1.5,
+      "chancePercent": "10.0000",
+      "profitAtBet01": "0.05000000",
+      "screenshot": "03-game-logic/02a-low-40-payout-3.png"
+    },
+    {
+      "risk": "low",
+      "segments": 50,
+      "multiplier": 0,
+      "chancePercent": "20.0000",
+      "profitAtBet01": "0.00000000",
+      "screenshot": "03-game-logic/02a-low-50-payout-1.png"
+    },
+    {
+      "risk": "low",
+      "segments": 50,
+      "multiplier": 1.2,
+      "chancePercent": "70.0000",
+      "profitAtBet01": "0.02000000",
+      "screenshot": "03-game-logic/02a-low-50-payout-2.png"
+    },
+    {
+      "risk": "low",
+      "segments": 50,
+      "multiplier": 1.5,
+      "chancePercent": "10.0000",
+      "profitAtBet01": "0.05000000",
+      "screenshot": "03-game-logic/02a-low-50-payout-3.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 10,
+      "multiplier": 0,
+      "chancePercent": "50.0000",
+      "profitAtBet01": "0.00000000",
+      "screenshot": "03-game-logic/04a-medium-10-payout-1.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 10,
+      "multiplier": 1.5,
+      "chancePercent": "20.0000",
+      "profitAtBet01": "0.05000000",
+      "screenshot": "03-game-logic/04a-medium-10-payout-2.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 10,
+      "multiplier": 1.9,
+      "chancePercent": "10.0000",
+      "profitAtBet01": "0.09000000",
+      "screenshot": "03-game-logic/04a-medium-10-payout-3.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 10,
+      "multiplier": 2,
+      "chancePercent": "10.0000",
+      "profitAtBet01": "0.10000000",
+      "screenshot": "03-game-logic/04a-medium-10-payout-4.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 10,
+      "multiplier": 3,
+      "chancePercent": "10.0000",
+      "profitAtBet01": "0.20000000",
+      "screenshot": "03-game-logic/04a-medium-10-payout-5.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 20,
+      "multiplier": 0,
+      "chancePercent": "50.0000",
+      "profitAtBet01": "0.00000000",
+      "screenshot": "03-game-logic/04a-medium-20-payout-1.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 20,
+      "multiplier": 1.5,
+      "chancePercent": "10.0000",
+      "profitAtBet01": "0.05000000",
+      "screenshot": "03-game-logic/04a-medium-20-payout-2.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 20,
+      "multiplier": 1.8,
+      "chancePercent": "5.0000",
+      "profitAtBet01": "0.08000000",
+      "screenshot": "03-game-logic/04a-medium-20-payout-3.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 20,
+      "multiplier": 2,
+      "chancePercent": "30.0000",
+      "profitAtBet01": "0.10000000",
+      "screenshot": "03-game-logic/04a-medium-20-payout-4.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 20,
+      "multiplier": 3,
+      "chancePercent": "5.0000",
+      "profitAtBet01": "0.20000000",
+      "screenshot": "03-game-logic/04a-medium-20-payout-5.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 30,
+      "multiplier": 0,
+      "chancePercent": "50.0000",
+      "profitAtBet01": "0.00000000",
+      "screenshot": "03-game-logic/04a-medium-30-payout-1.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 30,
+      "multiplier": 1.5,
+      "chancePercent": "20.0000",
+      "profitAtBet01": "0.05000000",
+      "screenshot": "03-game-logic/04a-medium-30-payout-2.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 30,
+      "multiplier": 1.7,
+      "chancePercent": "3.3333",
+      "profitAtBet01": "0.07000000",
+      "screenshot": "03-game-logic/04a-medium-30-payout-3.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 30,
+      "multiplier": 2,
+      "chancePercent": "20.0000",
+      "profitAtBet01": "0.10000000",
+      "screenshot": "03-game-logic/04a-medium-30-payout-4.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 30,
+      "multiplier": 3,
+      "chancePercent": "3.3333",
+      "profitAtBet01": "0.20000000",
+      "screenshot": "03-game-logic/04a-medium-30-payout-5.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 30,
+      "multiplier": 4,
+      "chancePercent": "3.3333",
+      "profitAtBet01": "0.30000000",
+      "screenshot": "03-game-logic/04-odd.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 40,
+      "multiplier": 0,
+      "chancePercent": "50.0000",
+      "profitAtBet01": "0.00000000",
+      "screenshot": "03-game-logic/04a-medium-40-payout-1.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 40,
+      "multiplier": 1.5,
+      "chancePercent": "20.0000",
+      "profitAtBet01": "0.05000000",
+      "screenshot": "03-game-logic/04a-medium-40-payout-2.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 40,
+      "multiplier": 1.6,
+      "chancePercent": "2.5000",
+      "profitAtBet01": "0.06000000",
+      "screenshot": "03-game-logic/04a-medium-40-payout-3.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 40,
+      "multiplier": 2,
+      "chancePercent": "17.5000",
+      "profitAtBet01": "0.10000000",
+      "screenshot": "03-game-logic/04a-medium-40-payout-4.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 40,
+      "multiplier": 3,
+      "chancePercent": "10.0000",
+      "profitAtBet01": "0.20000000",
+      "screenshot": "03-game-logic/04a-medium-40-payout-5.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 50,
+      "multiplier": 0,
+      "chancePercent": "50.0000",
+      "profitAtBet01": "0.00000000",
+      "screenshot": "03-game-logic/04a-medium-50-payout-1.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 50,
+      "multiplier": 1.5,
+      "chancePercent": "26.0000",
+      "profitAtBet01": "0.05000000",
+      "screenshot": "03-game-logic/04a-medium-50-payout-2.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 50,
+      "multiplier": 2,
+      "chancePercent": "16.0000",
+      "profitAtBet01": "0.10000000",
+      "screenshot": "03-game-logic/04a-medium-50-payout-3.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 50,
+      "multiplier": 3,
+      "chancePercent": "6.0000",
+      "profitAtBet01": "0.20000000",
+      "screenshot": "03-game-logic/04a-medium-50-payout-4.png"
+    },
+    {
+      "risk": "medium",
+      "segments": 50,
+      "multiplier": 5,
+      "chancePercent": "2.0000",
+      "profitAtBet01": "0.40000000",
+      "screenshot": "03-game-logic/04a-medium-50-payout-5.png"
+    },
+    {
+      "risk": "high",
+      "segments": 10,
+      "multiplier": 0,
+      "chancePercent": "90.0000",
+      "profitAtBet01": "0.00000000",
+      "screenshot": "03-game-logic/03a-high-10-payout-1.png"
+    },
+    {
+      "risk": "high",
+      "segments": 10,
+      "multiplier": 9.9,
+      "chancePercent": "10.0000",
+      "profitAtBet01": "0.89000000",
+      "screenshot": "03-game-logic/03a-high-10-payout-2.png"
+    },
+    {
+      "risk": "high",
+      "segments": 20,
+      "multiplier": 0,
+      "chancePercent": "95.0000",
+      "profitAtBet01": "0.00000000",
+      "screenshot": "03-game-logic/03a-high-20-payout-1.png"
+    },
+    {
+      "risk": "high",
+      "segments": 20,
+      "multiplier": 19.8,
+      "chancePercent": "5.0000",
+      "profitAtBet01": "1.88000000",
+      "screenshot": "03-game-logic/03a-high-20-payout-2.png"
+    },
+    {
+      "risk": "high",
+      "segments": 30,
+      "multiplier": 0,
+      "chancePercent": "96.6667",
+      "profitAtBet01": "0.00000000",
+      "screenshot": "03-game-logic/03a-high-30-payout-1.png"
+    },
+    {
+      "risk": "high",
+      "segments": 30,
+      "multiplier": 29.7,
+      "chancePercent": "3.3333",
+      "profitAtBet01": "2.87000000",
+      "screenshot": "03-game-logic/03a-high-30-payout-2.png"
+    },
+    {
+      "risk": "high",
+      "segments": 40,
+      "multiplier": 0,
+      "chancePercent": "97.5000",
+      "profitAtBet01": "0.00000000",
+      "screenshot": "03-game-logic/03a-high-40-payout-1.png"
+    },
+    {
+      "risk": "high",
+      "segments": 40,
+      "multiplier": 39.6,
+      "chancePercent": "2.5000",
+      "profitAtBet01": "3.86000000",
+      "screenshot": "03-game-logic/03a-high-40-payout-2.png"
+    },
+    {
+      "risk": "high",
+      "segments": 50,
+      "multiplier": 0,
+      "chancePercent": "98.0000",
+      "profitAtBet01": "0.00000000",
+      "screenshot": "03-game-logic/03a-high-50-payout-1.png"
+    },
+    {
+      "risk": "high",
+      "segments": 50,
+      "multiplier": 49.5,
+      "chancePercent": "2.0000",
+      "profitAtBet01": "4.85000000",
+      "screenshot": "03-game-logic/03-highest.png"
+    }
+  ]
+}

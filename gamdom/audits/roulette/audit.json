@@ -1,0 +1,79 @@
+{
+  "auditId": "FG-PF-2026-11-GAM-ROULETTE-001",
+  "casino": "gamdom",
+  "game": "roulette",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-24",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs"
+  ],
+  "simulationRounds": null,
+  "screenshots": 5,
+  "notApplicable": [
+    {
+      "file": "01-commitment/01-seeds-before.png",
+      "reason": "Roulette runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its three bets have fixed payouts shown on the game."
+    },
+    {
+      "file": "01-commitment/02-seeds-after-play.png",
+      "reason": "Roulette runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its three bets have fixed payouts shown on the game."
+    },
+    {
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "reason": "Roulette runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its three bets have fixed payouts shown on the game."
+    },
+    {
+      "file": "01-commitment/04-seed-revealed.png",
+      "reason": "Roulette runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its three bets have fixed payouts shown on the game."
+    },
+    {
+      "file": "02-rng/01-history.png",
+      "reason": "Roulette runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its three bets have fixed payouts shown on the game."
+    },
+    {
+      "file": "02-rng/02-verifier-first.png",
+      "reason": "Roulette runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its three bets have fixed payouts shown on the game."
+    },
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Roulette runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its three bets have fixed payouts shown on the game."
+    },
+    {
+      "file": "02-rng/04-verifier-last.png",
+      "reason": "Roulette runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its three bets have fixed payouts shown on the game."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Roulette runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its three bets have fixed payouts shown on the game."
+    },
+    {
+      "file": "02-rng/06-precision-test.png",
+      "reason": "Roulette runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its three bets have fixed payouts shown on the game."
+    },
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Roulette runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its three bets have fixed payouts shown on the game."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Roulette runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its three bets have fixed payouts shown on the game."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Roulette runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its three bets have fixed payouts shown on the game."
+    },
+    {
+      "file": "06-production/01-bet-win.png",
+      "reason": "Roulette runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its three bets have fixed payouts shown on the game."
+    },
+    {
+      "file": "06-production/02-bet-loss.png",
+      "reason": "Roulette runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal, and every round is checked from its hash in 02-rng. Its three bets have fixed payouts shown on the game."
+    }
+  ],
+  "files": 15,
+  "bundleHash": "8a0f41d141ae8dd077cf3f1effd9876d27ed4e791e39bd95a2053c3e05ff821e"
+}

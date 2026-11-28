@@ -1,0 +1,3983 @@
+{
+ "source": "The answer of the server to each spin of the session of 2026-11-25 and the balance frames, condensed",
+ "serverSeedHash": "86d1f540bc4198e35d2853f9a874c84c1a15b294e05cc118e399582392d9f36d",
+ "serverSeed": "6827ce1f9a311b1cb11c37e60fdc55e03b1b2b30a6b9a71f8c1d5679fdbe4d0f",
+ "clientSeed": "fgblackjack20261125orqn",
+ "spins": [
+  {
+   "spin": 1,
+   "nonce": 0,
+   "spinId": 12691604,
+   "spinType": "base_game",
+   "betAmountUsd": "0.200006",
+   "betAmountUsdt": "0.200272370423776300",
+   "totalWin": "0",
+   "totalWinUsdt": "0",
+   "totalMultiplier": "0",
+   "edgeMultiplier": "1",
+   "featureTriggered": false,
+   "rounds": [
+    {
+     "id": 0,
+     "type": "regular",
+     "view": [
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "wild",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "bonus",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": []
+    }
+   ],
+   "balanceFrames": [
+    {
+     "uncashoutable_balance": "2.336505388042434900",
+     "cashoutable_balance": "2.252058630254773620"
+    }
+   ],
+   "record": "02-rng/01c-bet-01-record.png",
+   "verifyTab": "02-rng/01d-bet-01-nonce.png",
+   "reels": "02-rng/01b-bet-01.png"
+  },
+  {
+   "spin": 2,
+   "nonce": 1,
+   "spinId": 12691623,
+   "spinType": "base_game",
+   "betAmountUsd": "0.200002",
+   "betAmountUsdt": "0.200272370423776300",
+   "totalWin": "0",
+   "totalWinUsdt": "0",
+   "totalMultiplier": "0",
+   "edgeMultiplier": "1",
+   "featureTriggered": false,
+   "rounds": [
+    {
+     "id": 0,
+     "type": "regular",
+     "view": [
+      [
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "bonus",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": []
+    }
+   ],
+   "balanceFrames": [
+    {
+     "uncashoutable_balance": "2.136233017618658600",
+     "cashoutable_balance": "2.252058630254773620"
+    }
+   ],
+   "record": "02-rng/01c-bet-02-record.png",
+   "verifyTab": "02-rng/01d-bet-02-nonce.png",
+   "reels": "02-rng/01b-bet-02.png"
+  },
+  {
+   "spin": 3,
+   "nonce": 2,
+   "spinId": 12691636,
+   "spinType": "base_game",
+   "betAmountUsd": "0.200002",
+   "betAmountUsdt": "0.200272370423776300",
+   "totalWin": "0",
+   "totalWinUsdt": "0",
+   "totalMultiplier": "0",
+   "edgeMultiplier": "1",
+   "featureTriggered": false,
+   "rounds": [
+    {
+     "id": 0,
+     "type": "regular",
+     "view": [
+      [
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": []
+    }
+   ],
+   "balanceFrames": [
+    {
+     "uncashoutable_balance": "1.935960647194882300",
+     "cashoutable_balance": "2.252058630254773620"
+    }
+   ],
+   "record": "02-rng/01c-bet-03-record.png",
+   "verifyTab": "02-rng/01d-bet-03-nonce.png",
+   "reels": "02-rng/01b-bet-03.png"
+  },
+  {
+   "spin": 4,
+   "nonce": 3,
+   "spinId": 12691646,
+   "spinType": "base_game",
+   "betAmountUsd": "0.200002",
+   "betAmountUsdt": "0.200272370423776300",
+   "totalWin": "0",
+   "totalWinUsdt": "0",
+   "totalMultiplier": "0",
+   "edgeMultiplier": "1",
+   "featureTriggered": false,
+   "rounds": [
+    {
+     "id": 0,
+     "type": "regular",
+     "view": [
+      [
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": []
+    }
+   ],
+   "balanceFrames": [
+    {
+     "uncashoutable_balance": "1.735688276771106000",
+     "cashoutable_balance": "2.252058630254773620"
+    }
+   ],
+   "record": "02-rng/01c-bet-04-record.png",
+   "verifyTab": "02-rng/01d-bet-04-nonce.png",
+   "reels": "02-rng/01b-bet-04.png"
+  },
+  {
+   "spin": 5,
+   "nonce": 4,
+   "spinId": 12691654,
+   "spinType": "base_game",
+   "betAmountUsd": "0.200004",
+   "betAmountUsdt": "0.200272370423776300",
+   "totalWin": "0.12",
+   "totalWinUsdt": "0.12016342225426578",
+   "totalMultiplier": "0.6",
+   "edgeMultiplier": "1",
+   "featureTriggered": false,
+   "rounds": [
+    {
+     "id": 0,
+     "type": "regular",
+     "view": [
+      [
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": [
+      {
+       "symbol": "symbol_2",
+       "count": 9,
+       "multiplier": 0.6,
+       "payoutUsdt": "0.12016342225426578"
+      }
+     ]
+    },
+    {
+     "id": 1,
+     "type": "tumble",
+     "view": [
+      [
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": []
+    }
+   ],
+   "balanceFrames": [
+    {
+     "uncashoutable_balance": "1.535415906347329700",
+     "cashoutable_balance": "2.252058630254773620"
+    },
+    {
+     "uncashoutable_balance": "1.535415906347329700",
+     "cashoutable_balance": "2.372222052509039400"
+    }
+   ],
+   "record": "02-rng/01c-bet-05-record.png",
+   "verifyTab": "02-rng/01d-bet-05-nonce.png",
+   "reels": "02-rng/01b-bet-05.png"
+  },
+  {
+   "spin": 6,
+   "nonce": 5,
+   "spinId": 12691659,
+   "spinType": "base_game",
+   "betAmountUsd": "0.200004",
+   "betAmountUsdt": "0.200272370423776300",
+   "totalWin": "0",
+   "totalWinUsdt": "0",
+   "totalMultiplier": "0",
+   "edgeMultiplier": "1",
+   "featureTriggered": false,
+   "rounds": [
+    {
+     "id": 0,
+     "type": "regular",
+     "view": [
+      [
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "bonus",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": []
+    }
+   ],
+   "balanceFrames": [
+    {
+     "uncashoutable_balance": "1.335143535923553400",
+     "cashoutable_balance": "2.372222052509039400"
+    }
+   ],
+   "record": "02-rng/01c-bet-06-record.png",
+   "verifyTab": "02-rng/01d-bet-06-nonce.png",
+   "reels": "02-rng/01b-bet-06.png"
+  },
+  {
+   "spin": 7,
+   "nonce": 6,
+   "spinId": 12691663,
+   "spinType": "base_game",
+   "betAmountUsd": "0.200000",
+   "betAmountUsdt": "0.200272370423776300",
+   "totalWin": "0.12",
+   "totalWinUsdt": "0.12016342225426578",
+   "totalMultiplier": "0.6",
+   "edgeMultiplier": "1",
+   "featureTriggered": false,
+   "rounds": [
+    {
+     "id": 0,
+     "type": "regular",
+     "view": [
+      [
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": 1,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "wild",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": [
+      {
+       "symbol": "symbol_3",
+       "count": 8,
+       "multiplier": 0.6,
+       "payoutUsdt": "0.12016342225426578"
+      }
+     ]
+    },
+    {
+     "id": 1,
+     "type": "tumble",
+     "view": [
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": []
+    }
+   ],
+   "balanceFrames": [
+    {
+     "uncashoutable_balance": "1.134871165499777100",
+     "cashoutable_balance": "2.372222052509039400"
+    },
+    {
+     "uncashoutable_balance": "1.134871165499777100",
+     "cashoutable_balance": "2.492385474763305180"
+    }
+   ],
+   "record": "02-rng/01c-bet-07-record.png",
+   "verifyTab": "02-rng/01d-bet-07-nonce.png",
+   "reels": "02-rng/01b-bet-07.png"
+  },
+  {
+   "spin": 8,
+   "nonce": 7,
+   "spinId": 12691667,
+   "spinType": "base_game",
+   "betAmountUsd": "0.200002",
+   "betAmountUsdt": "0.200272370423776300",
+   "totalWin": "0.1",
+   "totalWinUsdt": "0.10013618521188815",
+   "totalMultiplier": "0.5",
+   "edgeMultiplier": "1",
+   "featureTriggered": false,
+   "rounds": [
+    {
+     "id": 0,
+     "type": "regular",
+     "view": [
+      [
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "wild",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "wild",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": [
+      {
+       "symbol": "symbol_2",
+       "count": 8,
+       "multiplier": 0.5,
+       "payoutUsdt": "0.10013618521188815"
+      }
+     ]
+    },
+    {
+     "id": 1,
+     "type": "tumble",
+     "view": [
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "bonus",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": []
+    }
+   ],
+   "balanceFrames": [
+    {
+     "uncashoutable_balance": "0.934598795076000800",
+     "cashoutable_balance": "2.492385474763305180"
+    },
+    {
+     "uncashoutable_balance": "0.934598795076000800",
+     "cashoutable_balance": "2.592521659975193330"
+    }
+   ],
+   "record": "02-rng/01c-bet-08-record.png",
+   "verifyTab": "02-rng/01d-bet-08-nonce.png",
+   "reels": "02-rng/01b-bet-08.png"
+  },
+  {
+   "spin": 9,
+   "nonce": 8,
+   "spinId": 12691670,
+   "spinType": "base_game",
+   "betAmountUsd": "0.200000",
+   "betAmountUsdt": "0.200272370423776300",
+   "totalWin": "0",
+   "totalWinUsdt": "0",
+   "totalMultiplier": "0",
+   "edgeMultiplier": "1",
+   "featureTriggered": false,
+   "rounds": [
+    {
+     "id": 0,
+     "type": "regular",
+     "view": [
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": []
+    }
+   ],
+   "balanceFrames": [
+    {
+     "uncashoutable_balance": "0.734326424652224500",
+     "cashoutable_balance": "2.592521659975193330"
+    }
+   ],
+   "record": "02-rng/01c-bet-09-record.png",
+   "verifyTab": "02-rng/01d-bet-09-nonce.png",
+   "reels": "02-rng/01b-bet-09.png"
+  },
+  {
+   "spin": 10,
+   "nonce": 9,
+   "spinId": 12691680,
+   "spinType": "base_game",
+   "betAmountUsd": "0.200000",
+   "betAmountUsdt": "0.200272370423776300",
+   "totalWin": "0.24",
+   "totalWinUsdt": "0.24032684450853156",
+   "totalMultiplier": "1.2",
+   "edgeMultiplier": "1",
+   "featureTriggered": false,
+   "rounds": [
+    {
+     "id": 0,
+     "type": "regular",
+     "view": [
+      [
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": 1,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": 1,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "wild",
+        "removedOnRound": 1,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": [
+      {
+       "symbol": "symbol_5",
+       "count": 9,
+       "multiplier": 1.2,
+       "payoutUsdt": "0.24032684450853156"
+      }
+     ]
+    },
+    {
+     "id": 1,
+     "type": "tumble",
+     "view": [
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": []
+    }
+   ],
+   "balanceFrames": [
+    {
+     "uncashoutable_balance": "0.534054054228448200",
+     "cashoutable_balance": "2.592521659975193330"
+    },
+    {
+     "uncashoutable_balance": "0.534054054228448200",
+     "cashoutable_balance": "2.832848504483724890"
+    }
+   ],
+   "record": "02-rng/01c-bet-10-record.png",
+   "verifyTab": "02-rng/01d-bet-10-nonce.png",
+   "reels": "02-rng/01b-bet-10.png"
+  },
+  {
+   "spin": 11,
+   "nonce": 10,
+   "spinId": 12691691,
+   "spinType": "base_game",
+   "betAmountUsd": "0.200000",
+   "betAmountUsdt": "0.200272370423776300",
+   "totalWin": "0",
+   "totalWinUsdt": "0",
+   "totalMultiplier": "0",
+   "edgeMultiplier": "1",
+   "featureTriggered": false,
+   "rounds": [
+    {
+     "id": 0,
+     "type": "regular",
+     "view": [
+      [
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "bonus",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": []
+    }
+   ],
+   "balanceFrames": [
+    {
+     "uncashoutable_balance": "0.333781683804671900",
+     "cashoutable_balance": "2.832848504483724890"
+    }
+   ],
+   "record": "02-rng/01c-bet-11-record.png",
+   "verifyTab": "02-rng/01d-bet-11-nonce.png",
+   "reels": "02-rng/01b-bet-11.png"
+  },
+  {
+   "spin": 12,
+   "nonce": 11,
+   "spinId": 12691696,
+   "spinType": "base_game",
+   "betAmountUsd": "0.199998",
+   "betAmountUsdt": "0.200272370423776300",
+   "totalWin": "0",
+   "totalWinUsdt": "0",
+   "totalMultiplier": "0",
+   "edgeMultiplier": "1",
+   "featureTriggered": false,
+   "rounds": [
+    {
+     "id": 0,
+     "type": "regular",
+     "view": [
+      [
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": []
+    }
+   ],
+   "balanceFrames": [
+    {
+     "uncashoutable_balance": "0.133509313380895600",
+     "cashoutable_balance": "2.832848504483724890"
+    }
+   ],
+   "record": "02-rng/01c-bet-12-record.png",
+   "verifyTab": "02-rng/01d-bet-12-nonce.png",
+   "reels": "02-rng/01b-bet-12.png"
+  },
+  {
+   "spin": 13,
+   "nonce": 12,
+   "spinId": 12691698,
+   "spinType": "base_game",
+   "betAmountUsd": "0.199998",
+   "betAmountUsdt": "0.200272370423776300",
+   "totalWin": "0.12",
+   "totalWinUsdt": "0.12016342225426578",
+   "totalMultiplier": "0.6",
+   "edgeMultiplier": "1",
+   "featureTriggered": false,
+   "rounds": [
+    {
+     "id": 0,
+     "type": "regular",
+     "view": [
+      [
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "wild",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": [
+      {
+       "symbol": "symbol_2",
+       "count": 9,
+       "multiplier": 0.6,
+       "payoutUsdt": "0.12016342225426578"
+      }
+     ]
+    },
+    {
+     "id": 1,
+     "type": "tumble",
+     "view": [
+      [
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": []
+    }
+   ],
+   "balanceFrames": [
+    {
+     "uncashoutable_balance": "0.000000000000000000",
+     "cashoutable_balance": "2.766085447440844190"
+    },
+    {
+     "uncashoutable_balance": "0.000000000000000000",
+     "cashoutable_balance": "2.886248869695109970"
+    }
+   ],
+   "record": "02-rng/01c-bet-13-record.png",
+   "verifyTab": "02-rng/01d-bet-13-nonce.png",
+   "reels": "02-rng/01b-bet-13.png"
+  },
+  {
+   "spin": 14,
+   "nonce": 13,
+   "spinId": 12691700,
+   "spinType": "base_game",
+   "betAmountUsd": "0.199996",
+   "betAmountUsdt": "0.200272370423776300",
+   "totalWin": "0",
+   "totalWinUsdt": "0",
+   "totalMultiplier": "0",
+   "edgeMultiplier": "1",
+   "featureTriggered": false,
+   "rounds": [
+    {
+     "id": 0,
+     "type": "regular",
+     "view": [
+      [
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": []
+    }
+   ],
+   "balanceFrames": [
+    {
+     "uncashoutable_balance": "0.000000000000000000",
+     "cashoutable_balance": "2.685976499271333670"
+    }
+   ],
+   "record": "02-rng/01c-bet-14-record.png",
+   "verifyTab": "02-rng/01d-bet-14-nonce.png",
+   "reels": "02-rng/01b-bet-14.png"
+  },
+  {
+   "spin": 15,
+   "nonce": 14,
+   "spinId": 12691705,
+   "spinType": "base_game",
+   "betAmountUsd": "0.199994",
+   "betAmountUsdt": "0.200272370423776300",
+   "totalWin": "0.2",
+   "totalWinUsdt": "0.2002723704237763",
+   "totalMultiplier": "1",
+   "edgeMultiplier": "1",
+   "featureTriggered": false,
+   "rounds": [
+    {
+     "id": 0,
+     "type": "regular",
+     "view": [
+      [
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "wild",
+        "removedOnRound": 1,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": [
+      {
+       "symbol": "symbol_5",
+       "count": 8,
+       "multiplier": 1,
+       "payoutUsdt": "0.2002723704237763"
+      }
+     ]
+    },
+    {
+     "id": 1,
+     "type": "tumble",
+     "view": [
+      [
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_2",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_5",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_9",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_4",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_6",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ],
+      [
+       {
+        "symbol": "symbol_3",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_7",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_8",
+        "removedOnRound": null,
+        "multiplier": null
+       },
+       {
+        "symbol": "symbol_1",
+        "removedOnRound": null,
+        "multiplier": null
+       }
+      ]
+     ],
+     "paylines": []
+    }
+   ],
+   "balanceFrames": [
+    {
+     "uncashoutable_balance": "0.000000000000000000",
+     "cashoutable_balance": "2.485704128847557370"
+    },
+    {
+     "uncashoutable_balance": "0.000000000000000000",
+     "cashoutable_balance": "2.685976499271333670"
+    }
+   ],
+   "record": "02-rng/01c-bet-15-record.png",
+   "verifyTab": "02-rng/01d-bet-15-nonce.png",
+   "reels": "02-rng/01b-bet-15.png"
+  }
+ ]
+}

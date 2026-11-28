@@ -1,0 +1,53 @@
+{
+  "targets": 100359,
+  "minRtp": {
+    "target": 89735,
+    "lastWinningValue": 47813,
+    "chance": 0.000011132564395666122,
+    "rtp": 0.9989806660450995
+  },
+  "maxRtp": {
+    "target": 894.07,
+    "lastWinningValue": 4799033,
+    "chance": 0.0011173621751368046,
+    "rtp": 0.9989999999245629
+  },
+  "examples": [
+    {
+      "target": 1.01,
+      "lastWinningValue": 4248186267,
+      "chance": 0.9891079431399703,
+      "rtp": 0.99899902257137
+    },
+    {
+      "target": 2,
+      "lastWinningValue": 2145335093,
+      "chance": 0.4994997507892549,
+      "rtp": 0.9989995015785098
+    },
+    {
+      "target": 10,
+      "lastWinningValue": 429067189,
+      "chance": 0.09989999001845717,
+      "rtp": 0.9989999001845717
+    },
+    {
+      "target": 100,
+      "lastWinningValue": 42906721,
+      "chance": 0.009989999700337648,
+      "rtp": 0.9989999700337648
+    },
+    {
+      "target": 1000,
+      "lastWinningValue": 4290671,
+      "chance": 0.000998999923467636,
+      "rtp": 0.9989999234676361
+    },
+    {
+      "target": 100000,
+      "lastWinningValue": 42905,
+      "chance": 0.00000998983159661293,
+      "rtp": 0.998983159661293
+    }
+  ]
+}

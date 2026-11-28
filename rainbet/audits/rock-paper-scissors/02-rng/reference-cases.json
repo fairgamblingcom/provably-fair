@@ -1,0 +1,532 @@
+[
+ {
+  "id": "verifier-first",
+  "source": "Rainbet's verifier for the first bet, nonce 0 (02-rng/02-verifier-first.png). The house hands of rounds 1 to 10 as the verifier shows them",
+  "serverSeed": "2b05675be02eb798aa6d9f787237e493db04ee44ba68ce24b78d4275f377169e",
+  "clientSeed": "fgrps2026112740p8",
+  "nonce": 0,
+  "expected": {
+   "houseHands": [
+    "R",
+    "P",
+    "S",
+    "S",
+    "P",
+    "R",
+    "S",
+    "S",
+    "R",
+    "P"
+   ]
+  }
+ },
+ {
+  "id": "verifier-last",
+  "source": "Rainbet's verifier for the last bet, nonce 14 (02-rng/04-verifier-last.png). The house hands of rounds 1 to 10 as the verifier shows them",
+  "serverSeed": "2b05675be02eb798aa6d9f787237e493db04ee44ba68ce24b78d4275f377169e",
+  "clientSeed": "fgrps2026112740p8",
+  "nonce": 14,
+  "expected": {
+   "houseHands": [
+    "P",
+    "P",
+    "S",
+    "S",
+    "S",
+    "P",
+    "R",
+    "R",
+    "R",
+    "R"
+   ]
+  }
+ },
+ {
+  "id": "verifier-123",
+  "source": "Rainbet's verifier, server seed 123, client seed 123, nonce 1 (02-rng/02a-verifier-123.png). The house hands of rounds 1 to 10 as the verifier shows them",
+  "serverSeed": "123",
+  "clientSeed": "123",
+  "nonce": 1,
+  "expected": {
+   "houseHands": [
+    "R",
+    "R",
+    "R",
+    "R",
+    "P",
+    "P",
+    "R",
+    "R",
+    "S",
+    "R"
+   ]
+  }
+ },
+ {
+  "id": "second-test",
+  "source": "Rainbet's verifier, server seed fairgambling, client seed rpstest, nonce 1 (02-rng/06-precision-test.png). The house hands of rounds 1 to 10 as the verifier shows them",
+  "serverSeed": "fairgambling",
+  "clientSeed": "rpstest",
+  "nonce": 1,
+  "expected": {
+   "houseHands": [
+    "S",
+    "P",
+    "R",
+    "R",
+    "R",
+    "R",
+    "R",
+    "R",
+    "R",
+    "S"
+   ]
+  }
+ },
+ {
+  "id": "session-1-nonce-0",
+  "source": "Session of 2026-11-27, bet 1: 02-rng/01b-bet-01.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "289eb7433a8429c91b822dbd443869a700faf418140dbed99b3acc191605a489",
+  "serverSeed": "2b05675be02eb798aa6d9f787237e493db04ee44ba68ce24b78d4275f377169e",
+  "clientSeed": "fgrps2026112740p8",
+  "nonce": 0,
+  "playerHands": [
+   "R",
+   "P",
+   "S",
+   "R"
+  ],
+  "expected": {
+   "houseHands": [
+    "R",
+    "P",
+    "S",
+    "S"
+   ],
+   "results": [
+    "draw",
+    "draw",
+    "draw",
+    "win"
+   ],
+   "multipliers": [
+    1.96,
+    1.96,
+    1.96,
+    1.96
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.96,
+   "payout": 0.196,
+   "betId": "cee8fcac-623e-464f-a008-75f9a3114f19"
+  }
+ },
+ {
+  "id": "session-1-nonce-1",
+  "source": "Session of 2026-11-27, bet 2: 02-rng/01b-bet-02.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "289eb7433a8429c91b822dbd443869a700faf418140dbed99b3acc191605a489",
+  "serverSeed": "2b05675be02eb798aa6d9f787237e493db04ee44ba68ce24b78d4275f377169e",
+  "clientSeed": "fgrps2026112740p8",
+  "nonce": 1,
+  "playerHands": [
+   "P"
+  ],
+  "expected": {
+   "houseHands": [
+    "S"
+   ],
+   "results": [
+    "lose"
+   ],
+   "multipliers": [
+    1.96
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "f0aa683c-ba02-4d5b-9278-f3a51aea3bfc"
+  }
+ },
+ {
+  "id": "session-1-nonce-2",
+  "source": "Session of 2026-11-27, bet 3: 02-rng/01b-bet-03.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "289eb7433a8429c91b822dbd443869a700faf418140dbed99b3acc191605a489",
+  "serverSeed": "2b05675be02eb798aa6d9f787237e493db04ee44ba68ce24b78d4275f377169e",
+  "clientSeed": "fgrps2026112740p8",
+  "nonce": 2,
+  "playerHands": [
+   "S",
+   "R"
+  ],
+  "expected": {
+   "houseHands": [
+    "P",
+    "P"
+   ],
+   "results": [
+    "win",
+    "lose"
+   ],
+   "multipliers": [
+    1.96,
+    3.92
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "ef2b2477-97b1-4809-a7b2-9066f4902f7c"
+  }
+ },
+ {
+  "id": "session-1-nonce-3",
+  "source": "Session of 2026-11-27, bet 4: 02-rng/01b-bet-04.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "289eb7433a8429c91b822dbd443869a700faf418140dbed99b3acc191605a489",
+  "serverSeed": "2b05675be02eb798aa6d9f787237e493db04ee44ba68ce24b78d4275f377169e",
+  "clientSeed": "fgrps2026112740p8",
+  "nonce": 3,
+  "playerHands": [
+   "R"
+  ],
+  "expected": {
+   "houseHands": [
+    "S"
+   ],
+   "results": [
+    "win"
+   ],
+   "multipliers": [
+    1.96
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.96,
+   "payout": 0.196,
+   "betId": "450cf863-a0e7-4214-a721-982bb59faa25"
+  }
+ },
+ {
+  "id": "session-1-nonce-4",
+  "source": "Session of 2026-11-27, bet 5: 02-rng/01b-bet-05.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "289eb7433a8429c91b822dbd443869a700faf418140dbed99b3acc191605a489",
+  "serverSeed": "2b05675be02eb798aa6d9f787237e493db04ee44ba68ce24b78d4275f377169e",
+  "clientSeed": "fgrps2026112740p8",
+  "nonce": 4,
+  "playerHands": [
+   "P"
+  ],
+  "expected": {
+   "houseHands": [
+    "S"
+   ],
+   "results": [
+    "lose"
+   ],
+   "multipliers": [
+    1.96
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "a02902d4-2cdc-4732-9554-1cd198d896a0"
+  }
+ },
+ {
+  "id": "session-1-nonce-5",
+  "source": "Session of 2026-11-27, bet 6: 02-rng/01b-bet-06.png, bet record 02-rng/01c-bet-06-record.png and 01d-bet-06-nonce.png.",
+  "serverSeedHash": "289eb7433a8429c91b822dbd443869a700faf418140dbed99b3acc191605a489",
+  "serverSeed": "2b05675be02eb798aa6d9f787237e493db04ee44ba68ce24b78d4275f377169e",
+  "clientSeed": "fgrps2026112740p8",
+  "nonce": 5,
+  "playerHands": [
+   "S"
+  ],
+  "expected": {
+   "houseHands": [
+    "R"
+   ],
+   "results": [
+    "lose"
+   ],
+   "multipliers": [
+    1.96
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "82f4279a-4e02-45d1-b228-1f4311bde1ec"
+  }
+ },
+ {
+  "id": "session-1-nonce-6",
+  "source": "Session of 2026-11-27, bet 7: 02-rng/01b-bet-07.png, bet record 02-rng/01c-bet-07-record.png and 01d-bet-07-nonce.png.",
+  "serverSeedHash": "289eb7433a8429c91b822dbd443869a700faf418140dbed99b3acc191605a489",
+  "serverSeed": "2b05675be02eb798aa6d9f787237e493db04ee44ba68ce24b78d4275f377169e",
+  "clientSeed": "fgrps2026112740p8",
+  "nonce": 6,
+  "playerHands": [
+   "R",
+   "P"
+  ],
+  "expected": {
+   "houseHands": [
+    "R",
+    "S"
+   ],
+   "results": [
+    "draw",
+    "lose"
+   ],
+   "multipliers": [
+    1.96,
+    1.96
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "66c45919-81cf-4606-b256-b569fd63ffd9"
+  }
+ },
+ {
+  "id": "session-1-nonce-7",
+  "source": "Session of 2026-11-27, bet 8: 02-rng/01b-bet-08.png, bet record 02-rng/01c-bet-08-record.png and 01d-bet-08-nonce.png.",
+  "serverSeedHash": "289eb7433a8429c91b822dbd443869a700faf418140dbed99b3acc191605a489",
+  "serverSeed": "2b05675be02eb798aa6d9f787237e493db04ee44ba68ce24b78d4275f377169e",
+  "clientSeed": "fgrps2026112740p8",
+  "nonce": 7,
+  "playerHands": [
+   "P",
+   "P",
+   "P"
+  ],
+  "expected": {
+   "houseHands": [
+    "P",
+    "P",
+    "R"
+   ],
+   "results": [
+    "draw",
+    "draw",
+    "win"
+   ],
+   "multipliers": [
+    1.96,
+    1.96,
+    1.96
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.96,
+   "payout": 0.196,
+   "betId": "1e677854-b050-433b-aec5-b28c319d8062"
+  }
+ },
+ {
+  "id": "session-1-nonce-8",
+  "source": "Session of 2026-11-27, bet 9: 02-rng/01b-bet-09.png, bet record 02-rng/01c-bet-09-record.png and 01d-bet-09-nonce.png.",
+  "serverSeedHash": "289eb7433a8429c91b822dbd443869a700faf418140dbed99b3acc191605a489",
+  "serverSeed": "2b05675be02eb798aa6d9f787237e493db04ee44ba68ce24b78d4275f377169e",
+  "clientSeed": "fgrps2026112740p8",
+  "nonce": 8,
+  "playerHands": [
+   "S"
+  ],
+  "expected": {
+   "houseHands": [
+    "R"
+   ],
+   "results": [
+    "lose"
+   ],
+   "multipliers": [
+    1.96
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "b723ddf5-8885-40c8-a2e4-6b585d5155dc"
+  }
+ },
+ {
+  "id": "session-1-nonce-9",
+  "source": "Session of 2026-11-27, bet 10: 02-rng/01b-bet-10.png, bet record 02-rng/01c-bet-10-record.png and 01d-bet-10-nonce.png.",
+  "serverSeedHash": "289eb7433a8429c91b822dbd443869a700faf418140dbed99b3acc191605a489",
+  "serverSeed": "2b05675be02eb798aa6d9f787237e493db04ee44ba68ce24b78d4275f377169e",
+  "clientSeed": "fgrps2026112740p8",
+  "nonce": 9,
+  "playerHands": [
+   "R"
+  ],
+  "expected": {
+   "houseHands": [
+    "P"
+   ],
+   "results": [
+    "lose"
+   ],
+   "multipliers": [
+    1.96
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "b29f47a5-8d8b-452d-8b69-2449da95467c"
+  }
+ },
+ {
+  "id": "session-1-nonce-10",
+  "source": "Session of 2026-11-27, bet 11: 02-rng/01b-bet-11.png, bet record 02-rng/01c-bet-11-record.png and 01d-bet-11-nonce.png.",
+  "serverSeedHash": "289eb7433a8429c91b822dbd443869a700faf418140dbed99b3acc191605a489",
+  "serverSeed": "2b05675be02eb798aa6d9f787237e493db04ee44ba68ce24b78d4275f377169e",
+  "clientSeed": "fgrps2026112740p8",
+  "nonce": 10,
+  "playerHands": [
+   "P",
+   "P"
+  ],
+  "expected": {
+   "houseHands": [
+    "P",
+    "R"
+   ],
+   "results": [
+    "draw",
+    "win"
+   ],
+   "multipliers": [
+    1.96,
+    1.96
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.96,
+   "payout": 0.196,
+   "betId": "61b22007-0330-4d91-a975-2123eb2f3317"
+  }
+ },
+ {
+  "id": "session-1-nonce-11",
+  "source": "Session of 2026-11-27, bet 12: 02-rng/01b-bet-12.png, bet record 02-rng/01c-bet-12-record.png and 01d-bet-12-nonce.png.",
+  "serverSeedHash": "289eb7433a8429c91b822dbd443869a700faf418140dbed99b3acc191605a489",
+  "serverSeed": "2b05675be02eb798aa6d9f787237e493db04ee44ba68ce24b78d4275f377169e",
+  "clientSeed": "fgrps2026112740p8",
+  "nonce": 11,
+  "playerHands": [
+   "S",
+   "R"
+  ],
+  "expected": {
+   "houseHands": [
+    "S",
+    "P"
+   ],
+   "results": [
+    "draw",
+    "lose"
+   ],
+   "multipliers": [
+    1.96,
+    1.96
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "09158c16-fe3e-489f-91da-809f214469fc"
+  }
+ },
+ {
+  "id": "session-1-nonce-12",
+  "source": "Session of 2026-11-27, bet 13: 02-rng/01b-bet-13.png, bet record 02-rng/01c-bet-13-record.png and 01d-bet-13-nonce.png.",
+  "serverSeedHash": "289eb7433a8429c91b822dbd443869a700faf418140dbed99b3acc191605a489",
+  "serverSeed": "2b05675be02eb798aa6d9f787237e493db04ee44ba68ce24b78d4275f377169e",
+  "clientSeed": "fgrps2026112740p8",
+  "nonce": 12,
+  "playerHands": [
+   "R",
+   "R"
+  ],
+  "expected": {
+   "houseHands": [
+    "R",
+    "S"
+   ],
+   "results": [
+    "draw",
+    "win"
+   ],
+   "multipliers": [
+    1.96,
+    1.96
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.96,
+   "payout": 0.196,
+   "betId": "f8fea0af-0ab2-4a6f-b86f-89f2aaf62c01"
+  }
+ },
+ {
+  "id": "session-1-nonce-13",
+  "source": "Session of 2026-11-27, bet 14: 02-rng/01b-bet-14.png, bet record 02-rng/01c-bet-14-record.png and 01d-bet-14-nonce.png.",
+  "serverSeedHash": "289eb7433a8429c91b822dbd443869a700faf418140dbed99b3acc191605a489",
+  "serverSeed": "2b05675be02eb798aa6d9f787237e493db04ee44ba68ce24b78d4275f377169e",
+  "clientSeed": "fgrps2026112740p8",
+  "nonce": 13,
+  "playerHands": [
+   "P",
+   "S",
+   "P",
+   "S",
+   "P"
+  ],
+  "expected": {
+   "houseHands": [
+    "P",
+    "S",
+    "P",
+    "S",
+    "S"
+   ],
+   "results": [
+    "draw",
+    "draw",
+    "draw",
+    "draw",
+    "lose"
+   ],
+   "multipliers": [
+    1.96,
+    1.96,
+    1.96,
+    1.96,
+    1.96
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "f1633daa-9582-4d9f-8773-03cbad3f11e5"
+  }
+ },
+ {
+  "id": "session-1-nonce-14",
+  "source": "Session of 2026-11-27, bet 15: 02-rng/01b-bet-15.png, bet record 02-rng/01c-bet-15-record.png and 01d-bet-15-nonce.png.",
+  "serverSeedHash": "289eb7433a8429c91b822dbd443869a700faf418140dbed99b3acc191605a489",
+  "serverSeed": "2b05675be02eb798aa6d9f787237e493db04ee44ba68ce24b78d4275f377169e",
+  "clientSeed": "fgrps2026112740p8",
+  "nonce": 14,
+  "playerHands": [
+   "S"
+  ],
+  "expected": {
+   "houseHands": [
+    "P"
+   ],
+   "results": [
+    "win"
+   ],
+   "multipliers": [
+    1.96
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.96,
+   "payout": 0.196,
+   "betId": "17af4b7c-d99c-4edb-b098-b329d6edf9e7"
+  }
+ }
+]

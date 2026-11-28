@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-RBT-ROULETTE-001",
+  "casino": "rainbet",
+  "game": "roulette",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-27",
+  "statedRtp": 97.3,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 1000000,
+  "screenshots": 57,
+  "notApplicable": [],
+  "files": 74,
+  "bundleHash": "5f4cd29d05005ee135399708bf4917be4cef153247bf65bc85a509565cb4b957"
+}

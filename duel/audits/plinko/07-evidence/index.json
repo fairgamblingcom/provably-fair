@@ -1,0 +1,883 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:07:34.089Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:10:03.168Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:10:09.631Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:13:01.075Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:12:53.290Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the ball landed: the bucket, the settings and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:07:45.421Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the ball landed: the bucket, the settings and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:09:51.913Z",
+      "pageTitle": "Plinko | Duel 🔇",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of bet 1: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:12:37.608Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of bet 2: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:12:28.207Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of bet 3: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:12:18.807Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of bet 4: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:12:09.390Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of bet 5: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:11:59.983Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of bet 6: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:11:50.579Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of bet 7: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:11:41.162Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of bet 8: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:11:31.736Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of bet 9: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:11:22.267Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of bet 10: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:11:12.825Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of bet 11: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:11:03.335Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of bet 12: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:10:53.882Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of bet 13: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:10:44.488Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of bet 14: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:10:35.100Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of bet 15: the result, the multiplier, the stake, the rakeback and the payout, with the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:10:25.694Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The Verify tab of the record of bet 1: the client seed, the revealed server seed and nonce 0",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:12:40.430Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The Verify tab of the record of bet 2: the client seed, the revealed server seed and nonce 1",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:12:30.999Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The Verify tab of the record of bet 3: the client seed, the revealed server seed and nonce 2",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:12:21.605Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The Verify tab of the record of bet 4: the client seed, the revealed server seed and nonce 3",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:12:12.209Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The Verify tab of the record of bet 5: the client seed, the revealed server seed and nonce 4",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:12:02.812Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The Verify tab of the record of bet 6: the client seed, the revealed server seed and nonce 5",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:11:53.385Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The Verify tab of the record of bet 7: the client seed, the revealed server seed and nonce 6",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:11:43.976Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The Verify tab of the record of bet 8: the client seed, the revealed server seed and nonce 7",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:11:34.554Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The Verify tab of the record of bet 9: the client seed, the revealed server seed and nonce 8",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:11:25.104Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The Verify tab of the record of bet 10: the client seed, the revealed server seed and nonce 9",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:11:15.635Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The Verify tab of the record of bet 11: the client seed, the revealed server seed and nonce 10",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:11:06.186Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The Verify tab of the record of bet 12: the client seed, the revealed server seed and nonce 11",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:10:56.723Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The Verify tab of the record of bet 13: the client seed, the revealed server seed and nonce 12",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:10:47.300Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The Verify tab of the record of bet 14: the client seed, the revealed server seed and nonce 13",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:10:37.913Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The Verify tab of the record of bet 15: the client seed, the revealed server seed and nonce 14",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:10:28.509Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:15:30.027Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Duel's verifier shows the result and the code it runs on one screen: 02-verifier-first.png and 04-verifier-last.png."
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:15:37.408Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Duel's verifier shows the result and the code it runs on one screen: 02-verifier-first.png and 04-verifier-last.png."
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:15:44.765Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-25",
+      "capturedAt": "2026-11-25T11:28:46.877Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:14.444Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:07:09.456Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:43.969Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-high-08.png",
+      "shows": "The board at High risk with 8 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:53.122Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-high-09.png",
+      "shows": "The board at High risk with 9 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:55.152Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-high-10.png",
+      "shows": "The board at High risk with 10 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:57.181Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-high-11.png",
+      "shows": "The board at High risk with 11 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:59.228Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-high-12.png",
+      "shows": "The board at High risk with 12 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:07:01.283Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-high-13.png",
+      "shows": "The board at High risk with 13 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:07:03.344Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-high-14.png",
+      "shows": "The board at High risk with 14 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:07:05.412Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-high-15.png",
+      "shows": "The board at High risk with 15 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:07:07.459Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-low-09.png",
+      "shows": "The board at Low risk with 9 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:16.484Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-low-10.png",
+      "shows": "The board at Low risk with 10 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:18.516Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-low-11.png",
+      "shows": "The board at Low risk with 11 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:20.555Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-low-12.png",
+      "shows": "The board at Low risk with 12 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:22.626Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-low-13.png",
+      "shows": "The board at Low risk with 13 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:24.656Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-low-14.png",
+      "shows": "The board at Low risk with 14 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:26.685Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-low-15.png",
+      "shows": "The board at Low risk with 15 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:28.718Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-low-16.png",
+      "shows": "The board at Low risk with 16 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:30.746Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-08.png",
+      "shows": "The board at Medium risk with 8 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:33.725Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-09.png",
+      "shows": "The board at Medium risk with 9 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:35.800Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-10.png",
+      "shows": "The board at Medium risk with 10 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:37.857Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-11.png",
+      "shows": "The board at Medium risk with 11 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:39.905Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-12.png",
+      "shows": "The board at Medium risk with 12 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:41.946Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-14.png",
+      "shows": "The board at Medium risk with 14 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:46.044Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-15.png",
+      "shows": "The board at Medium risk with 15 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:48.104Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "file": "03-game-logic/04b-table-medium-16.png",
+      "shows": "The board at Medium risk with 16 rows and a bet amount of 0.01: the multiplier of every bucket",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:06:50.170Z",
+      "pageTitle": "Plinko | Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:13:11.763Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-24",
+      "capturedAt": "2026-11-24T22:13:22.489Z",
+      "pageTitle": "Duel",
+      "redacted": "The public chat is pixelated."
+    }
+  ]
+}

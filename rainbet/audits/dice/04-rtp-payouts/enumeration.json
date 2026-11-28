@@ -1,0 +1,17 @@
+{
+  "rolls": 10000,
+  "chances": 9800,
+  "byTheShownMultiplier": {
+    "min": 0.9899517600000001,
+    "atChance": 97.86,
+    "max": 0.9900483200000001,
+    "atMaxChance": 96.76
+  },
+  "asPaidAt010": {
+    "min": 0.989076,
+    "atChance": 97.35,
+    "max": 0.9900474999999999,
+    "atMaxChance": 96.59,
+    "chancesAtExactly99": 133
+  }
+}

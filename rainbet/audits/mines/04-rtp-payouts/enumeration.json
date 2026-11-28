@@ -1,0 +1,31 @@
+{
+  "plans": 4122,
+  "plansAt96": 3127,
+  "plansBelow96": 995,
+  "worstByGrid": {
+    "25": {
+      "rtp": 0.19229659827317655,
+      "mines": 12,
+      "cappedAtPick": 13,
+      "plansBelow96": 10
+    },
+    "36": {
+      "rtp": 0.10622107069139719,
+      "mines": 26,
+      "cappedAtPick": 9,
+      "plansBelow96": 81
+    },
+    "49": {
+      "rtp": 0.07151123842018516,
+      "mines": 43,
+      "cappedAtPick": 6,
+      "plansBelow96": 263
+    },
+    "64": {
+      "rtp": 0.0579508397617556,
+      "mines": 55,
+      "cappedAtPick": 7,
+      "plansBelow96": 641
+    }
+  }
+}

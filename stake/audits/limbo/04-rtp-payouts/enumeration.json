@@ -1,0 +1,143 @@
+{
+  "inputs": 4294967296,
+  "targets": 99999900,
+  "minRtp": 0.989767227564007,
+  "lowest": 999769.02,
+  "maxRtp": 0.99,
+  "highest": 1.28,
+  "listed": [
+    {
+      "target": 1.01,
+      "winningInputs": 4209918438,
+      "chance": 0.9801980196498334,
+      "statedChance": 0.9801980198019803,
+      "rtp": 0.9899999998463318
+    },
+    {
+      "target": 1.02,
+      "winningInputs": 4168644728,
+      "chance": 0.9705882351845503,
+      "statedChance": 0.9705882352941176,
+      "rtp": 0.9899999998882413
+    },
+    {
+      "target": 1.1,
+      "winningInputs": 3865470566,
+      "chance": 0.8999999999068677,
+      "statedChance": 0.8999999999999999,
+      "rtp": 0.9899999998975546
+    },
+    {
+      "target": 1.25,
+      "winningInputs": 3401614098,
+      "chance": 0.7919999998994172,
+      "statedChance": 0.792,
+      "rtp": 0.9899999998742715
+    },
+    {
+      "target": 1.5,
+      "winningInputs": 2834678415,
+      "chance": 0.659999999916181,
+      "statedChance": 0.66,
+      "rtp": 0.9899999998742715
+    },
+    {
+      "target": 2,
+      "winningInputs": 2126008811,
+      "chance": 0.49499999987892807,
+      "statedChance": 0.495,
+      "rtp": 0.9899999997578561
+    },
+    {
+      "target": 3.33,
+      "winningInputs": 1276882169,
+      "chance": 0.29729729727841914,
+      "statedChance": 0.2972972972972973,
+      "rtp": 0.9899999999371357
+    },
+    {
+      "target": 4,
+      "winningInputs": 1063004405,
+      "chance": 0.2474999998230487,
+      "statedChance": 0.2475,
+      "rtp": 0.9899999992921948
+    },
+    {
+      "target": 5,
+      "winningInputs": 850403524,
+      "chance": 0.19799999985843897,
+      "statedChance": 0.198,
+      "rtp": 0.9899999992921948
+    },
+    {
+      "target": 10,
+      "winningInputs": 425201762,
+      "chance": 0.09899999992921948,
+      "statedChance": 0.099,
+      "rtp": 0.9899999992921948
+    },
+    {
+      "target": 25,
+      "winningInputs": 170080704,
+      "chance": 0.03959999978542328,
+      "statedChance": 0.039599999999999996,
+      "rtp": 0.989999994635582
+    },
+    {
+      "target": 50,
+      "winningInputs": 85040352,
+      "chance": 0.01979999989271164,
+      "statedChance": 0.019799999999999998,
+      "rtp": 0.989999994635582
+    },
+    {
+      "target": 100,
+      "winningInputs": 42520176,
+      "chance": 0.00989999994635582,
+      "statedChance": 0.009899999999999999,
+      "rtp": 0.989999994635582
+    },
+    {
+      "target": 1000,
+      "winningInputs": 4252017,
+      "chance": 0.0009899998549371958,
+      "statedChance": 0.00099,
+      "rtp": 0.9899998549371958
+    },
+    {
+      "target": 10000,
+      "winningInputs": 425201,
+      "chance": 0.00009899982251226902,
+      "statedChance": 0.00009900000000000001,
+      "rtp": 0.9899982251226902
+    },
+    {
+      "target": 100000,
+      "winningInputs": 42520,
+      "chance": 0.000009899958968162537,
+      "statedChance": 0.0000099,
+      "rtp": 0.9899958968162537
+    },
+    {
+      "target": 500000,
+      "winningInputs": 8504,
+      "chance": 0.0000019799917936325073,
+      "statedChance": 0.0000019799999999999997,
+      "rtp": 0.9899958968162537
+    },
+    {
+      "target": 999769.02,
+      "winningInputs": 4252,
+      "chance": 9.899958968162537e-7,
+      "statedChance": 9.902287230304455e-7,
+      "rtp": 0.989767227564007
+    },
+    {
+      "target": 1000000,
+      "winningInputs": 4252,
+      "chance": 9.899958968162537e-7,
+      "statedChance": 9.899999999999998e-7,
+      "rtp": 0.9899958968162537
+    }
+  ]
+}

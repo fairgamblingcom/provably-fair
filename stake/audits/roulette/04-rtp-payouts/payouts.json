@@ -1,0 +1,50 @@
+{
+  "statedRtp": {
+    "value": 97.3,
+    "range": null,
+    "byBet": null,
+    "source": "The Description tab under the game on stake.com: \"RTP: 97.30%\", read on 2026-11-28 (03-game-logic/04d-stated-rtp.png)"
+  },
+  "rule": {
+    "result": "one pocket from 0 to 36, pocket = floor(float \u00d7 37)",
+    "payout": "every chip pays its amount times the multiplier of its field if the pocket is one of the field's"
+  },
+  "fields": {
+    "a single number": "36\u00d7 (35 to 1)",
+    "a dozen (1 to 12, 13 to 24, 25 to 36)": "3\u00d7 (2 to 1)",
+    "a row of 12 numbers": "3\u00d7 (2 to 1)",
+    "red, black, odd, even, 1 to 18, 19 to 36": "2\u00d7 (1 to 1)"
+  },
+  "board": {
+    "red": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      12,
+      14,
+      16,
+      18,
+      19,
+      21,
+      23,
+      25,
+      27,
+      30,
+      32,
+      34,
+      36
+    ],
+    "rows": "row1 is 3, 6, \u2026 36 (the top row of the board), row2 is 2, 5, \u2026 35, row3 is 1, 4, \u2026 34",
+    "source": "The colours and the rows were read from the game's board on 2026-11-21. They are on every screenshot of the board."
+  },
+  "limits": {
+    "evidence": [
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/03-highest.png",
+      "03-game-logic/04-odd.png"
+    ]
+  },
+  "source": "Stake's documentation gives the pocket rule and not the multipliers. The session paid 2\u00d7 on red and on odd, 3\u00d7 on a dozen and on a row, and 36\u00d7 on a single number."
+}

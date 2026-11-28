@@ -1,0 +1,109 @@
+[
+  {
+    "id": "published-chain-end",
+    "source": "gamdom/docs/provably-fair-2026-11-24.md, How it works: \"The SHA256 of the final hash for Hilo starting at game 20,581,677 is 7d34cf09\u202691d7\". The hash of game 20,811,284 of bet 1 reaches it in 229,608 steps of SHA-256.",
+    "from": "b71aaca228f75a1060d0fc7daf81a25d10e08fcc9f850d733636fb128c10e605",
+    "expected": {
+      "publishedValue": "7d34cf09854222741b517b0c7ded57d45ce807a5b90e36ffb99397461c6c91d7",
+      "firstGame": 20581677,
+      "steps": 229608
+    }
+  },
+  {
+    "id": "bet-1-game-20811284",
+    "source": "Bet 1 of 2026-11-24, 14:59: 0.01 USDT on red in game 20,811,284, paid 0.02. The game after the round: 02-rng/01b-bet-01.png, the bet record with the hash: 02-rng/01c-bet-01-record.png. The next round's announceGame names the card as apriori red 2.",
+    "game": 20811284,
+    "hash": "b71aaca228f75a1060d0fc7daf81a25d10e08fcc9f850d733636fb128c10e605",
+    "bet": {
+      "amount": 0.01,
+      "area": "red"
+    },
+    "expected": {
+      "card": {
+        "color": "red",
+        "serverNumber": 2
+      },
+      "multiplierPaid": 2
+    }
+  },
+  {
+    "id": "game-20811285",
+    "source": "Game 20811285 after bet 1: the hash came with announceGameResult, the card with the apriori of the next announceGame",
+    "game": 20811285,
+    "hash": "a42171329ef5dcb2268683047bbf8807153a90050ea7de53b41dfa6d994d13bd",
+    "expected": {
+      "card": {
+        "color": "red",
+        "serverNumber": 5
+      }
+    }
+  },
+  {
+    "id": "game-20811286",
+    "source": "Game 20811286 after bet 1: the hash came with announceGameResult, the card with the apriori of the next announceGame",
+    "game": 20811286,
+    "hash": "77864a499b3c5b7cd65891aa1490690e199ffa947277b620dc11054469241c9a",
+    "expected": {
+      "card": {
+        "color": "black",
+        "serverNumber": 11
+      }
+    }
+  },
+  {
+    "id": "game-20811287",
+    "source": "Game 20811287 after bet 1: the hash came with announceGameResult, the card with the apriori of the next announceGame",
+    "game": 20811287,
+    "hash": "0c650768926de0de87148ef95f46ab7a53df466b17937bfada7568efc1d27dc0",
+    "expected": {
+      "card": {
+        "color": "black",
+        "serverNumber": 3
+      }
+    }
+  },
+  {
+    "id": "bet-2-game-20811828",
+    "source": "Bet 2 of 2026-11-24, 16:08: 0.01 USDT on Hi in game 20,811,828. The round's announcement names black 8 as the card before; the server's payout message has 0 coins. The bet record shows the game, the stake, a payout of 0.00 and the hash; its screenshot is still to be taken.",
+    "game": 20811828,
+    "hash": "8590922625d02ca5675926ada71901232b3a9dbfbcec11e330c7db5af4f27e51",
+    "bet": {
+      "amount": 0.01,
+      "area": "hi",
+      "after": {
+        "color": "black",
+        "number": 8
+      }
+    },
+    "expected": {
+      "card": {
+        "color": "red",
+        "serverNumber": 4
+      },
+      "multiplierPaid": 0
+    }
+  },
+  {
+    "id": "bet-3-game-20822140",
+    "source": "Bet 3 of 2026-11-25, 13:42 CET: 0.01 USDT on Lo at 1.09x in game 20,822,140, placed after an ace. The bet record with the hash: 02-rng/01c-bet-03-record.png. The balance rose from 4.736903 to 4.747803 USDT: 0.010900, 1.09 times the stake. The exact multiplier, 0.99 / (726 / 800) = 1.090909, would have paid 0.010909. The record shows x1.07.",
+    "game": 20822140,
+    "hash": "2e00a408c528b307e43feb03033803e4c326b0c2d591e446b2cb1caaa2d94036",
+    "bet": {
+      "amount": 0.01,
+      "area": "lo",
+      "after": {
+        "color": null,
+        "number": 13
+      }
+    },
+    "expected": {
+      "card": {
+        "color": "black",
+        "serverNumber": 10
+      },
+      "multiplierPaid": 1.09,
+      "balanceAfterTheStake": 4736903,
+      "balanceAfterThePayout": 4747803
+    }
+  }
+]

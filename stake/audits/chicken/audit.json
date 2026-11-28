@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-STK-CHICKEN-001",
+  "casino": "stake",
+  "game": "chicken",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 112,
+  "notApplicable": [],
+  "files": 128,
+  "bundleHash": "9c71bb67238630becef54fff1550620c25bb0110ce4ac3bea7136834e5374a74"
+}

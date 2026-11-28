@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-RBT-CHICKEN-CROSS-001",
+  "casino": "rainbet",
+  "game": "chicken-cross",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-27",
+  "statedRtp": 96,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 1000000,
+  "screenshots": 54,
+  "notApplicable": [],
+  "files": 71,
+  "bundleHash": "fe5b22d1f9660225e13c5c350fcacd9761662e2661bdb42dc46a9f9af52132ce"
+}

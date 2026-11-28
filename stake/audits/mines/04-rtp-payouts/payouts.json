@@ -1,0 +1,28 @@
+{
+  "statedRtp": {
+    "value": 99.0,
+    "range": null,
+    "byBet": null,
+    "source": "The Description tab under the game on stake.com: \"RTP: 99.00%\", read on 2026-11-28 (03-game-logic/04d-stated-rtp.png)"
+  },
+  "rule": {
+    "win": "The round is won when the player cashes out before opening a mine. Opening a mine ends the round and pays nothing.",
+    "multiplier": "0.99 \u00d7 C(25, tiles) / C(25 \u2212 mines, tiles) after `tiles` safe tiles, not rounded",
+    "payout": "bet amount times the multiplier, not rounded to 8 decimals"
+  },
+  "limits": {
+    "minMines": 1,
+    "maxMines": 24,
+    "maxTiles": "25 minus the number of mines",
+    "minMultiplier": 1.03125,
+    "maxMultiplier": 5148297,
+    "evidence": [
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/03-highest.png",
+      "03-game-logic/03a-highest-multiplier.png",
+      "02-rng/01b-bet-01.png"
+    ]
+  },
+  "configurations": "every pair of mines (1 to 24) and opened tiles (1 to 25 \u2212 mines): 300 in total",
+  "source": "The multipliers are the values in Stake's replies to the live bets (06-production). 207 of the 300 values appeared there, each equal bit for bit to the rule above. The other 93 follow from the same rule and were not seen."
+}

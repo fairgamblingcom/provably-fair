@@ -1,0 +1,1074 @@
+[
+ {
+  "id": "verifier-first",
+  "source": "Rainbet's verifier for the first bet (02-rng/02-verifier-first.png). Ranks of rounds 1 to 8, 10 shown as 10",
+  "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+  "clientSeed": "fghilo202611270zsa",
+  "nonce": 0,
+  "expected": {
+   "ranks": [
+    "8",
+    "10",
+    "Q",
+    "6",
+    "8",
+    "Q",
+    "3",
+    "Q"
+   ]
+  }
+ },
+ {
+  "id": "verifier-last",
+  "source": "Rainbet's verifier for the last bet (02-rng/04-verifier-last.png). Ranks of rounds 1 to 8, 10 shown as 10",
+  "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+  "clientSeed": "fghilo202611270zsa",
+  "nonce": 14,
+  "expected": {
+   "ranks": [
+    "3",
+    "8",
+    "A",
+    "6",
+    "A",
+    "A",
+    "K",
+    "3"
+   ]
+  }
+ },
+ {
+  "id": "verifier-123",
+  "source": "Rainbet's verifier, server seed 123, client seed 123, nonce 1 (02-rng/02a-verifier-123.png). Ranks of rounds 1 to 8, 10 shown as 10",
+  "serverSeed": "123",
+  "clientSeed": "123",
+  "nonce": 1,
+  "expected": {
+   "ranks": [
+    "6",
+    "9",
+    "5",
+    "J",
+    "A",
+    "10",
+    "5",
+    "7"
+   ]
+  }
+ },
+ {
+  "id": "second-test",
+  "source": "Rainbet's verifier, server seed fairgambling, client seed hilotest, nonce 1 (02-rng/06-precision-test.png). Ranks of rounds 1 to 8, 10 shown as 10",
+  "serverSeed": "fairgambling",
+  "clientSeed": "hilotest",
+  "nonce": 1,
+  "expected": {
+   "ranks": [
+    "10",
+    "J",
+    "8",
+    "10",
+    "5",
+    "5",
+    "7",
+    "5"
+   ]
+  }
+ },
+ {
+  "id": "session-1-nonce-0",
+  "source": "Session of 2026-11-27, bet 1: 02-rng/01b-bet-01.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "fae0c987f9ae88d5752eabd98944d2feffa4b304a063d2fb0f0f638d9b96e00e",
+  "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+  "clientSeed": "fghilo202611270zsa",
+  "nonce": 0,
+  "startCard": "9d",
+  "actions": [
+   "lower-same"
+  ],
+  "expected": {
+   "cards": [
+    "8h"
+   ],
+   "multipliers": [
+    1.39
+   ],
+   "offers": [
+    {
+     "afterEntries": 1,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 38.46,
+       "multiplier": 2.5
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 69.23,
+       "multiplier": 1.39
+      }
+     ]
+    },
+    {
+     "afterEntries": 2,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 46.15,
+       "multiplier": 3.01
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 61.53,
+       "multiplier": 2.26
+      }
+     ]
+    }
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.39,
+   "payout": 0.139,
+   "betId": "480ab944-b53f-4b31-ae98-525aca5f14f1"
+  }
+ },
+ {
+  "id": "session-1-nonce-1",
+  "source": "Session of 2026-11-27, bet 2: 02-rng/01b-bet-02.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "fae0c987f9ae88d5752eabd98944d2feffa4b304a063d2fb0f0f638d9b96e00e",
+  "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+  "clientSeed": "fghilo202611270zsa",
+  "nonce": 1,
+  "startCard": "8h",
+  "actions": [
+   "lower-same",
+   "lower-same"
+  ],
+  "expected": {
+   "cards": [
+    "8h",
+    "Ad"
+   ],
+   "multipliers": [
+    1.56,
+    2.54
+   ],
+   "offers": [
+    {
+     "afterEntries": 1,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 46.15,
+       "multiplier": 2.08
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 61.53,
+       "multiplier": 1.56
+      }
+     ]
+    },
+    {
+     "afterEntries": 2,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 46.15,
+       "multiplier": 3.38
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 61.53,
+       "multiplier": 2.54
+      }
+     ]
+    },
+    {
+     "afterEntries": 3,
+     "options": [
+      {
+       "action": "higher",
+       "win_percentage": 92.3,
+       "multiplier": 2.75
+      },
+      {
+       "action": "same",
+       "win_percentage": 7.69,
+       "multiplier": 33.02
+      }
+     ]
+    }
+   ],
+   "ended": "cashed out",
+   "multiplier": 2.54,
+   "payout": 0.254,
+   "betId": "b98c979d-b853-46e4-851f-1b306585c367"
+  }
+ },
+ {
+  "id": "session-1-nonce-2",
+  "source": "Session of 2026-11-27, bet 3: 02-rng/01b-bet-03.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "fae0c987f9ae88d5752eabd98944d2feffa4b304a063d2fb0f0f638d9b96e00e",
+  "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+  "clientSeed": "fghilo202611270zsa",
+  "nonce": 2,
+  "startCard": "Ad",
+  "actions": [
+   "skip",
+   "higher-same"
+  ],
+  "expected": {
+   "cards": [
+    "3s",
+    "Qc"
+   ],
+   "multipliers": [
+    1,
+    1.13
+   ],
+   "offers": [
+    {
+     "afterEntries": 1,
+     "options": [
+      {
+       "action": "higher",
+       "win_percentage": 92.3,
+       "multiplier": 1.04
+      },
+      {
+       "action": "same",
+       "win_percentage": 7.69,
+       "multiplier": 12.48
+      }
+     ]
+    },
+    {
+     "afterEntries": 2,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 84.61,
+       "multiplier": 1.13
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 23.07,
+       "multiplier": 4.16
+      }
+     ]
+    },
+    {
+     "afterEntries": 3,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 15.38,
+       "multiplier": 7.35
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 92.3,
+       "multiplier": 1.22
+      }
+     ]
+    }
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.13,
+   "payout": 0.113,
+   "betId": "70cb640e-c818-4b98-85f8-ca8cffdc2d7a"
+  }
+ },
+ {
+  "id": "session-1-nonce-3",
+  "source": "Session of 2026-11-27, bet 4: 02-rng/01b-bet-04.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "fae0c987f9ae88d5752eabd98944d2feffa4b304a063d2fb0f0f638d9b96e00e",
+  "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+  "clientSeed": "fghilo202611270zsa",
+  "nonce": 3,
+  "startCard": "Qc",
+  "actions": [
+   "lower-same",
+   "lower-same",
+   "higher-same"
+  ],
+  "expected": {
+   "cards": [
+    "9d",
+    "5c",
+    "Ad"
+   ],
+   "multipliers": [
+    1.04,
+    1.5,
+    0
+   ],
+   "offers": [
+    {
+     "afterEntries": 1,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 15.38,
+       "multiplier": 6.24
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 92.3,
+       "multiplier": 1.04
+      }
+     ]
+    },
+    {
+     "afterEntries": 2,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 38.46,
+       "multiplier": 2.7
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 69.23,
+       "multiplier": 1.5
+      }
+     ]
+    }
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "976e307b-f09a-4873-a3db-98dfc0c482de"
+  }
+ },
+ {
+  "id": "session-1-nonce-4",
+  "source": "Session of 2026-11-27, bet 5: 02-rng/01b-bet-05.png. Rainbet lists only the last 10 bets, so this bet has no bet record screenshot.",
+  "serverSeedHash": "fae0c987f9ae88d5752eabd98944d2feffa4b304a063d2fb0f0f638d9b96e00e",
+  "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+  "clientSeed": "fghilo202611270zsa",
+  "nonce": 4,
+  "startCard": "Ad",
+  "actions": [
+   "higher"
+  ],
+  "expected": {
+   "cards": [
+    "4s"
+   ],
+   "multipliers": [
+    1.04
+   ],
+   "offers": [
+    {
+     "afterEntries": 1,
+     "options": [
+      {
+       "action": "higher",
+       "win_percentage": 92.3,
+       "multiplier": 1.04
+      },
+      {
+       "action": "same",
+       "win_percentage": 7.69,
+       "multiplier": 12.48
+      }
+     ]
+    },
+    {
+     "afterEntries": 2,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 76.92,
+       "multiplier": 1.35
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 30.76,
+       "multiplier": 3.38
+      }
+     ]
+    }
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.04,
+   "payout": 0.104,
+   "betId": "c850e4e4-2c81-4a54-8a94-2b3c168dc9f8"
+  }
+ },
+ {
+  "id": "session-1-nonce-5",
+  "source": "Session of 2026-11-27, bet 6: 02-rng/01b-bet-06.png, bet record 02-rng/01c-bet-06-record.png and 01d-bet-06-nonce.png.",
+  "serverSeedHash": "fae0c987f9ae88d5752eabd98944d2feffa4b304a063d2fb0f0f638d9b96e00e",
+  "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+  "clientSeed": "fghilo202611270zsa",
+  "nonce": 5,
+  "startCard": "4s",
+  "actions": [
+   "lower-same"
+  ],
+  "expected": {
+   "cards": [
+    "Kd"
+   ],
+   "multipliers": [
+    0
+   ],
+   "offers": [
+    {
+     "afterEntries": 1,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 76.92,
+       "multiplier": 1.25
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 30.76,
+       "multiplier": 3.12
+      }
+     ]
+    }
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "16691739-9fa8-4f77-aa5e-62ddb615c755"
+  }
+ },
+ {
+  "id": "session-1-nonce-6",
+  "source": "Session of 2026-11-27, bet 7: 02-rng/01b-bet-07.png, bet record 02-rng/01c-bet-07-record.png and 01d-bet-07-nonce.png.",
+  "serverSeedHash": "fae0c987f9ae88d5752eabd98944d2feffa4b304a063d2fb0f0f638d9b96e00e",
+  "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+  "clientSeed": "fghilo202611270zsa",
+  "nonce": 6,
+  "startCard": "Kd",
+  "actions": [
+   "skip",
+   "skip",
+   "lower-same"
+  ],
+  "expected": {
+   "cards": [
+    "7s",
+    "Ts",
+    "5c"
+   ],
+   "multipliers": [
+    1,
+    1,
+    1.25
+   ],
+   "offers": [
+    {
+     "afterEntries": 1,
+     "options": [
+      {
+       "action": "lower",
+       "win_percentage": 92.3,
+       "multiplier": 1.04
+      },
+      {
+       "action": "same",
+       "win_percentage": 7.69,
+       "multiplier": 12.48
+      }
+     ]
+    },
+    {
+     "afterEntries": 2,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 53.84,
+       "multiplier": 1.78
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 53.84,
+       "multiplier": 1.78
+      }
+     ]
+    },
+    {
+     "afterEntries": 3,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 30.76,
+       "multiplier": 3.12
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 76.92,
+       "multiplier": 1.25
+      }
+     ]
+    },
+    {
+     "afterEntries": 4,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 69.23,
+       "multiplier": 1.81
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 38.46,
+       "multiplier": 3.25
+      }
+     ]
+    }
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.25,
+   "payout": 0.125,
+   "betId": "49db992e-7597-4be8-8bf6-2dec9ca1e984"
+  }
+ },
+ {
+  "id": "session-1-nonce-7",
+  "source": "Session of 2026-11-27, bet 8: 02-rng/01b-bet-08.png, bet record 02-rng/01c-bet-08-record.png and 01d-bet-08-nonce.png.",
+  "serverSeedHash": "fae0c987f9ae88d5752eabd98944d2feffa4b304a063d2fb0f0f638d9b96e00e",
+  "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+  "clientSeed": "fghilo202611270zsa",
+  "nonce": 7,
+  "startCard": "5c",
+  "actions": [
+   "higher-same"
+  ],
+  "expected": {
+   "cards": [
+    "As"
+   ],
+   "multipliers": [
+    0
+   ],
+   "offers": [
+    {
+     "afterEntries": 1,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 69.23,
+       "multiplier": 1.39
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 38.46,
+       "multiplier": 2.5
+      }
+     ]
+    }
+   ],
+   "ended": "lost",
+   "multiplier": 0,
+   "payout": 0,
+   "betId": "29d31047-2ab0-4933-a928-297fd68f33d0"
+  }
+ },
+ {
+  "id": "session-1-nonce-8",
+  "source": "Session of 2026-11-27, bet 9: 02-rng/01b-bet-09.png, bet record 02-rng/01c-bet-09-record.png and 01d-bet-09-nonce.png.",
+  "serverSeedHash": "fae0c987f9ae88d5752eabd98944d2feffa4b304a063d2fb0f0f638d9b96e00e",
+  "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+  "clientSeed": "fghilo202611270zsa",
+  "nonce": 8,
+  "startCard": "As",
+  "actions": [
+   "higher"
+  ],
+  "expected": {
+   "cards": [
+    "7h"
+   ],
+   "multipliers": [
+    1.04
+   ],
+   "offers": [
+    {
+     "afterEntries": 1,
+     "options": [
+      {
+       "action": "higher",
+       "win_percentage": 92.3,
+       "multiplier": 1.04
+      },
+      {
+       "action": "same",
+       "win_percentage": 7.69,
+       "multiplier": 12.48
+      }
+     ]
+    },
+    {
+     "afterEntries": 2,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 53.84,
+       "multiplier": 1.93
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 53.84,
+       "multiplier": 1.93
+      }
+     ]
+    }
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.04,
+   "payout": 0.104,
+   "betId": "3b8d0678-edc6-4ebc-b7b5-7c6e645f89aa"
+  }
+ },
+ {
+  "id": "session-1-nonce-9",
+  "source": "Session of 2026-11-27, bet 10: 02-rng/01b-bet-10.png, bet record 02-rng/01c-bet-10-record.png and 01d-bet-10-nonce.png.",
+  "serverSeedHash": "fae0c987f9ae88d5752eabd98944d2feffa4b304a063d2fb0f0f638d9b96e00e",
+  "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+  "clientSeed": "fghilo202611270zsa",
+  "nonce": 9,
+  "startCard": "7h",
+  "actions": [
+   "higher-same",
+   "skip",
+   "lower"
+  ],
+  "expected": {
+   "cards": [
+    "7d",
+    "Kd",
+    "Js"
+   ],
+   "multipliers": [
+    1.78,
+    1.78,
+    1.93
+   ],
+   "offers": [
+    {
+     "afterEntries": 1,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 53.84,
+       "multiplier": 1.78
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 53.84,
+       "multiplier": 1.78
+      }
+     ]
+    },
+    {
+     "afterEntries": 2,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 53.84,
+       "multiplier": 3.31
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 53.84,
+       "multiplier": 3.31
+      }
+     ]
+    },
+    {
+     "afterEntries": 3,
+     "options": [
+      {
+       "action": "lower",
+       "win_percentage": 92.3,
+       "multiplier": 1.93
+      },
+      {
+       "action": "same",
+       "win_percentage": 7.69,
+       "multiplier": 23.14
+      }
+     ]
+    },
+    {
+     "afterEntries": 4,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 23.07,
+       "multiplier": 8.36
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 84.61,
+       "multiplier": 2.28
+      }
+     ]
+    }
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.93,
+   "payout": 0.193,
+   "betId": "8535c9b6-5630-4aa5-984c-9b7ad4959462"
+  }
+ },
+ {
+  "id": "session-1-nonce-10",
+  "source": "Session of 2026-11-27, bet 11: 02-rng/01b-bet-11.png, bet record 02-rng/01c-bet-11-record.png and 01d-bet-11-nonce.png.",
+  "serverSeedHash": "fae0c987f9ae88d5752eabd98944d2feffa4b304a063d2fb0f0f638d9b96e00e",
+  "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+  "clientSeed": "fghilo202611270zsa",
+  "nonce": 10,
+  "startCard": "Kh",
+  "actions": [
+   "lower"
+  ],
+  "expected": {
+   "cards": [
+    "Js"
+   ],
+   "multipliers": [
+    1.04
+   ],
+   "offers": [
+    {
+     "afterEntries": 1,
+     "options": [
+      {
+       "action": "lower",
+       "win_percentage": 92.3,
+       "multiplier": 1.04
+      },
+      {
+       "action": "same",
+       "win_percentage": 7.69,
+       "multiplier": 12.48
+      }
+     ]
+    },
+    {
+     "afterEntries": 2,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 23.07,
+       "multiplier": 4.51
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 84.61,
+       "multiplier": 1.23
+      }
+     ]
+    }
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.04,
+   "payout": 0.104,
+   "betId": "53afeb45-6e0f-42e6-bf82-b0d02a3949f7"
+  }
+ },
+ {
+  "id": "session-1-nonce-11",
+  "source": "Session of 2026-11-27, bet 12: 02-rng/01b-bet-12.png, bet record 02-rng/01c-bet-12-record.png and 01d-bet-12-nonce.png.",
+  "serverSeedHash": "fae0c987f9ae88d5752eabd98944d2feffa4b304a063d2fb0f0f638d9b96e00e",
+  "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+  "clientSeed": "fghilo202611270zsa",
+  "nonce": 11,
+  "startCard": "Js",
+  "actions": [
+   "lower-same"
+  ],
+  "expected": {
+   "cards": [
+    "5c"
+   ],
+   "multipliers": [
+    1.13
+   ],
+   "offers": [
+    {
+     "afterEntries": 1,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 23.07,
+       "multiplier": 4.16
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 84.61,
+       "multiplier": 1.13
+      }
+     ]
+    },
+    {
+     "afterEntries": 2,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 69.23,
+       "multiplier": 1.63
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 38.46,
+       "multiplier": 2.94
+      }
+     ]
+    }
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.13,
+   "payout": 0.113,
+   "betId": "f7be8d37-36b7-4f6f-8025-0fae71617219"
+  }
+ },
+ {
+  "id": "session-1-nonce-12",
+  "source": "Session of 2026-11-27, bet 13: 02-rng/01b-bet-13.png, bet record 02-rng/01c-bet-13-record.png and 01d-bet-13-nonce.png.",
+  "serverSeedHash": "fae0c987f9ae88d5752eabd98944d2feffa4b304a063d2fb0f0f638d9b96e00e",
+  "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+  "clientSeed": "fghilo202611270zsa",
+  "nonce": 12,
+  "startCard": "5c",
+  "actions": [
+   "skip",
+   "higher-same",
+   "higher-same"
+  ],
+  "expected": {
+   "cards": [
+    "2h",
+    "5h",
+    "Td"
+   ],
+   "multipliers": [
+    1,
+    1.04,
+    1.5
+   ],
+   "offers": [
+    {
+     "afterEntries": 1,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 69.23,
+       "multiplier": 1.39
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 38.46,
+       "multiplier": 2.5
+      }
+     ]
+    },
+    {
+     "afterEntries": 2,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 92.3,
+       "multiplier": 1.04
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 15.38,
+       "multiplier": 6.24
+      }
+     ]
+    },
+    {
+     "afterEntries": 3,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 69.23,
+       "multiplier": 1.5
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 38.46,
+       "multiplier": 2.7
+      }
+     ]
+    },
+    {
+     "afterEntries": 4,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 30.76,
+       "multiplier": 4.88
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 76.92,
+       "multiplier": 1.95
+      }
+     ]
+    }
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.5,
+   "payout": 0.15,
+   "betId": "941fcc2f-ab9d-48bf-b664-41a1f73e3f0f"
+  }
+ },
+ {
+  "id": "session-1-nonce-13",
+  "source": "Session of 2026-11-27, bet 14: 02-rng/01b-bet-14.png, bet record 02-rng/01c-bet-14-record.png and 01d-bet-14-nonce.png.",
+  "serverSeedHash": "fae0c987f9ae88d5752eabd98944d2feffa4b304a063d2fb0f0f638d9b96e00e",
+  "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+  "clientSeed": "fghilo202611270zsa",
+  "nonce": 13,
+  "startCard": "Td",
+  "actions": [
+   "lower-same",
+   "higher-same"
+  ],
+  "expected": {
+   "cards": [
+    "2s",
+    "2c"
+   ],
+   "multipliers": [
+    1.25,
+    1.35
+   ],
+   "offers": [
+    {
+     "afterEntries": 1,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 30.76,
+       "multiplier": 3.12
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 76.92,
+       "multiplier": 1.25
+      }
+     ]
+    },
+    {
+     "afterEntries": 2,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 92.3,
+       "multiplier": 1.35
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 15.38,
+       "multiplier": 8.13
+      }
+     ]
+    },
+    {
+     "afterEntries": 3,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 92.3,
+       "multiplier": 1.46
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 15.38,
+       "multiplier": 8.78
+      }
+     ]
+    }
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.35,
+   "payout": 0.135,
+   "betId": "7a8a3bb1-748b-4ef8-84fd-db48ab035a5f"
+  }
+ },
+ {
+  "id": "session-1-nonce-14",
+  "source": "Session of 2026-11-27, bet 15: 02-rng/01b-bet-15.png, bet record 02-rng/01c-bet-15-record.png and 01d-bet-15-nonce.png.",
+  "serverSeedHash": "fae0c987f9ae88d5752eabd98944d2feffa4b304a063d2fb0f0f638d9b96e00e",
+  "serverSeed": "cc31a7fdec5f947715f5a431c734a8c467ca6aa710d2d1500052107039e730df",
+  "clientSeed": "fghilo202611270zsa",
+  "nonce": 14,
+  "startCard": "2c",
+  "actions": [
+   "higher-same",
+   "higher-same"
+  ],
+  "expected": {
+   "cards": [
+    "3d",
+    "8h"
+   ],
+   "multipliers": [
+    1.04,
+    1.23
+   ],
+   "offers": [
+    {
+     "afterEntries": 1,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 92.3,
+       "multiplier": 1.04
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 15.38,
+       "multiplier": 6.24
+      }
+     ]
+    },
+    {
+     "afterEntries": 2,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 84.61,
+       "multiplier": 1.23
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 23.07,
+       "multiplier": 4.51
+      }
+     ]
+    },
+    {
+     "afterEntries": 3,
+     "options": [
+      {
+       "action": "higher-same",
+       "win_percentage": 46.15,
+       "multiplier": 2.67
+      },
+      {
+       "action": "lower-same",
+       "win_percentage": 61.53,
+       "multiplier": 2
+      }
+     ]
+    }
+   ],
+   "ended": "cashed out",
+   "multiplier": 1.23,
+   "payout": 0.123,
+   "betId": "b1071367-16c6-41a4-bf39-ba287e5b19fe"
+  }
+ }
+]

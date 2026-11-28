@@ -1,0 +1,35 @@
+{
+  "difficulties": 4,
+  "inputsPerFloat": 4294967296,
+  "sectors": 18,
+  "minRtp": 0.9793749999338761,
+  "maxRtp": 0.9804050099050502,
+  "rtp": {
+    "easy": 0.9793749999338761,
+    "medium": 0.980166666512895,
+    "hard": 0.9804050099050502,
+    "expert": 0.9797600100352988
+  },
+  "sectorsByColour": {
+    "easy": {
+      "yellow": 9,
+      "orange": 5,
+      "red": 4
+    },
+    "medium": {
+      "yellow": 9,
+      "orange": 5,
+      "red": 4
+    },
+    "hard": {
+      "yellow": 9,
+      "orange": 6,
+      "red": 3
+    },
+    "expert": {
+      "yellow": 12,
+      "orange": 4,
+      "red": 2
+    }
+  }
+}

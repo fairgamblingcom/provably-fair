@@ -1,0 +1,1003 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:39:16.343Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:46:42.711Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:46:47.853Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:49:41.811Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:46:54.072Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the drop: the path, the bucket, the risk level, the rows and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:39:47.540Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the drop: the path, the bucket, the risk level, the rows and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:40:28.134Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the drop: the path, the bucket, the risk level, the rows and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:40:54.704Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the drop: the path, the bucket, the risk level, the rows and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:41:23.473Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the drop: the path, the bucket, the risk level, the rows and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:41:50.186Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the drop: the path, the bucket, the risk level, the rows and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:42:16.841Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the drop: the path, the bucket, the risk level, the rows and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:42:45.744Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the drop: the path, the bucket, the risk level, the rows and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:43:12.377Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the drop: the path, the bucket, the risk level, the rows and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:43:38.998Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the drop: the path, the bucket, the risk level, the rows and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:44:07.817Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the drop: the path, the bucket, the risk level, the rows and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:44:34.474Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the drop: the path, the bucket, the risk level, the rows and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:45:01.186Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the drop: the path, the bucket, the risk level, the rows and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:45:28.904Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the drop: the path, the bucket, the risk level, the rows and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:45:53.910Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the drop: the path, the bucket, the risk level, the rows and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:46:21.108Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of bet 6: the bucket, the risk and the rows, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:48:52.129Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of bet 7: the bucket, the risk and the rows, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:48:39.899Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of bet 8: the bucket, the risk and the rows, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:48:27.652Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of bet 9: the bucket, the risk and the rows, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:48:15.476Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of bet 10: the bucket, the risk and the rows, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:48:03.296Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of bet 11: the bucket, the risk and the rows, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:47:51.099Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of bet 12: the bucket, the risk and the rows, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:47:38.898Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of bet 13: the bucket, the risk and the rows, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:47:26.693Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of bet 14: the bucket, the risk and the rows, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:47:14.512Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of bet 15: the bucket, the risk and the rows, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:47:02.308Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:48:56.105Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:48:43.915Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:48:31.634Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:48:19.451Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:48:07.261Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:47:55.095Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:47:42.885Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:47:30.680Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:47:18.492Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:47:06.293Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:50:12.312Z",
+      "pageTitle": "Provably Fair Plinko Game Verifier - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/02a-verifier-123.png",
+      "shows": "Rainbet's verifier for server seed 123, client seed 123 and nonce 1, low risk, 8 rows",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:50:35.172Z",
+      "pageTitle": "Provably Fair Plinko Game Verifier - Rainbet Casino"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Rainbet's verifier for the first bet, scrolled to the code it runs. The verifier shows the multiplier and the code, not the single steps. The address bar holds the full revealed server seed",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:50:13.452Z",
+      "pageTitle": "Provably Fair Plinko Game Verifier - Rainbet Casino"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:50:23.707Z",
+      "pageTitle": "Provably Fair Plinko Game Verifier - Rainbet Casino"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Rainbet's verifier for the last bet, scrolled to the code it runs. The verifier shows the multiplier and the code, not the single steps. The address bar holds the full revealed server seed",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:50:24.859Z",
+      "pageTitle": "Provably Fair Plinko Game Verifier - Rainbet Casino"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:50:45.433Z",
+      "pageTitle": "Provably Fair Plinko Game Verifier - Rainbet Casino"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:51:11.365Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/01a-rules.png",
+      "shows": "The rules of Plinko in the game: RTP 99.00 % on Low, Medium and High, 96.00 % on Rain, Rain with stacking multipliers and a maximum payout of 10,000x, bets from 0.10 to 2,000",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:38:55.489Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:51:23.499Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:51:30.249Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:51:34.414Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-08.png",
+      "shows": "The multipliers of HIGH risk with 8 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:30.609Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-09.png",
+      "shows": "The multipliers of HIGH risk with 9 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:33.346Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-10.png",
+      "shows": "The multipliers of HIGH risk with 10 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:35.982Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-11.png",
+      "shows": "The multipliers of HIGH risk with 11 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:38.202Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-12.png",
+      "shows": "The multipliers of HIGH risk with 12 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:40.388Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-13.png",
+      "shows": "The multipliers of HIGH risk with 13 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:42.587Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-14.png",
+      "shows": "The multipliers of HIGH risk with 14 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:44.809Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-15.png",
+      "shows": "The multipliers of HIGH risk with 15 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:46.982Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-16.png",
+      "shows": "The multipliers of HIGH risk with 16 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:49.224Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-08.png",
+      "shows": "The multipliers of LOW risk with 8 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:36:31.064Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-09.png",
+      "shows": "The multipliers of LOW risk with 9 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:36:33.632Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-10.png",
+      "shows": "The multipliers of LOW risk with 10 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:36:36.352Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-11.png",
+      "shows": "The multipliers of LOW risk with 11 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:36:39.193Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-12.png",
+      "shows": "The multipliers of LOW risk with 12 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:36:41.995Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-13.png",
+      "shows": "The multipliers of LOW risk with 13 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:36:44.767Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-14.png",
+      "shows": "The multipliers of LOW risk with 14 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:36:47.424Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-15.png",
+      "shows": "The multipliers of LOW risk with 15 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:36:50.111Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-16.png",
+      "shows": "The multipliers of LOW risk with 16 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:36:52.763Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-08.png",
+      "shows": "The multipliers of MEDIUM risk with 8 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:01.386Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-09.png",
+      "shows": "The multipliers of MEDIUM risk with 9 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:04.005Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-10.png",
+      "shows": "The multipliers of MEDIUM risk with 10 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:06.629Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-11.png",
+      "shows": "The multipliers of MEDIUM risk with 11 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:09.275Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-12.png",
+      "shows": "The multipliers of MEDIUM risk with 12 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:11.845Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-13.png",
+      "shows": "The multipliers of MEDIUM risk with 13 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:14.390Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-14.png",
+      "shows": "The multipliers of MEDIUM risk with 14 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:16.912Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-15.png",
+      "shows": "The multipliers of MEDIUM risk with 15 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:19.457Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-16.png",
+      "shows": "The multipliers of MEDIUM risk with 16 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:21.934Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-rain-08.png",
+      "shows": "The multipliers of RAIN risk with 8 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:56.486Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-rain-09.png",
+      "shows": "The multipliers of RAIN risk with 9 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:37:58.746Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-rain-10.png",
+      "shows": "The multipliers of RAIN risk with 10 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:38:00.981Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-rain-11.png",
+      "shows": "The multipliers of RAIN risk with 11 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:38:03.169Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-rain-12.png",
+      "shows": "The multipliers of RAIN risk with 12 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:38:05.381Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-rain-13.png",
+      "shows": "The multipliers of RAIN risk with 13 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:38:07.590Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-rain-14.png",
+      "shows": "The multipliers of RAIN risk with 14 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:38:09.788Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-rain-15.png",
+      "shows": "The multipliers of RAIN risk with 15 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:38:11.999Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-rain-16.png",
+      "shows": "The multipliers of RAIN risk with 16 rows, from the leftmost bucket to the rightmost",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:38:14.225Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:49:51.932Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:50:02.045Z",
+      "pageTitle": "Plinko Casino Game with Real Money - Rainbet"
+    }
+  ]
+}

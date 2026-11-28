@@ -1,0 +1,228 @@
+{
+  "rounds": 1000000,
+  "seconds": 6.772,
+  "chiSquared": {
+    "statistic": 14.959856500000003,
+    "df": 12,
+    "z": 0.6041781780716771,
+    "pass": true,
+    "note": "Ranks of the first four cards of each round; the four cards of one round are drawn without replacement, which makes the test slightly conservative"
+  },
+  "convergence": {
+    "setting": "The simple strategy played in the session: split aces and eights, double 9 against 3 to 6, 10 against 2 to 9, 11 always, hard 12 to 16 stand against a low up card, soft 18 stand against 2 to 8, insurance never",
+    "exactRtp": null,
+    "exactRtpNote": "No exact value is computed for this strategy; the exact values for basic strategy are in 04-rtp-payouts/rtp-main.json",
+    "simulatedRtp": 0.994594,
+    "sigma": 1.105450032866253,
+    "sigmaSource": "simulation",
+    "points": [
+      {
+        "rounds": 1000,
+        "rtp": 1.0235
+      },
+      {
+        "rounds": 1194,
+        "rtp": 1.0217755443886096
+      },
+      {
+        "rounds": 1425,
+        "rtp": 1.0207017543859649
+      },
+      {
+        "rounds": 1701,
+        "rtp": 1.0026455026455026
+      },
+      {
+        "rounds": 2031,
+        "rtp": 1.0078778926637124
+      },
+      {
+        "rounds": 2424,
+        "rtp": 1.002062706270627
+      },
+      {
+        "rounds": 2894,
+        "rtp": 1.006219765031099
+      },
+      {
+        "rounds": 3455,
+        "rtp": 0.9950795947901592
+      },
+      {
+        "rounds": 4125,
+        "rtp": 0.9966060606060606
+      },
+      {
+        "rounds": 4924,
+        "rtp": 0.9924857839155159
+      },
+      {
+        "rounds": 5878,
+        "rtp": 0.9892820687308609
+      },
+      {
+        "rounds": 7017,
+        "rtp": 0.9846088071825566
+      },
+      {
+        "rounds": 8377,
+        "rtp": 0.9865106840157575
+      },
+      {
+        "rounds": 10000,
+        "rtp": 0.98875
+      },
+      {
+        "rounds": 11938,
+        "rtp": 0.9834143072541465
+      },
+      {
+        "rounds": 14251,
+        "rtp": 0.9849133394147779
+      },
+      {
+        "rounds": 17013,
+        "rtp": 0.9879797801681067
+      },
+      {
+        "rounds": 20309,
+        "rtp": 0.9862622482643163
+      },
+      {
+        "rounds": 24245,
+        "rtp": 0.984739121468344
+      },
+      {
+        "rounds": 28943,
+        "rtp": 0.9842448951387209
+      },
+      {
+        "rounds": 34551,
+        "rtp": 0.9863824491331654
+      },
+      {
+        "rounds": 41246,
+        "rtp": 0.9854167676865635
+      },
+      {
+        "rounds": 49239,
+        "rtp": 0.9858953268750381
+      },
+      {
+        "rounds": 58780,
+        "rtp": 0.9904559373936713
+      },
+      {
+        "rounds": 70170,
+        "rtp": 0.9940857916488528
+      },
+      {
+        "rounds": 83768,
+        "rtp": 0.9955591634036863
+      },
+      {
+        "rounds": 100000,
+        "rtp": 0.99367
+      },
+      {
+        "rounds": 119378,
+        "rtp": 0.9921635477223609
+      },
+      {
+        "rounds": 142510,
+        "rtp": 0.9926531471475686
+      },
+      {
+        "rounds": 170125,
+        "rtp": 0.9923379867744305
+      },
+      {
+        "rounds": 203092,
+        "rtp": 0.9920700963110315
+      },
+      {
+        "rounds": 242446,
+        "rtp": 0.9916909332387418
+      },
+      {
+        "rounds": 289427,
+        "rtp": 0.9917906760599391
+      },
+      {
+        "rounds": 345511,
+        "rtp": 0.9926789595700282
+      },
+      {
+        "rounds": 412463,
+        "rtp": 0.9930357389632525
+      },
+      {
+        "rounds": 492388,
+        "rtp": 0.9926633061731805
+      },
+      {
+        "rounds": 587802,
+        "rtp": 0.9932528300346035
+      },
+      {
+        "rounds": 701704,
+        "rtp": 0.9936005780215019
+      },
+      {
+        "rounds": 837678,
+        "rtp": 0.9939206950642132
+      },
+      {
+        "rounds": 1000000,
+        "rtp": 0.994594
+      }
+    ]
+  },
+  "counts": {
+    "outcomes": [
+      "rank A",
+      "rank 2",
+      "rank 3",
+      "rank 4",
+      "rank 5",
+      "rank 6",
+      "rank 7",
+      "rank 8",
+      "rank 9",
+      "rank T",
+      "rank J",
+      "rank Q",
+      "rank K"
+    ],
+    "observed": [
+      306662,
+      307548,
+      307252,
+      307833,
+      308165,
+      308275,
+      307066,
+      307678,
+      308636,
+      308669,
+      306991,
+      307577,
+      307648
+    ],
+    "expected": [
+      307692.3076923077,
+      307692.3076923077,
+      307692.3076923077,
+      307692.3076923077,
+      307692.3076923077,
+      307692.3076923077,
+      307692.3076923077,
+      307692.3076923077,
+      307692.3076923077,
+      307692.3076923077,
+      307692.3076923077,
+      307692.3076923077,
+      307692.3076923077
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "auditId": "FG-PF-2026-11-RBT-WAR-001",
+  "casino": "rainbet",
+  "game": "war",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-27",
+  "statedRtp": 96.56,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 1000000,
+  "screenshots": 53,
+  "notApplicable": [
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "War has no setting to choose: the main bet always pays 1:1, and the side bets and their payouts are fixed in the rules (03-game-logic/01a-rules.png and 01b-payouts.png)"
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "War has no setting to choose: the main bet always pays 1:1, and the side bets and their payouts are fixed in the rules (03-game-logic/01a-rules.png and 01b-payouts.png)"
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "War has no setting to choose: the main bet always pays 1:1, and the side bets and their payouts are fixed in the rules (03-game-logic/01a-rules.png and 01b-payouts.png)"
+    }
+  ],
+  "files": 69,
+  "bundleHash": "83f7cba5409df47b0cbd226c6a68a0d65511bbd1ceb36349af72baa05ad0c24c"
+}

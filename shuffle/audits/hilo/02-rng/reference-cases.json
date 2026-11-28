@@ -1,0 +1,1075 @@
+[
+  {
+    "id": "documentation-example",
+    "source": "shuffle/docs/provably-fair-2026-11-22.md, Game Events, section Hilo: client seed abc, server seed def, nonce 1 give the cards 22, 34, 9, 29, 44, which are ♠7, ♠10, ♥4, ♥9 and ♦K",
+    "serverSeed": "def",
+    "clientSeed": "abc",
+    "nonce": 1,
+    "expected": {
+      "cards": [
+        22,
+        34,
+        9,
+        29,
+        44
+      ],
+      "names": [
+        "♠7",
+        "♠10",
+        "♥4",
+        "♥9",
+        "♦K"
+      ]
+    }
+  },
+  {
+    "id": "verifier-123",
+    "source": "Shuffle's verifier with server seed 123, client seed 123 and nonce 1: 02-rng/02a-verifier-123.png and 02c-verifier-123-fields.png. The verifier shows 52 cards. Their ranks and colours are compared.",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "cardsInVerifier": [
+        "8r",
+        "Ar",
+        "Qb",
+        "Jb",
+        "Kb",
+        "7b",
+        "2r",
+        "Qb",
+        "Qb",
+        "3b",
+        "9r",
+        "Jb",
+        "7b",
+        "Ab",
+        "6r",
+        "5b",
+        "Jb",
+        "7b",
+        "7b",
+        "Jr",
+        "5b",
+        "Jb",
+        "Ar",
+        "Kr",
+        "2b",
+        "5b",
+        "Ab",
+        "7b",
+        "5b",
+        "3b",
+        "Ar",
+        "4r",
+        "Jb",
+        "7r",
+        "6r",
+        "4r",
+        "3b",
+        "Qb",
+        "7b",
+        "7b",
+        "10r",
+        "7r",
+        "8b",
+        "Ab",
+        "10b",
+        "8b",
+        "Kb",
+        "7b",
+        "5b",
+        "2r",
+        "5b",
+        "Ar"
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Shuffle's verifier: 02-rng/06-precision-test.png and 06a-precision-test-fields.png. All four bytes of the fifth float give the jack of spades, a black card. The first three bytes alone would give the jack of hearts, a red one.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "hilotest",
+    "nonce": 96708,
+    "expected": {
+      "cardsInVerifier": [
+        "Kr",
+        "Kr",
+        "4r",
+        "9r",
+        "Jb",
+        "Jb",
+        "Qr",
+        "10b",
+        "5b",
+        "Qb",
+        "4r",
+        "8b",
+        "7r",
+        "2b",
+        "4b",
+        "8r",
+        "10r",
+        "Ab",
+        "3b",
+        "Ar",
+        "Jb",
+        "Kr",
+        "9r",
+        "Qr",
+        "5b",
+        "3b",
+        "10r",
+        "Jb",
+        "4r",
+        "Qb",
+        "Qb",
+        "4b",
+        "Jb",
+        "7b",
+        "Qb",
+        "4b",
+        "7b",
+        "Qb",
+        "6r",
+        "5r",
+        "6r",
+        "4b",
+        "4b",
+        "8r",
+        "Kb",
+        "Ar",
+        "7b",
+        "7b",
+        "Qb",
+        "4r",
+        "Qr",
+        "7r"
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-23. The start card before the bet: 02-rng/01a-bet-01-start-card.png. The game after the round and the balance: 02-rng/01b-bet-01.png. The game after each of the 2 choices that did not end the round: 02-rng/01e-bet-01-card-01.png to card-02.png. Bet record with the cards: 02-rng/01c-bet-01-record.png, with the seeds and the nonce on 01d-bet-01-nonce.png. Shuffle's verifier for this round: 02-rng/02-verifier-first.png and 02b-verifier-first-fields.png.",
+    "serverSeedHash": "0c192b7a628740599a13e2eeafcf42fbde5eb2b4866e08e1ca9cd07319aed76a",
+    "serverSeed": "4fd827d9f10a5987bceb470b357d5425af878256445428a20766f3dc465b390c",
+    "clientSeed": "fghilo20261123rdpj",
+    "nonce": 1,
+    "bet": {
+      "startCard": 11,
+      "choices": [
+        "up",
+        "down"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "cards": [
+        29,
+        6
+      ],
+      "results": [
+        "CORRECT_GUESS",
+        "CORRECT_GUESS"
+      ],
+      "multipliersSent": [
+        "1.287",
+        "1.859"
+      ],
+      "statedAfterEveryChoice": [
+        {
+          "afterChoice": 2,
+          "cashout": "0.01859000",
+          "higherChance": "84.62",
+          "lowerChance": "23.08",
+          "higherPays": "2.19",
+          "lowerPays": "8.05",
+          "cardShown": "3"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.859,
+      "multiplierOnRecord": 1.85,
+      "ranksOnRecord": [
+        "4",
+        "9",
+        "3"
+      ],
+      "multipliersOnRecord": [
+        "1.28",
+        "1.85"
+      ],
+      "payout": 0.01859,
+      "payoutSent": 0.01859,
+      "balanceBeforeTheBet": "4.92116453",
+      "balanceAfterTheRound": "4.92975453",
+      "betId": "ChKhHyWDp4AxBU2hU9R6y",
+      "cardsInVerifier": [
+        "9r",
+        "3b",
+        "3b",
+        "8r",
+        "2r",
+        "7b",
+        "Jr",
+        "6r",
+        "2r",
+        "9b",
+        "10r",
+        "5r",
+        "Jr",
+        "9b",
+        "Qr",
+        "Kr",
+        "5b",
+        "5b",
+        "Jb",
+        "5b",
+        "3r",
+        "3b",
+        "Kb",
+        "9r",
+        "6b",
+        "4b",
+        "Kr",
+        "Kr",
+        "5r",
+        "7r",
+        "10b",
+        "3r",
+        "6b",
+        "6b",
+        "3b",
+        "2b",
+        "2b",
+        "3r",
+        "7r",
+        "Kb",
+        "Ar",
+        "Qb",
+        "10r",
+        "Jb",
+        "6r",
+        "10b",
+        "7b",
+        "6r",
+        "10b",
+        "4b",
+        "Qr",
+        "Kb"
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-23. The start card before the bet: 02-rng/01a-bet-02-start-card.png. The game after the round and the balance: 02-rng/01b-bet-02.png. The game after the choice that did not end the round: 02-rng/01e-bet-02-card-01.png. Bet record with the cards: 02-rng/01c-bet-02-record.png, with the seeds and the nonce on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "0c192b7a628740599a13e2eeafcf42fbde5eb2b4866e08e1ca9cd07319aed76a",
+    "serverSeed": "4fd827d9f10a5987bceb470b357d5425af878256445428a20766f3dc465b390c",
+    "clientSeed": "fghilo20261123rdpj",
+    "nonce": 2,
+    "bet": {
+      "startCard": 6,
+      "choices": [
+        "up"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "cards": [
+        14
+      ],
+      "results": [
+        "CORRECT_GUESS"
+      ],
+      "multipliersSent": [
+        "1.17"
+      ],
+      "statedAfterEveryChoice": [
+        {
+          "afterChoice": 1,
+          "cashout": "0.01170000",
+          "higherChance": "69.23",
+          "lowerChance": "38.46",
+          "higherPays": "1.69",
+          "lowerPays": "3.04",
+          "cardShown": "5"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.17,
+      "multiplierOnRecord": 1.17,
+      "ranksOnRecord": [
+        "3",
+        "5"
+      ],
+      "multipliersOnRecord": [
+        "1.17"
+      ],
+      "payout": 0.0117,
+      "payoutSent": 0.0117,
+      "balanceBeforeTheBet": "4.92975453",
+      "balanceAfterTheRound": "4.93145453",
+      "betId": "ChKhS2s6xFBuyRTonRD5L"
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-23. The start card before the bet: 02-rng/01a-bet-03-start-card.png. The game after the round and the balance: 02-rng/01b-bet-03.png. Bet record with the cards: 02-rng/01c-bet-03-record.png, with the seeds and the nonce on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "0c192b7a628740599a13e2eeafcf42fbde5eb2b4866e08e1ca9cd07319aed76a",
+    "serverSeed": "4fd827d9f10a5987bceb470b357d5425af878256445428a20766f3dc465b390c",
+    "clientSeed": "fghilo20261123rdpj",
+    "nonce": 3,
+    "bet": {
+      "startCard": 14,
+      "choices": [
+        "down"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "cards": [
+        37
+      ],
+      "results": [
+        "WRONG_GUESS"
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryChoice": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "ranksOnRecord": [
+        "5",
+        "J"
+      ],
+      "multipliersOnRecord": [
+        "0.00"
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.93145453",
+      "balanceAfterTheRound": "4.92145453",
+      "betId": "ChKhW6bwc3GLzmqTtT9HX"
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-23. The start card before the bet: 02-rng/01a-bet-04-start-card.png. The game after the round and the balance: 02-rng/01b-bet-04.png. The game after the choice that did not end the round: 02-rng/01e-bet-04-card-01.png. Bet record with the cards: 02-rng/01c-bet-04-record.png, with the seeds and the nonce on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "0c192b7a628740599a13e2eeafcf42fbde5eb2b4866e08e1ca9cd07319aed76a",
+    "serverSeed": "4fd827d9f10a5987bceb470b357d5425af878256445428a20766f3dc465b390c",
+    "clientSeed": "fghilo20261123rdpj",
+    "nonce": 4,
+    "bet": {
+      "startCard": 37,
+      "choices": [
+        "skip",
+        "up"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "cards": [
+        32,
+        31
+      ],
+      "results": [
+        "SKIP",
+        "WRONG_GUESS"
+      ],
+      "multipliersSent": [
+        null,
+        "0"
+      ],
+      "statedAfterEveryChoice": [
+        {
+          "afterChoice": 1,
+          "cashout": "0.00000000",
+          "higherChance": "30.77",
+          "lowerChance": "76.92",
+          "higherPays": "3.21",
+          "lowerPays": "1.28",
+          "cardShown": "10"
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "ranksOnRecord": [
+        "J",
+        "10",
+        "9"
+      ],
+      "multipliersOnRecord": [
+        "1.00",
+        "0.00"
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.92145453",
+      "balanceAfterTheRound": "4.91145453",
+      "betId": "ChKhYquEpkjNRTEjEFARv"
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-23. The start card before the bet: 02-rng/01a-bet-05-start-card.png. The game after the round and the balance: 02-rng/01b-bet-05.png. The game after the choice that did not end the round: 02-rng/01e-bet-05-card-01.png. Bet record with the cards: 02-rng/01c-bet-05-record.png, with the seeds and the nonce on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "0c192b7a628740599a13e2eeafcf42fbde5eb2b4866e08e1ca9cd07319aed76a",
+    "serverSeed": "4fd827d9f10a5987bceb470b357d5425af878256445428a20766f3dc465b390c",
+    "clientSeed": "fghilo20261123rdpj",
+    "nonce": 5,
+    "bet": {
+      "startCard": 31,
+      "choices": [
+        "up",
+        "up"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "cards": [
+        46,
+        36
+      ],
+      "results": [
+        "CORRECT_GUESS",
+        "WRONG_GUESS"
+      ],
+      "multipliersSent": [
+        "2.574",
+        "0"
+      ],
+      "statedAfterEveryChoice": [
+        {
+          "afterChoice": 1,
+          "cashout": "0.02574000",
+          "higherChance": null,
+          "lowerChance": null,
+          "higherPays": null,
+          "lowerPays": null,
+          "cardShown": "K"
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "ranksOnRecord": [
+        "9",
+        "K",
+        "J"
+      ],
+      "multipliersOnRecord": [
+        "2.57",
+        "0.00"
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.91145453",
+      "balanceAfterTheRound": "4.90145453",
+      "betId": "ChKhcxn6HiuCG35YxFRjx"
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-23. The start card before the bet: 02-rng/01a-bet-06-start-card.png. The game after the round and the balance: 02-rng/01b-bet-06.png. The game after each of the 2 choices that did not end the round: 02-rng/01e-bet-06-card-01.png to card-02.png. Bet record with the cards: 02-rng/01c-bet-06-record.png, with the seeds and the nonce on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "0c192b7a628740599a13e2eeafcf42fbde5eb2b4866e08e1ca9cd07319aed76a",
+    "serverSeed": "4fd827d9f10a5987bceb470b357d5425af878256445428a20766f3dc465b390c",
+    "clientSeed": "fghilo20261123rdpj",
+    "nonce": 6,
+    "bet": {
+      "startCard": 36,
+      "choices": [
+        "down",
+        "down"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "cards": [
+        9,
+        8
+      ],
+      "results": [
+        "CORRECT_GUESS",
+        "CORRECT_GUESS"
+      ],
+      "multipliersSent": [
+        "1.17",
+        "3.8025"
+      ],
+      "statedAfterEveryChoice": [
+        {
+          "afterChoice": 1,
+          "cashout": "0.01170000",
+          "higherChance": "76.92",
+          "lowerChance": "30.77",
+          "higherPays": "1.52",
+          "lowerPays": "3.80",
+          "cardShown": "4"
+        },
+        {
+          "afterChoice": 2,
+          "cashout": "0.03802500",
+          "higherChance": "76.92",
+          "lowerChance": "30.77",
+          "higherPays": "4.94",
+          "lowerPays": "12.35",
+          "cardShown": "4"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 3.8025,
+      "multiplierOnRecord": 3.8,
+      "ranksOnRecord": [
+        "J",
+        "4",
+        "4"
+      ],
+      "multipliersOnRecord": [
+        "1.17",
+        "3.80"
+      ],
+      "payout": 0.038025,
+      "payoutSent": 0.038025,
+      "balanceBeforeTheBet": "4.90145453",
+      "balanceAfterTheRound": "4.92947953",
+      "betId": "ChKhh5cxqYHPiyqqW4tX1"
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-23. The start card before the bet: 02-rng/01a-bet-07-start-card.png. The game after the round and the balance: 02-rng/01b-bet-07.png. The game after each of the 2 choices that did not end the round: 02-rng/01e-bet-07-card-01.png to card-02.png. Bet record with the cards: 02-rng/01c-bet-07-record.png, with the seeds and the nonce on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "0c192b7a628740599a13e2eeafcf42fbde5eb2b4866e08e1ca9cd07319aed76a",
+    "serverSeed": "4fd827d9f10a5987bceb470b357d5425af878256445428a20766f3dc465b390c",
+    "clientSeed": "fghilo20261123rdpj",
+    "nonce": 7,
+    "bet": {
+      "startCard": 8,
+      "choices": [
+        "skip",
+        "skip",
+        "down"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "cards": [
+        17,
+        1,
+        38
+      ],
+      "results": [
+        "SKIP",
+        "SKIP",
+        "WRONG_GUESS"
+      ],
+      "multipliersSent": [
+        null,
+        null,
+        "0"
+      ],
+      "statedAfterEveryChoice": [
+        {
+          "afterChoice": 1,
+          "cashout": "0.00000000",
+          "higherChance": "61.54",
+          "lowerChance": "46.15",
+          "higherPays": "1.60",
+          "lowerPays": "2.14",
+          "cardShown": "6"
+        },
+        {
+          "afterChoice": 2,
+          "cashout": "0.00000000",
+          "higherChance": "92.31",
+          "lowerChance": "15.38",
+          "higherPays": "1.07",
+          "lowerPays": "6.43",
+          "cardShown": "2"
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "ranksOnRecord": [
+        "4",
+        "6",
+        "2",
+        "J"
+      ],
+      "multipliersOnRecord": [
+        "1.00",
+        "1.00",
+        "0.00"
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.92947953",
+      "balanceAfterTheRound": "4.91947953",
+      "betId": "ChKhnWX4MFzDBVME624Rn"
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-23. The start card before the bet: 02-rng/01a-bet-08-start-card.png. The game after the round and the balance: 02-rng/01b-bet-08.png. Bet record with the cards: 02-rng/01c-bet-08-record.png, with the seeds and the nonce on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "0c192b7a628740599a13e2eeafcf42fbde5eb2b4866e08e1ca9cd07319aed76a",
+    "serverSeed": "4fd827d9f10a5987bceb470b357d5425af878256445428a20766f3dc465b390c",
+    "clientSeed": "fghilo20261123rdpj",
+    "nonce": 8,
+    "bet": {
+      "startCard": 38,
+      "choices": [
+        "up"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "cards": [
+        4
+      ],
+      "results": [
+        "WRONG_GUESS"
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryChoice": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "ranksOnRecord": [
+        "J",
+        "3"
+      ],
+      "multipliersOnRecord": [
+        "0.00"
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.91947953",
+      "balanceAfterTheRound": "4.90947953",
+      "betId": "ChKhsymJ7DnfSZSWPc5QE"
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-23. The start card before the bet: 02-rng/01a-bet-09-start-card.png. The game after the round and the balance: 02-rng/01b-bet-09.png. Bet record with the cards: 02-rng/01c-bet-09-record.png, with the seeds and the nonce on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "0c192b7a628740599a13e2eeafcf42fbde5eb2b4866e08e1ca9cd07319aed76a",
+    "serverSeed": "4fd827d9f10a5987bceb470b357d5425af878256445428a20766f3dc465b390c",
+    "clientSeed": "fghilo20261123rdpj",
+    "nonce": 9,
+    "bet": {
+      "startCard": 4,
+      "choices": [
+        "down"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "cards": [
+        38
+      ],
+      "results": [
+        "WRONG_GUESS"
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryChoice": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "ranksOnRecord": [
+        "3",
+        "J"
+      ],
+      "multipliersOnRecord": [
+        "0.00"
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.90947953",
+      "balanceAfterTheRound": "4.89947953",
+      "betId": "ChKhwcNXxZWVVCr4BTQrm"
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-23. The start card before the bet: 02-rng/01a-bet-10-start-card.png. The game after the round and the balance: 02-rng/01b-bet-10.png. Bet record with the cards: 02-rng/01c-bet-10-record.png, with the seeds and the nonce on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "0c192b7a628740599a13e2eeafcf42fbde5eb2b4866e08e1ca9cd07319aed76a",
+    "serverSeed": "4fd827d9f10a5987bceb470b357d5425af878256445428a20766f3dc465b390c",
+    "clientSeed": "fghilo20261123rdpj",
+    "nonce": 10,
+    "bet": {
+      "startCard": 38,
+      "choices": [
+        "up"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "cards": [
+        50
+      ],
+      "results": [
+        "WRONG_GUESS"
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryChoice": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "ranksOnRecord": [
+        "J",
+        "A"
+      ],
+      "multipliersOnRecord": [
+        "0.00"
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.89947953",
+      "balanceAfterTheRound": "4.88947953",
+      "betId": "ChKhzMygvTK9rxA6ZqCY6"
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-23. The start card before the bet: 02-rng/01a-bet-11-start-card.png. The game after the round and the balance: 02-rng/01b-bet-11.png. The game after each of the 2 choices that did not end the round: 02-rng/01e-bet-11-card-01.png to card-02.png. Bet record with the cards: 02-rng/01c-bet-11-record.png, with the seeds and the nonce on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "0c192b7a628740599a13e2eeafcf42fbde5eb2b4866e08e1ca9cd07319aed76a",
+    "serverSeed": "4fd827d9f10a5987bceb470b357d5425af878256445428a20766f3dc465b390c",
+    "clientSeed": "fghilo20261123rdpj",
+    "nonce": 11,
+    "bet": {
+      "startCard": 50,
+      "choices": [
+        "skip",
+        "down"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "cards": [
+        41,
+        25
+      ],
+      "results": [
+        "SKIP",
+        "CORRECT_GUESS"
+      ],
+      "multipliersSent": [
+        null,
+        "1.0725"
+      ],
+      "statedAfterEveryChoice": [
+        {
+          "afterChoice": 1,
+          "cashout": "0.00000000",
+          "higherChance": "15.38",
+          "lowerChance": "92.31",
+          "higherPays": "6.43",
+          "lowerPays": "1.07",
+          "cardShown": "Q"
+        },
+        {
+          "afterChoice": 2,
+          "cashout": "0.01072500",
+          "higherChance": "46.15",
+          "lowerChance": "61.54",
+          "higherPays": "2.32",
+          "lowerPays": "1.74",
+          "cardShown": "8"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.0725,
+      "multiplierOnRecord": 1.07,
+      "ranksOnRecord": [
+        "A",
+        "Q",
+        "8"
+      ],
+      "multipliersOnRecord": [
+        "1.00",
+        "1.07"
+      ],
+      "payout": 0.010725,
+      "payoutSent": 0.010725,
+      "balanceBeforeTheBet": "4.88947953",
+      "balanceAfterTheRound": "4.89020453",
+      "betId": "ChKi37LxVdJVCjvhpauvt"
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-23. The start card before the bet: 02-rng/01a-bet-12-start-card.png. The game after the round and the balance: 02-rng/01b-bet-12.png. The game after the choice that did not end the round: 02-rng/01e-bet-12-card-01.png. Bet record with the cards: 02-rng/01c-bet-12-record.png, with the seeds and the nonce on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "0c192b7a628740599a13e2eeafcf42fbde5eb2b4866e08e1ca9cd07319aed76a",
+    "serverSeed": "4fd827d9f10a5987bceb470b357d5425af878256445428a20766f3dc465b390c",
+    "clientSeed": "fghilo20261123rdpj",
+    "nonce": 12,
+    "bet": {
+      "startCard": 25,
+      "choices": [
+        "up",
+        "up"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "cards": [
+        44,
+        4
+      ],
+      "results": [
+        "CORRECT_GUESS",
+        "WRONG_GUESS"
+      ],
+      "multipliersSent": [
+        "2.145",
+        "0"
+      ],
+      "statedAfterEveryChoice": [
+        {
+          "afterChoice": 1,
+          "cashout": "0.02145000",
+          "higherChance": null,
+          "lowerChance": null,
+          "higherPays": null,
+          "lowerPays": null,
+          "cardShown": "K"
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "ranksOnRecord": [
+        "8",
+        "K",
+        "3"
+      ],
+      "multipliersOnRecord": [
+        "2.14",
+        "0.00"
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.89020453",
+      "balanceAfterTheRound": "4.88020453",
+      "betId": "ChKi8YZeYhVgVKZBngBL5"
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-23. The start card before the bet: 02-rng/01a-bet-13-start-card.png. The game after the round and the balance: 02-rng/01b-bet-13.png. Bet record with the cards: 02-rng/01c-bet-13-record.png, with the seeds and the nonce on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "0c192b7a628740599a13e2eeafcf42fbde5eb2b4866e08e1ca9cd07319aed76a",
+    "serverSeed": "4fd827d9f10a5987bceb470b357d5425af878256445428a20766f3dc465b390c",
+    "clientSeed": "fghilo20261123rdpj",
+    "nonce": 13,
+    "bet": {
+      "startCard": 4,
+      "choices": [
+        "down"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "cards": [
+        37
+      ],
+      "results": [
+        "WRONG_GUESS"
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryChoice": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "ranksOnRecord": [
+        "3",
+        "J"
+      ],
+      "multipliersOnRecord": [
+        "0.00"
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.88020453",
+      "balanceAfterTheRound": "4.87020453",
+      "betId": "ChKiCf7A4kBoUxZaBhRnm"
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-23. The start card before the bet: 02-rng/01a-bet-14-start-card.png. The game after the round and the balance: 02-rng/01b-bet-14.png. The game after the choice that did not end the round: 02-rng/01e-bet-14-card-01.png. Bet record with the cards: 02-rng/01c-bet-14-record.png, with the seeds and the nonce on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "0c192b7a628740599a13e2eeafcf42fbde5eb2b4866e08e1ca9cd07319aed76a",
+    "serverSeed": "4fd827d9f10a5987bceb470b357d5425af878256445428a20766f3dc465b390c",
+    "clientSeed": "fghilo20261123rdpj",
+    "nonce": 14,
+    "bet": {
+      "startCard": 37,
+      "choices": [
+        "skip",
+        "up"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "cards": [
+        13,
+        51
+      ],
+      "results": [
+        "SKIP",
+        "WRONG_GUESS"
+      ],
+      "multipliersSent": [
+        null,
+        "0"
+      ],
+      "statedAfterEveryChoice": [
+        {
+          "afterChoice": 1,
+          "cashout": "0.00000000",
+          "higherChance": "69.23",
+          "lowerChance": "38.46",
+          "higherPays": "1.43",
+          "lowerPays": "2.57",
+          "cardShown": "5"
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "ranksOnRecord": [
+        "J",
+        "5",
+        "A"
+      ],
+      "multipliersOnRecord": [
+        "1.00",
+        "0.00"
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.87020453",
+      "balanceAfterTheRound": "4.86020453",
+      "betId": "ChKiFQoX9qRDxrcF6VDFj"
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-23. The start card before the bet: 02-rng/01a-bet-15-start-card.png. The game after the round and the balance: 02-rng/01b-bet-15.png. Bet record with the cards: 02-rng/01c-bet-15-record.png, with the seeds and the nonce on 01d-bet-15-nonce.png. Shuffle's verifier for this round: 02-rng/04-verifier-last.png and 04a-verifier-last-fields.png.",
+    "serverSeedHash": "0c192b7a628740599a13e2eeafcf42fbde5eb2b4866e08e1ca9cd07319aed76a",
+    "serverSeed": "4fd827d9f10a5987bceb470b357d5425af878256445428a20766f3dc465b390c",
+    "clientSeed": "fghilo20261123rdpj",
+    "nonce": 15,
+    "bet": {
+      "startCard": 51,
+      "choices": [
+        "up"
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "cards": [
+        49
+      ],
+      "results": [
+        "WRONG_GUESS"
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryChoice": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "ranksOnRecord": [
+        "A",
+        "A"
+      ],
+      "multipliersOnRecord": [
+        "0.00"
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.86020453",
+      "balanceAfterTheRound": "4.85020453",
+      "betId": "ChKiKXLHYyX6LPYKZZ7vD",
+      "cardsInVerifier": [
+        "Ar",
+        "9b",
+        "10r",
+        "7b",
+        "2r",
+        "4r",
+        "8r",
+        "9r",
+        "Kb",
+        "7b",
+        "3b",
+        "Kr",
+        "7b",
+        "Qr",
+        "9b",
+        "Qb",
+        "7r",
+        "3b",
+        "Ab",
+        "Kr",
+        "7r",
+        "Ar",
+        "Ar",
+        "7r",
+        "2b",
+        "10r",
+        "8b",
+        "Ab",
+        "10b",
+        "Ar",
+        "Jb",
+        "8b",
+        "Jb",
+        "3b",
+        "10b",
+        "2r",
+        "Qr",
+        "6b",
+        "5b",
+        "2b",
+        "2b",
+        "2b",
+        "6b",
+        "8r",
+        "8r",
+        "Kb",
+        "7r",
+        "5r",
+        "Kb",
+        "9r",
+        "2r",
+        "Jr"
+      ]
+    }
+  }
+]

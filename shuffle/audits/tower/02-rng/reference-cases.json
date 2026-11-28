@@ -1,0 +1,1931 @@
+[
+  {
+    "id": "documentation-example",
+    "source": "shuffle/docs/provably-fair-2026-11-22.md, Game Events, section Tower: the safe tiles of the nine rows for client seed abc, server seed def, nonce 1 and easy",
+    "serverSeed": "def",
+    "clientSeed": "abc",
+    "nonce": 1,
+    "bet": {
+      "difficulty": "easy"
+    },
+    "expected": {
+      "safeTiles": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "verifier-123",
+    "source": "Shuffle's verifier with server seed 123, client seed 123, nonce 1 and Master: 02-rng/02a-verifier-123.png and 02c-verifier-123-fields.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "bet": {
+      "difficulty": "master"
+    },
+    "expected": {
+      "safeTiles": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Shuffle's verifier at Easy: 02-rng/06-precision-test.png and 06a-precision-test-fields.png. With all four bytes of every float the safe tiles of the eighth row are 1, 2 and 3. With the first three bytes alone they would be 0, 1 and 3.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "towertest",
+    "nonce": 1733024,
+    "bet": {
+      "difficulty": "easy"
+    },
+    "expected": {
+      "safeTiles": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-22. The tower after the round and the balance: 02-rng/01b-bet-01.png. The game after each of the 2 rows that were passed: 02-rng/01e-bet-01-row-01.png to row-02.png. Bet record with the tower: 02-rng/01c-bet-01-record.png, with the seeds and the nonce on 01d-bet-01-nonce.png. Shuffle's verifier for this round: 02-rng/02-verifier-first.png and 02b-verifier-first-fields.png.",
+    "serverSeedHash": "bc230fba1efe5ab36559a915e68b4f4bb5a564932aa00542b1a829d4a78c9229",
+    "serverSeed": "1fe3257c1e566b33a17c3a0d010ff0d03a88816bc0224299f012a3b4f92939ef",
+    "clientSeed": "fgtower20261122m6ys",
+    "nonce": 1,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        0,
+        1
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "safeTiles": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "multipliersSent": [
+        "1.30666666666666666667",
+        "1.74222222222222222222"
+      ],
+      "statedAfterEveryRow": [
+        {
+          "row": 0,
+          "cashout": "0.01306666",
+          "current": "1.30",
+          "next": "1.74"
+        },
+        {
+          "row": 1,
+          "cashout": "0.01742222",
+          "current": "1.74",
+          "next": "2.32"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.7422222222222221,
+      "multiplierOnRecord": 1.74,
+      "poisonOnRecord": [
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          3
+        ]
+      ],
+      "picksOnRecord": [
+        0,
+        1
+      ],
+      "payout": 0.01742222,
+      "payoutSent": 0.01742222,
+      "balanceBeforeTheBet": "4.81681787",
+      "balanceAfterTheRound": "4.82424009",
+      "betId": "ChJm8SS9bExfygYUhyNcn",
+      "safeTilesInVerifier": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-22. The tower after the round and the balance: 02-rng/01b-bet-02.png. The game after each of the 3 rows that were passed: 02-rng/01e-bet-02-row-01.png to row-03.png. Bet record with the tower: 02-rng/01c-bet-02-record.png, with the seeds and the nonce on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "bc230fba1efe5ab36559a915e68b4f4bb5a564932aa00542b1a829d4a78c9229",
+    "serverSeed": "1fe3257c1e566b33a17c3a0d010ff0d03a88816bc0224299f012a3b4f92939ef",
+    "clientSeed": "fgtower20261122m6ys",
+    "nonce": 2,
+    "bet": {
+      "difficulty": "medium",
+      "picks": [
+        0,
+        1,
+        2
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "safeTiles": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "multipliersSent": [
+        "1.470000000000000147",
+        "2.205000000000000441",
+        "3.30750000000000099225"
+      ],
+      "statedAfterEveryRow": [
+        {
+          "row": 0,
+          "cashout": "0.01470000",
+          "current": "1.47",
+          "next": "2.20"
+        },
+        {
+          "row": 1,
+          "cashout": "0.02205000",
+          "current": "2.20",
+          "next": "3.30"
+        },
+        {
+          "row": 2,
+          "cashout": "0.03307500",
+          "current": "3.30",
+          "next": "4.96"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 3.307500000000001,
+      "multiplierOnRecord": 3.3,
+      "poisonOnRecord": [
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "picksOnRecord": [
+        0,
+        1,
+        2
+      ],
+      "payout": 0.033075,
+      "payoutSent": 0.033075,
+      "balanceBeforeTheBet": "4.82424009",
+      "balanceAfterTheRound": "4.84731509",
+      "betId": "ChJmG9Nx8hnt9mtLbuL9p"
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-22. The tower after the round and the balance: 02-rng/01b-bet-03.png. Bet record with the tower: 02-rng/01c-bet-03-record.png, with the seeds and the nonce on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "bc230fba1efe5ab36559a915e68b4f4bb5a564932aa00542b1a829d4a78c9229",
+    "serverSeed": "1fe3257c1e566b33a17c3a0d010ff0d03a88816bc0224299f012a3b4f92939ef",
+    "clientSeed": "fgtower20261122m6ys",
+    "nonce": 3,
+    "bet": {
+      "difficulty": "hard",
+      "picks": [
+        0
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "safeTiles": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryRow": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "poisonOnRecord": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "picksOnRecord": [
+        0
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.84731509",
+      "balanceAfterTheRound": "4.83731509",
+      "betId": "ChJmPU7mMAQ39waANiwWn"
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-22. The tower after the round and the balance: 02-rng/01b-bet-04.png. Bet record with the tower: 02-rng/01c-bet-04-record.png, with the seeds and the nonce on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "bc230fba1efe5ab36559a915e68b4f4bb5a564932aa00542b1a829d4a78c9229",
+    "serverSeed": "1fe3257c1e566b33a17c3a0d010ff0d03a88816bc0224299f012a3b4f92939ef",
+    "clientSeed": "fgtower20261122m6ys",
+    "nonce": 4,
+    "bet": {
+      "difficulty": "expert",
+      "picks": [
+        1
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "safeTiles": [
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryRow": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "poisonOnRecord": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "picksOnRecord": [
+        1
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.83731509",
+      "balanceAfterTheRound": "4.82731509",
+      "betId": "ChJmSPRaV9fJ8Rrtq738t"
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-22. The tower after the round and the balance: 02-rng/01b-bet-05.png. The game after the row that was passed: 02-rng/01e-bet-05-row-01.png. Bet record with the tower: 02-rng/01c-bet-05-record.png, with the seeds and the nonce on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "bc230fba1efe5ab36559a915e68b4f4bb5a564932aa00542b1a829d4a78c9229",
+    "serverSeed": "1fe3257c1e566b33a17c3a0d010ff0d03a88816bc0224299f012a3b4f92939ef",
+    "clientSeed": "fgtower20261122m6ys",
+    "nonce": 5,
+    "bet": {
+      "difficulty": "master",
+      "picks": [
+        2
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "safeTiles": [
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          0
+        ]
+      ],
+      "multipliersSent": [
+        "3.92"
+      ],
+      "statedAfterEveryRow": [
+        {
+          "row": 0,
+          "cashout": "0.03920000",
+          "current": "3.92",
+          "next": "15.68"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 3.92,
+      "multiplierOnRecord": 3.92,
+      "poisonOnRecord": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "picksOnRecord": [
+        2
+      ],
+      "payout": 0.0392,
+      "payoutSent": 0.0392,
+      "balanceBeforeTheBet": "4.82731509",
+      "balanceAfterTheRound": "4.85651509",
+      "betId": "ChJmVUm8aDFPBTZkEc3Cz"
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-22. The tower after the round and the balance: 02-rng/01b-bet-06.png. The game after each of the 4 rows that were passed: 02-rng/01e-bet-06-row-01.png to row-04.png. Bet record with the tower: 02-rng/01c-bet-06-record.png, with the seeds and the nonce on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "bc230fba1efe5ab36559a915e68b4f4bb5a564932aa00542b1a829d4a78c9229",
+    "serverSeed": "1fe3257c1e566b33a17c3a0d010ff0d03a88816bc0224299f012a3b4f92939ef",
+    "clientSeed": "fgtower20261122m6ys",
+    "nonce": 6,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "safeTiles": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "multipliersSent": [
+        "1.30666666666666666667",
+        "1.74222222222222222222",
+        "2.32296296296296296296",
+        "3.09728395061728395062"
+      ],
+      "statedAfterEveryRow": [
+        {
+          "row": 0,
+          "cashout": "0.01306666",
+          "current": "1.30",
+          "next": "1.74"
+        },
+        {
+          "row": 1,
+          "cashout": "0.01742222",
+          "current": "1.74",
+          "next": "2.32"
+        },
+        {
+          "row": 2,
+          "cashout": "0.02322962",
+          "current": "2.32",
+          "next": "3.09"
+        },
+        {
+          "row": 3,
+          "cashout": "0.03097283",
+          "current": "3.09",
+          "next": "4.12"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 3.097283950617284,
+      "multiplierOnRecord": 3.09,
+      "poisonOnRecord": [
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "picksOnRecord": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "payout": 0.03097283,
+      "payoutSent": 0.03097283,
+      "balanceBeforeTheBet": "4.85651509",
+      "balanceAfterTheRound": "4.87748793",
+      "betId": "ChJmZpf4wwX4hsYuFHEEc"
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-22. The tower after the round and the balance: 02-rng/01b-bet-07.png. The game after the row that was passed: 02-rng/01e-bet-07-row-01.png. Bet record with the tower: 02-rng/01c-bet-07-record.png, with the seeds and the nonce on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "bc230fba1efe5ab36559a915e68b4f4bb5a564932aa00542b1a829d4a78c9229",
+    "serverSeed": "1fe3257c1e566b33a17c3a0d010ff0d03a88816bc0224299f012a3b4f92939ef",
+    "clientSeed": "fgtower20261122m6ys",
+    "nonce": 7,
+    "bet": {
+      "difficulty": "medium",
+      "picks": [
+        2
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "safeTiles": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "multipliersSent": [
+        "1.470000000000000147"
+      ],
+      "statedAfterEveryRow": [
+        {
+          "row": 0,
+          "cashout": "0.01470000",
+          "current": "1.47",
+          "next": "2.20"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.4700000000000002,
+      "multiplierOnRecord": 1.47,
+      "poisonOnRecord": [
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "picksOnRecord": [
+        2
+      ],
+      "payout": 0.0147,
+      "payoutSent": 0.0147,
+      "balanceBeforeTheBet": "4.87748793",
+      "balanceAfterTheRound": "4.88218793",
+      "betId": "ChJmif6qsJZaZVoWkrMa8"
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-22. The tower after the round and the balance: 02-rng/01b-bet-08.png. The game after the row that was passed: 02-rng/01e-bet-08-row-01.png. Bet record with the tower: 02-rng/01c-bet-08-record.png, with the seeds and the nonce on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "bc230fba1efe5ab36559a915e68b4f4bb5a564932aa00542b1a829d4a78c9229",
+    "serverSeed": "1fe3257c1e566b33a17c3a0d010ff0d03a88816bc0224299f012a3b4f92939ef",
+    "clientSeed": "fgtower20261122m6ys",
+    "nonce": 8,
+    "bet": {
+      "difficulty": "hard",
+      "picks": [
+        1,
+        0
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "safeTiles": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "multipliersSent": [
+        "1.96",
+        "0"
+      ],
+      "statedAfterEveryRow": [
+        {
+          "row": 0,
+          "cashout": "0.01960000",
+          "current": "1.96",
+          "next": "3.92"
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "poisonOnRecord": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "picksOnRecord": [
+        1,
+        0
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.88218793",
+      "balanceAfterTheRound": "4.87218793",
+      "betId": "ChJmo79NHf1Y3dNqLzsXU"
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-22. The tower after the round and the balance: 02-rng/01b-bet-09.png. Bet record with the tower: 02-rng/01c-bet-09-record.png, with the seeds and the nonce on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "bc230fba1efe5ab36559a915e68b4f4bb5a564932aa00542b1a829d4a78c9229",
+    "serverSeed": "1fe3257c1e566b33a17c3a0d010ff0d03a88816bc0224299f012a3b4f92939ef",
+    "clientSeed": "fgtower20261122m6ys",
+    "nonce": 9,
+    "bet": {
+      "difficulty": "expert",
+      "picks": [
+        0
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "safeTiles": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryRow": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "poisonOnRecord": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "picksOnRecord": [
+        0
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.87218793",
+      "balanceAfterTheRound": "4.86218793",
+      "betId": "ChJmtAC4vjmvcVv1qZtBC"
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-22. The tower after the round and the balance: 02-rng/01b-bet-10.png. Bet record with the tower: 02-rng/01c-bet-10-record.png, with the seeds and the nonce on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "bc230fba1efe5ab36559a915e68b4f4bb5a564932aa00542b1a829d4a78c9229",
+    "serverSeed": "1fe3257c1e566b33a17c3a0d010ff0d03a88816bc0224299f012a3b4f92939ef",
+    "clientSeed": "fgtower20261122m6ys",
+    "nonce": 10,
+    "bet": {
+      "difficulty": "master",
+      "picks": [
+        0
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "safeTiles": [
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          3
+        ],
+        [
+          0
+        ],
+        [
+          3
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          0
+        ]
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryRow": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "poisonOnRecord": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "picksOnRecord": [
+        0
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.86218793",
+      "balanceAfterTheRound": "4.85218793",
+      "betId": "ChJmw5RQeDFBDeyLQH85p"
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-22. The tower after the round and the balance: 02-rng/01b-bet-11.png. The game after each of the 5 rows that were passed: 02-rng/01e-bet-11-row-01.png to row-05.png. Bet record with the tower: 02-rng/01c-bet-11-record.png, with the seeds and the nonce on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "bc230fba1efe5ab36559a915e68b4f4bb5a564932aa00542b1a829d4a78c9229",
+    "serverSeed": "1fe3257c1e566b33a17c3a0d010ff0d03a88816bc0224299f012a3b4f92939ef",
+    "clientSeed": "fgtower20261122m6ys",
+    "nonce": 11,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        1,
+        2,
+        0,
+        3,
+        1
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "safeTiles": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "multipliersSent": [
+        "1.30666666666666666667",
+        "1.74222222222222222222",
+        "2.32296296296296296296",
+        "3.09728395061728395062",
+        "4.12971193415637860082"
+      ],
+      "statedAfterEveryRow": [
+        {
+          "row": 0,
+          "cashout": "0.01306666",
+          "current": "1.30",
+          "next": "1.74"
+        },
+        {
+          "row": 1,
+          "cashout": "0.01742222",
+          "current": "1.74",
+          "next": "2.32"
+        },
+        {
+          "row": 2,
+          "cashout": "0.02322962",
+          "current": "2.32",
+          "next": "3.09"
+        },
+        {
+          "row": 3,
+          "cashout": "0.03097283",
+          "current": "3.09",
+          "next": "4.12"
+        },
+        {
+          "row": 4,
+          "cashout": "0.04129711",
+          "current": "4.12",
+          "next": "5.50"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 4.129711934156378,
+      "multiplierOnRecord": 4.12,
+      "poisonOnRecord": [
+        [
+          3
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "picksOnRecord": [
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "payout": 0.04129711,
+      "payoutSent": 0.04129711,
+      "balanceBeforeTheBet": "4.85218793",
+      "balanceAfterTheRound": "4.88348505",
+      "betId": "ChJmz12pkptAxUg6pKuDL"
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-22. The tower after the round and the balance: 02-rng/01b-bet-12.png. Bet record with the tower: 02-rng/01c-bet-12-record.png, with the seeds and the nonce on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "bc230fba1efe5ab36559a915e68b4f4bb5a564932aa00542b1a829d4a78c9229",
+    "serverSeed": "1fe3257c1e566b33a17c3a0d010ff0d03a88816bc0224299f012a3b4f92939ef",
+    "clientSeed": "fgtower20261122m6ys",
+    "nonce": 12,
+    "bet": {
+      "difficulty": "medium",
+      "picks": [
+        1
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "safeTiles": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryRow": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "poisonOnRecord": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "picksOnRecord": [
+        1
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.88348505",
+      "balanceAfterTheRound": "4.87348505",
+      "betId": "ChJn9vG7E87j3XykyXyp5"
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-22. The tower after the round and the balance: 02-rng/01b-bet-13.png. Bet record with the tower: 02-rng/01c-bet-13-record.png, with the seeds and the nonce on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "bc230fba1efe5ab36559a915e68b4f4bb5a564932aa00542b1a829d4a78c9229",
+    "serverSeed": "1fe3257c1e566b33a17c3a0d010ff0d03a88816bc0224299f012a3b4f92939ef",
+    "clientSeed": "fgtower20261122m6ys",
+    "nonce": 13,
+    "bet": {
+      "difficulty": "hard",
+      "picks": [
+        1
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "safeTiles": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryRow": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "poisonOnRecord": [
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "picksOnRecord": [
+        1
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.87348505",
+      "balanceAfterTheRound": "4.86348505",
+      "betId": "ChJnCqj6SBDoLR5Zt2udn"
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-22. The tower after the round and the balance: 02-rng/01b-bet-14.png. Bet record with the tower: 02-rng/01c-bet-14-record.png, with the seeds and the nonce on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "bc230fba1efe5ab36559a915e68b4f4bb5a564932aa00542b1a829d4a78c9229",
+    "serverSeed": "1fe3257c1e566b33a17c3a0d010ff0d03a88816bc0224299f012a3b4f92939ef",
+    "clientSeed": "fgtower20261122m6ys",
+    "nonce": 14,
+    "bet": {
+      "difficulty": "expert",
+      "picks": [
+        2
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "safeTiles": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryRow": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "poisonOnRecord": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "picksOnRecord": [
+        2
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.86348505",
+      "balanceAfterTheRound": "4.85348505",
+      "betId": "ChJnFqUYcrm2Cd6T8qwms"
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-22. The tower after the round and the balance: 02-rng/01b-bet-15.png. The game after the row that was passed: 02-rng/01e-bet-15-row-01.png. Bet record with the tower: 02-rng/01c-bet-15-record.png, with the seeds and the nonce on 01d-bet-15-nonce.png. Shuffle's verifier for this round: 02-rng/04-verifier-last.png and 04a-verifier-last-fields.png.",
+    "serverSeedHash": "bc230fba1efe5ab36559a915e68b4f4bb5a564932aa00542b1a829d4a78c9229",
+    "serverSeed": "1fe3257c1e566b33a17c3a0d010ff0d03a88816bc0224299f012a3b4f92939ef",
+    "clientSeed": "fgtower20261122m6ys",
+    "nonce": 15,
+    "bet": {
+      "difficulty": "easy",
+      "picks": [
+        2
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "safeTiles": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "multipliersSent": [
+        "1.30666666666666666667"
+      ],
+      "statedAfterEveryRow": [
+        {
+          "row": 0,
+          "cashout": "0.01306666",
+          "current": "1.30",
+          "next": "1.74"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.3066666666666666,
+      "multiplierOnRecord": 1.3,
+      "poisonOnRecord": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      "picksOnRecord": [
+        2
+      ],
+      "payout": 0.01306666,
+      "payoutSent": 0.01306666,
+      "balanceBeforeTheBet": "4.85348505",
+      "balanceAfterTheRound": "4.85655171",
+      "betId": "ChJnJudQqiGaEwfMYSwgp",
+      "safeTilesInVerifier": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  }
+]

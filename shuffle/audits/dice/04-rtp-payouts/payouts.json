@@ -1,0 +1,151 @@
+{
+  "statedRtp": {
+    "value": 99,
+    "range": null,
+    "byBet": null,
+    "source": "The description under the game states an edge of 1.00 % (03-game-logic/04b-description.png)"
+  },
+  "rule": {
+    "statedChance": "the target (Roll Under) or 100 minus the target (Roll Over), in percent",
+    "multiplier": "99 divided by the stated chance, rounded to four decimals",
+    "win": "Roll Under T wins below T, Roll Over T wins above T, a roll equal to T is counted as a loss"
+  },
+  "source": {
+    "game": "The game shows the multiplier and the chance for every target: 03-game-logic/02-lowest.png, 03-highest.png and 04-odd.png. The bet records of the session show what was paid.",
+    "notStated": "whether a roll equal to the target wins; no bet of the session rolled its target"
+  },
+  "limits": {
+    "minChance": 0.01,
+    "maxChance": 98,
+    "maxMultiplier": 9900,
+    "minMultiplier": 1.0102,
+    "evidence": [
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/03-highest.png",
+      "03-game-logic/03a-limit-test-1.png",
+      "03-game-logic/03a-limit-test-2.png",
+      "03-game-logic/03a-limit-test-3.png",
+      "03-game-logic/03a-limit-test-4.png"
+    ],
+    "tests": [
+      {
+        "chanceTyped": "99.99",
+        "shown": {
+          "direction": "Roll Over",
+          "target": "0.01",
+          "chance": "99.9900",
+          "multiplier": "0.9901",
+          "betDisabled": true
+        },
+        "betButtonLocked": true,
+        "message": "Maximum is 98",
+        "balanceChanged": false
+      },
+      {
+        "chanceTyped": "99",
+        "shown": {
+          "direction": "Roll Over",
+          "target": "1.00",
+          "chance": "99.0000",
+          "multiplier": "1.0000",
+          "betDisabled": true
+        },
+        "betButtonLocked": true,
+        "message": "Maximum is 98",
+        "balanceChanged": false
+      },
+      {
+        "chanceTyped": "98.99",
+        "shown": {
+          "direction": "Roll Over",
+          "target": "1.01",
+          "chance": "98.9900",
+          "multiplier": "1.0001",
+          "betDisabled": true
+        },
+        "betButtonLocked": true,
+        "message": "Maximum is 98",
+        "balanceChanged": false
+      },
+      {
+        "chanceTyped": "0.001",
+        "shown": {
+          "direction": "Roll Over",
+          "target": "100.00",
+          "chance": "0.0000",
+          "multiplier": "",
+          "betDisabled": true
+        },
+        "betButtonLocked": true,
+        "message": "Minimum is 0.01",
+        "balanceChanged": false
+      }
+    ]
+  },
+  "configurations": [
+    {
+      "target": 0.01,
+      "direction": "under"
+    },
+    {
+      "target": 1,
+      "direction": "under"
+    },
+    {
+      "target": 10,
+      "direction": "under"
+    },
+    {
+      "target": 25,
+      "direction": "under"
+    },
+    {
+      "target": 45,
+      "direction": "under"
+    },
+    {
+      "target": 49.5,
+      "direction": "under"
+    },
+    {
+      "target": 50,
+      "direction": "under"
+    },
+    {
+      "target": 75,
+      "direction": "under"
+    },
+    {
+      "target": 90,
+      "direction": "under"
+    },
+    {
+      "target": 10,
+      "direction": "over"
+    },
+    {
+      "target": 50,
+      "direction": "over"
+    },
+    {
+      "target": 50.5,
+      "direction": "over"
+    },
+    {
+      "target": 55,
+      "direction": "over"
+    },
+    {
+      "target": 75,
+      "direction": "over"
+    },
+    {
+      "target": 90,
+      "direction": "over"
+    },
+    {
+      "target": 99.99,
+      "direction": "over"
+    }
+  ]
+}

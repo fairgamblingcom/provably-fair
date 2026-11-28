@@ -1,0 +1,13 @@
+[
+  {
+    "serverSeedHash": "c9a4670ad0bb8ff52919ce7770e32de8177c8daae2a8df3dfcfc649f964d2045",
+    "serverSeed": "26c8f90edea579a4730471d89b810c20ba9c49d633f700b83ca1b5a6dcdd4116",
+    "hashOf": "the 32 bytes of the server seed",
+    "clientSeed": "fgvideopoker20261125wto4",
+    "nonces": "0 to 14, one per hand",
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "8ba55cd821e48295318100f7c30bcb9d88dd5a7daf5cd53af1ddbe28b3ef5d15",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png"
+  }
+]

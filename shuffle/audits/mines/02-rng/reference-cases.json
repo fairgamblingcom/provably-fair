@@ -1,0 +1,1186 @@
+[
+  {
+    "id": "documentation-example",
+    "source": "shuffle/docs/provably-fair-2026-11-22.md, Game Events, section Mines: the values 20 20 4 and the mines 20 21 4 for three mines. The documentation names client seed abc, server seed def and nonce 1 for them. They are the values of nonce 0.",
+    "serverSeed": "def",
+    "clientSeed": "abc",
+    "nonce": 0,
+    "bet": {
+      "mines": 3
+    },
+    "expected": {
+      "values": [
+        20,
+        20,
+        4
+      ],
+      "mines": [
+        20,
+        21,
+        4
+      ]
+    }
+  },
+  {
+    "id": "verifier-123",
+    "source": "Shuffle's verifier with server seed 123, client seed 123, nonce 1 and 5 mines: 02-rng/02a-verifier-123.png and 02c-verifier-123-fields.png. The verifier shows the mines on the board and not their order.",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "bet": {
+      "mines": 5
+    },
+    "expected": {
+      "minesSorted": [
+        11,
+        17,
+        19,
+        21,
+        24
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Shuffle's verifier with 3 mines: 02-rng/06-precision-test.png and 06a-precision-test-fields.png. All four bytes of the first float put the first mine on tile 19. The first three alone would put it on tile 18.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "minestest",
+    "nonce": 678084,
+    "bet": {
+      "mines": 3
+    },
+    "expected": {
+      "minesSorted": [
+        10,
+        19,
+        22
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-22. The board after the round and the balance: 02-rng/01b-bet-01.png. The game after each of the 2 safe tiles: 02-rng/01e-bet-01-tile-01.png to tile-02.png. Bet record with the board: 02-rng/01c-bet-01-record.png, with the seeds and the nonce on 01d-bet-01-nonce.png. Shuffle's verifier for this round: 02-rng/02-verifier-first.png and 02b-verifier-first-fields.png.",
+    "serverSeedHash": "c03e49c8b4d83d312b8952bb31dbe2b40da7b6dcec94fe3eeb5aad4bbdeb49ab",
+    "serverSeed": "4976f9304fa3057d95341c6461058185b4c3fd38663b2f595b3cc45811eb8eda",
+    "clientSeed": "fgmines20261122g2jo",
+    "nonce": 1,
+    "bet": {
+      "mines": 3,
+      "picks": [
+        0,
+        12
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "mines": [
+        14,
+        18,
+        11
+      ],
+      "multipliersSent": [
+        "1.125",
+        "1.28571428571428571429"
+      ],
+      "statedAfterEveryTile": [
+        {
+          "tile": 0,
+          "cashout": "0.01125000",
+          "current": "1.12",
+          "next": "1.28"
+        },
+        {
+          "tile": 12,
+          "cashout": "0.01285714",
+          "current": "1.28",
+          "next": "1.47"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.2857142857142858,
+      "multiplierOnRecord": 1.28,
+      "minesOnRecord": [
+        11,
+        14,
+        18
+      ],
+      "safeTilesOnRecord": [
+        0,
+        12
+      ],
+      "payout": 0.01285714,
+      "payoutSent": 0.01285714,
+      "balanceBeforeTheBet": "4.83275400",
+      "balanceAfterTheRound": "4.83561114",
+      "betId": "ChJf4e6KPXBpzGaohgBBU",
+      "minesInVerifier": [
+        11,
+        14,
+        18
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-22. The board after the round and the balance: 02-rng/01b-bet-02.png. The game after each of the 5 safe tiles: 02-rng/01e-bet-02-tile-01.png to tile-05.png. Bet record with the board: 02-rng/01c-bet-02-record.png, with the seeds and the nonce on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "c03e49c8b4d83d312b8952bb31dbe2b40da7b6dcec94fe3eeb5aad4bbdeb49ab",
+    "serverSeed": "4976f9304fa3057d95341c6461058185b4c3fd38663b2f595b3cc45811eb8eda",
+    "clientSeed": "fgmines20261122g2jo",
+    "nonce": 2,
+    "bet": {
+      "mines": 1,
+      "picks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "mines": [
+        6
+      ],
+      "multipliersSent": [
+        "1.03125",
+        "1.07608695652173913043",
+        "1.125",
+        "1.17857142857142857143",
+        "1.2375"
+      ],
+      "statedAfterEveryTile": [
+        {
+          "tile": 0,
+          "cashout": "0.01031250",
+          "current": "1.03",
+          "next": "1.07"
+        },
+        {
+          "tile": 1,
+          "cashout": "0.01076086",
+          "current": "1.07",
+          "next": "1.12"
+        },
+        {
+          "tile": 2,
+          "cashout": "0.01125000",
+          "current": "1.12",
+          "next": "1.17"
+        },
+        {
+          "tile": 3,
+          "cashout": "0.01178571",
+          "current": "1.17",
+          "next": "1.23"
+        },
+        {
+          "tile": 4,
+          "cashout": "0.01237500",
+          "current": "1.23",
+          "next": "1.30"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.2375,
+      "multiplierOnRecord": 1.23,
+      "minesOnRecord": [
+        6
+      ],
+      "safeTilesOnRecord": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "payout": 0.012375,
+      "payoutSent": 0.012375,
+      "balanceBeforeTheBet": "4.83561114",
+      "balanceAfterTheRound": "4.83798614",
+      "betId": "ChJfEQdii7Zd2rkf3iuHx"
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-22. The board after the round and the balance: 02-rng/01b-bet-03.png. Bet record with the board: 02-rng/01c-bet-03-record.png, with the seeds and the nonce on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "c03e49c8b4d83d312b8952bb31dbe2b40da7b6dcec94fe3eeb5aad4bbdeb49ab",
+    "serverSeed": "4976f9304fa3057d95341c6461058185b4c3fd38663b2f595b3cc45811eb8eda",
+    "clientSeed": "fgmines20261122g2jo",
+    "nonce": 3,
+    "bet": {
+      "mines": 24,
+      "picks": [
+        12
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "mines": [
+        7,
+        10,
+        15,
+        23,
+        17,
+        24,
+        14,
+        5,
+        20,
+        22,
+        19,
+        4,
+        9,
+        2,
+        1,
+        16,
+        18,
+        6,
+        13,
+        11,
+        21,
+        8,
+        12,
+        0
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryTile": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "minesOnRecord": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "safeTilesOnRecord": [],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.83798614",
+      "balanceAfterTheRound": "4.82798614",
+      "betId": "ChJfQ4mQVEz6yUsajE1Hg"
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-22. The board after the round and the balance: 02-rng/01b-bet-04.png. The game after each of the 3 safe tiles: 02-rng/01e-bet-04-tile-01.png to tile-03.png. Bet record with the board: 02-rng/01c-bet-04-record.png, with the seeds and the nonce on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "c03e49c8b4d83d312b8952bb31dbe2b40da7b6dcec94fe3eeb5aad4bbdeb49ab",
+    "serverSeed": "4976f9304fa3057d95341c6461058185b4c3fd38663b2f595b3cc45811eb8eda",
+    "clientSeed": "fgmines20261122g2jo",
+    "nonce": 4,
+    "bet": {
+      "mines": 5,
+      "picks": [
+        6,
+        7,
+        8
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "mines": [
+        17,
+        1,
+        3,
+        0,
+        11
+      ],
+      "multipliersSent": [
+        "1.2375",
+        "1.56315789473684210527",
+        "1.99736842105263157895"
+      ],
+      "statedAfterEveryTile": [
+        {
+          "tile": 6,
+          "cashout": "0.01237500",
+          "current": "1.23",
+          "next": "1.56"
+        },
+        {
+          "tile": 7,
+          "cashout": "0.01563157",
+          "current": "1.56",
+          "next": "1.99"
+        },
+        {
+          "tile": 8,
+          "cashout": "0.01997368",
+          "current": "1.99",
+          "next": "2.58"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.9973684210526317,
+      "multiplierOnRecord": 1.99,
+      "minesOnRecord": [
+        0,
+        1,
+        3,
+        11,
+        17
+      ],
+      "safeTilesOnRecord": [
+        6,
+        7,
+        8
+      ],
+      "payout": 0.01997368,
+      "payoutSent": 0.01997368,
+      "balanceBeforeTheBet": "4.82798614",
+      "balanceAfterTheRound": "4.83795982",
+      "betId": "ChJfSzyYDSjPuEESYkRgj"
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-22. The board after the round and the balance: 02-rng/01b-bet-05.png. Bet record with the board: 02-rng/01c-bet-05-record.png, with the seeds and the nonce on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "c03e49c8b4d83d312b8952bb31dbe2b40da7b6dcec94fe3eeb5aad4bbdeb49ab",
+    "serverSeed": "4976f9304fa3057d95341c6461058185b4c3fd38663b2f595b3cc45811eb8eda",
+    "clientSeed": "fgmines20261122g2jo",
+    "nonce": 5,
+    "bet": {
+      "mines": 10,
+      "picks": [
+        24
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "mines": [
+        14,
+        0,
+        16,
+        3,
+        15,
+        24,
+        17,
+        23,
+        1,
+        2
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryTile": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "minesOnRecord": [
+        0,
+        1,
+        2,
+        3,
+        14,
+        15,
+        16,
+        17,
+        23,
+        24
+      ],
+      "safeTilesOnRecord": [],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.83795982",
+      "balanceAfterTheRound": "4.82795982",
+      "betId": "ChJfaQCV4mMDSwtP7t4LW"
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-22. The board after the round and the balance: 02-rng/01b-bet-06.png. The game after the safe tile: 02-rng/01e-bet-06-tile-01.png. Bet record with the board: 02-rng/01c-bet-06-record.png, with the seeds and the nonce on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "c03e49c8b4d83d312b8952bb31dbe2b40da7b6dcec94fe3eeb5aad4bbdeb49ab",
+    "serverSeed": "4976f9304fa3057d95341c6461058185b4c3fd38663b2f595b3cc45811eb8eda",
+    "clientSeed": "fgmines20261122g2jo",
+    "nonce": 6,
+    "bet": {
+      "mines": 2,
+      "picks": [
+        5,
+        10
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "mines": [
+        23,
+        10
+      ],
+      "multipliersSent": [
+        "1.07608695652173913043",
+        "0"
+      ],
+      "statedAfterEveryTile": [
+        {
+          "tile": 5,
+          "cashout": "0.01076086",
+          "current": "1.07",
+          "next": "1.17"
+        }
+      ],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "minesOnRecord": [
+        10,
+        23
+      ],
+      "safeTilesOnRecord": [
+        5
+      ],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.82795982",
+      "balanceAfterTheRound": "4.81795982",
+      "betId": "ChJfdLPNYgZJwbfvMK6YT"
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-22. The board after the round and the balance: 02-rng/01b-bet-07.png. Bet record with the board: 02-rng/01c-bet-07-record.png, with the seeds and the nonce on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "c03e49c8b4d83d312b8952bb31dbe2b40da7b6dcec94fe3eeb5aad4bbdeb49ab",
+    "serverSeed": "4976f9304fa3057d95341c6461058185b4c3fd38663b2f595b3cc45811eb8eda",
+    "clientSeed": "fgmines20261122g2jo",
+    "nonce": 7,
+    "bet": {
+      "mines": 12,
+      "picks": [
+        0
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "mines": [
+        19,
+        5,
+        18,
+        7,
+        0,
+        14,
+        24,
+        2,
+        17,
+        23,
+        10,
+        22
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryTile": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "minesOnRecord": [
+        0,
+        2,
+        5,
+        7,
+        10,
+        14,
+        17,
+        18,
+        19,
+        22,
+        23,
+        24
+      ],
+      "safeTilesOnRecord": [],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.81795982",
+      "balanceAfterTheRound": "4.80795982",
+      "betId": "ChJfhbz6Wf5LBZVrK9xpN"
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-22. The board after the round and the balance: 02-rng/01b-bet-08.png. Bet record with the board: 02-rng/01c-bet-08-record.png, with the seeds and the nonce on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "c03e49c8b4d83d312b8952bb31dbe2b40da7b6dcec94fe3eeb5aad4bbdeb49ab",
+    "serverSeed": "4976f9304fa3057d95341c6461058185b4c3fd38663b2f595b3cc45811eb8eda",
+    "clientSeed": "fgmines20261122g2jo",
+    "nonce": 8,
+    "bet": {
+      "mines": 20,
+      "picks": [
+        13
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "mines": [
+        19,
+        6,
+        14,
+        7,
+        0,
+        18,
+        3,
+        8,
+        2,
+        5,
+        16,
+        24,
+        15,
+        17,
+        23,
+        22,
+        13,
+        21,
+        1,
+        12
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryTile": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "minesOnRecord": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24
+      ],
+      "safeTilesOnRecord": [],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.80795982",
+      "balanceAfterTheRound": "4.79795982",
+      "betId": "ChJfkYkxbZfCwUnw28w9v"
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-22. The board after the round and the balance: 02-rng/01b-bet-09.png. The game after each of the 6 safe tiles: 02-rng/01e-bet-09-tile-01.png to tile-06.png. Bet record with the board: 02-rng/01c-bet-09-record.png, with the seeds and the nonce on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "c03e49c8b4d83d312b8952bb31dbe2b40da7b6dcec94fe3eeb5aad4bbdeb49ab",
+    "serverSeed": "4976f9304fa3057d95341c6461058185b4c3fd38663b2f595b3cc45811eb8eda",
+    "clientSeed": "fgmines20261122g2jo",
+    "nonce": 9,
+    "bet": {
+      "mines": 4,
+      "picks": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "mines": [
+        10,
+        23,
+        15,
+        4
+      ],
+      "multipliersSent": [
+        "1.17857142857142857143",
+        "1.41428571428571428571",
+        "1.71203007518796992482",
+        "2.09248120300751879701",
+        "2.5848297213622291022",
+        "3.2310371517027863777"
+      ],
+      "statedAfterEveryTile": [
+        {
+          "tile": 1,
+          "cashout": "0.01178571",
+          "current": "1.17",
+          "next": "1.41"
+        },
+        {
+          "tile": 3,
+          "cashout": "0.01414285",
+          "current": "1.41",
+          "next": "1.71"
+        },
+        {
+          "tile": 5,
+          "cashout": "0.01712030",
+          "current": "1.71",
+          "next": "2.09"
+        },
+        {
+          "tile": 7,
+          "cashout": "0.02092481",
+          "current": "2.09",
+          "next": "2.58"
+        },
+        {
+          "tile": 9,
+          "cashout": "0.02584829",
+          "current": "2.58",
+          "next": "3.23"
+        },
+        {
+          "tile": 11,
+          "cashout": "0.03231037",
+          "current": "3.23",
+          "next": "4.09"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 3.2310371517027865,
+      "multiplierOnRecord": 3.23,
+      "minesOnRecord": [
+        4,
+        10,
+        15,
+        23
+      ],
+      "safeTilesOnRecord": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "payout": 0.03231037,
+      "payoutSent": 0.03231037,
+      "balanceBeforeTheBet": "4.79795982",
+      "balanceAfterTheRound": "4.82027019",
+      "betId": "ChJfoTgSZxdgAWRRbZoxu"
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-22. The board after the round and the balance: 02-rng/01b-bet-10.png. Bet record with the board: 02-rng/01c-bet-10-record.png, with the seeds and the nonce on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "c03e49c8b4d83d312b8952bb31dbe2b40da7b6dcec94fe3eeb5aad4bbdeb49ab",
+    "serverSeed": "4976f9304fa3057d95341c6461058185b4c3fd38663b2f595b3cc45811eb8eda",
+    "clientSeed": "fgmines20261122g2jo",
+    "nonce": 10,
+    "bet": {
+      "mines": 7,
+      "picks": [
+        2
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "mines": [
+        16,
+        14,
+        22,
+        12,
+        3,
+        8,
+        2
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryTile": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "minesOnRecord": [
+        2,
+        3,
+        8,
+        12,
+        14,
+        16,
+        22
+      ],
+      "safeTilesOnRecord": [],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.82027019",
+      "balanceAfterTheRound": "4.81027019",
+      "betId": "ChJfzdphSB54U5PCmfM3B"
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-22. The board after the round and the balance: 02-rng/01b-bet-11.png. The game after the safe tile: 02-rng/01e-bet-11-tile-01.png. Bet record with the board: 02-rng/01c-bet-11-record.png, with the seeds and the nonce on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "c03e49c8b4d83d312b8952bb31dbe2b40da7b6dcec94fe3eeb5aad4bbdeb49ab",
+    "serverSeed": "4976f9304fa3057d95341c6461058185b4c3fd38663b2f595b3cc45811eb8eda",
+    "clientSeed": "fgmines20261122g2jo",
+    "nonce": 11,
+    "bet": {
+      "mines": 15,
+      "picks": [
+        22
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "mines": [
+        3,
+        0,
+        8,
+        16,
+        23,
+        4,
+        2,
+        12,
+        11,
+        15,
+        17,
+        9,
+        20,
+        14,
+        13
+      ],
+      "multipliersSent": [
+        "2.475"
+      ],
+      "statedAfterEveryTile": [
+        {
+          "tile": 22,
+          "cashout": "0.02475000",
+          "current": "2.47",
+          "next": "6.60"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 2.475,
+      "multiplierOnRecord": 2.47,
+      "minesOnRecord": [
+        0,
+        2,
+        3,
+        4,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        23
+      ],
+      "safeTilesOnRecord": [
+        22
+      ],
+      "payout": 0.02475,
+      "payoutSent": 0.02475,
+      "balanceBeforeTheBet": "4.81027019",
+      "balanceAfterTheRound": "4.82502019",
+      "betId": "ChJg3a25bMBBMC44M9CqX"
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-22. The board after the round and the balance: 02-rng/01b-bet-12.png. The game after each of the 8 safe tiles: 02-rng/01e-bet-12-tile-01.png to tile-08.png. Bet record with the board: 02-rng/01c-bet-12-record.png, with the seeds and the nonce on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "c03e49c8b4d83d312b8952bb31dbe2b40da7b6dcec94fe3eeb5aad4bbdeb49ab",
+    "serverSeed": "4976f9304fa3057d95341c6461058185b4c3fd38663b2f595b3cc45811eb8eda",
+    "clientSeed": "fgmines20261122g2jo",
+    "nonce": 12,
+    "bet": {
+      "mines": 1,
+      "picks": [
+        24,
+        23,
+        22,
+        21,
+        20,
+        19,
+        18,
+        17
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "mines": [
+        1
+      ],
+      "multipliersSent": [
+        "1.03125",
+        "1.07608695652173913043",
+        "1.125",
+        "1.17857142857142857143",
+        "1.2375",
+        "1.30263157894736842105",
+        "1.375",
+        "1.45588235294117647059"
+      ],
+      "statedAfterEveryTile": [
+        {
+          "tile": 24,
+          "cashout": "0.01031250",
+          "current": "1.03",
+          "next": "1.07"
+        },
+        {
+          "tile": 23,
+          "cashout": "0.01076086",
+          "current": "1.07",
+          "next": "1.12"
+        },
+        {
+          "tile": 22,
+          "cashout": "0.01125000",
+          "current": "1.12",
+          "next": "1.17"
+        },
+        {
+          "tile": 21,
+          "cashout": "0.01178571",
+          "current": "1.17",
+          "next": "1.23"
+        },
+        {
+          "tile": 20,
+          "cashout": "0.01237500",
+          "current": "1.23",
+          "next": "1.30"
+        },
+        {
+          "tile": 19,
+          "cashout": "0.01302631",
+          "current": "1.30",
+          "next": "1.37"
+        },
+        {
+          "tile": 18,
+          "cashout": "0.01375000",
+          "current": "1.37",
+          "next": "1.45"
+        },
+        {
+          "tile": 17,
+          "cashout": "0.01455882",
+          "current": "1.45",
+          "next": "1.54"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.4558823529411764,
+      "multiplierOnRecord": 1.45,
+      "minesOnRecord": [
+        1
+      ],
+      "safeTilesOnRecord": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "payout": 0.01455882,
+      "payoutSent": 0.01455882,
+      "balanceBeforeTheBet": "4.82502019",
+      "balanceAfterTheRound": "4.82957902",
+      "betId": "ChJg7pRs8wiirRuD6o1pw"
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-22. The board after the round and the balance: 02-rng/01b-bet-13.png. The game after each of the 5 safe tiles: 02-rng/01e-bet-13-tile-01.png to tile-05.png. Bet record with the board: 02-rng/01c-bet-13-record.png, with the seeds and the nonce on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "c03e49c8b4d83d312b8952bb31dbe2b40da7b6dcec94fe3eeb5aad4bbdeb49ab",
+    "serverSeed": "4976f9304fa3057d95341c6461058185b4c3fd38663b2f595b3cc45811eb8eda",
+    "clientSeed": "fgmines20261122g2jo",
+    "nonce": 13,
+    "bet": {
+      "mines": 3,
+      "picks": [
+        4,
+        8,
+        12,
+        16,
+        20
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "mines": [
+        14,
+        10,
+        17
+      ],
+      "multipliersSent": [
+        "1.125",
+        "1.28571428571428571429",
+        "1.47857142857142857142",
+        "1.71203007518796992482",
+        "1.99736842105263157895"
+      ],
+      "statedAfterEveryTile": [
+        {
+          "tile": 4,
+          "cashout": "0.01125000",
+          "current": "1.12",
+          "next": "1.28"
+        },
+        {
+          "tile": 8,
+          "cashout": "0.01285714",
+          "current": "1.28",
+          "next": "1.47"
+        },
+        {
+          "tile": 12,
+          "cashout": "0.01478571",
+          "current": "1.47",
+          "next": "1.71"
+        },
+        {
+          "tile": 16,
+          "cashout": "0.01712030",
+          "current": "1.71",
+          "next": "1.99"
+        },
+        {
+          "tile": 20,
+          "cashout": "0.01997368",
+          "current": "1.99",
+          "next": "2.34"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.9973684210526317,
+      "multiplierOnRecord": 1.99,
+      "minesOnRecord": [
+        10,
+        14,
+        17
+      ],
+      "safeTilesOnRecord": [
+        4,
+        8,
+        12,
+        16,
+        20
+      ],
+      "payout": 0.01997368,
+      "payoutSent": 0.01997368,
+      "balanceBeforeTheBet": "4.82957902",
+      "balanceAfterTheRound": "4.83955270",
+      "betId": "ChJgMkRA3JpWsSQZ1rafv"
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-22. The board after the round and the balance: 02-rng/01b-bet-14.png. The game after each of the 2 safe tiles: 02-rng/01e-bet-14-tile-01.png to tile-02.png. Bet record with the board: 02-rng/01c-bet-14-record.png, with the seeds and the nonce on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "c03e49c8b4d83d312b8952bb31dbe2b40da7b6dcec94fe3eeb5aad4bbdeb49ab",
+    "serverSeed": "4976f9304fa3057d95341c6461058185b4c3fd38663b2f595b3cc45811eb8eda",
+    "clientSeed": "fgmines20261122g2jo",
+    "nonce": 14,
+    "bet": {
+      "mines": 6,
+      "picks": [
+        10,
+        11
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "mines": [
+        2,
+        4,
+        6,
+        21,
+        23,
+        5
+      ],
+      "multipliersSent": [
+        "1.30263157894736842105",
+        "1.73684210526315789474"
+      ],
+      "statedAfterEveryTile": [
+        {
+          "tile": 10,
+          "cashout": "0.01302631",
+          "current": "1.30",
+          "next": "1.73"
+        },
+        {
+          "tile": 11,
+          "cashout": "0.01736842",
+          "current": "1.73",
+          "next": "2.34"
+        }
+      ],
+      "cashedOut": true,
+      "multiplier": 1.736842105263158,
+      "multiplierOnRecord": 1.73,
+      "minesOnRecord": [
+        2,
+        4,
+        5,
+        6,
+        21,
+        23
+      ],
+      "safeTilesOnRecord": [
+        10,
+        11
+      ],
+      "payout": 0.01736842,
+      "payoutSent": 0.01736842,
+      "balanceBeforeTheBet": "4.83955270",
+      "balanceAfterTheRound": "4.84692112",
+      "betId": "ChJgXZapiXqF38XJ2wgis"
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-22. The board after the round and the balance: 02-rng/01b-bet-15.png. Bet record with the board: 02-rng/01c-bet-15-record.png, with the seeds and the nonce on 01d-bet-15-nonce.png. Shuffle's verifier for this round: 02-rng/04-verifier-last.png and 04a-verifier-last-fields.png.",
+    "serverSeedHash": "c03e49c8b4d83d312b8952bb31dbe2b40da7b6dcec94fe3eeb5aad4bbdeb49ab",
+    "serverSeed": "4976f9304fa3057d95341c6461058185b4c3fd38663b2f595b3cc45811eb8eda",
+    "clientSeed": "fgmines20261122g2jo",
+    "nonce": 15,
+    "bet": {
+      "mines": 23,
+      "picks": [
+        0
+      ]
+    },
+    "amount": 0.01,
+    "currency": "USDT",
+    "expected": {
+      "mines": [
+        1,
+        0,
+        23,
+        2,
+        4,
+        3,
+        22,
+        24,
+        20,
+        6,
+        13,
+        17,
+        10,
+        14,
+        5,
+        16,
+        8,
+        19,
+        18,
+        12,
+        21,
+        7,
+        11
+      ],
+      "multipliersSent": [
+        "0"
+      ],
+      "statedAfterEveryTile": [],
+      "cashedOut": false,
+      "multiplier": 0,
+      "multiplierOnRecord": 0,
+      "minesOnRecord": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "safeTilesOnRecord": [],
+      "payout": 0,
+      "payoutSent": 0,
+      "balanceBeforeTheBet": "4.84692112",
+      "balanceAfterTheRound": "4.83692112",
+      "betId": "ChJgdDSn4Cvi9uSww9vcb",
+      "minesInVerifier": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  }
+]

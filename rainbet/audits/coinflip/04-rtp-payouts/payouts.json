@@ -1,0 +1,31 @@
+{
+ "statedRtp": {
+  "value": 98,
+  "range": null,
+  "byBet": null,
+  "source": "The rules state an RTP of 98.00 % (rainbet/audits/coinflip/03-game-logic/01a-rules.png)"
+ },
+ "rule": {
+  "classic": "one coin on heads or tails, 1.96 times the bet",
+  "target": "1 to 20 coins and a minimum count of the picked side; the multiplier is 0.98 divided by the chance of at least that many, cut off after four decimals; the game allows a chance of at most 75 %",
+  "payout": "the bet times the multiplier, cut off after four decimals"
+ },
+ "limits": {
+  "coins": [
+   1,
+   20
+  ],
+  "maxChance": 0.75,
+  "minMultiplier": 1.3066,
+  "maxMultiplier": 1027604.48,
+  "minBet": 0.1,
+  "maxBet": 10000,
+  "maxPayout": 1000000,
+  "evidence": [
+   "03-game-logic/02-lowest.png",
+   "03-game-logic/02a-lowest-20-coins.png",
+   "03-game-logic/03-highest.png",
+   "03-game-logic/01a-rules.png"
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+  "rule": "result = first 32 bits of the HMAC modulo 48; 0 is 48x, 1-2 24x, 3-5 16x, 6-11 8x, 12-23 4x, 24-47 2x; a win pays the multiplier times the stake",
+  "chanceOfEachResult": {
+    "0 to 15": 0.020833333488553762,
+    "16 to 47": 0.02083333325572312
+  },
+  "perSector": [
+    {
+      "multiplier": 48,
+      "results": "0 to 0",
+      "chance": 0.020833333488553762,
+      "rtp": 1.0000000074505806
+    },
+    {
+      "multiplier": 24,
+      "results": "1 to 2",
+      "chance": 0.041666666977107525,
+      "rtp": 1.0000000074505806
+    },
+    {
+      "multiplier": 16,
+      "results": "3 to 5",
+      "chance": 0.06250000046566129,
+      "rtp": 1.0000000074505806
+    },
+    {
+      "multiplier": 8,
+      "results": "6 to 11",
+      "chance": 0.12500000093132257,
+      "rtp": 1.0000000074505806
+    },
+    {
+      "multiplier": 4,
+      "results": "12 to 23",
+      "chance": 0.25,
+      "rtp": 1
+    },
+    {
+      "multiplier": 2,
+      "results": "24 to 47",
+      "chance": 0.49999999813735485,
+      "rtp": 0.9999999962747097
+    }
+  ]
+}

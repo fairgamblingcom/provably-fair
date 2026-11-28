@@ -1,0 +1,40 @@
+{
+  "auditId": "FG-PF-2026-11-DUE-VIDEO-POKER-001",
+  "casino": "duel",
+  "game": "video-poker",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-25",
+  "statedRtp": 100,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": null,
+  "screenshots": 43,
+  "notApplicable": [
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Duel's verifier shows the result and the code it runs on one screen: 02-verifier-first.png and 04-verifier-last.png."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Duel's verifier shows the result and the code it runs on one screen: 02-verifier-first.png and 04-verifier-last.png."
+    },
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Video Poker has no setting that changes its payouts. The pay table is on every screenshot of the game, the rules are in 02a-rules.png."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Video Poker has no setting that changes its payouts. The pay table is on every screenshot of the game, the rules are in 02a-rules.png."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Video Poker has no setting that changes its payouts. The pay table is on every screenshot of the game, the rules are in 02a-rules.png."
+    }
+  ],
+  "files": 58,
+  "bundleHash": "0c4bc218f35a25b3c88bbd4acc908a70168cc825deb45bb7f9c8a43ebcb8c83c"
+}

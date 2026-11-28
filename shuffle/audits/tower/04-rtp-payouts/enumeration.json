@@ -1,0 +1,18 @@
+{
+  "plans": 45,
+  "minRtp": 0.98,
+  "maxRtp": 0.98,
+  "maxMultiplier": 256901.12,
+  "maxMultiplierAt": {
+    "difficulty": "master",
+    "rows": 9
+  },
+  "topMultiplierByDifficulty": {
+    "easy": 13.051929075852259,
+    "medium": 37.6744921875,
+    "hard": 501.76,
+    "expert": 19289.34,
+    "master": 256901.12
+  },
+  "maxRelativeDeviation": 2.514570951461792e-8
+}

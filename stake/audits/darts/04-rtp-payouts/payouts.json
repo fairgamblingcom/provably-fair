@@ -1,0 +1,223 @@
+{
+  "statedRtp": {
+    "value": 98.0,
+    "range": null,
+    "byBet": null,
+    "source": "The Description tab under the game on stake.com: \"RTP: 98.00%\", read on 2026-11-28 (03-game-logic/04d-stated-rtp.png)"
+  },
+  "rule": {
+    "dart": "rotation = first float (0 top, 0.5 bottom, clockwise), distance = sqrt(second float) / 2 (0 centre, 0.5 edge)",
+    "zones": "from the centre: green bullseye, blank, low ring, coloured ring in 18 sectors of 20 degrees, blank",
+    "payout": "bet amount times the multiplier of the zone"
+  },
+  "limits": {
+    "difficulties": [
+      "easy",
+      "medium",
+      "hard",
+      "expert"
+    ],
+    "minMultiplier": 0.1,
+    "maxMultiplier": 500,
+    "evidence": [
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/03-highest.png",
+      "03-game-logic/04-odd.png"
+    ]
+  },
+  "source": "Read from the game on 2026-11-21. The multipliers and the chance the game states for each are on one screenshot per payout. The radii of the zones and the angles of the sectors are read from the drawing of the board in the page, in which every zone is a circle or a wedge with exact numbers. Each stated chance is the area of its zone, which confirms the radii and the number of sectors of each colour.",
+  "boards": {
+    "easy": {
+      "radii": {
+        "green": 0,
+        "blankInside": 62.5,
+        "low": 275,
+        "ring": 375,
+        "blankOutside": 450
+      },
+      "sectors": "YOYRYOYRYOYRYOYOYR",
+      "payouts": [
+        {
+          "zone": "blank",
+          "multiplier": 0.5,
+          "statedChancePercent": 47.6875,
+          "evidence": "03-game-logic/02a-easy-payout-1.png"
+        },
+        {
+          "zone": "low",
+          "multiplier": 0.8,
+          "statedChancePercent": 26,
+          "evidence": "03-game-logic/02a-easy-payout-2.png"
+        },
+        {
+          "zone": "yellow",
+          "multiplier": 1.2,
+          "statedChancePercent": 12.375,
+          "evidence": "03-game-logic/02a-easy-payout-3.png"
+        },
+        {
+          "zone": "orange",
+          "multiplier": 1.5,
+          "statedChancePercent": 6.875,
+          "evidence": "03-game-logic/02a-easy-payout-4.png"
+        },
+        {
+          "zone": "red",
+          "multiplier": 2.7,
+          "statedChancePercent": 5.5,
+          "evidence": "03-game-logic/02a-easy-payout-5.png"
+        },
+        {
+          "zone": "green",
+          "multiplier": 8.5,
+          "statedChancePercent": 1.5625,
+          "evidence": "03-game-logic/02a-easy-payout-6.png"
+        }
+      ]
+    },
+    "medium": {
+      "radii": {
+        "green": 0,
+        "blankInside": 50,
+        "low": 225,
+        "ring": 350,
+        "blankOutside": 400
+      },
+      "sectors": "YOYRYOYRYOYRYOYOYR",
+      "payouts": [
+        {
+          "zone": "blank",
+          "multiplier": 0.4,
+          "statedChancePercent": 55.25,
+          "evidence": "03-game-logic/04b-medium-payout-1.png"
+        },
+        {
+          "zone": "low",
+          "multiplier": 0.6,
+          "statedChancePercent": 28.75,
+          "evidence": "03-game-logic/04b-medium-payout-2.png"
+        },
+        {
+          "zone": "yellow",
+          "multiplier": 1.3,
+          "statedChancePercent": 7.5,
+          "evidence": "03-game-logic/04b-medium-payout-3.png"
+        },
+        {
+          "zone": "orange",
+          "multiplier": 3.1,
+          "statedChancePercent": 4.1667,
+          "evidence": "03-game-logic/04b-medium-payout-4.png"
+        },
+        {
+          "zone": "red",
+          "multiplier": 6,
+          "statedChancePercent": 3.333,
+          "evidence": "03-game-logic/04b-medium-payout-5.png"
+        },
+        {
+          "zone": "green",
+          "multiplier": 16,
+          "statedChancePercent": 1,
+          "evidence": "03-game-logic/04b-medium-payout-6.png"
+        }
+      ]
+    },
+    "hard": {
+      "radii": {
+        "green": 0,
+        "blankInside": 30,
+        "low": 200,
+        "ring": 330,
+        "blankOutside": 375
+      },
+      "sectors": "YOYOYRYOYOYRYOYOYR",
+      "payouts": [
+        {
+          "zone": "blank",
+          "multiplier": 0.2,
+          "statedChancePercent": 59.39,
+          "evidence": "03-game-logic/04a-hard-payout-1.png"
+        },
+        {
+          "zone": "low",
+          "multiplier": 0.5,
+          "statedChancePercent": 27.56,
+          "evidence": "03-game-logic/04a-hard-payout-2.png"
+        },
+        {
+          "zone": "yellow",
+          "multiplier": 2.5,
+          "statedChancePercent": 6.345,
+          "evidence": "03-game-logic/04a-hard-payout-3.png"
+        },
+        {
+          "zone": "orange",
+          "multiplier": 3.6,
+          "statedChancePercent": 4.23,
+          "evidence": "03-game-logic/04a-hard-payout-4.png"
+        },
+        {
+          "zone": "red",
+          "multiplier": 8.8,
+          "statedChancePercent": 2.115,
+          "evidence": "03-game-logic/04a-hard-payout-5.png"
+        },
+        {
+          "zone": "green",
+          "multiplier": 63,
+          "statedChancePercent": 0.36,
+          "evidence": "03-game-logic/04a-hard-payout-6.png"
+        }
+      ]
+    },
+    "expert": {
+      "radii": {
+        "green": 0,
+        "blankInside": 10,
+        "low": 250,
+        "ring": 355,
+        "blankOutside": 375
+      },
+      "sectors": "YOYYRYYOYYOYYRYYOY",
+      "payouts": [
+        {
+          "zone": "blank",
+          "multiplier": 0.1,
+          "statedChancePercent": 68.71,
+          "evidence": "03-game-logic/03a-expert-payout-1.png"
+        },
+        {
+          "zone": "low",
+          "multiplier": 0.5,
+          "statedChancePercent": 25.41,
+          "evidence": "03-game-logic/03a-expert-payout-2.png"
+        },
+        {
+          "zone": "yellow",
+          "multiplier": 4.8,
+          "statedChancePercent": 3.8933,
+          "evidence": "03-game-logic/03a-expert-payout-3.png"
+        },
+        {
+          "zone": "orange",
+          "multiplier": 9.6,
+          "statedChancePercent": 1.2978,
+          "evidence": "03-game-logic/03a-expert-payout-4.png"
+        },
+        {
+          "zone": "red",
+          "multiplier": 42,
+          "statedChancePercent": 0.6489,
+          "evidence": "03-game-logic/03a-expert-payout-5.png"
+        },
+        {
+          "zone": "green",
+          "multiplier": 500,
+          "statedChancePercent": 0.04,
+          "evidence": "03-game-logic/03a-expert-payout-6.png"
+        }
+      ]
+    }
+  }
+}

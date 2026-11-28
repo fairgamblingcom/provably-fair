@@ -1,0 +1,99 @@
+{
+  "inputsPerFloat": 4294967296,
+  "hands": 16807,
+  "inputsPerGem": [
+    613566757,
+    613566757,
+    613566756,
+    613566757,
+    613566756,
+    613566757,
+    613566756
+  ],
+  "rows": [
+    {
+      "groups": [
+        5
+      ],
+      "name": "five of a kind",
+      "multiplier": 50,
+      "hands": 7,
+      "statedChance": 0.00041649312786339027,
+      "chance": 0.00041649312786339027
+    },
+    {
+      "groups": [
+        4,
+        1
+      ],
+      "name": "four of a kind",
+      "multiplier": 5,
+      "hands": 210,
+      "statedChance": 0.012494793835901708,
+      "chance": 0.012494793835901708
+    },
+    {
+      "groups": [
+        3,
+        2
+      ],
+      "name": "full house",
+      "multiplier": 4,
+      "hands": 420,
+      "statedChance": 0.024989587671803416,
+      "chance": 0.024989587671803416
+    },
+    {
+      "groups": [
+        3,
+        1,
+        1
+      ],
+      "name": "three of a kind",
+      "multiplier": 3,
+      "hands": 2100,
+      "statedChance": 0.12494793835901707,
+      "chance": 0.12494793835901709
+    },
+    {
+      "groups": [
+        2,
+        2,
+        1
+      ],
+      "name": "two pairs",
+      "multiplier": 2,
+      "hands": 3150,
+      "statedChance": 0.1874219075385256,
+      "chance": 0.18742190753852558
+    },
+    {
+      "groups": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "name": "one pair",
+      "multiplier": 0.1,
+      "hands": 8400,
+      "statedChance": 0.4997917534360683,
+      "chance": 0.49979175343606835
+    },
+    {
+      "groups": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "five different gems",
+      "multiplier": 0,
+      "hands": 2520,
+      "statedChance": 0.1499375260308205,
+      "chance": 0.14993752603082047
+    }
+  ],
+  "rtp": 0.982923781757601
+}

@@ -1,0 +1,2447 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:03:28.006Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:14:53.138Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:14:59.389Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:20:41.421Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:15:12.974Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 12 down to 1 of the session, the newest at the top",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:15:14.350Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the flip, Classic mode: the coin, the side bet on and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:04:08.543Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the flip, Classic mode: the coin, the side bet on and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:04:30.740Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the flip, Classic mode: the coin, the side bet on and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:04:53.201Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the flip, Classic mode: the coin, the side bet on and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:05:15.860Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the flip, Classic mode: the coin, the side bet on and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:05:38.701Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the flips, Target mode: the coins, the side bet on, the minimum, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:06:05.358Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the flips, Target mode: the coins, the side bet on, the minimum, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:06:38.361Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the flips, Target mode: the coins, the side bet on, the minimum, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:07:04.253Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the flips, Target mode: the coins, the side bet on, the minimum, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:07:29.570Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the flips, Target mode: the coins, the side bet on, the minimum, the multiplier and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:07:55.328Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round, Classic mode with Continuous switched on: the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:10:03.290Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round, Classic mode with Continuous switched on: the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:10:31.978Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round, Classic mode with Continuous switched on: the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:10:54.852Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round, Classic mode with Continuous switched on: the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:11:17.428Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-16.png",
+      "shows": "Bet 16 after the round, Classic mode with Continuous switched on: the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:11:45.283Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-17.png",
+      "shows": "Bet 17 after the round, Classic mode with Continuous switched on: the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:12:25.747Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-18.png",
+      "shows": "Bet 18 after the round, Classic mode with Continuous switched on: the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:13:07.995Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-19.png",
+      "shows": "Bet 19 after the round, Classic mode with Continuous switched on: the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:14:14.897Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01b-bet-20.png",
+      "shows": "Bet 20 after the round, Classic mode with Continuous switched on: the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:14:37.055Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:19:30.019Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:19:18.147Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:19:06.260Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:18:54.250Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:18:42.032Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:18:30.133Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:18:18.034Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:18:06.113Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:17:54.136Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:17:41.861Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:17:29.606Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:17:17.673Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:17:05.756Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:16:53.803Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:16:41.808Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-16-record.png",
+      "shows": "Bet record of the bet with nonce 16: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:16:29.945Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-17-record.png",
+      "shows": "Bet record of the bet with nonce 17: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:16:18.044Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-18-record.png",
+      "shows": "Bet record of the bet with nonce 18: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:16:06.140Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-19-record.png",
+      "shows": "Bet record of the bet with nonce 19: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:15:54.184Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01c-bet-20-record.png",
+      "shows": "Bet record of the bet with nonce 20: the flips of the bet, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:15:42.128Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 1 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:19:34.657Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 2 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:19:22.732Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 3 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:19:10.829Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 4 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:18:58.837Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 5 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:18:46.757Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 6 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:18:34.726Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 7 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:18:22.760Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 8 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:18:10.727Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 9 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:17:58.740Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 10 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:17:46.661Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 11 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:17:34.424Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 12 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:17:22.280Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 13 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:17:10.333Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 14 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:16:58.392Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 15 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:16:46.416Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-16-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 16 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:16:34.511Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-17-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 17 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:16:22.643Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-18-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 18 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:16:10.736Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-19-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 19 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:15:58.788Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01d-bet-20-nonce.png",
+      "shows": "The same bet record with Provably Fair opened: the client seed, nonce 20 and the revealed server seed. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:15:46.756Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-11-flip-01.png",
+      "shows": "Bet 11, Classic mode with Continuous switched on, after the first flip",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:08:37.004Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-12-flip-01.png",
+      "shows": "Bet 12, Classic mode with Continuous switched on, after flip 1 was won: the amount to cash out and the flips so far",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:09:35.810Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-17-flip-01.png",
+      "shows": "Bet 17, Classic mode with Continuous switched on, after flip 1 was won: the amount to cash out and the flips so far",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:12:06.743Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-18-flip-01.png",
+      "shows": "Bet 18, Classic mode with Continuous switched on, after flip 1 was won: the amount to cash out and the flips so far",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:12:47.273Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-19-flip-01.png",
+      "shows": "Bet 19, Classic mode with Continuous switched on, after flip 1 was won: the amount to cash out and the flips so far",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:13:35.896Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/01e-bet-19-flip-02.png",
+      "shows": "Bet 19, Classic mode with Continuous switched on, after flip 2 was won: the amount to cash out and the flips so far",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:13:55.921Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:20:55.278Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02a-verifier-123.png",
+      "shows": "Shuffle's verifier for server seed 123, client seed 123 and nonce 1: the result",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:21:04.764Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02b-verifier-first-fields.png",
+      "shows": "Shuffle's verifier for the first bet, scrolled down: the client seed, the revealed server seed and nonce 1",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:20:57.931Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/02c-verifier-123-fields.png",
+      "shows": "Shuffle's verifier for server seed 123, client seed 123 and nonce 1, scrolled down to the fields",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:21:07.413Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:20:47.417Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "02-rng/04a-verifier-last-fields.png",
+      "shows": "Shuffle's verifier for the last bet, scrolled down: the client seed, the revealed server seed and the nonce",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:20:50.061Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "",
+      "na": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "",
+      "na": "A flip only depends on whether the float is below 0.5, which the first byte alone decides. No input can tell a calculation with three bytes from one with four."
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-23",
+      "capturedAt": "2026-11-23T15:38:47.054Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:09.151Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:02:52.051Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:01.324Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-02-coins-01-heads.png",
+      "shows": "Target mode with 2 coins, at least 1 head and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:14.640Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-02-coins-02-heads.png",
+      "shows": "Target mode with 2 coins, at least 2 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:17.208Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-03-coins-02-heads.png",
+      "shows": "Target mode with 3 coins, at least 2 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:22.058Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-03-coins-03-heads.png",
+      "shows": "Target mode with 3 coins, at least 3 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:24.296Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-04-coins-02-heads.png",
+      "shows": "Target mode with 4 coins, at least 2 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:29.288Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-04-coins-03-heads.png",
+      "shows": "Target mode with 4 coins, at least 3 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:31.536Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-04-coins-04-heads.png",
+      "shows": "Target mode with 4 coins, at least 4 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:33.708Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-05-coins-02-heads.png",
+      "shows": "Target mode with 5 coins, at least 2 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:37.638Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-05-coins-03-heads.png",
+      "shows": "Target mode with 5 coins, at least 3 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:39.600Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-05-coins-04-heads.png",
+      "shows": "Target mode with 5 coins, at least 4 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:41.537Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-05-coins-05-heads.png",
+      "shows": "Target mode with 5 coins, at least 5 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:43.473Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-06-coins-03-heads.png",
+      "shows": "Target mode with 6 coins, at least 3 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:47.499Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-06-coins-04-heads.png",
+      "shows": "Target mode with 6 coins, at least 4 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:49.442Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-06-coins-05-heads.png",
+      "shows": "Target mode with 6 coins, at least 5 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:51.462Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-06-coins-06-heads.png",
+      "shows": "Target mode with 6 coins, at least 6 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:53.402Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-07-coins-03-heads.png",
+      "shows": "Target mode with 7 coins, at least 3 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:57.356Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-07-coins-04-heads.png",
+      "shows": "Target mode with 7 coins, at least 4 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:57:59.323Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-07-coins-06-heads.png",
+      "shows": "Target mode with 7 coins, at least 6 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:03.291Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-07-coins-07-heads.png",
+      "shows": "Target mode with 7 coins, at least 7 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:05.179Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-08-coins-04-heads.png",
+      "shows": "Target mode with 8 coins, at least 4 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:09.159Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-08-coins-05-heads.png",
+      "shows": "Target mode with 8 coins, at least 5 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:11.183Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-08-coins-06-heads.png",
+      "shows": "Target mode with 8 coins, at least 6 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:13.144Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-08-coins-07-heads.png",
+      "shows": "Target mode with 8 coins, at least 7 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:15.084Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-08-coins-08-heads.png",
+      "shows": "Target mode with 8 coins, at least 8 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:17.041Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-09-coins-04-heads.png",
+      "shows": "Target mode with 9 coins, at least 4 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:20.919Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-09-coins-05-heads.png",
+      "shows": "Target mode with 9 coins, at least 5 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:22.857Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-09-coins-06-heads.png",
+      "shows": "Target mode with 9 coins, at least 6 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:24.758Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-09-coins-07-heads.png",
+      "shows": "Target mode with 9 coins, at least 7 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:26.678Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-09-coins-08-heads.png",
+      "shows": "Target mode with 9 coins, at least 8 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:28.669Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-09-coins-09-heads.png",
+      "shows": "Target mode with 9 coins, at least 9 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:30.586Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-10-coins-04-heads.png",
+      "shows": "Target mode with 10 coins, at least 4 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:34.538Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-10-coins-05-heads.png",
+      "shows": "Target mode with 10 coins, at least 5 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:36.475Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-10-coins-06-heads.png",
+      "shows": "Target mode with 10 coins, at least 6 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:38.355Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-10-coins-07-heads.png",
+      "shows": "Target mode with 10 coins, at least 7 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:40.286Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-10-coins-08-heads.png",
+      "shows": "Target mode with 10 coins, at least 8 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:42.247Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-10-coins-09-heads.png",
+      "shows": "Target mode with 10 coins, at least 9 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:44.127Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-10-coins-10-heads.png",
+      "shows": "Target mode with 10 coins, at least 10 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:46.235Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-11-coins-05-heads.png",
+      "shows": "Target mode with 11 coins, at least 5 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:50.295Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-11-coins-06-heads.png",
+      "shows": "Target mode with 11 coins, at least 6 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:52.306Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-11-coins-07-heads.png",
+      "shows": "Target mode with 11 coins, at least 7 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:54.257Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-11-coins-08-heads.png",
+      "shows": "Target mode with 11 coins, at least 8 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:56.237Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-11-coins-09-heads.png",
+      "shows": "Target mode with 11 coins, at least 9 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:58:58.180Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-11-coins-10-heads.png",
+      "shows": "Target mode with 11 coins, at least 10 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:00.207Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-11-coins-11-heads.png",
+      "shows": "Target mode with 11 coins, at least 11 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:02.265Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-12-coins-05-heads.png",
+      "shows": "Target mode with 12 coins, at least 5 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:06.253Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-12-coins-06-heads.png",
+      "shows": "Target mode with 12 coins, at least 6 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:08.187Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-12-coins-07-heads.png",
+      "shows": "Target mode with 12 coins, at least 7 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:10.142Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-12-coins-08-heads.png",
+      "shows": "Target mode with 12 coins, at least 8 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:12.064Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-12-coins-09-heads.png",
+      "shows": "Target mode with 12 coins, at least 9 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:14.026Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-12-coins-10-heads.png",
+      "shows": "Target mode with 12 coins, at least 10 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:16.105Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-12-coins-11-heads.png",
+      "shows": "Target mode with 12 coins, at least 11 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:18.167Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-12-coins-12-heads.png",
+      "shows": "Target mode with 12 coins, at least 12 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:20.188Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-13-coins-06-heads.png",
+      "shows": "Target mode with 13 coins, at least 6 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:24.227Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-13-coins-07-heads.png",
+      "shows": "Target mode with 13 coins, at least 7 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:26.130Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-13-coins-08-heads.png",
+      "shows": "Target mode with 13 coins, at least 8 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:28.083Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-13-coins-09-heads.png",
+      "shows": "Target mode with 13 coins, at least 9 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:30.013Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-13-coins-10-heads.png",
+      "shows": "Target mode with 13 coins, at least 10 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:32.082Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-13-coins-11-heads.png",
+      "shows": "Target mode with 13 coins, at least 11 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:34.099Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-13-coins-12-heads.png",
+      "shows": "Target mode with 13 coins, at least 12 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:36.087Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-13-coins-13-heads.png",
+      "shows": "Target mode with 13 coins, at least 13 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:38.123Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-14-coins-06-heads.png",
+      "shows": "Target mode with 14 coins, at least 6 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:42.170Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-14-coins-07-heads.png",
+      "shows": "Target mode with 14 coins, at least 7 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:44.084Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-14-coins-08-heads.png",
+      "shows": "Target mode with 14 coins, at least 8 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:46.113Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-14-coins-09-heads.png",
+      "shows": "Target mode with 14 coins, at least 9 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:48.083Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-14-coins-10-heads.png",
+      "shows": "Target mode with 14 coins, at least 10 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:50.110Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-14-coins-11-heads.png",
+      "shows": "Target mode with 14 coins, at least 11 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:52.167Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-14-coins-12-heads.png",
+      "shows": "Target mode with 14 coins, at least 12 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:54.183Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-14-coins-13-heads.png",
+      "shows": "Target mode with 14 coins, at least 13 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:56.212Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-14-coins-14-heads.png",
+      "shows": "Target mode with 14 coins, at least 14 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T21:59:58.274Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-15-coins-06-heads.png",
+      "shows": "Target mode with 15 coins, at least 6 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:02.473Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-15-coins-07-heads.png",
+      "shows": "Target mode with 15 coins, at least 7 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:04.428Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-15-coins-08-heads.png",
+      "shows": "Target mode with 15 coins, at least 8 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:06.369Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-15-coins-09-heads.png",
+      "shows": "Target mode with 15 coins, at least 9 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:08.278Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-15-coins-10-heads.png",
+      "shows": "Target mode with 15 coins, at least 10 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:10.316Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-15-coins-11-heads.png",
+      "shows": "Target mode with 15 coins, at least 11 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:12.320Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-15-coins-12-heads.png",
+      "shows": "Target mode with 15 coins, at least 12 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:14.360Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-15-coins-13-heads.png",
+      "shows": "Target mode with 15 coins, at least 13 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:16.392Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-15-coins-14-heads.png",
+      "shows": "Target mode with 15 coins, at least 14 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:18.416Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-15-coins-15-heads.png",
+      "shows": "Target mode with 15 coins, at least 15 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:20.470Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-16-coins-07-heads.png",
+      "shows": "Target mode with 16 coins, at least 7 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:24.460Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-16-coins-08-heads.png",
+      "shows": "Target mode with 16 coins, at least 8 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:26.371Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-16-coins-09-heads.png",
+      "shows": "Target mode with 16 coins, at least 9 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:28.309Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-16-coins-10-heads.png",
+      "shows": "Target mode with 16 coins, at least 10 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:30.365Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-16-coins-11-heads.png",
+      "shows": "Target mode with 16 coins, at least 11 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:32.394Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-16-coins-12-heads.png",
+      "shows": "Target mode with 16 coins, at least 12 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:34.487Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-16-coins-13-heads.png",
+      "shows": "Target mode with 16 coins, at least 13 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:36.521Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-16-coins-14-heads.png",
+      "shows": "Target mode with 16 coins, at least 14 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:38.663Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-16-coins-15-heads.png",
+      "shows": "Target mode with 16 coins, at least 15 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:40.702Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-16-coins-16-heads.png",
+      "shows": "Target mode with 16 coins, at least 16 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:42.694Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-17-coins-07-heads.png",
+      "shows": "Target mode with 17 coins, at least 7 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:46.722Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-17-coins-08-heads.png",
+      "shows": "Target mode with 17 coins, at least 8 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:48.680Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-17-coins-09-heads.png",
+      "shows": "Target mode with 17 coins, at least 9 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:50.625Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-17-coins-10-heads.png",
+      "shows": "Target mode with 17 coins, at least 10 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:52.674Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-17-coins-11-heads.png",
+      "shows": "Target mode with 17 coins, at least 11 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:54.860Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-17-coins-12-heads.png",
+      "shows": "Target mode with 17 coins, at least 12 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:57.239Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-17-coins-13-heads.png",
+      "shows": "Target mode with 17 coins, at least 13 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:00:59.420Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-17-coins-14-heads.png",
+      "shows": "Target mode with 17 coins, at least 14 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:01.630Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-17-coins-15-heads.png",
+      "shows": "Target mode with 17 coins, at least 15 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:03.658Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-17-coins-16-heads.png",
+      "shows": "Target mode with 17 coins, at least 16 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:05.673Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-17-coins-17-heads.png",
+      "shows": "Target mode with 17 coins, at least 17 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:07.770Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-18-coins-08-heads.png",
+      "shows": "Target mode with 18 coins, at least 8 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:11.935Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-18-coins-09-heads.png",
+      "shows": "Target mode with 18 coins, at least 9 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:13.862Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-18-coins-10-heads.png",
+      "shows": "Target mode with 18 coins, at least 10 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:15.864Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-18-coins-11-heads.png",
+      "shows": "Target mode with 18 coins, at least 11 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:17.909Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-18-coins-12-heads.png",
+      "shows": "Target mode with 18 coins, at least 12 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:19.958Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-18-coins-13-heads.png",
+      "shows": "Target mode with 18 coins, at least 13 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:22.279Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-18-coins-14-heads.png",
+      "shows": "Target mode with 18 coins, at least 14 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:24.913Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-18-coins-15-heads.png",
+      "shows": "Target mode with 18 coins, at least 15 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:27.585Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-18-coins-16-heads.png",
+      "shows": "Target mode with 18 coins, at least 16 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:30.078Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-18-coins-17-heads.png",
+      "shows": "Target mode with 18 coins, at least 17 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:33.238Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-18-coins-18-heads.png",
+      "shows": "Target mode with 18 coins, at least 18 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:35.605Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-19-coins-08-heads.png",
+      "shows": "Target mode with 19 coins, at least 8 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:41.004Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-19-coins-09-heads.png",
+      "shows": "Target mode with 19 coins, at least 9 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:43.351Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-19-coins-10-heads.png",
+      "shows": "Target mode with 19 coins, at least 10 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:46.085Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-19-coins-11-heads.png",
+      "shows": "Target mode with 19 coins, at least 11 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:49.307Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-19-coins-12-heads.png",
+      "shows": "Target mode with 19 coins, at least 12 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:51.762Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-19-coins-13-heads.png",
+      "shows": "Target mode with 19 coins, at least 13 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:54.206Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-19-coins-14-heads.png",
+      "shows": "Target mode with 19 coins, at least 14 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:56.626Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-19-coins-15-heads.png",
+      "shows": "Target mode with 19 coins, at least 15 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:01:59.113Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-19-coins-16-heads.png",
+      "shows": "Target mode with 19 coins, at least 16 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:02:02.097Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-19-coins-17-heads.png",
+      "shows": "Target mode with 19 coins, at least 17 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:02:04.826Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-19-coins-18-heads.png",
+      "shows": "Target mode with 19 coins, at least 18 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:02:07.376Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-19-coins-19-heads.png",
+      "shows": "Target mode with 19 coins, at least 19 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:02:11.453Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-20-coins-09-heads.png",
+      "shows": "Target mode with 20 coins, at least 9 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:02:17.311Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-20-coins-10-heads.png",
+      "shows": "Target mode with 20 coins, at least 10 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:02:20.148Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-20-coins-11-heads.png",
+      "shows": "Target mode with 20 coins, at least 11 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:02:22.941Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-20-coins-12-heads.png",
+      "shows": "Target mode with 20 coins, at least 12 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:02:25.502Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-20-coins-13-heads.png",
+      "shows": "Target mode with 20 coins, at least 13 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:02:28.814Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-20-coins-14-heads.png",
+      "shows": "Target mode with 20 coins, at least 14 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:02:31.631Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-20-coins-15-heads.png",
+      "shows": "Target mode with 20 coins, at least 15 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:02:34.496Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-20-coins-16-heads.png",
+      "shows": "Target mode with 20 coins, at least 16 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:02:37.984Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-20-coins-17-heads.png",
+      "shows": "Target mode with 20 coins, at least 17 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:02:41.807Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-20-coins-18-heads.png",
+      "shows": "Target mode with 20 coins, at least 18 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:02:45.472Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04b-target-20-coins-19-heads.png",
+      "shows": "Target mode with 20 coins, at least 19 heads and a bet amount of 0.1: the multiplier and the chance the game states",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:02:49.088Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "file": "03-game-logic/04c-description.png",
+      "shows": "The description under the game: released Jul 2026, edge 2.00 %, and the start of Shuffle's text about the game",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:21:28.181Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:20:24.218Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-22",
+      "capturedAt": "2026-11-22T22:20:31.331Z",
+      "pageTitle": "Play Coinflip Casino Game Online | Shuffle - VIP Crypto Casino"
+    }
+  ]
+}

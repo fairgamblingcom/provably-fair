@@ -1,0 +1,84 @@
+{
+  "auditId": "FG-PF-2026-11-STK-SLIDE-001",
+  "casino": "stake",
+  "game": "slide",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-22",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 18,
+  "notApplicable": [
+    {
+      "file": "01-commitment/01-seeds-before.png",
+      "reason": "Slide runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal. The chain is checked in 02-rng instead: the hash of every round with a bet leads back to the hash of the round before it."
+    },
+    {
+      "file": "01-commitment/02-seeds-after-play.png",
+      "reason": "Slide runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal. The chain is checked in 02-rng instead: the hash of every round with a bet leads back to the hash of the round before it."
+    },
+    {
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "reason": "Slide runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal. The chain is checked in 02-rng instead: the hash of every round with a bet leads back to the hash of the round before it."
+    },
+    {
+      "file": "01-commitment/04-seed-revealed.png",
+      "reason": "Slide runs on a public hash chain, not on a seed pair: there is no seed to commit, rotate or reveal. The chain is checked in 02-rng instead: the hash of every round with a bet leads back to the hash of the round before it."
+    },
+    {
+      "file": "02-rng/01-history.png",
+      "reason": "Not part of this audit. Every bet is in its bet record (02-rng/01c-bet-01-record.png to 01c-bet-04-record.png)."
+    },
+    {
+      "file": "02-rng/02-verifier-first.png",
+      "reason": "Not part of this audit. Every round on file is checked from its hash against our code in 02-rng/reference-cases.json."
+    },
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Not part of this audit."
+    },
+    {
+      "file": "02-rng/04-verifier-last.png",
+      "reason": "Not part of this audit. Every round on file is checked from its hash against our code in 02-rng/reference-cases.json."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Not part of this audit."
+    },
+    {
+      "file": "02-rng/06-precision-test.png",
+      "reason": "Not part of this audit. The precision of the formula is checked in 04-rtp-payouts/rtp.mjs over every target from 1.01x to 1,000,000x, see 04-rtp-payouts/enumeration.json."
+    },
+    {
+      "file": "03-game-logic/01-default.png",
+      "reason": "Not part of this audit."
+    },
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Not part of this audit: the lowest target the game accepts. The exact RTP of every target from 1.01x to 1,000,000x is in 04-rtp-payouts/enumeration.json."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Not part of this audit: the highest target the game accepts. The exact RTP of every target from 1.01x to 1,000,000x is in 04-rtp-payouts/enumeration.json."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Not part of this audit: an odd target. The exact RTP of every target from 1.01x to 1,000,000x is in 04-rtp-payouts/enumeration.json."
+    },
+    {
+      "file": "06-production/01-bet-win.png",
+      "reason": "The bet record of a winning bet is 02-rng/01c-bet-02-record.png (bet 2, target 2.00x, round 2.42x)."
+    },
+    {
+      "file": "06-production/02-bet-loss.png",
+      "reason": "The bet record of a losing bet is 02-rng/01c-bet-01-record.png (bet 1, target 2.00x, round 1.61x)."
+    }
+  ],
+  "files": 32,
+  "bundleHash": "03fca55b62f8ac9ef085a18fb7a9176353a2898f7ce0b9f3bfbff4899ac5c92c"
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "serverSeedHash": "b5b960ff8928f9826be77e9d68e24211f6c62c316d6ea3002a407d2d57ee70f5",
+    "serverSeed": "ca9597e242828516d97d73a4c8e17dd4f8e6762779a7b49944654283180ebc11",
+    "clientSeed": "fgroulette20261127ld6q",
+    "nonces": "0 to 14",
+    "nonceAfterPlay": 15,
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "fce2533e49e44f92d3e5d8cf2457df9ae02dc78e5393c72e9f60f27fb2a28013",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png",
+    "note": "The client seed of this session was set by the rotation at the end of the Plinko session"
+  }
+]

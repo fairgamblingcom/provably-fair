@@ -1,0 +1,1157 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:43:26.220Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:51:37.165Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:51:42.294Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet",
+      "note": "The panel cuts the hashes off after about 54 characters. The full values were read from the page and are in seeds.csv"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:00:40.438Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:51:48.506Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round: the drawn numbers, the picked numbers, the difficulty, the pay table and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:43:54.599Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the round: the drawn numbers, the picked numbers, the difficulty, the pay table and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:44:33.475Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round: the drawn numbers, the picked numbers, the difficulty, the pay table and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:45:00.259Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the round: the drawn numbers, the picked numbers, the difficulty, the pay table and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:45:27.457Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round: the drawn numbers, the picked numbers, the difficulty, the pay table and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:45:55.190Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round: the drawn numbers, the picked numbers, the difficulty, the pay table and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:46:23.407Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round: the drawn numbers, the picked numbers, the difficulty, the pay table and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:46:52.102Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round: the drawn numbers, the picked numbers, the difficulty, the pay table and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:47:21.245Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round: the drawn numbers, the picked numbers, the difficulty, the pay table and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:48:38.112Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round: the drawn numbers, the picked numbers, the difficulty, the pay table and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:49:08.063Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round: the drawn numbers, the picked numbers, the difficulty, the pay table and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:49:37.773Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round: the drawn numbers, the picked numbers, the difficulty, the pay table and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:50:05.418Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round: the drawn numbers, the picked numbers, the difficulty, the pay table and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:50:31.680Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round: the drawn numbers, the picked numbers, the difficulty, the pay table and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:50:58.375Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: the drawn numbers, the picked numbers, the difficulty, the pay table and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:51:24.148Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of bet 6: the drawn and the picked numbers, the difficulty, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:53:45.796Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of bet 7: the drawn and the picked numbers, the difficulty, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:53:33.687Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of bet 8: the drawn and the picked numbers, the difficulty, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:53:21.571Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of bet 9: the drawn and the picked numbers, the difficulty, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:53:09.429Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of bet 10: the drawn and the picked numbers, the difficulty, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:52:57.275Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of bet 11: the drawn and the picked numbers, the difficulty, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:52:45.129Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of bet 12: the drawn and the picked numbers, the difficulty, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:52:33.003Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of bet 13: the drawn and the picked numbers, the difficulty, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:52:20.888Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of bet 14: the drawn and the picked numbers, the difficulty, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:52:08.814Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of bet 15: the drawn and the picked numbers, the difficulty, the amount, the multiplier, the payout and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:51:56.688Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:53:49.735Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:53:37.622Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:53:25.508Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:53:13.392Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:53:01.248Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:52:49.087Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:52:36.972Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:52:24.850Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:52:12.749Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record on the Provably Fair tab: the revealed server seed, its hash, the client seed and the nonce. The seeds are cut off on the page, the full values are in the address of Verify Outcome",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:52:00.644Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:59:09.717Z",
+      "pageTitle": "Provably Fair Keno Game Verifier - Rainbet Casino"
+    },
+    {
+      "file": "02-rng/02a-verifier-123.png",
+      "shows": "Rainbet's verifier for server seed 123, client seed 123 and nonce 1 on Classic: the drawn numbers marked with a gem",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:59:30.512Z",
+      "pageTitle": "Provably Fair Keno Game Verifier - Rainbet Casino"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Rainbet's verifier for the first bet, scrolled to the code it runs. The verifier marks the drawn numbers and shows the code, not the single steps. The address bar holds the full revealed server seed",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:59:10.877Z",
+      "pageTitle": "Provably Fair Keno Game Verifier - Rainbet Casino"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:00:17.234Z",
+      "pageTitle": "Provably Fair Keno Game Verifier - Rainbet Casino"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Rainbet's verifier for the last bet, scrolled to the code it runs. The verifier marks the drawn numbers and shows the code, not the single steps. The address bar holds the full revealed server seed",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:00:18.368Z",
+      "pageTitle": "Provably Fair Keno Game Verifier - Rainbet Casino"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:59:39.752Z",
+      "pageTitle": "Provably Fair Keno Game Verifier - Rainbet Casino"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:01:11.453Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "03-game-logic/01a-rules.png",
+      "shows": "The rules of Keno in the game: 10 numbers drawn from 40, or 56 on Extreme; RTP 99.00 % on Classic, Low, Medium and High, 98.00 % on Extreme; bets from 0.10 to 4,000, maximum payout 2,000,000",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:19:48.997Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:07:49.654Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:08:47.530Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:08:03.855Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-classic-01.png",
+      "shows": "The pay table under the board for Classic with 1 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:20:28.876Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-classic-02.png",
+      "shows": "The pay table under the board for Classic with 2 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:20:32.475Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-classic-03.png",
+      "shows": "The pay table under the board for Classic with 3 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:20:36.530Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-classic-04.png",
+      "shows": "The pay table under the board for Classic with 4 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:20:41.052Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-classic-05.png",
+      "shows": "The pay table under the board for Classic with 5 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:20:46.034Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-classic-06.png",
+      "shows": "The pay table under the board for Classic with 6 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:20:51.458Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-classic-07.png",
+      "shows": "The pay table under the board for Classic with 7 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:20:57.342Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-classic-08.png",
+      "shows": "The pay table under the board for Classic with 8 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:21:03.703Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-classic-09.png",
+      "shows": "The pay table under the board for Classic with 9 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:21:10.519Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-classic-10.png",
+      "shows": "The pay table under the board for Classic with 10 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:21:17.761Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-extreme-01.png",
+      "shows": "The pay table under the board for Extreme with 1 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:26:59.823Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-extreme-02.png",
+      "shows": "The pay table under the board for Extreme with 2 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:27:03.436Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-extreme-03.png",
+      "shows": "The pay table under the board for Extreme with 3 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:27:07.520Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-extreme-04.png",
+      "shows": "The pay table under the board for Extreme with 4 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:27:12.079Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-extreme-05.png",
+      "shows": "The pay table under the board for Extreme with 5 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:27:17.066Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-extreme-06.png",
+      "shows": "The pay table under the board for Extreme with 6 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:27:22.485Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-extreme-07.png",
+      "shows": "The pay table under the board for Extreme with 7 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:27:28.345Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-extreme-08.png",
+      "shows": "The pay table under the board for Extreme with 8 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:27:34.719Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-extreme-09.png",
+      "shows": "The pay table under the board for Extreme with 9 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:27:41.480Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-extreme-10.png",
+      "shows": "The pay table under the board for Extreme with 10 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:27:48.687Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-01.png",
+      "shows": "The pay table under the board for High with 1 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:23:19.191Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-02.png",
+      "shows": "The pay table under the board for High with 2 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:23:22.754Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-03.png",
+      "shows": "The pay table under the board for High with 3 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:23:26.795Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-04.png",
+      "shows": "The pay table under the board for High with 4 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:23:31.244Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-05.png",
+      "shows": "The pay table under the board for High with 5 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:23:36.176Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-06.png",
+      "shows": "The pay table under the board for High with 6 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:23:41.611Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-07.png",
+      "shows": "The pay table under the board for High with 7 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:23:47.453Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-08.png",
+      "shows": "The pay table under the board for High with 8 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:23:53.780Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-09.png",
+      "shows": "The pay table under the board for High with 9 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:24:00.638Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-high-10.png",
+      "shows": "The pay table under the board for High with 10 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:24:07.851Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-01.png",
+      "shows": "The pay table under the board for Low with 1 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:21:29.294Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-02.png",
+      "shows": "The pay table under the board for Low with 2 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:21:32.876Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-03.png",
+      "shows": "The pay table under the board for Low with 3 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:21:36.896Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-04.png",
+      "shows": "The pay table under the board for Low with 4 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:21:41.401Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-05.png",
+      "shows": "The pay table under the board for Low with 5 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:21:46.317Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-06.png",
+      "shows": "The pay table under the board for Low with 6 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:21:51.732Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-07.png",
+      "shows": "The pay table under the board for Low with 7 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:21:57.575Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-08.png",
+      "shows": "The pay table under the board for Low with 8 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:22:03.880Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-09.png",
+      "shows": "The pay table under the board for Low with 9 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:22:10.710Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-low-10.png",
+      "shows": "The pay table under the board for Low with 10 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:22:17.992Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-01.png",
+      "shows": "The pay table under the board for Medium with 1 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:22:24.246Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-02.png",
+      "shows": "The pay table under the board for Medium with 2 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:22:27.818Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-03.png",
+      "shows": "The pay table under the board for Medium with 3 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:22:31.863Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-04.png",
+      "shows": "The pay table under the board for Medium with 4 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:22:36.355Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-05.png",
+      "shows": "The pay table under the board for Medium with 5 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:22:41.314Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-06.png",
+      "shows": "The pay table under the board for Medium with 6 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:22:46.737Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-07.png",
+      "shows": "The pay table under the board for Medium with 7 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:22:52.636Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-08.png",
+      "shows": "The pay table under the board for Medium with 8 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:22:58.975Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-09.png",
+      "shows": "The pay table under the board for Medium with 9 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:23:05.728Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "file": "03-game-logic/04a-table-medium-10.png",
+      "shows": "The pay table under the board for Medium with 10 picked numbers: the multiplier for each number of hits",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T12:23:12.973Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet 🔇"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:00:48.534Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-27",
+      "capturedAt": "2026-11-27T13:00:56.632Z",
+      "pageTitle": "Real Money Keno Game Online - Rainbet"
+    }
+  ]
+}

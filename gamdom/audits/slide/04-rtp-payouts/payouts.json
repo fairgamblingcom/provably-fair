@@ -1,0 +1,31 @@
+{
+  "statedRtp": {
+    "value": 99,
+    "range": null,
+    "byBet": null,
+    "source": "Gamdom's Zero Edge statement for its originals: 100 % RTP for the first 5,000 USD of wagers a day and 99 % after. The Slide page itself states no figure. This 100 % is Gamdom's Zero Edge offer and counts the 1 % that Gamdom states it returns through rakeback and bonuses. The game itself pays 99 %, the value given here.",
+    "note": "Gamdom presents its originals as zero edge: the game pays 99 %, and Gamdom states the remaining 1 % is returned through rakeback and bonuses."
+  },
+  "rule": {
+    "result": "2^32 / (num + 1) × 0.99 rounded to four decimals",
+    "win": "the result reaches the target",
+    "payout": "stake in coins (1,500 to the US dollar) × target, cut to whole coins, converted back to units of 0.000001 and rounded"
+  },
+  "source": {
+    "code": "gamdom/docs/provably-fair-2026-11-24.md, Sample Code, Slide: the result only",
+    "game": "the server's answers to the bets of the session: winCoins and winInUnit"
+  },
+  "limits": {
+    "minBet": 0.1,
+    "maxBet": 50000,
+    "maxWin": 500000,
+    "minTarget": 1.01,
+    "maxTargetAtMinBet": 5000000,
+    "evidence": [
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/03-highest.png",
+      "03-game-logic/03a-limit-test-1.png"
+    ],
+    "note": "the server sends minBet 0.1, maxBet 50000 and maxWin 500000 with every answer; the highest target is maxWin divided by the stake"
+  }
+}

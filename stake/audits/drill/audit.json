@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-STK-DRILL-001",
+  "casino": "stake",
+  "game": "drill",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-21",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 82,
+  "notApplicable": [],
+  "files": 98,
+  "bundleHash": "d53b0d471dd4ee4b9ee52c4e996b73a6daeb202b3971666ea8fa68a1755ae027"
+}

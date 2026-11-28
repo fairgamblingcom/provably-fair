@@ -1,0 +1,43 @@
+{
+  "statedRtp": {
+    "value": 98.9,
+    "range": null,
+    "byBet": null,
+    "source": "The Description tab under the game on stake.com: \"RTP: 98.90%\", read on 2026-11-28 (03-game-logic/04d-stated-rtp.png)"
+  },
+  "rule": {
+    "cards": "six cards from an unlimited number of decks: cards 1 and 2 for the player, 3 and 4 for the banker, then the third cards in order",
+    "drawing": "the fixed third-card rules of baccarat",
+    "payout": "player pays 1 to 1, banker 0.95 to 1, tie 8 to 1; on a tie the stakes on player and banker are returned"
+  },
+  "limits": {
+    "fields": [
+      "player",
+      "tie",
+      "banker"
+    ],
+    "minMultiplier": 0,
+    "maxMultiplier": 9,
+    "evidence": [
+      "03-game-logic/01-default.png"
+    ]
+  },
+  "source": "The game states the tie payout on the table: \"Tie pays 8 to 1\". The payouts of player and banker and the return of the stake on a tie are read from the session: a winning player bet paid 2\u00d7, a winning banker bet 1.95\u00d7, and a banker bet on a tied round was returned. No tie bet of the session won, so 8 to 1 is taken from the table alone.",
+  "pays": {
+    "player": {
+      "multiplier": 2,
+      "evidence": "02-rng/01c-bet-13-record.png"
+    },
+    "banker": {
+      "multiplier": 1.95,
+      "evidence": "06-production/01-bet-win.png and 02-rng/01c-bet-04-record.png"
+    },
+    "tie": {
+      "multiplier": 9,
+      "evidence": "03-game-logic/01-default.png"
+    },
+    "pushOnTie": {
+      "evidence": "02-rng/01c-bet-06-record.png"
+    }
+  }
+}

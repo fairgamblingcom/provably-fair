@@ -1,0 +1,28 @@
+{
+  "auditId": "FG-PF-2026-11-GAM-SLIDE-001",
+  "casino": "gamdom",
+  "game": "slide",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-24",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 32,
+  "notApplicable": [
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Gamdom's verifier, the CodeSandbox the Verify bet link of the bet record opens, shows only the multiplier. It shows no calculation steps."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Gamdom's verifier, the CodeSandbox the Verify bet link of the bet record opens, shows only the multiplier. It shows no calculation steps."
+    }
+  ],
+  "files": 48,
+  "bundleHash": "8bf6caa25b4c9839f6beb29c86b95d1d6f92fddbe95900ceda00afcb6cc6e662"
+}

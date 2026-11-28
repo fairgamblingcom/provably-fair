@@ -1,0 +1,38 @@
+{
+  "mainBet": {
+    "rules": "infinite deck, dealer stands on all 17, dealer peeks for blackjack, blackjack pays 3:2, double on any first two cards, one split, split aces get one card, best play, no insurance",
+    "houseEdgeWithDoubleAfterSplit": 0.005703880122737454,
+    "houseEdgeWithoutDoubleAfterSplit": 0.006902366391141876,
+    "expectedValueByDealerUpCard": {
+      "2": 0.09040396101021075,
+      "3": 0.12296885170264613,
+      "4": 0.1573964946521075,
+      "5": 0.19515031897376872,
+      "6": 0.23231119371959152,
+      "7": 0.1429794699189914,
+      "8": 0.05774582994281179,
+      "9": -0.040766295795228946,
+      "10": -0.17361394489520082,
+      "A": -0.33788448613968236
+    }
+  },
+  "sideBets": {
+    "perfectPairs": {
+      "payouts": "Perfect Pair 27x, Colored Pair 11x, Mixed Pair 7x, as total return",
+      "chances": "1/52, 1/52, 2/52",
+      "rtp": 1
+    },
+    "twentyOnePlusThree": {
+      "payouts": "Suited Trips ~121x, Straight Flush 53x, Three of a Kind 32x, Straight 12x, Flush 5x, as total return",
+      "outcomesOf52Cubed": {
+        "suitedTrips": 52,
+        "straightFlush": 288,
+        "trips": 780,
+        "straight": 4320,
+        "flush": 8448
+      },
+      "suitedTripsMultiplierForRtp100": 121.23076923076923,
+      "rtpWith121": 0.9999146563495676
+    }
+  }
+}

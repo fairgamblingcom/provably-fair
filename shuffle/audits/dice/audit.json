@@ -1,0 +1,28 @@
+{
+  "auditId": "FG-PF-2026-11-SHF-DICE-001",
+  "casino": "shuffle",
+  "game": "dice",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-20",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 66,
+  "notApplicable": [
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Shuffle's verifier shows the result and no calculation steps. The result for this bet is on the verifier screenshot before this one."
+    }
+  ],
+  "files": 82,
+  "bundleHash": "8b52cde55b56fe6307cf472b30dd2117f5dacab230ad81362d21003c45513094"
+}

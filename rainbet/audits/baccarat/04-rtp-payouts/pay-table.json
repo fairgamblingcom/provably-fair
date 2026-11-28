@@ -1,0 +1,21 @@
+{
+ "source": "The payout tab and the rules of Rainbet Baccarat, read on 2026-11-27 (03-game-logic/01a-rules.png, 01b-payouts.png; the side bets in 03-game-logic/04b-side-bets.png). Multipliers include the stake: 1:1 returns 2x.",
+ "shoe": "8 decks, Punto Banco third-card rules",
+ "main": {
+  "player": { "pays": "1:1", "multiplier": 2, "onTie": "push" },
+  "banker": { "pays": "0.95:1", "multiplier": 1.95, "onTie": "push" },
+  "tie": { "pays": "8:1", "multiplier": 9 }
+ },
+ "side": {
+  "player_pair": { "pays": "11:1", "multiplier": 12, "rule": "the player's first two cards have the same rank" },
+  "banker_pair": { "pays": "11:1", "multiplier": 12, "rule": "the banker's first two cards have the same rank" },
+  "either_pair": { "pays": "5:1", "multiplier": 6, "rule": "the first two cards of player or banker have the same rank" },
+  "perfect_pair": { "pays": "25:1", "multiplier": 26, "rule": "the first two cards of player or banker have the same rank and suit", "assumption": "The game lists only 25:1 and says the higher tier is used when both hands pair. Assumed here: 25:1 when at least one hand holds a perfect pair, paid once per round. Rainbet states no RTP for this bet" },
+  "player_bonus": { "pays": "1-30:1", "rule": "the player wins", "table": { "naturalWin": 2, "naturalTie": 1, "winBy9": 31, "winBy8": 11, "winBy7": 7, "winBy6": 5, "winBy5": 3, "winBy4": 2, "otherwise": 0 }, "assumption": "The game states only: natural or win by 4 pays 1:1, larger margins up to 30:1, natural tie pushes. The standard Dragon Bonus table is assumed and checked only against the RTP Rainbet states" },
+  "banker_bonus": { "pays": "1-30:1", "rule": "the banker wins", "table": { "naturalWin": 2, "naturalTie": 1, "winBy9": 31, "winBy8": 11, "winBy7": 7, "winBy6": 5, "winBy5": 3, "winBy4": 2, "otherwise": 0 }, "assumption": "As for the player bonus" }
+ },
+ "statedRtp": { "player": 0.9876, "banker": 0.9894, "tie": 0.8564, "player_pair": 0.8964, "banker_pair": 0.8964, "either_pair": 0.8629, "player_bonus": 0.9735, "banker_bonus": 0.9063 },
+ "statedMaxRtpOnGamePage": 0.9896,
+ "limits": { "min": 0.1, "max": 50000, "tieMax": 10000, "sideBetMax": 3000, "maxPayout": 190000 },
+ "sideBetsNeedAMainBet": true
+}

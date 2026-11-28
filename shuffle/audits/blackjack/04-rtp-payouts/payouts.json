@@ -1,0 +1,44 @@
+{
+  "statedRtp": {
+    "value": 99.48,
+    "range": null,
+    "byBet": null,
+    "source": "The description under the game states an edge of 0.52 % and an RTP of 99.48 % with correct play (03-game-logic/04c-description.png)"
+  },
+  "rule": {
+    "cards": "an unlimited deck: every card is floor(float × 52). The deal is player, dealer, player, dealer, then the cards as they are needed.",
+    "main": "a blackjack pays 3 to 2 (2.5 times the stake back), a win 1 to 1, a push returns the stake. The dealer draws below 17 and stands on every 17. Double on any two cards, also after a split. One split of two cards of the same rank or of two ten-value cards. Insurance only with an ace open, pays 2 to 1.",
+    "perfectPairs": "the player's first two cards of the same rank: the same card 25 to 1, the same colour 10 to 1, different colours 6 to 1",
+    "twentyOnePlusThree": "the player's first two cards and the dealer's open card: suited trips 100 to 1, straight flush 50 to 1, three of a kind 30 to 1, straight 10 to 1, flush 4 to 1. An ace counts high and low."
+  },
+  "source": {
+    "rules": "Shuffle's client code, the class Blackjack in the scripts of https://shuffle.com/games/originals/blackjack, read 2026-11-23. The description under the game names 3:2, the dealer standing on all 17s, insurance with an ace and an infinite deck (03-game-logic/04c-description.png).",
+    "sideBets": "Shuffle's client code, read 2026-11-23: perfectPairPayout {PERFECT_PAIR: 26, COLORED_PAIR: 11, MIXED_PAIR: 7} and twentyOnePlusThreePayout {SUITED_TRIPS: 101, STRAIGHT_FLUSH: 51, THREE_OF_A_KIND: 31, STRAIGHT: 11, FLUSH: 5}, stake included. The game shows no table.",
+    "statedRtp": "The description under the game states an edge of 0.52 % and an RTP of 99.48 % with correct play."
+  },
+  "settings": [
+    {
+      "screenshot": "03-game-logic/02-lowest.png",
+      "tab": "Standard",
+      "main": "0.10000000"
+    },
+    {
+      "screenshot": "03-game-logic/03-highest.png",
+      "tab": "Side bet",
+      "fields": {
+        "main": "0.10000000",
+        "pp": "0.10000000",
+        "t21": "0.10000000"
+      }
+    },
+    {
+      "screenshot": "03-game-logic/04-odd.png",
+      "tab": "Side bet",
+      "fields": {
+        "main": "0.10000000",
+        "pp": "0.10000000",
+        "t21": "0.00000000"
+      }
+    }
+  ]
+}

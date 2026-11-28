@@ -1,0 +1,40 @@
+{
+  "auditId": "FG-PF-2026-11-GAM-POCKET-DICE-001",
+  "casino": "gamdom",
+  "game": "pocket-dice",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-24",
+  "statedRtp": 99,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 10000000,
+  "screenshots": 29,
+  "notApplicable": [
+    {
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "reason": "Gamdom's verifier, the CodeSandbox the Verify bet link of the bet record opens, shows the dice and the risk rolls. It shows no calculation steps."
+    },
+    {
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "reason": "Gamdom's verifier, the CodeSandbox the Verify bet link of the bet record opens, shows the dice and the risk rolls. It shows no calculation steps."
+    },
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Pocket Dice has 20 settings, all of them on the bets of the session and in 04-rtp-payouts. The multiplier of each is in the server's answer."
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Pocket Dice has 20 settings, all of them on the bets of the session and in 04-rtp-payouts. The multiplier of each is in the server's answer."
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Pocket Dice has 20 settings, all of them on the bets of the session and in 04-rtp-payouts. The multiplier of each is in the server's answer."
+    }
+  ],
+  "files": 45,
+  "bundleHash": "3bb8c9f555700d75ad7927def7cf961b545f5b4470673d337321a26c81c487e9"
+}

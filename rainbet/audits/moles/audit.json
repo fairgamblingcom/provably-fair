@@ -1,0 +1,19 @@
+{
+  "auditId": "FG-PF-2026-11-RBT-MOLES-001",
+  "casino": "rainbet",
+  "game": "moles",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-27",
+  "statedRtp": 96,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 1000000,
+  "screenshots": 54,
+  "notApplicable": [],
+  "files": 71,
+  "bundleHash": "5318c6fe829968f2ec32cf2a15e3ebcc149b0754db4d25f991795f7ef30d8894"
+}

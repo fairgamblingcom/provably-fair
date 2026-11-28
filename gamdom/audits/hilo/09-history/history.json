@@ -1,0 +1,22 @@
+[
+  {
+    "date": "2026-11-24",
+    "event": "Audit started",
+    "detail": "One bet in game 20,811,284. Its round and the three after it reproduce the cards the server announced, and the hash leads back to the end of the chain Gamdom published for Hilo."
+  },
+  {
+    "date": "2026-11-24",
+    "event": "Rounds read along, Hi and Lo",
+    "detail": "88 rounds read along on the WebSocket without a bet: every card the formula gives is the card the server named, every hash leads to the one before. The Hi and Lo multipliers the game showed for all 12 cards follow 0.99 divided by the chance. One bet on Hi lost as the formula says."
+  },
+  {
+    "date": "2026-11-25",
+    "event": "Missing screenshot taken",
+    "detail": "The bet record of bet 2 with Fairness opened, which could not be captured on 2026-11-24."
+  },
+  {
+    "date": "2026-11-25",
+    "event": "Bet on Lo",
+    "detail": "A bet on Lo at 1.09x after an ace won and paid 1.09 times the stake, not the exact 1.0909. The card reproduces and the hash leads back to bet 2."
+  }
+]

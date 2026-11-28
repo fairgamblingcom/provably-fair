@@ -1,0 +1,836 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:48:58.272Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:52:25.434Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:52:30.065Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:55:43.969Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:52:17.741Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 5 down to 1 of the session, the newest at the top. The rows below bet 1 are bets of an earlier session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:52:19.536Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the pack was opened: the five cards with their multipliers, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:49:36.218Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the pack was opened: the five cards with their multipliers, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:49:46.624Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the pack was opened: the five cards with their multipliers, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:49:57.075Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the pack was opened: the five cards with their multipliers, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:50:07.519Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the pack was opened: the five cards with their multipliers, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:50:17.982Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the pack was opened: the five cards with their multipliers, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:50:28.480Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the pack was opened: the five cards with their multipliers, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:50:38.928Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the pack was opened: the five cards with their multipliers, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:50:49.377Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the pack was opened: the five cards with their multipliers, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:50:59.793Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the pack was opened: the five cards with their multipliers, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:51:10.243Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the pack was opened: the five cards with their multipliers, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:51:20.722Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the pack was opened: the five cards with their multipliers, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:51:31.142Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the pack was opened: the five cards with their multipliers, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:51:41.628Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the pack was opened: the five cards with their multipliers, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:51:52.051Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the pack was opened: the five cards with their multipliers, the total multiplier, the payout and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:52:02.446Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the five cards with their numbers and multipliers, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:55:28.804Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the five cards with their numbers and multipliers, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:55:17.893Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the five cards with their numbers and multipliers, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:55:06.979Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the five cards with their numbers and multipliers, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:54:56.068Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the five cards with their numbers and multipliers, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:54:45.138Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the five cards with their numbers and multipliers, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:54:32.445Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the five cards with their numbers and multipliers, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:54:21.459Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the five cards with their numbers and multipliers, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:54:10.528Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the five cards with their numbers and multipliers, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:53:59.629Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the five cards with their numbers and multipliers, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:53:48.714Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the five cards with their numbers and multipliers, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:53:37.746Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the five cards with their numbers and multipliers, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:53:26.791Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the five cards with their numbers and multipliers, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:53:15.856Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the five cards with their numbers and multipliers, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:53:04.895Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the five cards with their numbers and multipliers, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:52:53.955Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 1. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:55:33.754Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 2. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:55:22.831Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 3. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:55:11.918Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 4. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:55:01.011Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 5. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:54:50.095Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 6. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:54:37.392Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 7. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:54:26.431Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 8. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:54:15.470Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 9. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:54:04.548Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 10. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:53:53.646Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 11. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:53:42.689Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 12. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:53:31.774Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 13. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:53:20.804Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 14. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:53:09.878Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 15. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:52:58.896Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:56:52.564Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 1: the five cards of the pack",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:57:09.639Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02b-probability-mapping-end.png",
+      "shows": "Stake's calculation page: the end of the probability mapping, the cards with the lowest IDs and the highest multipliers, down to ID 1 with ×10000",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:58:00.973Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02b-probability-mapping-start.png",
+      "shows": "Stake's calculation page: the start of the probability mapping, the cards with the highest IDs and the lowest multiplier",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:58:00.011Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:56:54.186Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:57:01.137Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:57:02.764Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:57:16.640Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06a-precision-test-result.png",
+      "shows": "The precision test input on Stake's calculation page, the floats and the result cards: the first card is ID 100 with ×0.5",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:57:18.166Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06b-precision-test-high-result.png",
+      "shows": "A second precision test input among the rarest cards, the floats and the result cards: the first card is ID 3 with ×1000",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:57:25.097Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06c-precision-test-high-breakdown.png",
+      "shows": "The second precision test input scrolled down: the last ranges of the mapping with the rarest cards, the bytes and the sum of all four bytes of the first card",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:57:52.574Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:58:15.090Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "03-game-logic/01b-pay-table-1.png",
+      "shows": "The pay table of the game with a bet amount of 0.1, part 1: multipliers with the chance of each, from the highest down",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:49:03.678Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "03-game-logic/01b-pay-table-2.png",
+      "shows": "The pay table of the game scrolled down, part 2: multipliers with the chance of each",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:49:04.665Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "03-game-logic/01b-pay-table-3.png",
+      "shows": "The pay table of the game scrolled down, part 3: multipliers with the chance of each",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:49:05.616Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "03-game-logic/01b-pay-table-4.png",
+      "shows": "The pay table of the game scrolled down, part 4: multipliers with the chance of each",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:49:06.587Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "03-game-logic/01b-pay-table-5.png",
+      "shows": "The pay table of the game scrolled down, part 5: multipliers with the chance of each",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:49:07.553Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "file": "03-game-logic/01b-pay-table-6.png",
+      "shows": "The pay table of the game scrolled down, part 6: multipliers with the chance of each",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:49:08.512Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "Packs has no settings. The pay table of the game is on the screenshots 03-game-logic/01b-pay-table-1.png to 01b-pay-table-6.png"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "Packs has no settings. The pay table of the game is on the screenshots 03-game-logic/01b-pay-table-1.png to 01b-pay-table-6.png"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "",
+      "na": "Packs has no settings. The pay table of the game is on the screenshots 03-game-logic/01b-pay-table-1.png to 01b-pay-table-6.png"
+    },
+    {
+      "file": "03-game-logic/04d-stated-rtp.png",
+      "shows": "The Description tab under the game: Stake states an RTP of 98.00 %",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-28T00:12:37.081Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:55:50.416Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T21:55:56.850Z",
+      "pageTitle": "Packs Casino Game by Stake Originals - Play Packs on Stake"
+    }
+  ]
+}

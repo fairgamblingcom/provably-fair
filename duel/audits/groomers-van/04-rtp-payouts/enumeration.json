@@ -1,0 +1,23 @@
+{
+  "note": "Simulated, not exact. The figures come from 05-simulation/simulation.json and are rerun by 05-simulation/simulate.mjs with fixed seeds",
+  "exactRtp": null,
+  "simulatedRtp": {
+    "baseGameWithNaturalBonus": {
+      "rtp": 1.0031360245672987,
+      "ci95": 0.013264271589475267,
+      "min": 0.9898717529778234,
+      "max": 1.016400296156774
+    },
+    "boughtBonus": {
+      "rtp": 0.9972657416000075,
+      "ci95": 0.0028459575235575277,
+      "min": 0.9944197840764499,
+      "max": 1.000111699123565
+    }
+  },
+  "stated": {
+    "blended": 1,
+    "base_game": 1,
+    "bonus_game": 1
+  }
+}

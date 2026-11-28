@@ -1,0 +1,12 @@
+[
+  {
+    "serverSeedHash": "d4d13530a04605fc2fac01a2dca8311b0bf5358b3c0753e3882c5dabf6e63667",
+    "serverSeed": "a67877718804aaac182fd31e67ce526d7e95b9d021fd32a8afadc26e0cf25705",
+    "clientSeed": "fgwheel202611225qx0",
+    "nonces": "1 to 15",
+    "seenBeforeReveal": "01-commitment/01-seeds-before.png",
+    "revealed": "01-commitment/04-seed-revealed.png",
+    "nextServerSeedHash": "0246274f50e8bb67a25ab3f674250f0160497cc1e6393d02fe284bec4ebf2c0a",
+    "nextHashBecameActive": "01-commitment/03-seeds-after-rotation.png"
+  }
+]

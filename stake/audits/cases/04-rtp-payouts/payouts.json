@@ -1,0 +1,263 @@
+{
+  "statedRtp": {
+    "value": 98.0,
+    "range": null,
+    "byBet": null,
+    "source": "The Description tab under the game on stake.com: \"RTP: 98.00%\", read on 2026-11-28 (03-game-logic/04d-stated-rtp.png)"
+  },
+  "rule": {
+    "case": "one float picks a case by its range: the ranges run from the lowest multiplier to the highest, each as wide as the chance of its case",
+    "payout": "bet amount times the multiplier of the case"
+  },
+  "limits": {
+    "difficulties": [
+      "easy",
+      "medium",
+      "hard",
+      "expert"
+    ],
+    "minMultiplier": 0,
+    "maxMultiplier": 10000,
+    "evidence": [
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/03-highest.png",
+      "03-game-logic/04-odd.png",
+      "03-game-logic/04b-medium-pay-table-1.png"
+    ]
+  },
+  "source": "Read from the pay table of the game on 2026-11-21: every multiplier with its chance, on screenshots. The order of the ranges is read from the cumulative probability table on Stake's calculation page, on screenshots for every difficulty.",
+  "tables": {
+    "easy": {
+      "cases": [
+        {
+          "multiplier": 0.1,
+          "statedChancePercent": 41
+        },
+        {
+          "multiplier": 0.4,
+          "statedChancePercent": 35
+        },
+        {
+          "multiplier": 1.09,
+          "statedChancePercent": 10
+        },
+        {
+          "multiplier": 2,
+          "statedChancePercent": 7
+        },
+        {
+          "multiplier": 3,
+          "statedChancePercent": 4
+        },
+        {
+          "multiplier": 10,
+          "statedChancePercent": 2
+        },
+        {
+          "multiplier": 23,
+          "statedChancePercent": 1
+        }
+      ],
+      "payTableEvidence": "03-game-logic/02-lowest.png and the following parts",
+      "mappingEvidence": "02-rng/02b-cumulative-probability-easy.png"
+    },
+    "medium": {
+      "cases": [
+        {
+          "multiplier": 0,
+          "statedChancePercent": 30
+        },
+        {
+          "multiplier": 0.2,
+          "statedChancePercent": 27
+        },
+        {
+          "multiplier": 0.4,
+          "statedChancePercent": 18
+        },
+        {
+          "multiplier": 1.5,
+          "statedChancePercent": 13
+        },
+        {
+          "multiplier": 2,
+          "statedChancePercent": 6
+        },
+        {
+          "multiplier": 3.5,
+          "statedChancePercent": 3
+        },
+        {
+          "multiplier": 7.5,
+          "statedChancePercent": 1.5
+        },
+        {
+          "multiplier": 10,
+          "statedChancePercent": 0.85
+        },
+        {
+          "multiplier": 15,
+          "statedChancePercent": 0.4
+        },
+        {
+          "multiplier": 41,
+          "statedChancePercent": 0.15
+        },
+        {
+          "multiplier": 115,
+          "statedChancePercent": 0.1
+        }
+      ],
+      "payTableEvidence": "03-game-logic/04b-medium-pay-table-1.png and the following parts",
+      "mappingEvidence": "02-rng/02b-cumulative-probability-medium.png"
+    },
+    "hard": {
+      "cases": [
+        {
+          "multiplier": 0,
+          "statedChancePercent": 35
+        },
+        {
+          "multiplier": 0.2,
+          "statedChancePercent": 25
+        },
+        {
+          "multiplier": 0.4,
+          "statedChancePercent": 12
+        },
+        {
+          "multiplier": 0.8,
+          "statedChancePercent": 10
+        },
+        {
+          "multiplier": 1.5,
+          "statedChancePercent": 10
+        },
+        {
+          "multiplier": 3,
+          "statedChancePercent": 5
+        },
+        {
+          "multiplier": 8,
+          "statedChancePercent": 2
+        },
+        {
+          "multiplier": 10,
+          "statedChancePercent": 0.4
+        },
+        {
+          "multiplier": 15,
+          "statedChancePercent": 0.3
+        },
+        {
+          "multiplier": 35,
+          "statedChancePercent": 0.2
+        },
+        {
+          "multiplier": 50,
+          "statedChancePercent": 0.04
+        },
+        {
+          "multiplier": 100,
+          "statedChancePercent": 0.03
+        },
+        {
+          "multiplier": 250,
+          "statedChancePercent": 0.015
+        },
+        {
+          "multiplier": 495,
+          "statedChancePercent": 0.01
+        },
+        {
+          "multiplier": 1000,
+          "statedChancePercent": 0.005
+        }
+      ],
+      "payTableEvidence": "03-game-logic/04-odd.png and the following parts",
+      "mappingEvidence": "02-rng/02b-cumulative-probability-hard.png"
+    },
+    "expert": {
+      "cases": [
+        {
+          "multiplier": 0,
+          "statedChancePercent": 35.39
+        },
+        {
+          "multiplier": 0.15,
+          "statedChancePercent": 20
+        },
+        {
+          "multiplier": 0.3,
+          "statedChancePercent": 15
+        },
+        {
+          "multiplier": 0.7,
+          "statedChancePercent": 15
+        },
+        {
+          "multiplier": 1.5,
+          "statedChancePercent": 8
+        },
+        {
+          "multiplier": 5,
+          "statedChancePercent": 3
+        },
+        {
+          "multiplier": 7,
+          "statedChancePercent": 2
+        },
+        {
+          "multiplier": 10,
+          "statedChancePercent": 0.8
+        },
+        {
+          "multiplier": 15,
+          "statedChancePercent": 0.5
+        },
+        {
+          "multiplier": 20,
+          "statedChancePercent": 0.2
+        },
+        {
+          "multiplier": 50,
+          "statedChancePercent": 0.04
+        },
+        {
+          "multiplier": 75,
+          "statedChancePercent": 0.03
+        },
+        {
+          "multiplier": 100,
+          "statedChancePercent": 0.02
+        },
+        {
+          "multiplier": 250,
+          "statedChancePercent": 0.01
+        },
+        {
+          "multiplier": 460,
+          "statedChancePercent": 0.005
+        },
+        {
+          "multiplier": 850,
+          "statedChancePercent": 0.003
+        },
+        {
+          "multiplier": 1500,
+          "statedChancePercent": 0.0012
+        },
+        {
+          "multiplier": 3500,
+          "statedChancePercent": 0.0006
+        },
+        {
+          "multiplier": 10000,
+          "statedChancePercent": 0.0002
+        }
+      ],
+      "payTableEvidence": "03-game-logic/03-highest.png and the following parts",
+      "mappingEvidence": "02-rng/02b-cumulative-probability-expert-1.png and 02b-cumulative-probability-expert-2.png"
+    }
+  }
+}

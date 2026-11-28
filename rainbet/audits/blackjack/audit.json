@@ -1,0 +1,32 @@
+{
+  "auditId": "FG-PF-2026-11-RBT-BLACKJACK-001",
+  "casino": "rainbet",
+  "game": "blackjack",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-27",
+  "statedRtp": 99.6,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 1000000,
+  "screenshots": 53,
+  "notApplicable": [
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Blackjack has no setting to choose: the payouts are fixed in the rules (03-game-logic/01a-rules.png and 01b-payouts.png)"
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Blackjack has no setting to choose: the payouts are fixed in the rules (03-game-logic/01a-rules.png and 01b-payouts.png)"
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Blackjack has no setting to choose: the payouts are fixed in the rules (03-game-logic/01a-rules.png and 01b-payouts.png)"
+    }
+  ],
+  "files": 73,
+  "bundleHash": "265a6fd2fb9f44ae2f03032fca08a73655b9ce38169be1377a86a5b79fefc849"
+}

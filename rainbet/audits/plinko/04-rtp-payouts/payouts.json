@@ -1,0 +1,16 @@
+{
+  "statedRtp": {
+    "value": 99,
+    "range": [
+      96,
+      99
+    ],
+    "byBet": {
+      "low": 99,
+      "medium": 99,
+      "high": 99,
+      "rain": 96
+    },
+    "source": "The rules state an RTP of 99.00 % for Low, Medium and High and 96.00 % for Rain (rainbet/audits/plinko/03-game-logic/01a-rules.png)"
+  }
+}

@@ -1,0 +1,1089 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:32:36.554Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake 🔇"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:39:49.435Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:39:54.039Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:43:19.693Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:39:41.639Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued: bets 6 down to 1 of the session, the newest at the top. The rows below bet 1 are bets of an earlier session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:39:43.443Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the game: the cards of the game in order with the multiplier after each, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:35:03.526Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the game: the cards of the game in order with the multiplier after each, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:35:21.417Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the game: the cards of the game in order with the multiplier after each, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:35:35.764Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the game: the cards of the game in order with the multiplier after each, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:35:50.400Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the game: the cards of the game in order with the multiplier after each, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:36:00.911Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the game: the cards of the game in order with the multiplier after each, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:36:19.259Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the game: the cards of the game in order with the multiplier after each, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:36:29.683Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the game: the cards of the game in order with the multiplier after each, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:36:51.840Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the game: the cards of the game in order with the multiplier after each, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:37:37.622Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the game: the cards of the game in order with the multiplier after each, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:37:44.340Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the game: the cards of the game in order with the multiplier after each, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:37:54.756Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the game: the cards of the game in order with the multiplier after each, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:38:09.073Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the game: the cards of the game in order with the multiplier after each, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:38:19.606Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the game: the cards of the game in order with the multiplier after each, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:38:30.204Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the game: the cards of the game in order with the multiplier after each, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:38:52.639Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01b-bet-16.png",
+      "shows": "Bet 16 after the game: the cards of the game in order with the multiplier after each, the result and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:39:27.956Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the start card and every card of the game with the guess and the multiplier after it, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:43:04.391Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the start card and every card of the game with the guess and the multiplier after it, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:42:53.408Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the start card and every card of the game with the guess and the multiplier after it, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:42:42.404Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the start card and every card of the game with the guess and the multiplier after it, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:42:31.416Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the start card and every card of the game with the guess and the multiplier after it, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:42:20.415Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the start card and every card of the game with the guess and the multiplier after it, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:42:09.439Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the start card and every card of the game with the guess and the multiplier after it, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:41:56.669Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the start card and every card of the game with the guess and the multiplier after it, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:41:45.651Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the start card and every card of the game with the guess and the multiplier after it, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:41:34.661Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the start card and every card of the game with the guess and the multiplier after it, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:41:23.643Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the start card and every card of the game with the guess and the multiplier after it, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:41:12.665Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the start card and every card of the game with the guess and the multiplier after it, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:41:01.656Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the start card and every card of the game with the guess and the multiplier after it, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:40:50.556Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the start card and every card of the game with the guess and the multiplier after it, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:40:39.423Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the start card and every card of the game with the guess and the multiplier after it, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:40:28.427Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01c-bet-16-record.png",
+      "shows": "Bet record of the bet with nonce 16: the start card and every card of the game with the guess and the multiplier after it, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:40:17.455Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 1. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:43:09.397Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 2. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:42:58.386Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 3. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:42:47.412Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 4. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:42:36.378Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 5. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:42:25.434Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 6. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:42:14.397Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 7. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:42:01.676Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 8. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:41:50.637Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 9. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:41:39.676Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 10. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:41:28.635Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 11. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:41:17.672Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 12. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:41:06.656Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 13. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:40:55.686Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 14. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:40:44.479Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 15. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:40:33.455Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01d-bet-16-nonce.png",
+      "shows": "The same bet record scrolled down: the revealed server seed, its hash, the client seed and nonce 16. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:40:22.416Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-01-step-1.png",
+      "shows": "Bet 1 during the game, after step 1: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:34:55.215Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-02-step-1.png",
+      "shows": "Bet 2 during the game, after step 1: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:35:17.834Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-03-step-1.png",
+      "shows": "Bet 3 during the game, after step 1: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:35:28.261Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-03-step-2.png",
+      "shows": "Bet 3 during the game, after step 2: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:35:32.171Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-04-step-1.png",
+      "shows": "Bet 4 during the game, after step 1: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:35:42.708Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-04-step-2.png",
+      "shows": "Bet 4 during the game, after step 2: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:35:46.625Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-05-step-1.png",
+      "shows": "Bet 5 during the game, after step 1: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:35:57.301Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-06-step-1.png",
+      "shows": "Bet 6 during the game, after step 1: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:36:07.766Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-06-step-2.png",
+      "shows": "Bet 6 during the game, after step 2: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:36:11.674Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-06-step-3.png",
+      "shows": "Bet 6 during the game, after step 3: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:36:15.588Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-07-step-1.png",
+      "shows": "Bet 7 during the game, after step 1: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:36:26.118Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-08-step-1.png",
+      "shows": "Bet 8 during the game, after step 1: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:36:36.534Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-08-step-2.png",
+      "shows": "Bet 8 during the game, after step 2: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:36:40.462Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-08-step-3.png",
+      "shows": "Bet 8 during the game, after step 3: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:36:44.352Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-08-step-4.png",
+      "shows": "Bet 8 during the game, after step 4: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:36:48.259Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-09-step-1.png",
+      "shows": "Bet 9 during the game, after step 1: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:37:30.056Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-09-step-2.png",
+      "shows": "Bet 9 during the game, after step 2: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:37:34.054Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-11-step-1.png",
+      "shows": "Bet 11 during the game, after step 1: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:37:51.183Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-12-step-1.png",
+      "shows": "Bet 12 during the game, after step 1: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:38:01.572Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-12-step-2.png",
+      "shows": "Bet 12 during the game, after step 2: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:38:05.477Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-13-step-1.png",
+      "shows": "Bet 13 during the game, after step 1: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:38:15.993Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-14-step-1.png",
+      "shows": "Bet 14 during the game, after step 1: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:38:26.439Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-15-step-1.png",
+      "shows": "Bet 15 during the game, after step 1: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:38:37.127Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-15-step-2.png",
+      "shows": "Bet 15 during the game, after step 2: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:38:41.027Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-15-step-3.png",
+      "shows": "Bet 15 during the game, after step 3: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:38:44.962Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-15-step-4.png",
+      "shows": "Bet 15 during the game, after step 4: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:38:48.879Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-16-step-1.png",
+      "shows": "Bet 16 during the game, after step 1: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:39:08.113Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "02-rng/01e-bet-16-step-2.png",
+      "shows": "Bet 16 during the game, after step 2: the cards so far, the total multiplier, the total profit on a bet of 0.01 and the two options for the next card",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:39:24.366Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:44:51.363Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page for server seed 123, client seed 123, nonce 1: the cards of the game in the order they are drawn",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:45:08.477Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:44:52.974Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:44:59.913Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:45:01.509Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:45:15.384Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06a-precision-test-result.png",
+      "shows": "The precision test input on Stake's calculation page, top of the page: the first card is a 5",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:45:16.891Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/06b-precision-test-bytes.png",
+      "shows": "The precision test input scrolled to the conversion of the bytes: the sum of all four bytes of the first card gives index 12, the 5 of diamonds",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:45:42.468Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:45:24.584Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:33:04.628Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:33:34.370Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:33:01.254Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "file": "03-game-logic/04d-stated-rtp.png",
+      "shows": "The Description tab under the game: Stake states an RTP of 99.00 %",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-28T00:11:43.407Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake 🔇"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:43:26.157Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T22:43:32.647Z",
+      "pageTitle": "Hilo Casino Game - Play Original Hilo Game Online at Stake"
+    }
+  ]
+}

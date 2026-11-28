@@ -1,0 +1,32 @@
+{
+  "auditId": "FG-PF-2026-11-RBT-ROCK-PAPER-SCISSORS-001",
+  "casino": "rainbet",
+  "game": "rock-paper-scissors",
+  "revision": 1,
+  "status": "Audited",
+  "started": "2026-11-27",
+  "statedRtp": 98,
+  "scripts": [
+    "02-rng/verify.mjs",
+    "04-rtp-payouts/rtp.mjs",
+    "05-simulation/simulate.mjs"
+  ],
+  "simulationRounds": 1000000,
+  "screenshots": 51,
+  "notApplicable": [
+    {
+      "file": "03-game-logic/02-lowest.png",
+      "reason": "Rock Paper Scissors has no setting to choose: the multiplier of each win in a row is fixed and shown above the hands (03-game-logic/04b-board.png)"
+    },
+    {
+      "file": "03-game-logic/03-highest.png",
+      "reason": "Rock Paper Scissors has no setting to choose: the multiplier of each win in a row is fixed and shown above the hands (03-game-logic/04b-board.png)"
+    },
+    {
+      "file": "03-game-logic/04-odd.png",
+      "reason": "Rock Paper Scissors has no setting to choose: the multiplier of each win in a row is fixed and shown above the hands (03-game-logic/04b-board.png)"
+    }
+  ],
+  "files": 67,
+  "bundleHash": "7c61c402af428f812610f37a27a4f786c22a0111c05de3601bb3ee7fa7b3b539"
+}

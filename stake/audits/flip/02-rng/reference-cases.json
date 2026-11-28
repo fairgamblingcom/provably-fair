@@ -1,0 +1,638 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123 and nonce 1: 02-rng/02a-calculation-page-123.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "flips": [
+        "tails",
+        "heads",
+        "heads",
+        "heads",
+        "heads",
+        "tails",
+        "tails",
+        "heads",
+        "heads",
+        "tails",
+        "heads",
+        "heads",
+        "tails",
+        "heads",
+        "tails",
+        "tails"
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Stake's calculation page: 02-rng/06-precision-test.png. The first flip uses the bytes 128, 0, 0, 233. All four bytes give 0.500000054 and heads. The first three alone give exactly 0.5 and tails.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "fliptest",
+    "nonce": 209075,
+    "expected": {
+      "flips": [
+        "heads",
+        "tails",
+        "tails",
+        "heads",
+        "heads",
+        "tails",
+        "heads",
+        "tails",
+        "tails",
+        "tails",
+        "tails",
+        "tails",
+        "heads",
+        "heads",
+        "tails",
+        "tails"
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-01.png. Bet record with the picks and the results: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png. Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 1,
+    "bet": {
+      "picks": [
+        "heads"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "tails",
+        "tails",
+        "tails",
+        "heads",
+        "heads",
+        "tails",
+        "tails",
+        "heads",
+        "tails",
+        "tails",
+        "heads",
+        "tails",
+        "tails",
+        "heads",
+        "heads",
+        "heads"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-02.png. Bet record with the picks and the results: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 2,
+    "bet": {
+      "picks": [
+        "heads"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "tails"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-03.png. Bet record with the picks and the results: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 3,
+    "bet": {
+      "picks": [
+        "tails"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "heads"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-04.png. Bet record with the picks and the results: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 4,
+    "bet": {
+      "picks": [
+        "tails"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "tails"
+      ],
+      "cashedOut": true,
+      "multipliersShown": [
+        1.96
+      ],
+      "payout": 0.0196
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-05.png. Bet record with the picks and the results: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 5,
+    "bet": {
+      "picks": [
+        "heads"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "tails"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-06.png. Bet record with the picks and the results: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 6,
+    "bet": {
+      "picks": [
+        "tails"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "tails"
+      ],
+      "cashedOut": true,
+      "multipliersShown": [
+        1.96
+      ],
+      "payout": 0.0196
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-07.png. Bet record with the picks and the results: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 7,
+    "bet": {
+      "picks": [
+        "heads"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "tails"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-08.png. Bet record with the picks and the results: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 8,
+    "bet": {
+      "picks": [
+        "heads"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "tails"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-09.png. Bet record with the picks and the results: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 9,
+    "bet": {
+      "picks": [
+        "heads"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "tails"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-10.png. Bet record with the picks and the results: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 10,
+    "bet": {
+      "picks": [
+        "tails"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "heads"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-11.png. Bet record with the picks and the results: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 11,
+    "bet": {
+      "picks": [
+        "tails",
+        "heads"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "tails",
+        "tails"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [
+        1.96
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-12.png. Bet record with the picks and the results: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 12,
+    "bet": {
+      "picks": [
+        "tails"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "heads"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-13.png. Bet record with the picks and the results: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 13,
+    "bet": {
+      "picks": [
+        "heads",
+        "heads",
+        "tails"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "heads",
+        "heads",
+        "heads"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [
+        1.96,
+        3.92
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-14.png. Bet record with the picks and the results: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 14,
+    "bet": {
+      "picks": [
+        "heads",
+        "heads",
+        "tails",
+        "tails",
+        "heads"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "heads",
+        "heads",
+        "tails",
+        "tails",
+        "tails"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [
+        1.96,
+        3.92,
+        7.84,
+        15.68
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-15.png. Bet record with the picks and the results: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 15,
+    "bet": {
+      "picks": [
+        "heads"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "tails"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-16",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-16.png. Bet record with the picks and the results: 02-rng/01c-bet-16-record.png, with the nonce and the seeds on 01d-bet-16-nonce.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 16,
+    "bet": {
+      "picks": [
+        "tails"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "heads"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-17",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-17.png. Bet record with the picks and the results: 02-rng/01c-bet-17-record.png, with the nonce and the seeds on 01d-bet-17-nonce.png. The multiplier after every correct pick: 02-rng/01e-bet-17-flip-1.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 17,
+    "bet": {
+      "picks": [
+        "tails",
+        "tails"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "tails",
+        "heads"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [
+        1.96
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-18",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-18.png. Bet record with the picks and the results: 02-rng/01c-bet-18-record.png, with the nonce and the seeds on 01d-bet-18-nonce.png. The multiplier after every correct pick: 02-rng/01e-bet-18-flip-1.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 18,
+    "bet": {
+      "picks": [
+        "tails",
+        "tails"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "tails",
+        "heads"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [
+        1.96
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-19",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-19.png. Bet record with the picks and the results: 02-rng/01c-bet-19-record.png, with the nonce and the seeds on 01d-bet-19-nonce.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 19,
+    "bet": {
+      "picks": [
+        "heads"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "tails"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-20",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-20.png. Bet record with the picks and the results: 02-rng/01c-bet-20-record.png, with the nonce and the seeds on 01d-bet-20-nonce.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 20,
+    "bet": {
+      "picks": [
+        "heads"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "tails"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-21",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-21.png. Bet record with the picks and the results: 02-rng/01c-bet-21-record.png, with the nonce and the seeds on 01d-bet-21-nonce.png. The multiplier after every correct pick: 02-rng/01e-bet-21-flip-1.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 21,
+    "bet": {
+      "picks": [
+        "heads",
+        "tails"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "heads",
+        "heads"
+      ],
+      "cashedOut": false,
+      "multipliersShown": [
+        1.96
+      ],
+      "payout": 0
+    }
+  },
+  {
+    "id": "session-1-nonce-22",
+    "source": "Session of 2026-11-21. The game after the round: 02-rng/01b-bet-22.png. Bet record with the picks and the results: 02-rng/01c-bet-22-record.png, with the nonce and the seeds on 01d-bet-22-nonce.png. The multiplier after every correct pick: 02-rng/01e-bet-22-flip-1.png to 01e-bet-22-flip-3.png. Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "5e7de125a120bb3632e5a7bc6b7c7c41efbad0d58c6a0af7a9b578902ea36a28",
+    "serverSeed": "ac4f65c180bb335a6b9a8faef3c8e9ebf32954a60b4a9f640e6d5f9daac0c5d3",
+    "clientSeed": "fgflip20261121i4zy",
+    "nonce": 22,
+    "bet": {
+      "picks": [
+        "heads",
+        "tails",
+        "heads"
+      ],
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "flips": [
+        "heads",
+        "tails",
+        "heads",
+        "tails",
+        "tails",
+        "tails",
+        "heads",
+        "heads",
+        "heads",
+        "heads",
+        "tails",
+        "tails",
+        "tails",
+        "tails",
+        "tails",
+        "tails"
+      ],
+      "cashedOut": true,
+      "multipliersShown": [
+        1.96,
+        3.92,
+        7.84
+      ],
+      "payout": 0.0784
+    }
+  }
+]

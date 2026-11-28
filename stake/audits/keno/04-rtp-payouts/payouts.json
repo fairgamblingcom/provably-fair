@@ -1,0 +1,499 @@
+{
+  "statedRtp": {
+    "value": 99.0,
+    "range": null,
+    "byBet": null,
+    "source": "The Description tab under the game on stake.com: \"RTP: 99.00%\", read on 2026-11-28 (03-game-logic/04d-stated-rtp.png)"
+  },
+  "rule": {
+    "draw": "10 of the 40 numbers, without repeats",
+    "hits": "the picked numbers that were drawn",
+    "payout": "bet amount times the multiplier for that number of hits"
+  },
+  "limits": {
+    "risks": [
+      "classic",
+      "low",
+      "medium",
+      "high"
+    ],
+    "minPicks": 1,
+    "maxPicks": 10,
+    "maxMultiplier": 1000,
+    "evidence": [
+      "03-game-logic/02-lowest.png",
+      "03-game-logic/03-highest.png"
+    ]
+  },
+  "source": "Read from the game on 2026-11-21, one screenshot per table. Multipliers by number of hits, starting at 0 hits. The game shows several hit counts that pay nothing as one entry.",
+  "tables": {
+    "classic": {
+      "1": {
+        "multipliers": [
+          0,
+          3.96
+        ],
+        "evidence": "03-game-logic/04b-table-classic-01.png"
+      },
+      "2": {
+        "multipliers": [
+          0,
+          1.9,
+          4.5
+        ],
+        "evidence": "03-game-logic/04b-table-classic-02.png"
+      },
+      "3": {
+        "multipliers": [
+          0,
+          1,
+          3.1,
+          10.4
+        ],
+        "evidence": "03-game-logic/04b-table-classic-03.png"
+      },
+      "4": {
+        "multipliers": [
+          0,
+          0.8,
+          1.8,
+          5,
+          22.5
+        ],
+        "evidence": "03-game-logic/04b-table-classic-04.png"
+      },
+      "5": {
+        "multipliers": [
+          0,
+          0.25,
+          1.4,
+          4.1,
+          16.5,
+          36
+        ],
+        "evidence": "03-game-logic/04b-table-classic-05.png"
+      },
+      "6": {
+        "multipliers": [
+          0,
+          0,
+          1,
+          3.68,
+          7,
+          16.5,
+          40
+        ],
+        "evidence": "03-game-logic/04b-table-classic-06.png"
+      },
+      "7": {
+        "multipliers": [
+          0,
+          0,
+          0.47,
+          3,
+          4.5,
+          14,
+          31,
+          60
+        ],
+        "evidence": "03-game-logic/04b-table-classic-07.png"
+      },
+      "8": {
+        "multipliers": [
+          0,
+          0,
+          0,
+          2.2,
+          4,
+          13,
+          22,
+          55,
+          70
+        ],
+        "evidence": "03-game-logic/04b-table-classic-08.png"
+      },
+      "9": {
+        "multipliers": [
+          0,
+          0,
+          0,
+          1.55,
+          3,
+          8,
+          15,
+          44,
+          60,
+          85
+        ],
+        "evidence": "03-game-logic/04b-table-classic-09.png"
+      },
+      "10": {
+        "multipliers": [
+          0,
+          0,
+          0,
+          1.4,
+          2.25,
+          4.5,
+          8,
+          17,
+          50,
+          80,
+          100
+        ],
+        "evidence": "03-game-logic/04b-table-classic-10.png"
+      }
+    },
+    "low": {
+      "1": {
+        "multipliers": [
+          0.7,
+          1.85
+        ],
+        "evidence": "03-game-logic/04b-table-low-01.png"
+      },
+      "2": {
+        "multipliers": [
+          0,
+          2,
+          3.8
+        ],
+        "evidence": "03-game-logic/04b-table-low-02.png"
+      },
+      "3": {
+        "multipliers": [
+          0,
+          1.1,
+          1.38,
+          26
+        ],
+        "evidence": "03-game-logic/04b-table-low-03.png"
+      },
+      "4": {
+        "multipliers": [
+          0,
+          0,
+          2.2,
+          7.9,
+          90
+        ],
+        "evidence": "03-game-logic/04b-table-low-04.png"
+      },
+      "5": {
+        "multipliers": [
+          0,
+          0,
+          1.5,
+          4.2,
+          13,
+          300
+        ],
+        "evidence": "03-game-logic/04b-table-low-05.png"
+      },
+      "6": {
+        "multipliers": [
+          0,
+          0,
+          1.1,
+          2,
+          6.2,
+          100,
+          700
+        ],
+        "evidence": "03-game-logic/04b-table-low-06.png"
+      },
+      "7": {
+        "multipliers": [
+          0,
+          0,
+          1.1,
+          1.6,
+          3.5,
+          15,
+          225,
+          700
+        ],
+        "evidence": "03-game-logic/04b-table-low-07.png"
+      },
+      "8": {
+        "multipliers": [
+          0,
+          0,
+          1.1,
+          1.5,
+          2,
+          5.5,
+          39,
+          100,
+          800
+        ],
+        "evidence": "03-game-logic/04b-table-low-08.png"
+      },
+      "9": {
+        "multipliers": [
+          0,
+          0,
+          1.1,
+          1.3,
+          1.7,
+          2.5,
+          7.5,
+          50,
+          250,
+          1000
+        ],
+        "evidence": "03-game-logic/04b-table-low-09.png"
+      },
+      "10": {
+        "multipliers": [
+          0,
+          0,
+          1.1,
+          1.2,
+          1.3,
+          1.8,
+          3.5,
+          13,
+          50,
+          250,
+          1000
+        ],
+        "evidence": "03-game-logic/04b-table-low-10.png"
+      }
+    },
+    "medium": {
+      "1": {
+        "multipliers": [
+          0.4,
+          2.75
+        ],
+        "evidence": "03-game-logic/04b-table-medium-01.png"
+      },
+      "2": {
+        "multipliers": [
+          0,
+          1.8,
+          5.1
+        ],
+        "evidence": "03-game-logic/04b-table-medium-02.png"
+      },
+      "3": {
+        "multipliers": [
+          0,
+          0,
+          2.8,
+          50
+        ],
+        "evidence": "03-game-logic/04b-table-medium-03.png"
+      },
+      "4": {
+        "multipliers": [
+          0,
+          0,
+          1.7,
+          10,
+          100
+        ],
+        "evidence": "03-game-logic/04b-table-medium-04.png"
+      },
+      "5": {
+        "multipliers": [
+          0,
+          0,
+          1.4,
+          4,
+          14,
+          390
+        ],
+        "evidence": "03-game-logic/04b-table-medium-05.png"
+      },
+      "6": {
+        "multipliers": [
+          0,
+          0,
+          0,
+          3,
+          9,
+          180,
+          710
+        ],
+        "evidence": "03-game-logic/04b-table-medium-06.png"
+      },
+      "7": {
+        "multipliers": [
+          0,
+          0,
+          0,
+          2,
+          7,
+          30,
+          400,
+          800
+        ],
+        "evidence": "03-game-logic/04b-table-medium-07.png"
+      },
+      "8": {
+        "multipliers": [
+          0,
+          0,
+          0,
+          2,
+          4,
+          11,
+          67,
+          400,
+          900
+        ],
+        "evidence": "03-game-logic/04b-table-medium-08.png"
+      },
+      "9": {
+        "multipliers": [
+          0,
+          0,
+          0,
+          2,
+          2.5,
+          5,
+          15,
+          100,
+          500,
+          1000
+        ],
+        "evidence": "03-game-logic/04b-table-medium-09.png"
+      },
+      "10": {
+        "multipliers": [
+          0,
+          0,
+          0,
+          1.6,
+          2,
+          4,
+          7,
+          26,
+          100,
+          500,
+          1000
+        ],
+        "evidence": "03-game-logic/04b-table-medium-10.png"
+      }
+    },
+    "high": {
+      "1": {
+        "multipliers": [
+          0,
+          3.96
+        ],
+        "evidence": "03-game-logic/04b-table-high-01.png"
+      },
+      "2": {
+        "multipliers": [
+          0,
+          0,
+          17.1
+        ],
+        "evidence": "03-game-logic/04b-table-high-02.png"
+      },
+      "3": {
+        "multipliers": [
+          0,
+          0,
+          0,
+          81.5
+        ],
+        "evidence": "03-game-logic/04b-table-high-03.png"
+      },
+      "4": {
+        "multipliers": [
+          0,
+          0,
+          0,
+          10,
+          259
+        ],
+        "evidence": "03-game-logic/04b-table-high-04.png"
+      },
+      "5": {
+        "multipliers": [
+          0,
+          0,
+          0,
+          4.5,
+          48,
+          450
+        ],
+        "evidence": "03-game-logic/04b-table-high-05.png"
+      },
+      "6": {
+        "multipliers": [
+          0,
+          0,
+          0,
+          0,
+          11,
+          350,
+          710
+        ],
+        "evidence": "03-game-logic/04b-table-high-06.png"
+      },
+      "7": {
+        "multipliers": [
+          0,
+          0,
+          0,
+          0,
+          7,
+          90,
+          400,
+          800
+        ],
+        "evidence": "03-game-logic/04b-table-high-07.png"
+      },
+      "8": {
+        "multipliers": [
+          0,
+          0,
+          0,
+          0,
+          5,
+          20,
+          270,
+          600,
+          900
+        ],
+        "evidence": "03-game-logic/04b-table-high-08.png"
+      },
+      "9": {
+        "multipliers": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          11,
+          56,
+          500,
+          800,
+          1000
+        ],
+        "evidence": "03-game-logic/04b-table-high-09.png"
+      },
+      "10": {
+        "multipliers": [
+          0,
+          0,
+          0,
+          0,
+          3.5,
+          8,
+          13,
+          63,
+          500,
+          800,
+          1000
+        ],
+        "evidence": "03-game-logic/04b-table-high-10.png"
+      }
+    }
+  }
+}

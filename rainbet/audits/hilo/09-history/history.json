@@ -1,0 +1,7 @@
+[
+  {
+    "date": "2026-11-27",
+    "event": "Audit started and first session",
+    "detail": "Algorithm written from Rainbet's verifier code and checked against it. Multiplier rule read from the game's code and checked against every multiplier the server sent. 15 bets of 0.10 on client seed fghilo202611270zsa, nonces 0 to 14. Seed commitment, rotation, all 27 drawn cards and all multipliers reproduce. RTP of every first guess, bounds for up to four guesses and the effect of the maximum payout computed, 1,000,000 rounds simulated. 13 standard screenshots, 3 not applicable, 37 extras."
+  }
+]

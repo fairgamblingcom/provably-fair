@@ -1,0 +1,7 @@
+[
+  {
+    "date": "2026-11-27",
+    "event": "Audit started and first session",
+    "detail": "Algorithm written from Rainbet's verifier code and checked against it. Multiplier rule read from the game's code. 15 bets of 0.10 on client seed fgmoles20261127fozh, nonces 0 to 14, with 1 to 6 moles. Seed commitment, rotation, all 135 revealed rounds and every multiplier reproduce. Exact RTP of 1 to 6 moles up to 20 rounds with both caps computed, 1,000,000 rounds simulated."
+  }
+]

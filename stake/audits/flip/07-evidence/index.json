@@ -1,0 +1,1031 @@
+{
+  "format": {
+    "type": "png",
+    "width": 2880,
+    "height": 1620,
+    "pageZoom": "80%"
+  },
+  "screenshots": [
+    {
+      "step": 2,
+      "file": "01-commitment/01-seeds-before.png",
+      "shows": "Fairness panel before the first bet: active server seed hash, own client seed, nonce 0, next server seed hash",
+      "checks": [
+        "1.1",
+        "1.3"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:49:49.399Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "step": 9,
+      "file": "01-commitment/02-seeds-after-play.png",
+      "shows": "Fairness panel after the last bet and before the rotation: same active hash, nonce equal to the number of bets played, same next hash",
+      "checks": [
+        "1.5",
+        "2.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:55:05.151Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "step": 10,
+      "file": "01-commitment/03-seeds-after-rotation.png",
+      "shows": "Fairness panel after the rotation: the active hash is the previous next hash, nonce 0, new next hash",
+      "checks": [
+        "1.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:55:09.177Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "step": 11,
+      "file": "01-commitment/04-seed-revealed.png",
+      "shows": "Details of a bet from the session with the revealed server seed",
+      "checks": [
+        "1.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:00:29.284Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "step": 6,
+      "file": "02-rng/01-history.png",
+      "shows": "Bet history with every bet of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:55:30.139Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01a-history-continued-2.png",
+      "shows": "Bet history, continued: the oldest bets of the session",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:55:33.740Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01a-history-continued.png",
+      "shows": "Bet history, continued",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:55:31.809Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-01.png",
+      "shows": "Bet 1 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:50:31.279Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-02.png",
+      "shows": "Bet 2 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:50:37.932Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-03.png",
+      "shows": "Bet 3 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:50:44.284Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-04.png",
+      "shows": "Bet 4 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:51:08.146Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-05.png",
+      "shows": "Bet 5 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:51:14.499Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-06.png",
+      "shows": "Bet 6 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:51:23.848Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-07.png",
+      "shows": "Bet 7 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:51:30.195Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-08.png",
+      "shows": "Bet 8 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:51:36.543Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-09.png",
+      "shows": "Bet 9 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:51:42.897Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-10.png",
+      "shows": "Bet 10 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:51:49.226Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-11.png",
+      "shows": "Bet 11 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:51:59.062Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-12.png",
+      "shows": "Bet 12 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:52:05.410Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-13.png",
+      "shows": "Bet 13 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:52:18.799Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-14.png",
+      "shows": "Bet 14 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:52:39.136Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-15.png",
+      "shows": "Bet 15 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:52:45.484Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-16.png",
+      "shows": "Bet 16 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:53:13.718Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-17.png",
+      "shows": "Bet 17 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:53:24.045Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-18.png",
+      "shows": "Bet 18 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:53:34.354Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-19.png",
+      "shows": "Bet 19 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:53:55.358Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-20.png",
+      "shows": "Bet 20 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:54:01.695Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-21.png",
+      "shows": "Bet 21 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:54:11.972Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01b-bet-22.png",
+      "shows": "Bet 22 after the round: the coin, the flips of the round and the balance",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:54:29.736Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-01-record.png",
+      "shows": "Bet record of the bet with nonce 1: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:55:46.750Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-02-record.png",
+      "shows": "Bet record of the bet with nonce 2: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:55:57.422Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-03-record.png",
+      "shows": "Bet record of the bet with nonce 3: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:56:08.154Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-04-record.png",
+      "shows": "Bet record of the bet with nonce 4: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:56:18.851Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-05-record.png",
+      "shows": "Bet record of the bet with nonce 5: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:56:29.552Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-06-record.png",
+      "shows": "Bet record of the bet with nonce 6: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:56:40.285Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-07-record.png",
+      "shows": "Bet record of the bet with nonce 7: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:56:50.986Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-08-record.png",
+      "shows": "Bet record of the bet with nonce 8: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:57:01.702Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-09-record.png",
+      "shows": "Bet record of the bet with nonce 9: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:57:12.345Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-10-record.png",
+      "shows": "Bet record of the bet with nonce 10: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:57:23.014Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-11-record.png",
+      "shows": "Bet record of the bet with nonce 11: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:57:33.671Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-12-record.png",
+      "shows": "Bet record of the bet with nonce 12: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:57:44.366Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-13-record.png",
+      "shows": "Bet record of the bet with nonce 13: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:57:55.083Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-14-record.png",
+      "shows": "Bet record of the bet with nonce 14: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:58:05.794Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-15-record.png",
+      "shows": "Bet record of the bet with nonce 15: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:58:16.494Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-16-record.png",
+      "shows": "Bet record of the bet with nonce 16: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:58:27.194Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-17-record.png",
+      "shows": "Bet record of the bet with nonce 17: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:58:37.882Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-18-record.png",
+      "shows": "Bet record of the bet with nonce 18: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:58:48.590Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-19-record.png",
+      "shows": "Bet record of the bet with nonce 19: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:58:59.242Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-20-record.png",
+      "shows": "Bet record of the bet with nonce 20: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:59:09.994Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-21-record.png",
+      "shows": "Bet record of the bet with nonce 21: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:59:20.745Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01c-bet-22-record.png",
+      "shows": "Bet record of the bet with nonce 22: the result, the settings, the amounts and the bet ID",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:59:31.408Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-01-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 1, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:55:51.777Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-02-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 2, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:56:02.480Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-03-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 3, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:56:13.191Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-04-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 4, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:56:23.886Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-05-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 5, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:56:34.610Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-06-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 6, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:56:45.312Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-07-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 7, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:56:56.068Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-08-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 8, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:57:06.700Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-09-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 9, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:57:17.383Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-10-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 10, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:57:28.030Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-11-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 11, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:57:38.731Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-12-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 12, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:57:49.407Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-13-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 13, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:58:00.127Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-14-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 14, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:58:10.833Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-15-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 15, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:58:21.527Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-16-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 16, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:58:32.230Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-17-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 17, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:58:42.931Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-18-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 18, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:58:53.601Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-19-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 19, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:59:04.316Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-20-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 20, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:59:15.062Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-21-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 21, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:59:25.767Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01d-bet-22-nonce.png",
+      "shows": "The same bet record scrolled down: nonce 22, the settings and the seeds. The bet ID is in the address bar",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:59:36.442Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-17-flip-1.png",
+      "shows": "Bet 17 during the round, after 1 correct pick: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:53:20.228Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-18-flip-1.png",
+      "shows": "Bet 18 during the round, after 1 correct pick: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:53:30.531Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-21-flip-1.png",
+      "shows": "Bet 21 during the round, after 1 correct pick: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:54:08.166Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-22-flip-1.png",
+      "shows": "Bet 22 during the round, after 1 correct pick: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:54:18.458Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-22-flip-2.png",
+      "shows": "Bet 22 during the round, after 2 correct picks: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:54:22.406Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "file": "02-rng/01e-bet-22-flip-3.png",
+      "shows": "Bet 22 during the round, after 3 correct picks: the multiplier and the total profit on a bet of 0.01",
+      "checks": [
+        "2.4",
+        "6.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:54:26.382Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "step": 12,
+      "file": "02-rng/02-verifier-first.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the first bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:00:37.684Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "file": "02-rng/02a-calculation-page-123.png",
+      "shows": "Stake's calculation page with server seed 123, client seed 123 and nonce 1: final result and breakdown",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:00:57.732Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 13,
+      "file": "02-rng/03-verifier-first-breakdown.png",
+      "shows": "Calculation breakdown of the first bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:00:39.437Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 14,
+      "file": "02-rng/04-verifier-last.png",
+      "shows": "Casino verifier with the revealed server seed, the client seed and the nonce of the last bet, result visible",
+      "checks": [
+        "6.5"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:00:47.595Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 15,
+      "file": "02-rng/05-verifier-last-breakdown.png",
+      "shows": "Calculation breakdown of the last bet",
+      "checks": [
+        "2.2",
+        "2.6",
+        "3.1"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:00:49.377Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 16,
+      "file": "02-rng/06-precision-test.png",
+      "shows": "Calculation breakdown of the precision test input, final result visible",
+      "checks": [
+        "2.6",
+        "3.4"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:01:06.017Z",
+      "pageTitle": "Provably Fair Calculator - Get Conversions Online at Stake"
+    },
+    {
+      "step": 1,
+      "file": "03-game-logic/01-default.png",
+      "shows": "The game as it opens in a private window, before anything is changed",
+      "checks": [
+        "3.2"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T16:01:15.662Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "step": 3,
+      "file": "03-game-logic/02-lowest.png",
+      "shows": "Lowest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "Flip has no settings before the bet. The multiplier after 1, 2 and 3 correct picks is on 02-rng/01e-bet-22-flip-1.png to 01e-bet-22-flip-3.png."
+    },
+    {
+      "step": 4,
+      "file": "03-game-logic/03-highest.png",
+      "shows": "Highest setting the game allows, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.2"
+      ],
+      "taken": "",
+      "na": "Flip has no settings before the bet. The multiplier after 1, 2 and 3 correct picks is on 02-rng/01e-bet-22-flip-1.png to 01e-bet-22-flip-3.png."
+    },
+    {
+      "step": 5,
+      "file": "03-game-logic/04-odd.png",
+      "shows": "An odd setting, for example 3.33, win chance and multiplier visible",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "",
+      "na": "Flip has no settings before the bet. The multiplier after 1, 2 and 3 correct picks is on 02-rng/01e-bet-22-flip-1.png to 01e-bet-22-flip-3.png."
+    },
+    {
+      "file": "03-game-logic/04d-stated-rtp.png",
+      "shows": "The Description tab under the game: Stake states an RTP of 98.00 %",
+      "checks": [
+        "3.4",
+        "4.7"
+      ],
+      "taken": "2026-11-28",
+      "capturedAt": "2026-11-28T00:11:30.000Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com 🔇"
+    },
+    {
+      "step": 7,
+      "file": "06-production/01-bet-win.png",
+      "shows": "Details of one winning bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:54:50.918Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    },
+    {
+      "step": 8,
+      "file": "06-production/02-bet-loss.png",
+      "shows": "Details of one losing bet: bet ID, amount, multiplier, payout",
+      "checks": [
+        "6.4",
+        "6.7"
+      ],
+      "taken": "2026-11-21",
+      "capturedAt": "2026-11-21T15:54:56.802Z",
+      "pageTitle": "Flip Casino Game by Stake Originals - Play Flip on Stake.com"
+    }
+  ]
+}

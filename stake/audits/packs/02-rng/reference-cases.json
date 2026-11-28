@@ -1,0 +1,431 @@
+[
+  {
+    "id": "calculation-page-123",
+    "source": "Stake's calculation page with server seed 123, client seed 123 and nonce 1: 02-rng/02a-calculation-page-123.png",
+    "serverSeed": "123",
+    "clientSeed": "123",
+    "nonce": 1,
+    "expected": {
+      "cards": [
+        201,
+        91,
+        144,
+        157,
+        116
+      ],
+      "multipliers": [
+        0.02,
+        0.5,
+        0.04,
+        0.04,
+        0.2
+      ]
+    }
+  },
+  {
+    "id": "precision-test",
+    "source": "Stake's calculation page: 02-rng/06-precision-test.png and 06a-precision-test-result.png. All four bytes give the float 0.940000052 for the first card, which lies in the range of card 100 with ×0.5. The first three alone give 0.939999998, in the range of card 101 with ×0.3.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "packstest",
+    "nonce": 610567,
+    "expected": {
+      "cards": [
+        100,
+        229,
+        212,
+        165,
+        202
+      ],
+      "multipliers": [
+        0.5,
+        0.01,
+        0.01,
+        0.03,
+        0.02
+      ]
+    }
+  },
+  {
+    "id": "precision-test-rarest-cards",
+    "source": "Stake's calculation page: 02-rng/06b-precision-test-high-result.png and 06c-precision-test-high-breakdown.png. All four bytes give the float 0.999995035 for the first card, which lies in the range of card 3 with ×1000. The first three alone give 0.999994993, in the range of card 4 with ×650.",
+    "serverSeed": "fairgambling",
+    "clientSeed": "packstest",
+    "nonce": 1772466,
+    "expected": {
+      "cards": [
+        3,
+        185,
+        88,
+        125,
+        161
+      ],
+      "multipliers": [
+        1000,
+        0.03,
+        0.8,
+        0.15,
+        0.03
+      ]
+    }
+  },
+  {
+    "id": "session-1-nonce-1",
+    "source": "Session of 2026-11-21. The five cards, the total multiplier, the payout and the balance: 02-rng/01b-bet-01.png. Bet record: 02-rng/01c-bet-01-record.png, with the nonce and the seeds on 01d-bet-01-nonce.png. Stake's own calculation of this bet: 02-rng/02-verifier-first.png and 03-verifier-first-breakdown.png.",
+    "serverSeedHash": "ba8e39ad7008eee1a094e30cc0a672761adce97566682fac615a648b102fe680",
+    "serverSeed": "d0f30f1bb9c82fdca7e16d0de2329f2736a6436219a82ab82645777333c5946b",
+    "clientSeed": "fgpacks20261121cc46",
+    "nonce": 1,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        98,
+        111,
+        231,
+        189,
+        143
+      ],
+      "multiplier": 0.78,
+      "payout": 0.0078,
+      "balanceChange": -0.0022
+    }
+  },
+  {
+    "id": "session-1-nonce-2",
+    "source": "Session of 2026-11-21. The five cards, the total multiplier, the payout and the balance: 02-rng/01b-bet-02.png. Bet record: 02-rng/01c-bet-02-record.png, with the nonce and the seeds on 01d-bet-02-nonce.png.",
+    "serverSeedHash": "ba8e39ad7008eee1a094e30cc0a672761adce97566682fac615a648b102fe680",
+    "serverSeed": "d0f30f1bb9c82fdca7e16d0de2329f2736a6436219a82ab82645777333c5946b",
+    "clientSeed": "fgpacks20261121cc46",
+    "nonce": 2,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        220,
+        192,
+        135,
+        188,
+        209
+      ],
+      "multiplier": 0.18,
+      "payout": 0.0018,
+      "balanceChange": -0.0082
+    }
+  },
+  {
+    "id": "session-1-nonce-3",
+    "source": "Session of 2026-11-21. The five cards, the total multiplier, the payout and the balance: 02-rng/01b-bet-03.png. Bet record: 02-rng/01c-bet-03-record.png, with the nonce and the seeds on 01d-bet-03-nonce.png.",
+    "serverSeedHash": "ba8e39ad7008eee1a094e30cc0a672761adce97566682fac615a648b102fe680",
+    "serverSeed": "d0f30f1bb9c82fdca7e16d0de2329f2736a6436219a82ab82645777333c5946b",
+    "clientSeed": "fgpacks20261121cc46",
+    "nonce": 3,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        215,
+        193,
+        205,
+        229,
+        101
+      ],
+      "multiplier": 0.36,
+      "payout": 0.0036,
+      "balanceChange": -0.0064
+    }
+  },
+  {
+    "id": "session-1-nonce-4",
+    "source": "Session of 2026-11-21. The five cards, the total multiplier, the payout and the balance: 02-rng/01b-bet-04.png. Bet record: 02-rng/01c-bet-04-record.png, with the nonce and the seeds on 01d-bet-04-nonce.png.",
+    "serverSeedHash": "ba8e39ad7008eee1a094e30cc0a672761adce97566682fac615a648b102fe680",
+    "serverSeed": "d0f30f1bb9c82fdca7e16d0de2329f2736a6436219a82ab82645777333c5946b",
+    "clientSeed": "fgpacks20261121cc46",
+    "nonce": 4,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        210,
+        220,
+        184,
+        209,
+        209
+      ],
+      "multiplier": 0.1,
+      "payout": 0.001,
+      "balanceChange": -0.009
+    }
+  },
+  {
+    "id": "session-1-nonce-5",
+    "source": "Session of 2026-11-21. The five cards, the total multiplier, the payout and the balance: 02-rng/01b-bet-05.png. Bet record: 02-rng/01c-bet-05-record.png, with the nonce and the seeds on 01d-bet-05-nonce.png.",
+    "serverSeedHash": "ba8e39ad7008eee1a094e30cc0a672761adce97566682fac615a648b102fe680",
+    "serverSeed": "d0f30f1bb9c82fdca7e16d0de2329f2736a6436219a82ab82645777333c5946b",
+    "clientSeed": "fgpacks20261121cc46",
+    "nonce": 5,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        235,
+        211,
+        171,
+        196,
+        124
+      ],
+      "multiplier": 0.22,
+      "payout": 0.0022,
+      "balanceChange": -0.0078
+    }
+  },
+  {
+    "id": "session-1-nonce-6",
+    "source": "Session of 2026-11-21. The five cards, the total multiplier, the payout and the balance: 02-rng/01b-bet-06.png. Bet record: 02-rng/01c-bet-06-record.png, with the nonce and the seeds on 01d-bet-06-nonce.png.",
+    "serverSeedHash": "ba8e39ad7008eee1a094e30cc0a672761adce97566682fac615a648b102fe680",
+    "serverSeed": "d0f30f1bb9c82fdca7e16d0de2329f2736a6436219a82ab82645777333c5946b",
+    "clientSeed": "fgpacks20261121cc46",
+    "nonce": 6,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        116,
+        221,
+        192,
+        234,
+        199
+      ],
+      "multiplier": 0.26,
+      "payout": 0.0026,
+      "balanceChange": -0.0074
+    }
+  },
+  {
+    "id": "session-1-nonce-7",
+    "source": "Session of 2026-11-21. The five cards, the total multiplier, the payout and the balance: 02-rng/01b-bet-07.png. Bet record: 02-rng/01c-bet-07-record.png, with the nonce and the seeds on 01d-bet-07-nonce.png.",
+    "serverSeedHash": "ba8e39ad7008eee1a094e30cc0a672761adce97566682fac615a648b102fe680",
+    "serverSeed": "d0f30f1bb9c82fdca7e16d0de2329f2736a6436219a82ab82645777333c5946b",
+    "clientSeed": "fgpacks20261121cc46",
+    "nonce": 7,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        47,
+        165,
+        139,
+        233,
+        160
+      ],
+      "multiplier": 4.18,
+      "payout": 0.0418,
+      "balanceChange": 0.0318
+    }
+  },
+  {
+    "id": "session-1-nonce-8",
+    "source": "Session of 2026-11-21. The five cards, the total multiplier, the payout and the balance: 02-rng/01b-bet-08.png. Bet record: 02-rng/01c-bet-08-record.png, with the nonce and the seeds on 01d-bet-08-nonce.png.",
+    "serverSeedHash": "ba8e39ad7008eee1a094e30cc0a672761adce97566682fac615a648b102fe680",
+    "serverSeed": "d0f30f1bb9c82fdca7e16d0de2329f2736a6436219a82ab82645777333c5946b",
+    "clientSeed": "fgpacks20261121cc46",
+    "nonce": 8,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        221,
+        178,
+        224,
+        158,
+        156
+      ],
+      "multiplier": 0.13,
+      "payout": 0.0013,
+      "balanceChange": -0.0087
+    }
+  },
+  {
+    "id": "session-1-nonce-9",
+    "source": "Session of 2026-11-21. The five cards, the total multiplier, the payout and the balance: 02-rng/01b-bet-09.png. Bet record: 02-rng/01c-bet-09-record.png, with the nonce and the seeds on 01d-bet-09-nonce.png.",
+    "serverSeedHash": "ba8e39ad7008eee1a094e30cc0a672761adce97566682fac615a648b102fe680",
+    "serverSeed": "d0f30f1bb9c82fdca7e16d0de2329f2736a6436219a82ab82645777333c5946b",
+    "clientSeed": "fgpacks20261121cc46",
+    "nonce": 9,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        230,
+        223,
+        194,
+        224,
+        222
+      ],
+      "multiplier": 0.06,
+      "payout": 0.0006,
+      "balanceChange": -0.0094
+    }
+  },
+  {
+    "id": "session-1-nonce-10",
+    "source": "Session of 2026-11-21. The five cards, the total multiplier, the payout and the balance: 02-rng/01b-bet-10.png. Bet record: 02-rng/01c-bet-10-record.png, with the nonce and the seeds on 01d-bet-10-nonce.png.",
+    "serverSeedHash": "ba8e39ad7008eee1a094e30cc0a672761adce97566682fac615a648b102fe680",
+    "serverSeed": "d0f30f1bb9c82fdca7e16d0de2329f2736a6436219a82ab82645777333c5946b",
+    "clientSeed": "fgpacks20261121cc46",
+    "nonce": 10,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        164,
+        201,
+        96,
+        214,
+        191
+      ],
+      "multiplier": 0.58,
+      "payout": 0.0058,
+      "balanceChange": -0.0042
+    }
+  },
+  {
+    "id": "session-1-nonce-11",
+    "source": "Session of 2026-11-21. The five cards, the total multiplier, the payout and the balance: 02-rng/01b-bet-11.png. Bet record: 02-rng/01c-bet-11-record.png, with the nonce and the seeds on 01d-bet-11-nonce.png.",
+    "serverSeedHash": "ba8e39ad7008eee1a094e30cc0a672761adce97566682fac615a648b102fe680",
+    "serverSeed": "d0f30f1bb9c82fdca7e16d0de2329f2736a6436219a82ab82645777333c5946b",
+    "clientSeed": "fgpacks20261121cc46",
+    "nonce": 11,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        212,
+        201,
+        227,
+        213,
+        146
+      ],
+      "multiplier": 0.09,
+      "payout": 0.0009,
+      "balanceChange": -0.0091
+    }
+  },
+  {
+    "id": "session-1-nonce-12",
+    "source": "Session of 2026-11-21. The five cards, the total multiplier, the payout and the balance: 02-rng/01b-bet-12.png. Bet record: 02-rng/01c-bet-12-record.png, with the nonce and the seeds on 01d-bet-12-nonce.png.",
+    "serverSeedHash": "ba8e39ad7008eee1a094e30cc0a672761adce97566682fac615a648b102fe680",
+    "serverSeed": "d0f30f1bb9c82fdca7e16d0de2329f2736a6436219a82ab82645777333c5946b",
+    "clientSeed": "fgpacks20261121cc46",
+    "nonce": 12,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        215,
+        178,
+        196,
+        227,
+        233
+      ],
+      "multiplier": 0.08,
+      "payout": 0.0008,
+      "balanceChange": -0.0092
+    }
+  },
+  {
+    "id": "session-1-nonce-13",
+    "source": "Session of 2026-11-21. The five cards, the total multiplier, the payout and the balance: 02-rng/01b-bet-13.png. Bet record: 02-rng/01c-bet-13-record.png, with the nonce and the seeds on 01d-bet-13-nonce.png.",
+    "serverSeedHash": "ba8e39ad7008eee1a094e30cc0a672761adce97566682fac615a648b102fe680",
+    "serverSeed": "d0f30f1bb9c82fdca7e16d0de2329f2736a6436219a82ab82645777333c5946b",
+    "clientSeed": "fgpacks20261121cc46",
+    "nonce": 13,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        213,
+        160,
+        212,
+        214,
+        155
+      ],
+      "multiplier": 0.11,
+      "payout": 0.0011,
+      "balanceChange": -0.0089
+    }
+  },
+  {
+    "id": "session-1-nonce-14",
+    "source": "Session of 2026-11-21. The five cards, the total multiplier, the payout and the balance: 02-rng/01b-bet-14.png. Bet record: 02-rng/01c-bet-14-record.png, with the nonce and the seeds on 01d-bet-14-nonce.png.",
+    "serverSeedHash": "ba8e39ad7008eee1a094e30cc0a672761adce97566682fac615a648b102fe680",
+    "serverSeed": "d0f30f1bb9c82fdca7e16d0de2329f2736a6436219a82ab82645777333c5946b",
+    "clientSeed": "fgpacks20261121cc46",
+    "nonce": 14,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        202,
+        211,
+        129,
+        35,
+        200
+      ],
+      "multiplier": 12.2,
+      "payout": 0.122,
+      "balanceChange": 0.112
+    }
+  },
+  {
+    "id": "session-1-nonce-15",
+    "source": "Session of 2026-11-21. The five cards, the total multiplier, the payout and the balance: 02-rng/01b-bet-15.png. Bet record: 02-rng/01c-bet-15-record.png, with the nonce and the seeds on 01d-bet-15-nonce.png. Stake's own calculation of this bet: 02-rng/04-verifier-last.png and 05-verifier-last-breakdown.png.",
+    "serverSeedHash": "ba8e39ad7008eee1a094e30cc0a672761adce97566682fac615a648b102fe680",
+    "serverSeed": "d0f30f1bb9c82fdca7e16d0de2329f2736a6436219a82ab82645777333c5946b",
+    "clientSeed": "fgpacks20261121cc46",
+    "nonce": 15,
+    "bet": {
+      "amount": 0.01,
+      "currency": "USDT"
+    },
+    "expected": {
+      "cards": [
+        229,
+        217,
+        238,
+        199,
+        191
+      ],
+      "multiplier": 0.07,
+      "payout": 0.0007,
+      "balanceChange": -0.0093
+    }
+  }
+]

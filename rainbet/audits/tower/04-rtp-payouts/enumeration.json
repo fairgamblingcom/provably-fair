@@ -1,0 +1,79 @@
+{
+  "plans": 40,
+  "min": {
+    "risk": "easy",
+    "rows": 2,
+    "rtp": 0.9562499999999999
+  },
+  "max": 0.96,
+  "ladderMatchesFormula": true,
+  "maxPayout": 1000000,
+  "plansCappedAtSomeBet": [
+    {
+      "risk": "hard",
+      "rows": 7,
+      "capAppliesAboveBet": 8138.020833333334,
+      "rtpAtMaxBet": 0.78125
+    },
+    {
+      "risk": "hard",
+      "rows": 8,
+      "capAppliesAboveBet": 4069.010416666667,
+      "rtpAtMaxBet": 0.390625
+    },
+    {
+      "risk": "expert",
+      "rows": 5,
+      "capAppliesAboveBet": 4286.694101508916,
+      "rtpAtMaxBet": 0.4115226337448558
+    },
+    {
+      "risk": "expert",
+      "rows": 6,
+      "capAppliesAboveBet": 1428.8980338363053,
+      "rtpAtMaxBet": 0.1371742112482853
+    },
+    {
+      "risk": "expert",
+      "rows": 7,
+      "capAppliesAboveBet": 476.29934461210183,
+      "rtpAtMaxBet": 0.04572473708276176
+    },
+    {
+      "risk": "expert",
+      "rows": 8,
+      "capAppliesAboveBet": 158.76644820403394,
+      "rtpAtMaxBet": 0.01524157902758725
+    },
+    {
+      "risk": "master",
+      "rows": 4,
+      "capAppliesAboveBet": 4069.010416666667,
+      "rtpAtMaxBet": 0.390625
+    },
+    {
+      "risk": "master",
+      "rows": 5,
+      "capAppliesAboveBet": 1017.2526041666667,
+      "rtpAtMaxBet": 0.09765625
+    },
+    {
+      "risk": "master",
+      "rows": 6,
+      "capAppliesAboveBet": 254.31315104166669,
+      "rtpAtMaxBet": 0.0244140625
+    },
+    {
+      "risk": "master",
+      "rows": 7,
+      "capAppliesAboveBet": 63.57828776041667,
+      "rtpAtMaxBet": 0.006103515625
+    },
+    {
+      "risk": "master",
+      "rows": 8,
+      "capAppliesAboveBet": 15.894571940104168,
+      "rtpAtMaxBet": 0.00152587890625
+    }
+  ]
+}

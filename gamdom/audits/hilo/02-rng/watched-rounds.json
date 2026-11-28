@@ -1,0 +1,855 @@
+{
+  "source": "Read along on the WebSocket of the game on 2026-11-24, 16:56 to 17:07 CET, without a bet: announceGameResult gives the hash of every round, the next announceGame names the card the Hi and Lo bets of that round refer to (apriori).",
+  "rounds": [
+    {
+      "game": 20811732,
+      "hash": "a61b5892191b1db4bef90d4784026bdc6f916199b8cfb7e86b8c908da1335bf1",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 6
+      }
+    },
+    {
+      "game": 20811733,
+      "hash": "8e6abb50529521fcafac7ebefc0b15e9b338e956c74de7f80f97a61af56e2778",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 9
+      }
+    },
+    {
+      "game": 20811734,
+      "hash": "d09e23914a5fc7e4180283136056acd60266621aa2426dca06ecbdab9eb07120",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 13
+      }
+    },
+    {
+      "game": 20811735,
+      "hash": "7c141df7d97a38efbd6658ef2b95abf39e23cf4b2fe8397d7c2e85944fe1256c",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 6
+      }
+    },
+    {
+      "game": 20811736,
+      "hash": "55931590dd6b1558374584e1aaf6260ff3152ef35119aff2c417257b0cbfcaf2",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 10
+      }
+    },
+    {
+      "game": 20811737,
+      "hash": "561d75dfef3924f726e8992aac14ae8a4edb0a6f2bda31849c54331bf089fbf9",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 3
+      }
+    },
+    {
+      "game": 20811738,
+      "hash": "cf587c624d31b1b0dfffd6041def7f696e441e56b38e52e66c8882efcc2d865f",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 4
+      }
+    },
+    {
+      "game": 20811739,
+      "hash": "443143bb1dc33a56c00166a252df40f3ed16e86f6c9803afeb4e5e3df509fc2f",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 4
+      }
+    },
+    {
+      "game": 20811740,
+      "hash": "2d7950e8a9d4a61a00cd0e967d4f93f84696a1c4cb7f1db57998e5eacc38f9f1",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 5
+      }
+    },
+    {
+      "game": 20811741,
+      "hash": "eb04c160719fa7c9411c6898b71b32b215cde1b243cbcfb73070822484b03fc2",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 11
+      }
+    },
+    {
+      "game": 20811742,
+      "hash": "fbcb16bbfff704022c131bd4967b069655f80d0b1697424e284ce8db318d8ffd",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 2
+      }
+    },
+    {
+      "game": 20811743,
+      "hash": "816b5a4d5fe74a4d7946ace5b2bfe910c759fdd51d4a9e2705952fe6092658ab",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 13
+      }
+    },
+    {
+      "game": 20811744,
+      "hash": "b24af46fb9be0c2c6028513adac65fff5f9b7d501c24ae3b28e9ea85399c4ac5",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 2
+      }
+    },
+    {
+      "game": 20811745,
+      "hash": "2473965d0edb6bb1c3da0a40c1845dd1ce78428a0bab090c365e8ebd4c5f5e2d",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 3
+      }
+    },
+    {
+      "game": 20811746,
+      "hash": "5ffe35796b7746af3ae4abbe8ba79b6c833ffc052f564090f092716195e91077",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 9
+      }
+    },
+    {
+      "game": 20811747,
+      "hash": "cd5c62411648cecda2af03f19c5adeec6c1c5c9f46cf1c9f7f202ededa618373",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 8
+      }
+    },
+    {
+      "game": 20811748,
+      "hash": "2ffafb4f2adb24586cdd4a84af29d12b7a237b288fb2c3438a6eab8f28a53296",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 11
+      }
+    },
+    {
+      "game": 20811749,
+      "hash": "5571e7dbe8074ce052c644a258b2566a468f2553edbd4dc4bc9d84e5d342bfce",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 8
+      }
+    },
+    {
+      "game": 20811750,
+      "hash": "d0f9fd4da7327b268563bef9a2b77eb23a03c9aafa4bfcf6ae9271b9c62c7f36",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 2
+      }
+    },
+    {
+      "game": 20811751,
+      "hash": "547034a00317ce514690a9b521d9c2492e5ab0c0c6aa12ef2c4228cb0ae5f50f",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 13
+      }
+    },
+    {
+      "game": 20811752,
+      "hash": "598ec1718617a6c4c8761cb523a3f412ddf300d8d8bc974949f890eacac0de0b",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 2
+      }
+    },
+    {
+      "game": 20811753,
+      "hash": "218c04976e6f7728e05ae925c834c7017430c391f109753343c7f9d0fc56cf5a",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 2
+      }
+    },
+    {
+      "game": 20811754,
+      "hash": "48586621fbb9c94dabd73ff2c20813a8d8ba88ab2429b88c363e27cb6a1196ab",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 6
+      }
+    },
+    {
+      "game": 20811755,
+      "hash": "fd20d8305cb306adc284e71cd24e9e8049272fa03360cbf39f0d9348527049d0",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 5
+      }
+    },
+    {
+      "game": 20811756,
+      "hash": "f7446c54455f552610471eac7605ffd2a257b7f37728dc7490ccf78ace6ec05c",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 5
+      }
+    },
+    {
+      "game": 20811757,
+      "hash": "53a5e1074542abdd2a98531e6c156812928390863b58c0b320f12387b91c5ec5",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 5
+      }
+    },
+    {
+      "game": 20811758,
+      "hash": "c70f1be95a59b4553fb0b9fd50c19e06fc94f0b39bc8fc61629f6e6f02db86dd",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 2
+      }
+    },
+    {
+      "game": 20811759,
+      "hash": "460f3d56fbbb7dd8a5578c67a84e3d243116f06c12a34b6f8692d8aec5b94aa3",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 10
+      }
+    },
+    {
+      "game": 20811760,
+      "hash": "6aba879b528ca475d444f513bce70b9b71122193b4eecfe1b10bdad074275625",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 11
+      }
+    },
+    {
+      "game": 20811761,
+      "hash": "6d021625bf5536699ea7ba8e1086a0e08454db893219aaa062e040bb7fca8b43",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 5
+      }
+    },
+    {
+      "game": 20811762,
+      "hash": "46b7d4474c979d0e34efceab7d46e0a634bf0c9248aee05dedb399b6037fbd78",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 2
+      }
+    },
+    {
+      "game": 20811763,
+      "hash": "bb399c45bb8905efa2f60cbbf984a64a9406434974abd8b1fb2c90822f929a38",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 12
+      }
+    },
+    {
+      "game": 20811764,
+      "hash": "81da23bf5378a25a1ed8d41d998166013ec2025ac5bac0db24e21031f4287dcb",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 5
+      }
+    },
+    {
+      "game": 20811765,
+      "hash": "1ca6c63fef51cc9679be37185f356b3f70c2fb3d56a6f17e7393c14a61dc91f4",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 4
+      }
+    },
+    {
+      "game": 20811766,
+      "hash": "6a2b69ed6c2c7ad22c21fe5d946a7046f8b1cc0a7c8f06c13d1414457e77c521",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 5
+      }
+    },
+    {
+      "game": 20811767,
+      "hash": "da0480ac2fa3aab7998eb20d56456690587584f0c459bd6bb1daf590a9b000ff",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 6
+      }
+    },
+    {
+      "game": 20811768,
+      "hash": "cb058d605f40b2ddb818fb4e0e3123e8c06cc6f8c265f67d891724389db2cfa6",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 11
+      }
+    },
+    {
+      "game": 20811769,
+      "hash": "d523f4f03a29cd6d5058271e215d43dafddfe2a45e39fed7ab47fe5c00a59001",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 11
+      }
+    },
+    {
+      "game": 20811770,
+      "hash": "2b50928fd6d94bb67cb72047453f973d0437ee58cf4673118dbfcea539b6cd15",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 7
+      }
+    },
+    {
+      "game": 20811771,
+      "hash": "af6cde1065b8129e11bacd5048b24c8949a806a74a21baa78ccade8b69bd2c05",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 3
+      }
+    },
+    {
+      "game": 20811772,
+      "hash": "9c2ad2e88934ed9b8a27f910bb57cc9f89e9b44c70ecb4ef1c7717ee2732c7e7",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 11
+      }
+    },
+    {
+      "game": 20811773,
+      "hash": "a72d2da5eeeb58b2d34760eca3821672ce87234c22f50227cfb3cfd977940ac9",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 6
+      }
+    },
+    {
+      "game": 20811774,
+      "hash": "1364935f1a8deb1ec02a4b3f1c291379e75d1bdb36f6b3c2a6e4c966000bb773",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 11
+      }
+    },
+    {
+      "game": 20811775,
+      "hash": "6086bdeb9a02e441950c31769504e6eb490aecd71518e3b60ed4fb7701fd5f01",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 7
+      }
+    },
+    {
+      "game": 20811776,
+      "hash": "53b668cd28b24313ccb9117315def1933dade5d468035d217d300f21aa0f1aa0",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 5
+      }
+    },
+    {
+      "game": 20811777,
+      "hash": "b45743c8f27e51cf2ecd2d472a0c37b7622543cb86a59e95b8ff738edaa7ff22",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 12
+      }
+    },
+    {
+      "game": 20811778,
+      "hash": "671a6ed89e9bfcf410e60f4c043f7d544881b335c86bfba299fb28b349ebab1d",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 5
+      }
+    },
+    {
+      "game": 20811779,
+      "hash": "c37a5837f6477fe3d10d998d1661ca30d32512d53eeb9590852779aea24ff47d",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 4
+      }
+    },
+    {
+      "game": 20811780,
+      "hash": "289fa608408ca5d1d520f4cbddbd74091eb3e656e1e82f2bd0af9842b6605a85",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 7
+      }
+    },
+    {
+      "game": 20811781,
+      "hash": "84c81895f43a9f24ed401c491febdfdfda6c0e781ea1fefe19e1187cb8383596",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 4
+      }
+    },
+    {
+      "game": 20811782,
+      "hash": "22d9a88df2fa0bf14e6e9b747cb4b0fe64c6a486f4e5fe91cb772fee75eb82cf",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 12
+      }
+    },
+    {
+      "game": 20811783,
+      "hash": "501115e88604b87b7f117991f03f6d6d0bc38bef628fbad581e4858c335259b5",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 8
+      }
+    },
+    {
+      "game": 20811784,
+      "hash": "a9e7269072faff6de195cee9747ecdff1cd035307ed24bf8f9ff86e465482dda",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 8
+      }
+    },
+    {
+      "game": 20811785,
+      "hash": "ad1ca5da0b29922cdc80c28bcbbe06097713ba14d10df169bc4ee1cc8f721ba3",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 4
+      }
+    },
+    {
+      "game": 20811786,
+      "hash": "8a7138bb295af3cf3860eed325c51dc87654fae4189310766c7f220976cd3e32",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 7
+      }
+    },
+    {
+      "game": 20811787,
+      "hash": "a7fd36a6662ad22e16297951ac5be650e2756c064596d1b82bc8246a78bde3ce",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 13
+      }
+    },
+    {
+      "game": 20811788,
+      "hash": "477fd3531b07ca95cba9a6def027e42c102ed705dc6a06330126df8cfdc758a3",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 11
+      }
+    },
+    {
+      "game": 20811789,
+      "hash": "0eb6db1f14c5383bbfde780f2ba4dace5fe3495b31b80868e26943632b3ae784",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 9
+      }
+    },
+    {
+      "game": 20811790,
+      "hash": "1fbcd6618cf8f6cf4cbd89c8db38da8d2a3620f2f098872101ab341ffe5d7b07",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 4
+      }
+    },
+    {
+      "game": 20811791,
+      "hash": "0235a2e5076ef9db08dbfd9a7dc8b81f82b1fc5ac36ec3bc20646a99ed1e7d92",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 3
+      }
+    },
+    {
+      "game": 20811792,
+      "hash": "7ae321a2609aa4dc692791c36ad024425fb62284d1ec2793d92995bd75e29fa4",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 7
+      }
+    },
+    {
+      "game": 20811793,
+      "hash": "9e67ecfca4f657c23b50882f1a1f5d8fd4507b9103cd17a724fd27b0fde6b709",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 13
+      }
+    },
+    {
+      "game": 20811794,
+      "hash": "1b549c97b9c6ebc9d8a5b5d4af74a1413de2ae4c561e1bed9ef236993bf6b8ef",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 4
+      }
+    },
+    {
+      "game": 20811795,
+      "hash": "d074a9a5d277860d588ee0b26f4bd19e3f20281dccf30f324212fe279d0b6e8b",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 8
+      }
+    },
+    {
+      "game": 20811796,
+      "hash": "dc2652c33908676f2ee1c90773a3413149957a9b4b0c022d7c408aedf8899126",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 5
+      }
+    },
+    {
+      "game": 20811797,
+      "hash": "ab97bb20da2f6de6fd5801afcd998b1788246cbafa8721e61b10f9fd17b9f95b",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 3
+      }
+    },
+    {
+      "game": 20811798,
+      "hash": "872c84f40d2642a31b92a9cad5b6d371a7ffd7ee3c91d534178f42d3354355a3",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 6
+      }
+    },
+    {
+      "game": 20811799,
+      "hash": "102f16cf98b0e08ddf2adaabbed91c437adf0dcea5604c8c7f3e9261bbc83a8e",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 7
+      }
+    },
+    {
+      "game": 20811800,
+      "hash": "18e134d3960005b8350cd3de45a1e9283c3b788930114545bc54243cdba15ab1",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 6
+      }
+    },
+    {
+      "game": 20811801,
+      "hash": "50a269619c589216ef7dbdeced19bfb03270809730f83d2f3c7bfa48f5bcc1fa",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 7
+      }
+    },
+    {
+      "game": 20811802,
+      "hash": "d83f30e5681dc9f908f58f834cf9f5363e6764cabaa1c1889f8700c92336803f",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 13
+      }
+    },
+    {
+      "game": 20811803,
+      "hash": "659e1d83be633ab33ea80626b247094252e4e9c4afd0ffc7ee0cc8d6a3e69c9a",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 2
+      }
+    },
+    {
+      "game": 20811804,
+      "hash": "d6c47f32df59a83957da701d8ff6629430867994b43f85646cee1fea3935cb6d",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 5
+      }
+    },
+    {
+      "game": 20811805,
+      "hash": "30ad02fed004ef27ca54e00476a4055181f88483d7ddc273962a82f4a8b94af6",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 10
+      }
+    },
+    {
+      "game": 20811806,
+      "hash": "63a1105e5aeba49794a9871013aa2957b6c64660c8ef7f41eb184dfe8a908e7e",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 2
+      }
+    },
+    {
+      "game": 20811807,
+      "hash": "de56b6cee40dbd2eaf37e37569bed72625888b003120fd0d4982fab5e388057c",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 8
+      }
+    },
+    {
+      "game": 20811808,
+      "hash": "aaa7203225c238ece4e9648039266ba0b1f59064e797c729551596effdd46f4b",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 4
+      }
+    },
+    {
+      "game": 20811809,
+      "hash": "d7b05ee824c6bc58070ccd6a52625c4d3ddfc17d27a8d99ad560c015d737aef6",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 2
+      }
+    },
+    {
+      "game": 20811810,
+      "hash": "9db3237b95a4d277e65718a0d5ecfe535bea91cb15152749f15448d155003ded",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 7
+      }
+    },
+    {
+      "game": 20811811,
+      "hash": "3addba5b19724eb08cd03036d8dad4530bcd7c689ce9d17b6b404152ed39ea2b",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 7
+      }
+    },
+    {
+      "game": 20811812,
+      "hash": "c23de1d8900fe37a8478329dbfb59f060cc06655a9f31853569be6ef1bbdaa0f",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 12
+      }
+    },
+    {
+      "game": 20811813,
+      "hash": "6acb8a40024f5ab4f6aac97bb792fe29ed26afcad80ab3133e503dca1fa04f43",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 6
+      }
+    },
+    {
+      "game": 20811814,
+      "hash": "f5b99cde55d2e4e8db40b1c6bf9de1daabadae38111acf860bbd3b4a40a5cf8b",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 13
+      }
+    },
+    {
+      "game": 20811815,
+      "hash": "ecc345f0186b0e22a7d01a7c1c29a4a4676ca245edbef0d2b0a1a71796a20fd1",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 7
+      }
+    },
+    {
+      "game": 20811816,
+      "hash": "6b8bdcdd3bc1d42075b964f2ed1fa481f33f6e4055197d12335fabbce1dfc770",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 12
+      }
+    },
+    {
+      "game": 20811817,
+      "hash": "7b1e99aa6869e3f6f20f5e9b64020904b74fea3e83aae4babf8fbad52756b9e4",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 4
+      }
+    },
+    {
+      "game": 20811818,
+      "hash": "db76a555d9f82bbf8cf2f253d0df7fa163cadd32e664f4e8767dfd13d2a4dda2",
+      "nextAnnouncementNames": {
+        "color": "red",
+        "number": 3
+      }
+    },
+    {
+      "game": 20811819,
+      "hash": "25151ca48f508536be3f35e188987963f2ff780aa3960895d952c5f3868de739",
+      "nextAnnouncementNames": {
+        "color": "black",
+        "number": 9
+      }
+    }
+  ],
+  "hiLoDisplays": [
+    {
+      "hi": [
+        "Hi",
+        "1.20x",
+        "4-A"
+      ],
+      "lo": [
+        "Lo",
+        "12.00x",
+        "2"
+      ]
+    },
+    {
+      "hi": [
+        "Hi",
+        "1.71x",
+        "7-A"
+      ],
+      "lo": [
+        "Lo",
+        "3.00x",
+        "2-5"
+      ]
+    },
+    {
+      "hi": [
+        "Hi",
+        "3.00x",
+        "J-A"
+      ],
+      "lo": [
+        "Lo",
+        "1.71x",
+        "2-8"
+      ]
+    },
+    {
+      "hi": [
+        "Hi",
+        "-",
+        null
+      ],
+      "lo": [
+        "Lo",
+        "1.09x",
+        "2-K"
+      ]
+    },
+    {
+      "hi": [
+        "Hi",
+        "4.00x",
+        "Q-A"
+      ],
+      "lo": [
+        "Lo",
+        "1.50x",
+        "2-9"
+      ]
+    },
+    {
+      "hi": [
+        "Hi",
+        "1.33x",
+        "5-A"
+      ],
+      "lo": [
+        "Lo",
+        "6.00x",
+        "2-3"
+      ]
+    },
+    {
+      "hi": [
+        "Hi",
+        "1.50x",
+        "6-A"
+      ],
+      "lo": [
+        "Lo",
+        "4.00x",
+        "2-4"
+      ]
+    },
+    {
+      "hi": [
+        "Hi",
+        "6.00x",
+        "K-A"
+      ],
+      "lo": [
+        "Lo",
+        "1.33x",
+        "2-J"
+      ]
+    },
+    {
+      "hi": [
+        "Hi",
+        "1.09x",
+        "3-A"
+      ],
+      "lo": [
+        "Lo",
+        "-",
+        null
+      ]
+    },
+    {
+      "hi": [
+        "Hi",
+        "2.40x",
+        "9-A"
+      ],
+      "lo": [
+        "Lo",
+        "2.00x",
+        "2-7"
+      ]
+    },
+    {
+      "hi": [
+        "Hi",
+        "12.00x",
+        "A"
+      ],
+      "lo": [
+        "Lo",
+        "1.20x",
+        "2-Q"
+      ]
+    },
+    {
+      "hi": [
+        "Hi",
+        "2.00x",
+        "8-A"
+      ],
+      "lo": [
+        "Lo",
+        "2.40x",
+        "2-6"
+      ]
+    }
+  ]
+}

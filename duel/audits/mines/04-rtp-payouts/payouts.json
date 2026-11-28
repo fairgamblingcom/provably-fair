@@ -1,0 +1,17 @@
+{
+  "statedRtp": {
+    "value": 100,
+    "range": null,
+    "byBet": null,
+    "source": "Duel's Zero Edge statement presents its originals as zero house edge (duel/docs/provably-fair-2026-11-24.md, section \"Zero Edge\"). The game itself takes 0.1 % and pays 99.9 %. Duel returns the 0.1 % as rakeback."
+  },
+  "rule": {
+    "mines": "Fisher-Yates shuffle of the 25 tiles with rejection sampling, the first mines-count positions",
+    "multiplier": "0.999 × C(25, k) / C(25 − mines, k) after k safe tiles, not rounded"
+  },
+  "limits": {
+    "mines": "1 to 24",
+    "minBet": 0.01
+  },
+  "zeroEdge": "Duel's data lists Mines with house_edge_percentage 0.1"
+}

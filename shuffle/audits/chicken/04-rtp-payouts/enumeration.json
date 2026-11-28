@@ -1,0 +1,79 @@
+{
+  "plans": 61,
+  "minRtp": 0.98,
+  "maxRtp": 0.98,
+  "maxMultiplier": 181060.88,
+  "maxMultiplierAt": {
+    "difficulty": "expert",
+    "lanes": 10
+  },
+  "topMultiplierByDifficulty": {
+    "easy": 19.6,
+    "medium": 1117.2,
+    "hard": 15193.92,
+    "expert": 181060.88
+  },
+  "maxRelativeDeviation": 3.608874976634979e-8,
+  "laneMultipliersShownOneHundredthLow": [
+    {
+      "difficulty": "expert",
+      "lane": 3,
+      "shown": "9.30",
+      "exact": "9.31"
+    },
+    {
+      "difficulty": "expert",
+      "lane": 4,
+      "shown": "22.60",
+      "exact": "22.61"
+    },
+    {
+      "difficulty": "expert",
+      "lane": 6,
+      "shown": "180.87",
+      "exact": "180.88"
+    },
+    {
+      "difficulty": "expert",
+      "lane": 7,
+      "shown": "633.07",
+      "exact": "633.08"
+    },
+    {
+      "difficulty": "hard",
+      "lane": 13,
+      "shown": "723.51",
+      "exact": "723.52"
+    },
+    {
+      "difficulty": "hard",
+      "lane": 15,
+      "shown": "15193.91",
+      "exact": "15193.92"
+    },
+    {
+      "difficulty": "medium",
+      "lane": 10,
+      "shown": "9.30",
+      "exact": "9.31"
+    },
+    {
+      "difficulty": "medium",
+      "lane": 12,
+      "shown": "19.94",
+      "exact": "19.95"
+    },
+    {
+      "difficulty": "medium",
+      "lane": 14,
+      "shown": "55.85",
+      "exact": "55.86"
+    },
+    {
+      "difficulty": "medium",
+      "lane": 15,
+      "shown": "111.71",
+      "exact": "111.72"
+    }
+  ]
+}
